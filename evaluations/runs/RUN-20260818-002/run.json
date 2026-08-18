@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260818-002",
+  "status": "complete",
+  "run_mode": "partial",
+  "created_at": "2026-08-18",
+  "prompt_reference": "MP-ECOM-TROUSERS-001@2.0.0#en-US",
+  "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "generated_shots": [
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "coverage": {
+      "generated_count": 4,
+      "contract_total": 9,
+      "ratio": 0.4444
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "02": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-02.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "03": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-03.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "04": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-04.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "05": {
+      "status": "generated",
+      "image": "generated-images/05.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-05.md",
+      "sha256": "afb46d881e7fae4eeaa955d3dd2474447818cdef66c39d61c03936ad50d0a051",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3414260,
+      "notes": ""
+    },
+    "06": {
+      "status": "generated",
+      "image": "generated-images/06.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-06.md",
+      "sha256": "a3cdd5ed0bc6896b6e86c5b33928c3708b47b2c58ddd7ae06080532252f497fe",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3478501,
+      "notes": ""
+    },
+    "07": {
+      "status": "generated",
+      "image": "generated-images/07.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-07.md",
+      "sha256": "2fe81b93687b3415ca94aed2368fab0afb1e7d4f6ce54fdb3567536454edd016",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3539149,
+      "notes": ""
+    },
+    "08": {
+      "status": "generated",
+      "image": "generated-images/08.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-08.md",
+      "sha256": "d024d177737904db55de3d2678b4ef98b00c5d6dd3d8462e186aeca3937641c7",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3470574,
+      "notes": ""
+    },
+    "09": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-09.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "partial-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-002",
+  "notes": ""
+}

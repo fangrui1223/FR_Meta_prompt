@@ -68,11 +68,14 @@ function Split-StandalonePrompts {
     )
 
     $blocks = @{}
-    $englishPattern = '(?ms)^\[PROMPT\s+(0[1-9])\s+—[^\]]+\]\s*\r?\n(.*?)(?=^\[PROMPT\s+0[1-9]\s+—|\z)'
+    # Some reasoning models Markdown-escape the opening bracket as \[PROMPT ...].
+    # Accept both forms and normalize the copied standalone prompt heading.
+    $englishPattern = '(?ms)^\\?\[PROMPT\s+(0[1-9])\s+—[^\]]+\]\s*\r?\n(.*?)(?=^\\?\[PROMPT\s+0[1-9]\s+—|\z)'
     $chinesePattern = '(?ms)^【提示词(0[1-9])｜[^】]+】\s*\r?\n(.*?)(?=^【提示词0[1-9]｜|\z)'
 
     foreach ($match in [regex]::Matches($Content, $englishPattern)) {
-        $blocks[$match.Groups[1].Value] = $match.Value.Trim() + "`n"
+        $normalizedBlock = [regex]::Replace($match.Value.Trim(), '^\\(?=\[PROMPT)', '')
+        $blocks[$match.Groups[1].Value] = $normalizedBlock + "`n"
     }
     if ($blocks.Count -eq 0) {
         foreach ($match in [regex]::Matches($Content, $chinesePattern)) {

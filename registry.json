@@ -91,6 +91,25 @@
       "coverage": 0.4444,
       "contact_sheet": "evaluations/runs/RUN-20260818-001/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260818-001"
+    },
+    {
+      "run_id": "RUN-20260818-002",
+      "created_at": "2026-08-18",
+      "status": "complete",
+      "run_mode": "partial",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@2.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "05",
+        "06",
+        "07",
+        "08"
+      ],
+      "coverage": 0.4444,
+      "contact_sheet": "evaluations/runs/RUN-20260818-002/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260818-002"
     }
   ],
   "comparisons": []
