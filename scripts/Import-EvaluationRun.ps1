@@ -247,10 +247,16 @@ if (Test-Path -LiteralPath $targetPath) {
 }
 
 $promptsPath = Join-Path $resolvedInbox 'prompts.md'
+$referencesPath = Join-Path $resolvedInbox 'references'
+$caseTitle = if ($info.ContainsKey('案例标题') -and -not [string]::IsNullOrWhiteSpace($info['案例标题'])) { $info['案例标题'] } else { "Reference case for $promptId" }
+$shouldImportReferences = (-not $CaseReference) -and (Test-Path -LiteralPath $referencesPath -PathType Container)
 $runDescription = "$RunId with $($shotFiles.Count) generated shot(s)"
 if (-not $PSCmdlet.ShouldProcess($targetPath, "Import $runDescription")) {
     Write-Output "WhatIf: would import $runDescription from $resolvedInbox"
     Write-Output "Shots: $((@($shotFiles.Keys) | Sort-Object) -join ', ')"
+    if ($shouldImportReferences) {
+        & (Join-Path $PSScriptRoot 'Import-EvaluationCase.ps1') -ReferencesPath $referencesPath -PromptReference $PromptReference -LinkRunId $RunId -Title $caseTitle -WhatIf
+    }
     return
 }
 
@@ -375,6 +381,10 @@ if ($evidenceRank[$newEvidence] -gt $evidenceRank[$currentEvidence]) {
 }
 $registry.updated_at = [DateTime]::Now.ToString('yyyy-MM-dd')
 $registry | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath $registryPath -Encoding utf8
+
+if ($shouldImportReferences) {
+    & (Join-Path $PSScriptRoot 'Import-EvaluationCase.ps1') -ReferencesPath $referencesPath -PromptReference $PromptReference -LinkRunId $RunId -Title $caseTitle
+}
 
 Write-Output "Imported run: $RunId"
 Write-Output "Mode: $($run.run_mode); coverage: $($generatedShots.Count)/9"

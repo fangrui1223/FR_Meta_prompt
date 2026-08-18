@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-ECOM-TROUSERS-001",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "复古蓝喇叭裤白色影棚案例",
+  "created_at": "2026-08-18",
+  "prompt_family": "MP-ECOM-TROUSERS-001",
+  "domain": "ecom",
+  "subject": "trousers",
+  "reference_signature": "bcfb17e1404f06cb82c1bf065ae4f750c2072c87c6b36ba3c109cfa18428d08c",
+  "reference_roles": {
+    "identity": [
+      {
+        "path": "references/identity/图1人物参考.png",
+        "file_name": "图1人物参考.png",
+        "width": 2688,
+        "height": 1152,
+        "bytes": 3201612,
+        "sha256": "8dbd32d26125599c0fef73c88c42a08e876871ed143588dc4d86aaa07eb5facf"
+      }
+    ],
+    "product": [
+      {
+        "path": "references/product/图2裤子参考.jpg",
+        "file_name": "图2裤子参考.jpg",
+        "width": 1365,
+        "height": 1365,
+        "bytes": 984577,
+        "sha256": "122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975"
+      }
+    ],
+    "styling": [
+      {
+        "path": "references/styling/图3搭配参考.png",
+        "file_name": "图3搭配参考.png",
+        "width": 1581,
+        "height": 1348,
+        "bytes": 1452482,
+        "sha256": "908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126"
+      }
+    ],
+    "style": [
+      {
+        "path": "references/style/图4摄影风格参考.jpg",
+        "file_name": "图4摄影风格参考.jpg",
+        "width": 1080,
+        "height": 1440,
+        "bytes": 365306,
+        "sha256": "219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-001\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/图1人物参考.png": "sha256:8dbd32d26125599c0fef73c88c42a08e876871ed143588dc4d86aaa07eb5facf",
+    "references/product/图2裤子参考.jpg": "sha256:122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975",
+    "references/styling/图3搭配参考.png": "sha256:908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126",
+    "references/style/图4摄影风格参考.jpg": "sha256:219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+  }
+}

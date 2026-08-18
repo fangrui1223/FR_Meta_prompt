@@ -134,12 +134,39 @@ if ($null -ne $registry) {
     }
 
     foreach ($case in @($registry.evaluation_cases)) {
+        $casePath = Resolve-RepositoryPath $case.path
         Add-Check
-        if (-not (Test-Path -LiteralPath (Resolve-RepositoryPath $case.path))) {
+        if (-not (Test-Path -LiteralPath $casePath -PathType Container)) {
             Add-ValidationError "Missing registered evaluation case path: $($case.path)"
+            continue
+        }
+        $caseJson = Read-JsonFile -Path (Join-Path $casePath 'case.json')
+        if ($null -eq $caseJson) {
+            continue
+        }
+        Add-Check
+        if ($caseJson.case_id -ne $case.case_id -or $caseJson.version -ne $case.version) {
+            Add-ValidationError "Case identity mismatch in $($case.path)/case.json"
+        }
+        foreach ($role in @('identity', 'product', 'styling', 'style')) {
+            $entries = @($caseJson.reference_roles.$role)
+            Add-Check
+            if ($entries.Count -eq 0) {
+                Add-ValidationError "Case $($case.case_id) has no images for role: $role"
+                continue
+            }
+            foreach ($entry in $entries) {
+                $referencePath = Join-Path $casePath ($entry.path -replace '/', '\')
+                Test-FileHash -Path $referencePath -Expected ("sha256:" + $entry.sha256)
+            }
+        }
+        Add-Check
+        if (-not (Test-Path -LiteralPath (Join-Path $casePath $caseJson.reference_board) -PathType Leaf)) {
+            Add-ValidationError "Missing reference board for case: $($case.case_id)@$($case.version)"
         }
     }
 
+    $registeredCaseReferences = @($registry.evaluation_cases | ForEach-Object { "$($_.case_id)@$($_.version)" })
     foreach ($run in @($registry.evaluation_runs)) {
         $runPath = Resolve-RepositoryPath $run.path
         Add-Check
@@ -147,7 +174,29 @@ if ($null -ne $registry) {
             Add-ValidationError "Missing registered run path: $($run.path)"
             continue
         }
-        [void](Read-JsonFile -Path (Join-Path $runPath 'run.json'))
+        $runJson = Read-JsonFile -Path (Join-Path $runPath 'run.json')
+        if ($null -eq $runJson) {
+            continue
+        }
+        Add-Check
+        if ($runJson.run_id -ne $run.run_id) {
+            Add-ValidationError "Run identity mismatch in $($run.path)/run.json"
+        }
+        if ($runJson.reference_evidence_status -eq 'linked') {
+            Add-Check
+            if (-not ($registeredCaseReferences -contains $runJson.case_reference)) {
+                Add-ValidationError "Run $($run.run_id) links an unregistered case: $($runJson.case_reference)"
+            }
+            Add-Check
+            if ($run.case_reference -ne $runJson.case_reference) {
+                Add-ValidationError "Run case link differs between registry and run.json: $($run.run_id)"
+            }
+        }
+        foreach ($shot in @($runJson.shot_contract.generated_shots)) {
+            $entry = $runJson.shot_results.$shot
+            $imagePath = Join-Path $runPath ($entry.image -replace '/', '\')
+            Test-FileHash -Path $imagePath -Expected ("sha256:" + $entry.sha256)
+        }
     }
 
     foreach ($comparison in @($registry.comparisons)) {

@@ -86,6 +86,7 @@ FR_Meta_prompt/
 │  └─ comparisons/
 └─ scripts/
    ├─ New-MetaPromptVersion.ps1
+   ├─ Import-EvaluationCase.ps1
    ├─ Import-EvaluationRun.ps1
    └─ Test-PromptRepository.ps1
 ```

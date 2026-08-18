@@ -34,7 +34,7 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
 - 生命周期状态：`released`
-- 当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；参考案例尚未关联）
+- 当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
 
 ## 文件
 

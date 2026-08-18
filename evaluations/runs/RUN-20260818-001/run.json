@@ -5,8 +5,8 @@
   "run_mode": "partial",
   "created_at": "2026-08-18",
   "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
-  "case_reference": null,
-  "reference_evidence_status": "unlinked",
+  "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+  "reference_evidence_status": "linked",
   "reasoning_model": {
     "provider": "",
     "model": "gpt5.5",

@@ -39,7 +39,7 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 
 | Prompt ID | 名称 | 最新正式版 | 推荐版本 | 评估证据 |
 |---|---|---:|---:|---|
-| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `1.0.0` | `partial-visual-tested`（4/9，案例未关联） |
+| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `1.0.0` | `partial-visual-tested`（4/9，Case已关联） |
 
 ## 核心规则
 
@@ -102,6 +102,15 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 ```
 
 脚本根据图片文件名前缀识别 `01`—`09` 机位，复制而不删除源文件，并建立 Run、评分模板和注册表条目。
+
+如果同一投递目录中包含固定结构的 `references/identity`、`references/product`、`references/styling` 和 `references/style`，导入脚本会同时创建或复用Case并自动关联Run。单独创建或补关联案例可使用：
+
+```powershell
+.\scripts\Import-EvaluationCase.ps1 `
+  -ReferencesPath '.\inbox\本次测试\references' `
+  -LinkRunId 'RUN-YYYYMMDD-001' `
+  -WhatIf
+```
 
 ### 校验项目
 

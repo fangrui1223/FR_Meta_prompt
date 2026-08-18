@@ -51,7 +51,20 @@
       ]
     }
   ],
-  "evaluation_cases": [],
+  "evaluation_cases": [
+    {
+      "case_id": "CASE-ECOM-TROUSERS-001",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "复古蓝喇叭裤白色影棚案例",
+      "created_at": "2026-08-18",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_signature": "bcfb17e1404f06cb82c1bf065ae4f750c2072c87c6b36ba3c109cfa18428d08c",
+      "reference_count": 4,
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0/reference-board.jpg"
+    }
+  ],
   "evaluation_runs": [
     {
       "run_id": "RUN-20260818-001",
@@ -59,8 +72,8 @@
       "status": "complete",
       "run_mode": "partial",
       "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
-      "case_reference": null,
-      "reference_evidence_status": "unlinked",
+      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+      "reference_evidence_status": "linked",
       "prompt_artifact_completeness": "full",
       "generated_shots": [
         "01",
