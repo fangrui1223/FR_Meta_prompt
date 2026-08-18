@@ -24,25 +24,38 @@
 
 ## 稳定引用
 
+当前正式版：
+
 ```text
 MP-ECOM-TROUSERS-001@1.0.0#zh-CN
 MP-ECOM-TROUSERS-001@1.0.0#en-US
+```
+
+待发布草稿：
+
+```text
+MP-ECOM-TROUSERS-001@2.0.0#zh-CN
+MP-ECOM-TROUSERS-001@2.0.0#en-US
 ```
 
 ## 当前状态
 
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
-- 生命周期状态：`released`
-- 当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
+- 最新草稿：`2.0.0`（仅输出9段提示词；待用户决定是否发布）
+- 正式版当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
+- 草稿当前评估证据：`text-validated`
 
 ## 文件
 
 - `versions/1.0.0/manifest.json`：不可变版本清单。
 - `versions/1.0.0/prompt.zh-CN.md`：中文内容母版。
 - `versions/1.0.0/prompt.en-US.md`：英文同步优化版。
+- `versions/2.0.0/manifest.json`：待发布草稿清单。
+- `versions/2.0.0/prompt.zh-CN.md`：仅输出9段提示词的中文母版。
+- `versions/2.0.0/prompt.en-US.md`：仅输出9段提示词的英文同步优化版。
 - `CHANGELOG.md`：版本变更历史。
 
 ## 修改规则
 
-不得原地编辑 `versions/1.0.0/` 中的正式文件。任何变更都必须创建新版本，并在清单中记录 `parent_version`。
+不得原地编辑任何 `released` 版本目录。任何后续变更都必须创建新版本，并在清单中记录 `parent_version`。

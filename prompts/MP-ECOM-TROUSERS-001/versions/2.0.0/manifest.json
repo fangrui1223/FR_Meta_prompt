@@ -1,0 +1,54 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-001",
+  "version": "2.0.0",
+  "status": "draft",
+  "created_at": "2026-08-18",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "四参考图九机位裤装电商元提示词",
+    "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT Image 2",
+    "Nano Banana 2"
+  ],
+  "input_contract": {
+    "identity_reference": "Image 1",
+    "core_trouser_product_reference": "Image 2",
+    "complete_styling_reference": "Image 3",
+    "photographic_style_reference": "Image 4"
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "priority_order": [
+    "trouser_product_accuracy",
+    "identity_and_body_consistency",
+    "complete_styling_consistency",
+    "pose_and_camera_variation",
+    "photographic_atmosphere"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "text-validated",
+  "change_summary": "Breaking output-contract revision: valid inputs now produce exactly nine standalone prompt blocks with no analysis summary, shot list, preface, explanation, or closing commentary.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:17cbdeb1c166763b5cae672599d4d953a46b40b34f4dc9bfa192b749b9dbe65b",
+    "prompt.en-US.md": "sha256:49d59944ea490cdf4ebfe6b1635ba6981bd1d6e7ac606ef06bf63132be547123"
+  }
+}
