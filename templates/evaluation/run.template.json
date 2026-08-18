@@ -5,7 +5,8 @@
   "run_mode": "partial",
   "created_at": "YYYY-MM-DD",
   "prompt_reference": "MP-DOMAIN-SUBJECT-001@1.0.0#zh-CN",
-  "case_reference": "CASE-DOMAIN-SUBJECT-001@1.0.0",
+  "case_reference": null,
+  "reference_evidence_status": "unlinked",
   "reasoning_model": {
     "provider": "",
     "model": "",
@@ -22,6 +23,7 @@
     "completeness": "full",
     "individual_prompt_directory": "reasoning-output/individual-prompts"
   },
+  "contact_sheet": null,
   "shot_contract": {
     "total_shots": 9,
     "planned_shots": [
@@ -44,15 +46,15 @@
     }
   },
   "shot_results": {
-    "01": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "02": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "03": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "04": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "05": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "06": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "07": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "08": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
-    "09": { "status": "not_generated", "image": null, "prompt": null, "notes": "" }
+    "01": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "02": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "03": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "04": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "05": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "06": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "07": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "08": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" },
+    "09": { "status": "not_generated", "image": null, "prompt": null, "sha256": null, "width": null, "height": null, "bytes": null, "notes": "" }
   },
   "evaluation": {
     "evidence_status": "untested",

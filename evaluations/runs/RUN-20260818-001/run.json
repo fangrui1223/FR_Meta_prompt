@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260818-001",
+  "status": "complete",
+  "run_mode": "partial",
+  "created_at": "2026-08-18",
+  "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
+  "case_reference": null,
+  "reference_evidence_status": "unlinked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [
+      "01",
+      "02",
+      "03",
+      "04"
+    ],
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04"
+    ],
+    "coverage": {
+      "generated_count": 4,
+      "contract_total": 9,
+      "ratio": 0.4444
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": "ef1f019c5bbf37bf083164123f8cf3f084a41ab4c8c8ea0dc54e26e29ba6d757",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3542140,
+      "notes": ""
+    },
+    "02": {
+      "status": "generated",
+      "image": "generated-images/02.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-02.md",
+      "sha256": "05fdb68558ef89e077af19795dddc66dea779bebd0f9b26e9ef255b5746d4277",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3463597,
+      "notes": ""
+    },
+    "03": {
+      "status": "generated",
+      "image": "generated-images/03.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-03.md",
+      "sha256": "260f1fa4c6206a3976403d9c2da45bdc50b6b4f2d306c126e046b3fd4006db59",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3170296,
+      "notes": ""
+    },
+    "04": {
+      "status": "generated",
+      "image": "generated-images/04.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-04.md",
+      "sha256": "b090f99fa805039f084ab348908feba3c98773108311e2c7591515a1b16c2157",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3415892,
+      "notes": ""
+    },
+    "05": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-05.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "06": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-06.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "07": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-07.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "08": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-08.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    },
+    "09": {
+      "status": "not_generated",
+      "image": null,
+      "prompt": "reasoning-output/individual-prompts/prompt-09.md",
+      "sha256": null,
+      "width": null,
+      "height": null,
+      "bytes": null,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "partial-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-001",
+  "notes": ""
+}

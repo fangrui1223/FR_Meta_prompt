@@ -39,7 +39,7 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 
 | Prompt ID | 名称 | 最新正式版 | 推荐版本 | 评估证据 |
 |---|---|---:|---:|---|
-| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `1.0.0` | `untested` |
+| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `1.0.0` | `partial-visual-tested`（4/9，案例未关联） |
 
 ## 核心规则
 

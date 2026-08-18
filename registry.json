@@ -27,7 +27,7 @@
       "latest_release": "1.0.0",
       "recommended_version": "1.0.0",
       "latest_draft": null,
-      "current_evaluation_evidence_status": "untested",
+      "current_evaluation_evidence_status": "partial-visual-tested",
       "target_models": [
         "GPT Image 2",
         "Nano Banana 2"
@@ -52,6 +52,26 @@
     }
   ],
   "evaluation_cases": [],
-  "evaluation_runs": [],
+  "evaluation_runs": [
+    {
+      "run_id": "RUN-20260818-001",
+      "created_at": "2026-08-18",
+      "status": "complete",
+      "run_mode": "partial",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
+      "case_reference": null,
+      "reference_evidence_status": "unlinked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "coverage": 0.4444,
+      "contact_sheet": "evaluations/runs/RUN-20260818-001/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260818-001"
+    }
+  ],
   "comparisons": []
 }

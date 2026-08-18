@@ -52,6 +52,118 @@ function Get-NextRunId {
     return ('RUN-{0}-{1:000}' -f $datePart, $next)
 }
 
+function Test-IsPlaceholderReference {
+    param([AllowNull()][string]$Reference)
+
+    if ([string]::IsNullOrWhiteSpace($Reference)) {
+        return $true
+    }
+    return ($Reference -match '\.\.\.' -or $Reference -match '@0\.0\.0(?:#|$)')
+}
+
+function Split-StandalonePrompts {
+    param(
+        [string]$Content,
+        [string]$Destination
+    )
+
+    $blocks = @{}
+    $englishPattern = '(?ms)^\[PROMPT\s+(0[1-9])\s+—[^\]]+\]\s*\r?\n(.*?)(?=^\[PROMPT\s+0[1-9]\s+—|\z)'
+    $chinesePattern = '(?ms)^【提示词(0[1-9])｜[^】]+】\s*\r?\n(.*?)(?=^【提示词0[1-9]｜|\z)'
+
+    foreach ($match in [regex]::Matches($Content, $englishPattern)) {
+        $blocks[$match.Groups[1].Value] = $match.Value.Trim() + "`n"
+    }
+    if ($blocks.Count -eq 0) {
+        foreach ($match in [regex]::Matches($Content, $chinesePattern)) {
+            $blocks[$match.Groups[1].Value] = $match.Value.Trim() + "`n"
+        }
+    }
+
+    $encoding = [Text.UTF8Encoding]::new($false)
+    foreach ($shot in @($blocks.Keys)) {
+        $path = Join-Path $Destination "prompt-$shot.md"
+        [IO.File]::WriteAllText($path, $blocks[$shot], $encoding)
+    }
+    return $blocks
+}
+
+function Get-ImageMetadata {
+    param([string]$Path)
+
+    Add-Type -AssemblyName System.Drawing
+    $image = [Drawing.Image]::FromFile($Path)
+    try {
+        return [PSCustomObject]@{
+            Width = $image.Width
+            Height = $image.Height
+        }
+    }
+    finally {
+        $image.Dispose()
+    }
+}
+
+function New-ContactSheet {
+    param(
+        [hashtable]$Files,
+        [string]$Destination
+    )
+
+    Add-Type -AssemblyName System.Drawing
+    $shots = @($Files.Keys | Sort-Object)
+    $columns = 3
+    $rows = [Math]::Ceiling($shots.Count / $columns)
+    $padding = 20
+    $labelHeight = 34
+    $imageWidth = 360
+    $imageHeight = 480
+    $cellWidth = $imageWidth + $padding
+    $cellHeight = $imageHeight + $labelHeight + $padding
+    $sheetWidth = ($columns * $cellWidth) + $padding
+    $sheetHeight = ([int]$rows * $cellHeight) + $padding
+
+    $bitmap = [Drawing.Bitmap]::new($sheetWidth, $sheetHeight)
+    $graphics = [Drawing.Graphics]::FromImage($bitmap)
+    $font = [Drawing.Font]::new('Arial', 15, [Drawing.FontStyle]::Bold)
+    $brush = [Drawing.SolidBrush]::new([Drawing.Color]::FromArgb(30, 30, 30))
+    try {
+        $graphics.Clear([Drawing.Color]::FromArgb(245, 245, 245))
+        $graphics.InterpolationMode = [Drawing.Drawing2D.InterpolationMode]::HighQualityBicubic
+        $graphics.SmoothingMode = [Drawing.Drawing2D.SmoothingMode]::HighQuality
+        $graphics.PixelOffsetMode = [Drawing.Drawing2D.PixelOffsetMode]::HighQuality
+
+        for ($index = 0; $index -lt $shots.Count; $index++) {
+            $shot = $shots[$index]
+            $row = [Math]::Floor($index / $columns)
+            $column = $index % $columns
+            $x = $padding + ($column * $cellWidth)
+            $y = $padding + ([int]$row * $cellHeight)
+            $graphics.DrawString("SHOT $shot", $font, $brush, $x, $y)
+
+            $image = [Drawing.Image]::FromFile($Files[$shot].FullName)
+            try {
+                $scale = [Math]::Min($imageWidth / $image.Width, $imageHeight / $image.Height)
+                $drawWidth = [int]($image.Width * $scale)
+                $drawHeight = [int]($image.Height * $scale)
+                $drawX = $x + [int](($imageWidth - $drawWidth) / 2)
+                $drawY = $y + $labelHeight + [int](($imageHeight - $drawHeight) / 2)
+                $graphics.DrawImage($image, $drawX, $drawY, $drawWidth, $drawHeight)
+            }
+            finally {
+                $image.Dispose()
+            }
+        }
+        $bitmap.Save($Destination, [Drawing.Imaging.ImageFormat]::Jpeg)
+    }
+    finally {
+        $brush.Dispose()
+        $font.Dispose()
+        $graphics.Dispose()
+        $bitmap.Dispose()
+    }
+}
+
 $infoPath = Join-Path $resolvedInbox 'info.txt'
 $info = Read-InfoFile -Path $infoPath
 
@@ -73,6 +185,38 @@ if ([string]::IsNullOrWhiteSpace($ImagePlatform) -and $info.ContainsKey('生图�
 }
 if ([string]::IsNullOrWhiteSpace($ImageModel) -and $info.ContainsKey('生图模型')) {
     $ImageModel = $info['生图模型']
+}
+
+if ([string]::IsNullOrWhiteSpace($PromptReference)) {
+    throw 'A valid prompt reference is required in info.txt or -PromptReference.'
+}
+if ($PromptReference -notmatch '^(MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-\d{3})@(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)#(zh-CN|en-US)$') {
+    throw "Invalid prompt reference: $PromptReference"
+}
+$promptId = $matches[1]
+$promptVersion = $matches[2]
+$promptLanguage = $matches[3]
+
+$registryForValidation = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json
+$matchingFamily = @($registryForValidation.prompt_families | Where-Object { $_.prompt_id -eq $promptId })
+if ($matchingFamily.Count -ne 1) {
+    throw "Prompt family is not registered: $promptId"
+}
+if (-not (@($matchingFamily[0].versions.version) -contains $promptVersion)) {
+    throw "Prompt version is not registered: $promptId@$promptVersion"
+}
+if (-not (@($matchingFamily[0].languages) -contains $promptLanguage)) {
+    throw "Prompt language is not registered for ${promptId}: $promptLanguage"
+}
+
+if (Test-IsPlaceholderReference -Reference $CaseReference) {
+    $CaseReference = $null
+}
+elseif ($CaseReference -notmatch '^(CASE-[A-Z0-9]+(?:-[A-Z0-9]+)+-\d{3})@(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)$') {
+    throw "Invalid case reference: $CaseReference"
+}
+elseif (-not (@($registryForValidation.evaluation_cases | ForEach-Object { "$($_.case_id)@$($_.version)" }) -contains $CaseReference)) {
+    throw "Evaluation case is not registered: $CaseReference"
 }
 
 $allowedExtensions = @('.png', '.jpg', '.jpeg', '.webp', '.avif', '.heic', '.tif', '.tiff', '.bmp')
@@ -130,6 +274,20 @@ foreach ($shot in @($shotFiles.Keys)) {
     Copy-Item -LiteralPath $shotFiles[$shot].FullName -Destination (Join-Path $generatedImagesPath $shotFiles[$shot].Name)
 }
 
+$contactSheetPath = Join-Path $targetPath 'contact-sheet.jpg'
+try {
+    New-ContactSheet -Files $shotFiles -Destination $contactSheetPath
+}
+catch {
+    Write-Warning "Contact sheet could not be generated: $($_.Exception.Message)"
+}
+
+$promptBlocks = @{}
+if (Test-Path -LiteralPath $promptsPath -PathType Leaf) {
+    $promptContent = Get-Content -LiteralPath $promptsPath -Raw
+    $promptBlocks = Split-StandalonePrompts -Content $promptContent -Destination $individualPromptsPath
+}
+
 $runTemplatePath = Join-Path $templateRoot 'run.template.json'
 $run = Get-Content -LiteralPath $runTemplatePath -Raw | ConvertFrom-Json
 $generatedShots = @($shotFiles.Keys | Sort-Object)
@@ -138,11 +296,13 @@ $run.status = 'complete'
 $run.run_mode = if ($generatedShots.Count -eq 9) { 'full' } else { 'partial' }
 $run.created_at = [DateTime]::Now.ToString('yyyy-MM-dd')
 $run.prompt_reference = if ($PromptReference) { $PromptReference } else { '' }
-$run.case_reference = if ($CaseReference) { $CaseReference } else { '' }
+$run.case_reference = if ($CaseReference) { $CaseReference } else { $null }
+$run.reference_evidence_status = if ($CaseReference) { 'linked' } else { 'unlinked' }
 $run.reasoning_model.model = if ($ReasoningModel) { $ReasoningModel } else { '' }
 $run.image_generation.platform = if ($ImagePlatform) { $ImagePlatform } else { '' }
 $run.image_generation.model = if ($ImageModel) { $ImageModel } else { '' }
-$run.prompt_artifacts.completeness = if (Test-Path -LiteralPath $promptsPath) { 'unknown-until-reviewed' } else { 'missing' }
+$run.prompt_artifacts.completeness = if ($promptBlocks.Count -eq 9) { 'full' } elseif ($promptBlocks.Count -gt 0) { 'partial' } elseif (Test-Path -LiteralPath $promptsPath) { 'unparsed' } else { 'missing' }
+$run.contact_sheet = if (Test-Path -LiteralPath $contactSheetPath -PathType Leaf) { 'contact-sheet.jpg' } else { $null }
 $run.shot_contract.selected_for_test = $generatedShots
 $run.shot_contract.generated_shots = $generatedShots
 $run.shot_contract.coverage.generated_count = $generatedShots.Count
@@ -150,8 +310,18 @@ $run.shot_contract.coverage.ratio = [Math]::Round($generatedShots.Count / 9, 4)
 
 foreach ($shot in $generatedShots) {
     $file = $shotFiles[$shot]
+    $copiedImagePath = Join-Path $generatedImagesPath $file.Name
+    $imageMetadata = Get-ImageMetadata -Path $copiedImagePath
     $run.shot_results.$shot.status = 'generated'
     $run.shot_results.$shot.image = "generated-images/$($file.Name)"
+    $run.shot_results.$shot.sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $copiedImagePath).Hash.ToLowerInvariant()
+    $run.shot_results.$shot.width = $imageMetadata.Width
+    $run.shot_results.$shot.height = $imageMetadata.Height
+    $run.shot_results.$shot.bytes = $file.Length
+}
+
+foreach ($shot in @($promptBlocks.Keys)) {
+    $run.shot_results.$shot.prompt = "reasoning-output/individual-prompts/prompt-$shot.md"
 }
 
 $run.evaluation.evidence_status = if ($generatedShots.Count -eq 9) { 'full-visual-tested' } else { 'partial-visual-tested' }
@@ -181,12 +351,28 @@ $runRecord = [PSCustomObject]@{
     status = $run.status
     run_mode = $run.run_mode
     prompt_reference = $run.prompt_reference
-    case_reference = $run.case_reference
+    case_reference = if ($run.case_reference) { $run.case_reference } else { $null }
+    reference_evidence_status = $run.reference_evidence_status
+    prompt_artifact_completeness = $run.prompt_artifacts.completeness
     generated_shots = $generatedShots
     coverage = $run.shot_contract.coverage.ratio
+    contact_sheet = if ($run.contact_sheet) { "evaluations/runs/$RunId/$($run.contact_sheet)" } else { $null }
     path = "evaluations/runs/$RunId"
 }
 $registry.evaluation_runs = @($registry.evaluation_runs) + $runRecord
+$evidenceRank = @{
+    'untested' = 0
+    'text-validated' = 1
+    'partial-visual-tested' = 2
+    'full-visual-tested' = 3
+    'benchmark-validated' = 4
+}
+$registryFamily = @($registry.prompt_families | Where-Object { $_.prompt_id -eq $promptId })[0]
+$currentEvidence = [string]$registryFamily.current_evaluation_evidence_status
+$newEvidence = [string]$run.evaluation.evidence_status
+if ($evidenceRank[$newEvidence] -gt $evidenceRank[$currentEvidence]) {
+    $registryFamily.current_evaluation_evidence_status = $newEvidence
+}
 $registry.updated_at = [DateTime]::Now.ToString('yyyy-MM-dd')
 $registry | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath $registryPath -Encoding utf8
 
