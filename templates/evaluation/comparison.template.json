@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "comparison_id": "CMP-YYYYMMDD-001",
+  "created_at": "YYYY-MM-DD",
+  "run_ids": [],
+  "common_shots": [],
+  "non_comparable_shots": {},
+  "comparison_board": null,
+  "score_differences": {},
+  "issue_tag_differences": {},
+  "human_conclusion": "",
+  "preferred_run": null
+}

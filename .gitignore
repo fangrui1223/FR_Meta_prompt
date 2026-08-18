@@ -1,0 +1,27 @@
+# Temporary inbox payloads are imported into evaluations/runs before versioning.
+inbox/*
+!inbox/README.md
+!inbox/info.template.txt
+
+# Unreleased workbench payloads stay local until promoted intentionally.
+workbench/drafts/*
+!workbench/drafts/README.md
+
+# Local caches, logs, and temporary files.
+.cache/
+.tmp/
+logs/
+*.tmp
+*.temp
+*.bak
+*.swp
+*.log
+
+# Windows and macOS metadata.
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Editor-local settings.
+.vscode/
+.idea/

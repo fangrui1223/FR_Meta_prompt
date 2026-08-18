@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-DOMAIN-SUBJECT-001",
+  "version": "0.1.0-draft.1",
+  "status": "draft",
+  "created_at": "YYYY-MM-DD",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "",
+    "en-US": ""
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [],
+  "input_contract": {},
+  "output_contract": {},
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "",
+  "content_hashes": {}
+}

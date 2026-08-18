@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-YYYYMMDD-001",
+  "status": "draft",
+  "run_mode": "partial",
+  "created_at": "YYYY-MM-DD",
+  "prompt_reference": "MP-DOMAIN-SUBJECT-001@1.0.0#zh-CN",
+  "case_reference": "CASE-DOMAIN-SUBJECT-001@1.0.0",
+  "reasoning_model": {
+    "provider": "",
+    "model": "",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "",
+    "model": "",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [],
+    "generated_shots": [],
+    "coverage": {
+      "generated_count": 0,
+      "contract_total": 9,
+      "ratio": 0.0
+    }
+  },
+  "shot_results": {
+    "01": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "02": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "03": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "04": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "05": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "06": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "07": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "08": { "status": "not_generated", "image": null, "prompt": null, "notes": "" },
+    "09": { "status": "not_generated", "image": null, "prompt": null, "notes": "" }
+  },
+  "evaluation": {
+    "evidence_status": "untested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null
+  },
+  "source_inbox": "",
+  "notes": ""
+}

@@ -1,0 +1,19 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-DOMAIN-SUBJECT-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "title": "",
+  "created_at": "YYYY-MM-DD",
+  "domain": "",
+  "subject": "",
+  "reference_roles": {
+    "identity": [],
+    "product": [],
+    "styling": [],
+    "style": []
+  },
+  "reference_board": null,
+  "notes": "",
+  "content_hashes": {}
+}

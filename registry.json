@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "repository_id": "FR-META-PROMPT",
+  "updated_at": "2026-08-18",
+  "defaults": {
+    "source_language": "zh-CN",
+    "synced_languages": [
+      "en-US"
+    ],
+    "prompt_lifecycle_status": "draft",
+    "evaluation_evidence_status": "untested"
+  },
+  "prompt_families": [
+    {
+      "prompt_id": "MP-ECOM-TROUSERS-001",
+      "title": {
+        "zh-CN": "四参考图九机位裤装电商元提示词",
+        "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+      },
+      "path": "prompts/MP-ECOM-TROUSERS-001",
+      "family_status": "active",
+      "source_language": "zh-CN",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_release": "1.0.0",
+      "recommended_version": "1.0.0",
+      "latest_draft": null,
+      "current_evaluation_evidence_status": "untested",
+      "target_models": [
+        "GPT Image 2",
+        "Nano Banana 2"
+      ],
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "trousers",
+        "identity-consistency",
+        "product-fidelity",
+        "nine-shot"
+      ],
+      "versions": [
+        {
+          "version": "1.0.0",
+          "status": "released",
+          "created_at": "2026-08-18",
+          "path": "prompts/MP-ECOM-TROUSERS-001/versions/1.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/1.0.0/manifest.json"
+        }
+      ]
+    }
+  ],
+  "evaluation_cases": [],
+  "evaluation_runs": [],
+  "comparisons": []
+}
