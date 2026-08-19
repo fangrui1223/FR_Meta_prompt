@@ -1,0 +1,71 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-001",
+  "version": "3.0.0",
+  "status": "draft",
+  "created_at": "2026-08-19",
+  "parent_version": "2.0.0",
+  "title": {
+    "zh-CN": "四参考图九机位裤装电商元提示词",
+    "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT Image 2",
+    "Nano Banana 2"
+  ],
+  "input_contract": {
+    "identity_reference": "Image 1",
+    "core_trouser_product_reference": "Image 2",
+    "complete_styling_reference": "Image 3",
+    "photographic_style_reference": "Image 4"
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "shot_plan_contract": {
+    "shot_03": {
+      "orientation": "right_front_three_quarter_opposite_shot_02",
+      "action": "natural_mid_stride_walking_candid",
+      "motion_treatment": "freeze_action_and_keep_trousers_sharp"
+    },
+    "shot_07": {
+      "orientation": "front_left_45_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "purpose": "show_front_construction_and_side_silhouette"
+    },
+    "visible_face_variation": {
+      "identity_features_locked": true,
+      "natural_head_gaze_and_subtle_expression_variation_required": true,
+      "broad_or_exaggerated_expression_allowed": false
+    }
+  },
+  "priority_order": [
+    "trouser_product_accuracy",
+    "identity_and_body_consistency",
+    "complete_styling_consistency",
+    "pose_and_camera_variation",
+    "photographic_atmosphere"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "text-validated",
+  "change_summary": "Major shot-plan revision: Shot 03 becomes an opposite-direction frozen walking candid, Shot 07 becomes a front 45-degree head-cropped trouser product view, and visible-face shots require natural head, gaze, and subtle expression variation without identity drift.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:38de66a61863c196c1ef5e712c2028f98a93a3f915b736023fe44a986c614d85",
+    "prompt.en-US.md": "sha256:15820dee48ac095bccadca6aa89eba10cd17bdecae4b86d34f0865312fbb8895"
+  }
+}
