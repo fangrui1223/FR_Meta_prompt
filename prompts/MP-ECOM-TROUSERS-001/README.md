@@ -38,6 +38,8 @@ MP-ECOM-TROUSERS-001@2.0.0#zh-CN
 MP-ECOM-TROUSERS-001@2.0.0#en-US
 MP-ECOM-TROUSERS-001@4.0.0#zh-CN
 MP-ECOM-TROUSERS-001@4.0.0#en-US
+MP-ECOM-TROUSERS-001@5.0.0#zh-CN
+MP-ECOM-TROUSERS-001@5.0.0#en-US
 ```
 
 备选草稿分支：
@@ -47,7 +49,7 @@ MP-ECOM-TROUSERS-001@3.0.0#zh-CN
 MP-ECOM-TROUSERS-001@3.0.0#en-US
 ```
 
-最新待发布草稿：
+最新草稿：
 
 ```text
 MP-ECOM-TROUSERS-001@5.0.0#zh-CN
@@ -58,12 +60,12 @@ MP-ECOM-TROUSERS-001@5.0.0#en-US
 
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
-- 最新草稿：`5.0.0`（以观者看到的画面左右替代人物自身左右，加入第3机位远镜腿先迈契约，并强化04—09左右机位的可验证方向结果；待测试）
+- 最新草稿：`5.0.0`（以观者看到的画面左右替代人物自身左右；完整测试已确认03行进方向和06/07左右侧背得到修复，但03远镜腿步态、04/05左右近侧配对及08/09主体角度分离仍需继续优化）
 - 正式版当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
 - `2.0.0`草稿评估证据：`partial-visual-tested`（`RUN-20260818-002`，5/9；已关联同一案例）
 - `3.0.0`草稿评估证据：`text-validated`
 - `4.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-001`，9/9；已关联 `CASE-ECOM-TROUSERS-002@1.0.0`）
-- `5.0.0`草稿评估证据：`untested`
+- `5.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-002`，9/9；已关联 `CASE-ECOM-TROUSERS-003@1.0.0`；AI预评分84/100，待人工最终结论）
 
 ## 文件
 

@@ -1,0 +1,103 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260820-002",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-08-20T12:40:55+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_count": 9,
+    "contract_total": 9,
+    "ratio": 1.0
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": true,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": 33,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "九张均保持黑色高腰牛仔、灰色猫须与大腿磨白、贴合腰胯、膝下外扩和全长喇叭裤型；正面腰头、银色纽扣、门襟、前袋/零钱袋以及背面育克、中心缝和尖角后袋均可识别。扣分来自独立生成造成的猫须与磨白纹样、前袋比例、后袋尺寸和臀腿洗水位置的轻微漂移，以及跨包在01、03、04、05、06、07、08、09中不同程度遮挡腰头、前袋或后袋，未完全服从商品优先的无遮挡要求。"
+    },
+    "identity_and_body": {
+      "score": 18,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "01—07保持同一年轻金发女性的脸型、五官比例、肤色、年龄感、长发和高挑纤细长腿身材；不同机位的头部角度与视线已有自然变化，没有明显换脸或体型突变。局部鼻唇比例、眼神细节、发量和发丝走向仍有轻微采样漂移。08/09按契约裁头，不以不可见面部扣分。"
+    },
+    "styling_consistency": {
+      "score": 14,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "白色短袖圆领T恤、黑色马鞍形斜挎包、浅色宽肩带和白色尖头高跟鞋九张均保留，整体搭配完整。包体落点、肩带走向/宽度和五金细节在不同机位间略有漂移；07肩带出现可辨识的字母片段，且若干前后视图中包体压住裤装重点结构。"
+    },
+    "cross_image_consistency": {
+      "score": 8,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "暖白墙地、左上硬光、右向清晰阴影、曝光、色温和商业修图语言高度统一，整组具备同一次拍摄感；人物和主体裤型稳定。扣分来自洗水纹样、后袋、包体位置/肩带细节、鞋型与少量五官细节的跨图漂移。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": 6,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "绝对画面坐标取得部分实质改善：03已向画面左侧行进并具有定格抓拍动势，06/07首次形成清楚的一左一右侧背配对，且头部方向与回头上限基本正确。仍未闭环的部分是03依旧由前景/近镜腿先迈；04未执行朝画面左侧的60—75度近侧面，和05一样总体朝画面右侧且两张都偏正面；08/09脚尖和重心有左右差异，但躯干/胯部都退化为近正面，远侧前袋没有形成足够明确的透视缩短。"
+    },
+    "photographic_style": {
+      "score": 5,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "九张均准确继承摄影参考的暖白棚拍墙地、左上方直射硬光、右向清晰投影、明亮曝光和干净电商质感，没有复制风格参考中的人物、品牌排版或大面积宣传文字。"
+    }
+  },
+  "totals": {
+    "raw_score": 84,
+    "applicable_max_score": 100,
+    "normalized_score_100": 84
+  },
+  "issue_tags": [
+    "source-styling-text-conflicts-with-no-text-rule",
+    "visible-strap-lettering-shot-07",
+    "cross-shot-product-detail-drift",
+    "accessory-obscures-trouser-details",
+    "shot-03-camera-near-leg-leads",
+    "shots-04-05-same-orientation",
+    "shot-04-opposite-direction",
+    "shots-04-05-under-rotated",
+    "shots-08-09-angle-separation-weak",
+    "reasoning-output-direction-contract-compliant",
+    "shots-06-07-direction-contract-fixed"
+  ],
+  "per_shot_notes": {
+    "01": "正面全身基准稳定，人物、裤型、搭配和摄影语言均清楚；斜挎包覆盖一侧腰胯和前袋，降低商品结构可见度。",
+    "02": "按提示词形成朝画面右侧的轻前三分之四站姿，手势和重心自然，裤型清楚；单张机位通过。",
+    "03": "已修复4.0.0的行进方向错误：身体和行进方向明确朝画面左侧，抓拍动势成立且裤子清晰。但画面前方的大腿遮挡后方腿，说明先迈的仍是前景/近镜腿；远镜腿先迈契约未执行，双腿交叉也偏紧，包体遮挡一侧前袋。",
+    "04": "GPT-5.5提示词明确要求朝画面左侧，但成图鼻尖、视线和整体姿态朝画面右侧，且身体旋转远小于60—75度；与05没有形成左右配对。扶腰/撩发动作自然，但撩发造成的肩颈反扭可能加剧方向回退。",
+    "05": "朝画面右侧的头部与身体方向基本符合，但旋转程度仍偏近正面；单张方向基本通过，作为04/05配对则失败。",
+    "06": "头、肩、躯干和鼻尖清楚朝画面左侧，只露窄侧脸且不看镜头；与07形成相反侧背展示，本轮方向消歧成功。包体遮挡右侧腰头和部分后袋。",
+    "07": "头、肩、躯干和鼻尖清楚朝画面右侧，与06形成相反侧背展示，回头程度受控；方向契约成功。肩带出现可辨识字母片段，包体遮挡部分腰头/侧后区域。",
+    "08": "裁头产品构图和拇指轻勾腰袢执行正确，脚尖/重心更偏向画面左侧；但胯部与腰头仍接近正面，远侧前袋没有明显透视缩短，未达到要求的30—35度可观察结果，包体遮住一侧袋口。",
+    "09": "裁头产品构图正确，脚尖和重心偏向画面右侧；躯干和胯部仍接近正面，与08的左右差异主要发生在脚位而非裤装主体角度，包体同样遮挡一侧腰胯。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single run"
+  },
+  "recommendation": "needs-revision",
+  "summary": "5.0.0在思考模型层成功完成方向语言迁移：GPT-5.5输出的九段提示词全部自包含，并对03—09使用观者画面坐标和可观察方向结果。GPT Image 2层面的改动效果为部分成功：03行进方向修复、06/07左右侧背完全修复；03远镜腿先迈、04/05左右近侧配对和08/09主体角度分离仍未执行。下一版应避免继续堆叠方向词，改用前置且精简的SHOT CONTRACT、相反方向禁令、前景/背景腿遮挡结果和前袋可见比例，并避免会诱发肩颈反扭的动作。另需解决Image 3包带自带字样与全局无文字规则，以及斜挎包持续遮挡裤装结构的输入冲突。"
+}

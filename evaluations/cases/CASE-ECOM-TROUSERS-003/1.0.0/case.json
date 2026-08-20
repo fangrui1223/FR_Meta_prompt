@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-ECOM-TROUSERS-003",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "Reference case for MP-ECOM-TROUSERS-001",
+  "created_at": "2026-08-20",
+  "prompt_family": "MP-ECOM-TROUSERS-001",
+  "domain": "ecom",
+  "subject": "trousers",
+  "reference_signature": "8befc526e9fa82dda926388bcf0ee17ca570bf4b1c7621e6f84edbd623c03bed",
+  "reference_roles": {
+    "identity": [
+      {
+        "path": "references/identity/图片 (19).png",
+        "file_name": "图片 (19).png",
+        "width": 2688,
+        "height": 1152,
+        "bytes": 3547252,
+        "sha256": "572fcbb86715f877c145141364dc2d58100e541352c3c4719f37dd00a6c668da"
+      }
+    ],
+    "product": [
+      {
+        "path": "references/product/1019黑色白底zheng 拷贝.jpg",
+        "file_name": "1019黑色白底zheng 拷贝.jpg",
+        "width": 1809,
+        "height": 1809,
+        "bytes": 645697,
+        "sha256": "8b346073e2f3f5224c9b4213c9e2e3daff8e90dceb3ef8967d8f6e9707b6e1fd"
+      }
+    ],
+    "styling": [
+      {
+        "path": "references/styling/图片 (29) 拷贝.png",
+        "file_name": "图片 (29) 拷贝.png",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 1862014,
+        "sha256": "66aa995436ab0e44f57678d9a0ae5ae2056c004a82ca897d5461396d1914ccfd"
+      }
+    ],
+    "style": [
+      {
+        "path": "references/style/图4摄影风格参考.jpg",
+        "file_name": "图4摄影风格参考.jpg",
+        "width": 1080,
+        "height": 1440,
+        "bytes": 365306,
+        "sha256": "219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-005\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/图片 (19).png": "sha256:572fcbb86715f877c145141364dc2d58100e541352c3c4719f37dd00a6c668da",
+    "references/product/1019黑色白底zheng 拷贝.jpg": "sha256:8b346073e2f3f5224c9b4213c9e2e3daff8e90dceb3ef8967d8f6e9707b6e1fd",
+    "references/styling/图片 (29) 拷贝.png": "sha256:66aa995436ab0e44f57678d9a0ae5ae2056c004a82ca897d5461396d1914ccfd",
+    "references/style/图4摄影风格参考.jpg": "sha256:219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+  }
+}
