@@ -52,20 +52,21 @@ MP-ECOM-TROUSERS-001@3.0.0#en-US
 最新草稿：
 
 ```text
-MP-ECOM-TROUSERS-001@5.0.0#zh-CN
-MP-ECOM-TROUSERS-001@5.0.0#en-US
+MP-ECOM-TROUSERS-001@6.0.0#zh-CN
+MP-ECOM-TROUSERS-001@6.0.0#en-US
 ```
 
 ## 当前状态
 
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
-- 最新草稿：`5.0.0`（以观者看到的画面左右替代人物自身左右；完整测试已确认03行进方向和06/07左右侧背得到修复，但03远镜腿步态、04/05左右近侧配对及08/09主体角度分离仍需继续优化）
+- 最新草稿：`6.0.0`（保持5.0.0机位方向语义；将02—05机位契约前置并精简，使用前景/背景遮挡结果强化03远镜腿先迈，同时让02—05自然分配看镜头、近镜头和抓拍式视线；01、06—09机位定义保持不变）
 - 正式版当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
 - `2.0.0`草稿评估证据：`partial-visual-tested`（`RUN-20260818-002`，5/9；已关联同一案例）
 - `3.0.0`草稿评估证据：`text-validated`
 - `4.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-001`，9/9；已关联 `CASE-ECOM-TROUSERS-002@1.0.0`）
 - `5.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-002`，9/9；已关联 `CASE-ECOM-TROUSERS-003@1.0.0`；AI预评分84/100，待人工最终结论）
+- `6.0.0`草稿评估证据：`untested`（建议先使用 `CASE-ECOM-TROUSERS-003@1.0.0` 对02—05进行4/9受控部分测试）
 
 ## 文件
 
@@ -84,6 +85,9 @@ MP-ECOM-TROUSERS-001@5.0.0#en-US
 - `versions/5.0.0/manifest.json`：从`4.0.0`派生的绝对画面方向草稿清单。
 - `versions/5.0.0/prompt.zh-CN.md`：包含画面左右坐标、远镜腿步态和方向可验证规则的中文母版。
 - `versions/5.0.0/prompt.en-US.md`：面向英文模型优化的语义等价同步版。
+- `versions/6.0.0/manifest.json`：从`5.0.0`派生的注意力聚焦与自然视线草稿清单。
+- `versions/6.0.0/prompt.zh-CN.md`：包含02—05前置机位契约、03可见步态遮挡和自然视线分配的中文母版。
+- `versions/6.0.0/prompt.en-US.md`：面向英文模型优化的语义等价同步版。
 - `CHANGELOG.md`：版本变更历史。
 
 ## 修改规则

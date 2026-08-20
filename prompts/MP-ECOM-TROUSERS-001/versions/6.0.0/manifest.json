@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-001",
+  "version": "6.0.0",
+  "status": "draft",
+  "created_at": "2026-08-20",
+  "parent_version": "5.0.0",
+  "title": {
+    "zh-CN": "四参考图九机位裤装电商元提示词",
+    "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT Image 2",
+    "Nano Banana 2"
+  ],
+  "input_contract": {
+    "identity_reference": "Image 1",
+    "core_trouser_product_reference": "Image 2",
+    "complete_styling_reference": "Image 3",
+    "photographic_style_reference": "Image 4"
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "shot_plan_contract": {
+    "direction_coordinate_system": {
+      "primary": "absolute_final_image_screen_coordinates",
+      "left_term": "screen-left_as_viewed_by_the_viewer",
+      "right_term": "screen-right_as_viewed_by_the_viewer",
+      "anatomical_left_right_as_primary_direction": false,
+      "cross_prompt_directional_dependencies_allowed": false,
+      "observable_cues_required": [
+        "body_axis",
+        "waistband_and_hip_perspective",
+        "knees",
+        "toes",
+        "dominant_pocket_and_side_seam",
+        "travel_direction_when_applicable"
+      ],
+      "head_or_gaze_as_body_direction_test_for_shots_02_to_05": false,
+      "rear_profile_head_direction_contract_for_shots_06_and_07": true
+    },
+    "removed_parent_shot": "2.0.0_shot_06_standard_full_body_back_view",
+    "renumbering": {
+      "shot_06": "2.0.0_shot_07_left_rear_three_quarter_view",
+      "shot_07": "2.0.0_shot_08_right_rear_three_quarter_view"
+    },
+    "shot_02": {
+      "orientation": "screen_right_front_three_quarter_25_to_35_degrees",
+      "direction_reference": "viewer_screen_coordinates",
+      "primary_shot_contract_placement": "before_expanded_reference_details",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_03": {
+      "orientation": "screen_left_front_three_quarter_25_to_35_degrees",
+      "action": "natural_mid_stride_walking_candid",
+      "gait_contract": "visually_smaller_background_camera_far_leg_leads_toward_screen_left_while_visually_larger_foreground_camera_near_leg_trails",
+      "gait_observable_result": "foreground_trailing_thigh_partially_overlaps_background_leading_thigh_and_largest_closest_shoe_is_not_forwardmost",
+      "motion_treatment": "freeze_action_and_keep_trousers_sharp"
+    },
+    "shot_04": {
+      "orientation": "screen_left_near_profile_60_to_75_degrees",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_side_seam_dominant_and_far_front_pocket_foreshortened",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_05": {
+      "orientation": "screen_right_near_profile_60_to_75_degrees",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_side_seam_dominant_and_far_front_pocket_foreshortened",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_06": {
+      "orientation": "screen_left_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_07": {
+      "orientation": "screen_right_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_08": {
+      "orientation": "screen_left_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "shot_09": {
+      "orientation": "screen_right_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "action_banks": {
+      "shots": [
+        "04",
+        "05",
+        "08",
+        "09"
+      ],
+      "options_per_shot": 5,
+      "selection": "internally_select_exactly_one_and_write_only_the_selected_action",
+      "paired_non_repetition": [
+        "04_vs_05",
+        "08_vs_09"
+      ],
+      "fallback": "both_hands_on_waist_only_when_no_bank_option_is_suitable_and_product_remains_visible"
+    },
+    "visible_face_variation": {
+      "identity_features_locked": true,
+      "natural_head_gaze_and_subtle_expression_variation_required": true,
+      "shots_02_to_05_gaze_distribution": "exactly_two_direct_or_near_lens_and_two_natural_candid",
+      "all_shots_02_to_05_deliberately_avoiding_lens_allowed": false,
+      "head_gaze_may_override_body_orientation": false,
+      "rear_three_quarter_look_back_degrees": "5-15",
+      "broad_or_exaggerated_expression_allowed": false
+    },
+    "prompt_attention_contract": {
+      "shots": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "primary_shot_contract_max_sentences": 3,
+      "primary_shot_contract_placed_first": true,
+      "direction_synonym_repetition_after_contract": false,
+      "image_4_light_and_shadow_screen_coordinate_terms_repeated": false
+    }
+  },
+  "priority_order": [
+    "trouser_product_accuracy",
+    "identity_and_body_consistency",
+    "complete_styling_consistency",
+    "pose_and_camera_variation",
+    "photographic_atmosphere"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Keeps the 5.0.0 shot map while prioritizing concise shot contracts for shots 02-05, making shot 03's far-leg gait verifiable through foreground/background occlusion, and distributing natural direct, near-lens, and candid gaze across shots 02-05 without using gaze as the trouser-body direction test. Shots 01 and 06-09 retain their 5.0.0 shot definitions.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "6f9d478accd00beae7562746394e7e181d1f5091381fcbf65fbf16e1a24d4f61",
+    "prompt.en-US.md": "ddaf959b9b83e4e8ecb3d6afd53202301bff4619b79b5c72f761c602827453f5"
+  }
+}
