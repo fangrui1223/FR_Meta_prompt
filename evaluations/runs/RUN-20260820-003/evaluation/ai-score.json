@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260820-003",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-08-20T14:15:21+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_count": 9,
+    "contract_total": 9,
+    "ratio": 1.0
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": 33,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "九张均保持黑色高腰灰洗牛仔、银色前扣、门襟和前袋结构、贴合腰胯与大腿、膝下外扩及全长喇叭轮廓；06/07的后育克、尖角后袋和侧缝清楚。扣分来自各张磨白纹样、口袋比例、裆部褶皱和裤脚铺展的轻微漂移，以及部分机位的包体或肩带接近腰头和口袋展示区。"
+    },
+    "identity_and_body": {
+      "score": 18,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "01—07保持同一年轻金发女性的五官、肤色、年龄感、长发和高挑纤细长腿身材；视线与头部角度已比早期测试自然，不再统一复制身份参考图的同一表情。08/09按契约裁头，不以不可见面部扣分。局部五官比例、发量和发丝方向仍有轻微采样差异。"
+    },
+    "styling_consistency": {
+      "score": 14,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "白色短袖圆领上衣、黑色斜挎包、奶油色宽肩带和白色尖头高跟鞋九张均完整保留，颜色与整体造型一致。包体落点、肩带弧度和五金细节存在轻微跨图漂移，个别机位仍接近裤装商品结构。"
+    },
+    "cross_image_consistency": {
+      "score": 9,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "暖白墙地、硬直射光、清晰投影、曝光、色温、人物尺度和商业修图语言高度统一，整组具有同一次拍摄感。主要扣分来自洗水、裤脚、包体位置和少量人物细节的独立生成漂移。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": 6,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "01正面、06/07相反侧背和08/09左右裁头轻侧均形成有效覆盖；06/07尤其证明以近侧后袋与侧缝为主导、远侧后袋透视缩短的定位方法可执行。核心失败是02/03仍展示同一前侧，03仍由较近镜头的前景腿先迈；04/05也朝同一侧，且60—75度近侧面被放大为接近正侧面。"
+    },
+    "photographic_style": {
+      "score": 5,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "九张准确继承参考图的暖白棚拍墙地、明亮硬光、清晰阴影、干净负空间与商品优先的电商质感，没有复制参考图中的宣传排版或水印。"
+    }
+  },
+  "totals": {
+    "raw_score": 85,
+    "applicable_max_score": 100,
+    "normalized_score_100": 85
+  },
+  "issue_tags": [
+    "source-language-provenance-conflict",
+    "reasoning-output-direction-contract-compliant",
+    "shots-02-03-same-visible-front-side",
+    "shot-03-camera-near-leg-leads",
+    "shots-04-05-same-orientation",
+    "shots-04-05-over-rotated",
+    "front-side-visual-anchor-insufficient",
+    "shots-06-07-direction-contract-fixed",
+    "shots-08-09-direction-pair-acceptable",
+    "natural-gaze-variation-improved"
+  ],
+  "per_shot_notes": {
+    "01": "正面全身基准稳定，人物、裤型、搭配和摄影语言均清楚。",
+    "02": "单张形成自然的前三分之四站姿并清楚展示商品，但与03展示同一前侧，未形成预定的左右配对。",
+    "03": "走动抓拍和自然视线成立，但裤装主体与02仍朝同一可见前侧；较大、较近镜头的前景腿仍处于前导位置，远镜腿先迈契约未执行。",
+    "04": "接近正侧面，超过用户需要的轻侧程度；与05朝同一侧。自然垂手和重心表现可用。",
+    "05": "接近正侧面且与04朝同一侧，没有形成左右配对；抱臂动作自然，但不能补偿裤装方向失败。",
+    "06": "左侧背方向清楚，近侧后袋和对应侧缝主导、远侧后袋缩短，与07形成可验证配对。",
+    "07": "右侧背方向清楚，主导后袋、侧缝和头肩方向与06相反，方向定位成功。",
+    "08": "裁头商品特写、轻侧方向和手势执行良好，与09有可辨认差异，暂不需要修改。",
+    "09": "裁头商品特写、另一侧轻侧方向和手势执行良好，与08形成可接受配对，暂不需要修改。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single run"
+  },
+  "recommendation": "needs-revision",
+  "summary": "6.0.0成功改善了自然视线，并保持06/07和08/09的左右配对，但没有修复02/03、04/05的前侧方向配对。GPT-5.5为四张写出了正确且相反的绝对方向，因此同向主要发生在GPT Image 2执行层；同时，元提示词把04/05明确设为60—75度near-profile，直接造成过度侧身。下一版应把02—05改写为与06/07同构的‘从正面起始旋转 + 近侧口袋和侧缝主导 + 远侧口袋明显缩短’契约，并把04/05降到40—50度的前侧三分之四，删除near-profile及not front-facing等推向正侧面的措辞。"
+}
