@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260820-001",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-08-20",
+  "prompt_reference": "MP-ECOM-TROUSERS-001@4.0.0#en-US",
+  "case_reference": "CASE-ECOM-TROUSERS-002@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "coverage": {
+      "generated_count": 9,
+      "contract_total": 9,
+      "ratio": 1.0
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": "6332286e067e8ce00fdc12e9ee9f53673038826d5555a37f4e707844fe2c2129",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3576247,
+      "notes": ""
+    },
+    "02": {
+      "status": "generated",
+      "image": "generated-images/02.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-02.md",
+      "sha256": "d1bf3054d31832df289848591624e860f6d8931ca38e1bc61dd4478bd610be25",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3572271,
+      "notes": ""
+    },
+    "03": {
+      "status": "generated",
+      "image": "generated-images/03.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-03.md",
+      "sha256": "d52706ee83b6de858cad7897219a8ccf6c545c5f50dbb745eb6afaca9a60be7f",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3479395,
+      "notes": ""
+    },
+    "04": {
+      "status": "generated",
+      "image": "generated-images/04.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-04.md",
+      "sha256": "1425cbf6c4654564670f432f8734cf41be2e769d2fe0b14072d78dc5b529e627",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3446924,
+      "notes": ""
+    },
+    "05": {
+      "status": "generated",
+      "image": "generated-images/05.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-05.md",
+      "sha256": "16a2c30f9cc5e1579b347d09dead9e9d9edffbf33a4462f5609e9f291cc84651",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3546305,
+      "notes": ""
+    },
+    "06": {
+      "status": "generated",
+      "image": "generated-images/06.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-06.md",
+      "sha256": "269aee646125575e35c2f51261ed05e44cb3394759b6264d063a27f9b1f0ad75",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3497126,
+      "notes": ""
+    },
+    "07": {
+      "status": "generated",
+      "image": "generated-images/07.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-07.md",
+      "sha256": "2ba6191bf20ced20bfbed2be853bed0923209669f52419567818c27be520d1eb",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3390135,
+      "notes": ""
+    },
+    "08": {
+      "status": "generated",
+      "image": "generated-images/08.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-08.md",
+      "sha256": "ce05502cf1cdd86e8c1f1ce1b3216db955a68afe48662bea09c901d1a315ff71",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3755281,
+      "notes": ""
+    },
+    "09": {
+      "status": "generated",
+      "image": "generated-images/09.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-09.md",
+      "sha256": "127b72b34c628603ef06e2321bae49844872be6351468008cffb70715db7686b",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3796115,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": "evaluation/ai-score.json",
+    "human_score": null
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-004",
+  "notes": ""
+}

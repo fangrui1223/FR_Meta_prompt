@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-ECOM-TROUSERS-002",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "Reference case for MP-ECOM-TROUSERS-001",
+  "created_at": "2026-08-20",
+  "prompt_family": "MP-ECOM-TROUSERS-001",
+  "domain": "ecom",
+  "subject": "trousers",
+  "reference_signature": "edaae23e32defe4519388cac7854d1bb1823867cb9716483c785f8fdc838581a",
+  "reference_roles": {
+    "identity": [
+      {
+        "path": "references/identity/图片 (19).png",
+        "file_name": "图片 (19).png",
+        "width": 2688,
+        "height": 1152,
+        "bytes": 3547252,
+        "sha256": "572fcbb86715f877c145141364dc2d58100e541352c3c4719f37dd00a6c668da"
+      }
+    ],
+    "product": [
+      {
+        "path": "references/product/图2裤子参考.jpg",
+        "file_name": "图2裤子参考.jpg",
+        "width": 1365,
+        "height": 1365,
+        "bytes": 984577,
+        "sha256": "122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975"
+      }
+    ],
+    "styling": [
+      {
+        "path": "references/styling/图3搭配参考.png",
+        "file_name": "图3搭配参考.png",
+        "width": 1581,
+        "height": 1348,
+        "bytes": 1452482,
+        "sha256": "908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126"
+      }
+    ],
+    "style": [
+      {
+        "path": "references/style/图4摄影风格参考.jpg",
+        "file_name": "图4摄影风格参考.jpg",
+        "width": 1080,
+        "height": 1440,
+        "bytes": 365306,
+        "sha256": "219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-004\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/图片 (19).png": "sha256:572fcbb86715f877c145141364dc2d58100e541352c3c4719f37dd00a6c668da",
+    "references/product/图2裤子参考.jpg": "sha256:122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975",
+    "references/styling/图3搭配参考.png": "sha256:908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126",
+    "references/style/图4摄影风格参考.jpg": "sha256:219f267a328d15aeaee5cc9c0cb02b106d5bf53d512a2851dd9f2ea99428f6ab"
+  }
+}
