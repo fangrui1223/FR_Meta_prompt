@@ -36,6 +36,8 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 ```text
 MP-ECOM-TROUSERS-001@2.0.0#zh-CN
 MP-ECOM-TROUSERS-001@2.0.0#en-US
+MP-ECOM-TROUSERS-001@4.0.0#zh-CN
+MP-ECOM-TROUSERS-001@4.0.0#en-US
 ```
 
 备选草稿分支：
@@ -48,19 +50,20 @@ MP-ECOM-TROUSERS-001@3.0.0#en-US
 最新待发布草稿：
 
 ```text
-MP-ECOM-TROUSERS-001@4.0.0#zh-CN
-MP-ECOM-TROUSERS-001@4.0.0#en-US
+MP-ECOM-TROUSERS-001@5.0.0#zh-CN
+MP-ECOM-TROUSERS-001@5.0.0#en-US
 ```
 
 ## 当前状态
 
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
-- 最新草稿：`4.0.0`（移除纯背面机位、左右轻侧产品特写、四组五动作库及自然面部变化；待用户决定是否发布）
+- 最新草稿：`5.0.0`（以观者看到的画面左右替代人物自身左右，加入第3机位远镜腿先迈契约，并强化04—09左右机位的可验证方向结果；待测试）
 - 正式版当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
 - `2.0.0`草稿评估证据：`partial-visual-tested`（`RUN-20260818-002`，5/9；已关联同一案例）
 - `3.0.0`草稿评估证据：`text-validated`
-- `4.0.0`草稿评估证据：`text-validated`
+- `4.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-001`，9/9；已关联 `CASE-ECOM-TROUSERS-002@1.0.0`）
+- `5.0.0`草稿评估证据：`untested`
 
 ## 文件
 
@@ -76,6 +79,9 @@ MP-ECOM-TROUSERS-001@4.0.0#en-US
 - `versions/4.0.0/manifest.json`：从`2.0.0`派生的最新替代分支草稿清单。
 - `versions/4.0.0/prompt.zh-CN.md`：包含重排机位和四组五动作库的中文母版。
 - `versions/4.0.0/prompt.en-US.md`：包含重排机位和四组五动作库的英文同步优化版。
+- `versions/5.0.0/manifest.json`：从`4.0.0`派生的绝对画面方向草稿清单。
+- `versions/5.0.0/prompt.zh-CN.md`：包含画面左右坐标、远镜腿步态和方向可验证规则的中文母版。
+- `versions/5.0.0/prompt.en-US.md`：面向英文模型优化的语义等价同步版。
 - `CHANGELOG.md`：版本变更历史。
 
 ## 修改规则
