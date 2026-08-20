@@ -1,0 +1,6 @@
+interface:
+  display_name: "FR Meta Prompt Manager"
+  short_description: "快速收件、评估、版本迭代并管理FR元提示词测试项目"
+  default_prompt: "Use $fr-meta-prompt-manager to intake an inbox test package."
+policy:
+  allow_implicit_invocation: true

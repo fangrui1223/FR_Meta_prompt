@@ -11,6 +11,7 @@ workbench/drafts/*
 .cache/
 .tmp/
 logs/
+.fr-meta-prompt/
 *.tmp
 *.temp
 *.bak

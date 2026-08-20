@@ -39,7 +39,7 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 
 | Prompt ID | 名称 | 最新正式版 | 最新草稿 | 推荐版本 | 正式版评估证据 |
 |---|---|---:|---:|---:|---|
-| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `4.0.0` | `1.0.0` | `partial-visual-tested`（4/9，Case已关联） |
+| `MP-ECOM-TROUSERS-001` | 四参考图九机位裤装电商元提示词 | `1.0.0` | `7.0.0` | `1.0.0` | `partial-visual-tested`（4/9，Case已关联） |
 
 ## 核心规则
 
@@ -70,10 +70,12 @@ MP-ECOM-TROUSERS-001@1.0.0#en-US
 
 ### 导入外部平台结果
 
-1. 将图片、完整模型回复和简短运行信息放入 `inbox/<临时名称>/`。
+1. 将图片放入`inbox/<临时名称>/`；`prompts.md`、`info.txt`和`references/`均按需提供。
 2. 图片使用固定机位号命名；部分测试保留原机位号，不连续也可以。
-3. 通过导入脚本或 AI 整理为正式 Run。
-4. 完成 AI 预评分后等待人工评分，不自动删除原始文件。
+3. 提出`收件 inbox/<临时名称>`，快速创建Run但不分析、不评分、不提交。
+4. 再提出`评估 RUN-...`进行视觉分析；评估完成后自动提交，且不删除原始文件。
+
+项目专用技能位于`.codex/skills/fr-meta-prompt-manager/`，支持自然指令`收件`、`评估`、`按评估创建下一版`和`提交待处理记录`。稳定默认值保存在`config/fr-meta-prompt-workflow.json`，当前Prompt、Case和最近Run保存在Git忽略的本地状态中。
 
 ## 辅助脚本
 

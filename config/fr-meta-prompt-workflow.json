@@ -1,0 +1,25 @@
+{
+  "schema_version": 1,
+  "defaults": {
+    "reasoning_model": "GPT-5.5",
+    "image_platform": "runninghub.cn",
+    "image_model": "GPT Image 2",
+    "initial_language": "en-US"
+  },
+  "policies": {
+    "analyze_during_intake": false,
+    "commit_during_intake": false,
+    "commit_after_evaluation": true,
+    "commit_after_new_version": true,
+    "new_version_becomes_active": true,
+    "new_case_becomes_active": true,
+    "delete_inbox_after_import": false
+  },
+  "state_file": ".fr-meta-prompt/state.json",
+  "reference_prefixes": {
+    "identity": "01-identity",
+    "product": "02-product",
+    "styling": "03-styling",
+    "style": "04-style"
+  }
+}

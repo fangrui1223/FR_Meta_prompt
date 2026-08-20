@@ -19,7 +19,7 @@
 6. 更新 `registry.json` 中的最新版本和推荐版本字段。
 7. 运行校验并由用户决定是否发布。
 
-## 3. 外部生成结果投递
+## 3. 快速收件与外部生成结果投递
 
 在 `inbox/` 中建立一个临时文件夹，最低建议包含：
 
@@ -28,13 +28,21 @@
 03.png
 06.png
 09.png
-prompts.md
-info.txt
+prompts.md（可选）
+info.txt（可选）
 ```
 
 部分测试时，文件名必须保留原始机位编号，不得重新连续编号。
 
-`info.txt` 建议填写：
+默认使用项目技能的自然指令：
+
+```text
+收件 inbox/<本次测试名称>
+```
+
+快速收件只完成素材归档、Case创建或复用、Run创建、九宫格、注册表和结构校验；不进行视觉分析、评分、Git暂存或提交。
+
+`info.txt`只在需要覆盖当前活动Prompt、Case或默认模型时填写：
 
 ```text
 元提示词版本：
@@ -48,9 +56,11 @@ info.txt
 
 完整的思考模型回复可一次性放入 `prompts.md`，不需要手工拆分九段。
 
-## 4. 导入 Run
+如果是新参考案例，把参考图放在同一`references/`目录并使用`01-identity`、`02-product`、`03-styling`、`04-style`前缀。后续复用同一案例时省略`references/`。
 
-导入时必须：
+## 4. 收件后评估 Run
+
+快速收件时必须：
 
 1. 分配唯一 Run ID。
 2. 保存原始完整思考模型输出。
@@ -59,7 +69,15 @@ info.txt
 5. 记录 `planned_shots` 与 `generated_shots`。
 6. 为缺少机位分别记录 `not_generated`、`generation_failed` 或 `rejected_output`。
 7. 将原始图片纳入 Git LFS。
-8. 建立 AI 预评分文件，等待人工评分。
+8. 建立空白AI预评分文件，等待单独评估。
+
+评估通过独立指令触发：
+
+```text
+评估 RUN-YYYYMMDD-NNN，重点看02—05
+```
+
+评估完成后才填写AI预评分和Review，并按已确认策略自动Git/LFS提交该Run。只收件时不提交。
 
 ## 5. 评分与发布证据
 

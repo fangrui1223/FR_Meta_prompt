@@ -23,6 +23,12 @@ $registryPath = Join-Path $repositoryRoot 'registry.json'
 $casesRoot = Join-Path $repositoryRoot 'evaluations\cases'
 $resolvedReferences = (Resolve-Path -LiteralPath $ReferencesPath).Path
 $requiredRoles = @('identity', 'product', 'styling', 'style')
+$rolePrefixes = @{
+    identity = '01-identity'
+    product = '02-product'
+    styling = '03-styling'
+    style = '04-style'
+}
 $allowedExtensions = @('.png', '.jpg', '.jpeg', '.webp', '.avif', '.heic', '.tif', '.tiff', '.bmp')
 
 function Get-ImageMetadata {
@@ -170,16 +176,30 @@ if ($promptFamily.Count -ne 1) {
 $items = @()
 foreach ($role in $requiredRoles) {
     $rolePath = Join-Path $resolvedReferences $role
-    if (-not (Test-Path -LiteralPath $rolePath -PathType Container)) {
-        throw "Missing required reference role directory: $role"
+    $directoryFiles = @()
+    if (Test-Path -LiteralPath $rolePath -PathType Container) {
+        $directoryFiles = @(
+            Get-ChildItem -LiteralPath $rolePath -File |
+                Where-Object { $allowedExtensions -contains $_.Extension.ToLowerInvariant() } |
+                Sort-Object Name
+        )
     }
-    $files = @(
-        Get-ChildItem -LiteralPath $rolePath -File |
+
+    $prefix = $rolePrefixes[$role]
+    $flatFiles = @(
+        Get-ChildItem -LiteralPath $resolvedReferences -File |
             Where-Object { $allowedExtensions -contains $_.Extension.ToLowerInvariant() } |
+            Where-Object { $_.BaseName -match ('^' + [regex]::Escape($prefix) + '(?:[-_. ]|$)') } |
             Sort-Object Name
     )
+
+    if ($directoryFiles.Count -gt 0 -and $flatFiles.Count -gt 0) {
+        throw "Reference role '$role' is supplied both as a role directory and as flat prefixed files. Keep only one form."
+    }
+
+    $files = if ($directoryFiles.Count -gt 0) { $directoryFiles } else { $flatFiles }
     if ($files.Count -eq 0) {
-        throw "No supported images found for reference role: $role"
+        throw "No supported images found for reference role '$role'. Use references/$role/ or files beginning with '$prefix'."
     }
     foreach ($file in $files) {
         $metadata = Get-ImageMetadata -Path $file.FullName
