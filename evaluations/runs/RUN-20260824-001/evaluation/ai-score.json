@@ -1,0 +1,104 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260824-001",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-08-24T12:50:26+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_count": 9,
+    "contract_total": 9,
+    "ratio": 1.0
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": 34,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "九张均保持黑灰洗高腰喇叭牛仔裤、银色前扣、门襟、五袋结构、贴合腰胯和膝下外扩轮廓；06/07可读到后育克、尖角后袋和侧缝。扣分来自跨图磨白强度与纹理走向漂移，08/09的纵向磨白尤其偏强，以及斜挎包在部分机位接近或遮挡腰头、后育克和口袋展示区。"
+    },
+    "identity_and_body": {
+      "score": 18,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "01—07总体保持同一年轻金发女性的五官、肤色、年龄感、长发和高挑纤细长腿身材，头部角度和视线有自然变化；08/09按契约裁头，不以不可见面部扣分。发量、面部局部比例和皮肤高光仍有轻微独立生成漂移。"
+    },
+    "styling_consistency": {
+      "score": 14,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "白色短袖上衣、黑色斜挎包、浅色宽肩带和白色尖头高跟鞋在九张中完整保留，整体搭配一致。包体落点、肩带路径、五金和微小品牌状细节有轻微变化，个别画面出现不可读的字母状装饰痕迹。"
+    },
+    "cross_image_consistency": {
+      "score": 6,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "无缝浅灰影棚、色温、人物尺度、商品与搭配总体形成同组拍摄感；但用户已确认03、07、09的光影方向与图4相反，约三分之一机位未维持固定物理灯位。其余机位的投影可见度、长度和边缘强弱也明显漂移，使同一次拍摄的光影连续性受损。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": 7,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "01正面、02/03相反前侧、04/05相反前侧、06/07相反侧背及08/09裁头特写均已覆盖，方向配对较上一轮明显改善。03仍由更大、更近镜头的腿先迈，未执行远镜腿领先契约；09的30—35度轻侧角度收缩得接近正面；部分后侧商品结构被包体遮挡。"
+    },
+    "photographic_style": {
+      "score": 2,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "固定#E5E5E5基础色、无缝cyclorama、全彩中性商业摄影和干净商品呈现基本成功，也没有复制灰模人物或黑白材质。但图4最关键的固定主光方向和投影旅行方向在03、07、09被镜像，且整组投影普遍比参考更弱、更短、更软，因此图4的布光语言只得到部分复刻。"
+    }
+  },
+  "totals": {
+    "raw_score": 81,
+    "applicable_max_score": 100,
+    "normalized_score_100": 81
+  },
+  "issue_tags": [
+    "human-confirmed-light-direction-errors-shots-03-07-09",
+    "fixed-light-rig-inconsistent",
+    "cast-shadow-direction-drift",
+    "cast-shadow-strength-length-edge-drift",
+    "reasoning-output-lighting-clause-present-in-all-nine-prompts",
+    "meta-prompt-omits-absolute-lighting-coordinates",
+    "meta-prompt-reserves-screen-coordinates-for-body-only",
+    "image-model-pose-conditioned-lighting-mirror",
+    "shot-03-camera-near-leg-leads",
+    "shot-09-angle-too-frontal",
+    "product-wash-drift",
+    "background-cyclorama-and-color-success"
+  ],
+  "per_shot_notes": {
+    "01": "正面全身基准稳定，人物、裤型、搭配、无缝浅灰影棚和商品可读性良好。",
+    "02": "前侧三分之四与03形成相反方向，商品结构清楚；灯位未发现用户所指出的反向问题。",
+    "03": "用户确认主光与投影方向相对图4发生反转；GPT-5.5提示词已包含固定灯位和禁止镜像条款，因此不是漏写。走动抓拍成立，但较大、较近镜头的前景腿仍先迈，远镜腿领先契约未执行；肩带还有细小字母状痕迹。",
+    "04": "前侧角度已从上一轮近侧面转回，和05形成可辨认的一左一右；动作、重心和商品展示可用。",
+    "05": "与04形成另一侧前侧三分之四，视线与抱臂动作自然，裤装主体仍清楚。",
+    "06": "左侧背方向、近侧后袋和侧缝清楚，与07形成方向配对；其地面投影更接近图4的固定方向，但包体遮住部分后育克和上部后袋。",
+    "07": "用户确认主光与投影方向相对图4发生反转；身体方向本身与06相反且符合机位契约。包体接近后袋展示区，投影强度也比图4更弱。",
+    "08": "裁头商品特写、轻侧角度、手势和裤装展示稳定；光影方向未发现用户所指出的反向问题。",
+    "09": "用户确认主光与投影方向相对图4发生反转，地面阴影朝错误画面侧延伸；机位也比提示词要求的30—35度更接近正面，左右特写差异因此减弱。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single run"
+  },
+  "recommendation": "needs-revision",
+  "summary": "8.0.0成功把图4限制为布光参考，并稳定输出无缝浅灰全彩影棚；02/03、04/05、06/07的左右机位配对也比上一轮明显改善。主要失败是固定灯位没有被跨九张严格执行：用户确认03、07、09的光影方向反转，其余机位的投影强度、长度和边缘也有漂移。GPT-5.5九段均写入同一固定灯位条款，直接执行失败主要发生在GPT Image 2；但元提示词同时禁止用screen-left/screen-right明确灯位，导致最终提示词没有可验证的绝对光源与投影坐标，属于需要修复的上游设计缺口。"
+}
