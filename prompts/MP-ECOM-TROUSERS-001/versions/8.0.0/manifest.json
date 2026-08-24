@@ -1,0 +1,236 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-001",
+  "version": "8.0.0",
+  "status": "draft",
+  "created_at": "2026-08-24",
+  "parent_version": "7.0.0",
+  "title": {
+    "zh-CN": "四参考图九机位裤装电商元提示词",
+    "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT Image 2",
+    "Nano Banana 2"
+  ],
+  "input_contract": {
+    "identity_reference": "Image 1",
+    "core_trouser_product_reference": "Image 2",
+    "complete_styling_reference": "Image 3",
+    "lighting_and_shadow_reference": "Image 4"
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "lighting_and_studio_contract": {
+    "image_4_role": "lighting_and_shadow_diagram_only",
+    "image_4_allowed_extraction": [
+      "key_light_direction_and_relative_elevation",
+      "light_hardness",
+      "tonal_contrast",
+      "fill_relationship",
+      "cast_shadow_travel_and_length_scale",
+      "cast_shadow_edge_definition",
+      "contact_shadow"
+    ],
+    "image_4_forbidden_transfer": [
+      "person_or_body",
+      "clothing_or_styling",
+      "pose_or_expression",
+      "background_color",
+      "composition_or_crop",
+      "camera_position_or_lens_character",
+      "monochrome_or_gray_model_appearance",
+      "color_grading_or_post_production_tone"
+    ],
+    "fixed_lighting_rig_across_nine_shots": true,
+    "mirror_or_reverse_lighting_with_pose_allowed": false,
+    "natural_pose_driven_shadow_shape_variation_allowed": true,
+    "studio_structure": "clean_matte_seamless_cyclorama",
+    "background_base_color": {
+      "hex_srgb": "#E5E5E5",
+      "rgb": [
+        229,
+        229,
+        229
+      ],
+      "meaning": "unlit_base_surface_color",
+      "natural_illumination_and_shadow_value_variation_required": true
+    },
+    "white_balance": "neutral",
+    "final_image_color_mode": "realistic_full_color_commercial_photography",
+    "fixed_studio_clause_required_in_every_prompt": true,
+    "unresolved_background_variable_allowed_in_output": false
+  },
+  "shot_plan_contract": {
+    "direction_coordinate_system": {
+      "primary": "absolute_final_image_screen_coordinates",
+      "left_term": "screen-left_as_viewed_by_the_viewer",
+      "right_term": "screen-right_as_viewed_by_the_viewer",
+      "anatomical_left_right_as_primary_direction": false,
+      "cross_prompt_directional_dependencies_allowed": false,
+      "observable_cues_required": [
+        "body_axis",
+        "waistband_and_hip_perspective",
+        "knees",
+        "toes",
+        "dominant_pocket_and_side_seam",
+        "near_front_pocket_width_vs_far_front_pocket_width",
+        "real_asymmetric_front_landmark_when_present",
+        "travel_direction_when_applicable"
+      ],
+      "head_or_gaze_as_body_direction_test_for_shots_02_to_05": false,
+      "rear_profile_head_direction_contract_for_shots_06_and_07": true
+    },
+    "removed_parent_shot": "2.0.0_shot_06_standard_full_body_back_view",
+    "renumbering": {
+      "shot_06": "2.0.0_shot_07_left_rear_three_quarter_view",
+      "shot_07": "2.0.0_shot_08_right_rear_three_quarter_view"
+    },
+    "shot_02": {
+      "orientation": "screen_right_front_three_quarter_25_to_35_degrees",
+      "direction_reference": "viewer_screen_coordinates",
+      "starting_position": "front_facing",
+      "dominant_product_view": "camera_near_front_pocket_and_corresponding_side_seam",
+      "near_product_structure_screen_position": "screen_left_half_of_trouser_silhouette",
+      "far_front_pocket": "visibly_foreshortened_or_partially_visible_and_not_equal_to_near_pocket",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "primary_shot_contract_placement": "before_expanded_reference_details",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_03": {
+      "orientation": "screen_left_front_three_quarter_25_to_35_degrees",
+      "starting_position": "front_facing",
+      "dominant_product_view": "camera_near_front_pocket_and_corresponding_side_seam",
+      "near_product_structure_screen_position": "screen_right_half_of_trouser_silhouette",
+      "far_front_pocket": "visibly_foreshortened_or_partially_visible_and_not_equal_to_near_pocket",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "action": "natural_mid_stride_walking_candid",
+      "gait_contract": "visually_smaller_background_camera_far_leg_leads_toward_screen_left_while_visually_larger_foreground_camera_near_leg_trails",
+      "gait_observable_result": "screen_left_forwardmost_leg_and_shoe_are_smaller_and_camera_far_while_largest_closest_leg_and_shoe_trail_toward_screen_right",
+      "motion_treatment": "freeze_action_and_keep_trousers_sharp"
+    },
+    "shot_04": {
+      "orientation": "screen_left_front_three_quarter_40_to_50_degrees",
+      "starting_position": "front_facing",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_front_pocket_and_side_seam_dominant_far_front_pocket_55_to_70_percent_width",
+      "near_product_structure_screen_position": "screen_right_half_of_trouser_silhouette",
+      "front_structures_required_visible": [
+        "button",
+        "fly",
+        "both_front_pockets"
+      ],
+      "forbidden_result": "frontal_or_90_degree_side_profile_or_screen_right_view",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_05": {
+      "orientation": "screen_right_front_three_quarter_40_to_50_degrees",
+      "starting_position": "front_facing",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_front_pocket_and_side_seam_dominant_far_front_pocket_55_to_70_percent_width",
+      "near_product_structure_screen_position": "screen_left_half_of_trouser_silhouette",
+      "front_structures_required_visible": [
+        "button",
+        "fly",
+        "both_front_pockets"
+      ],
+      "forbidden_result": "frontal_or_90_degree_side_profile_or_screen_left_view",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_06": {
+      "orientation": "screen_left_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_07": {
+      "orientation": "screen_right_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_08": {
+      "orientation": "screen_left_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "shot_09": {
+      "orientation": "screen_right_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "action_banks": {
+      "shots": [
+        "04",
+        "05",
+        "08",
+        "09"
+      ],
+      "options_per_shot": 5,
+      "selection": "internally_select_exactly_one_and_write_only_the_selected_action",
+      "paired_non_repetition": [
+        "04_vs_05",
+        "08_vs_09"
+      ],
+      "fallback": "both_hands_on_waist_only_when_no_bank_option_is_suitable_and_product_remains_visible"
+    },
+    "visible_face_variation": {
+      "identity_features_locked": true,
+      "natural_head_gaze_and_subtle_expression_variation_required": true,
+      "shots_02_to_05_gaze_distribution": "exactly_two_direct_or_near_lens_and_two_natural_candid",
+      "all_shots_02_to_05_deliberately_avoiding_lens_allowed": false,
+      "head_gaze_may_override_body_orientation": false,
+      "rear_three_quarter_look_back_degrees": "5-15",
+      "broad_or_exaggerated_expression_allowed": false
+    },
+    "prompt_attention_contract": {
+      "shots": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "primary_shot_contract_max_sentences": 3,
+      "primary_shot_contract_placed_first": true,
+      "front_product_anchor_method_matches_shots_06_and_07": true,
+      "paired_front_pockets_equal_prominence_allowed": false,
+      "asymmetric_landmark_pairing": "internally_assign_one_near_and_one_far_per_opposing_pair_then_write_each_as_standalone_absolute_result",
+      "direction_synonym_repetition_after_contract": false,
+      "image_4_light_and_shadow_screen_coordinate_terms_repeated": false,
+      "fixed_studio_clause_placed_after_primary_shot_contract": true
+    }
+  },
+  "priority_order": [
+    "trouser_product_accuracy",
+    "identity_and_body_consistency",
+    "complete_styling_consistency",
+    "fixed_nine_shot_framing_pose_and_camera_variation",
+    "fixed_cyclorama_and_background_base_color",
+    "image_4_lighting_and_shadow_behavior"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Restrict Image 4 to a lighting-and-shadow diagram only; use one non-mirrored fixed lighting rig across all nine shots; fix a matte seamless cyclorama with editable sRGB #E5E5E5 base surface color; preserve the 7.0.0 shot plan and product contracts.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:a4edcc97703c0f966028a347ef6b76d1ec3f22ccace64f0ead13b3e3609cd9d4",
+    "prompt.en-US.md": "sha256:2c918abde564c28cd697797810ad41d1ed7c580e7a71eaf8f1dcbc5f9424c4b3"
+  }
+}
