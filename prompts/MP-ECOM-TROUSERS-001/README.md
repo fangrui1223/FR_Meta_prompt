@@ -42,6 +42,8 @@ MP-ECOM-TROUSERS-001@5.0.0#zh-CN
 MP-ECOM-TROUSERS-001@5.0.0#en-US
 MP-ECOM-TROUSERS-001@6.0.0#zh-CN
 MP-ECOM-TROUSERS-001@6.0.0#en-US
+MP-ECOM-TROUSERS-001@8.0.0#zh-CN
+MP-ECOM-TROUSERS-001@8.0.0#en-US
 ```
 
 备选草稿分支：
@@ -54,15 +56,15 @@ MP-ECOM-TROUSERS-001@3.0.0#en-US
 最新草稿：
 
 ```text
-MP-ECOM-TROUSERS-001@8.0.0#zh-CN
-MP-ECOM-TROUSERS-001@8.0.0#en-US
+MP-ECOM-TROUSERS-001@9.0.0#zh-CN
+MP-ECOM-TROUSERS-001@9.0.0#en-US
 ```
 
 ## 当前状态
 
 - 最新正式版：`1.0.0`
 - 推荐版本：`1.0.0`
-- 最新草稿：`8.0.0`（图4仅作为布光与投影示意图；九张使用同一套不得随姿势镜像的固定灯位；背景固定为干净哑光无缝影棚cyclorama，集中可编辑基础表面色为sRGB `#E5E5E5`；完整继承`7.0.0`九机位和商品契约）
+- 最新草稿：`9.0.0`（从图4先解析一份最终画面绝对坐标的固定灯位地图，再把包含实际主光来源和地面投影旅行方向的无占位符灯位契约逐字写入九段提示词；身体与灯位使用独立命名的坐标契约；背景基础表面色改为sRGB `#E0DFD7`；完整继承`8.0.0`的图4职责隔离和九机位商品契约）
 - 正式版当前评估证据：`partial-visual-tested`（`RUN-20260818-001`，4/9；已关联 `CASE-ECOM-TROUSERS-001@1.0.0`）
 - `2.0.0`草稿评估证据：`partial-visual-tested`（`RUN-20260818-002`，5/9；已关联同一案例）
 - `3.0.0`草稿评估证据：`text-validated`
@@ -70,7 +72,8 @@ MP-ECOM-TROUSERS-001@8.0.0#en-US
 - `5.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-002`，9/9；已关联 `CASE-ECOM-TROUSERS-003@1.0.0`；AI预评分84/100，待人工最终结论）
 - `6.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260820-003`，9/9；已关联 `CASE-ECOM-TROUSERS-003@1.0.0`；AI预评分85/100，人工已确认02/03与04/05同向、04/05过度侧身）
 - `7.0.0`草稿评估证据：`untested`（测试记录按独立收件与评估流程管理）
-- `8.0.0`草稿评估证据：`untested`（测试时需使用实际布光灰模作为图4并创建或复用对应Case；讨论用灰模样例未作为正式案例导入）
+- `8.0.0`草稿评估证据：`full-visual-tested`（`RUN-20260824-001`，9/9；已关联`CASE-ECOM-TROUSERS-004@1.0.0`；AI预评分81/100，人工已确认03、07、09光影方向错误）
+- `9.0.0`草稿评估证据：`untested`（建议先用同一案例受控重测03、07、09，验证绝对灯位契约）
 
 ## 文件
 
@@ -98,6 +101,9 @@ MP-ECOM-TROUSERS-001@8.0.0#en-US
 - `versions/8.0.0/manifest.json`：从`7.0.0`派生的图4布光职责隔离草稿清单。
 - `versions/8.0.0/prompt.zh-CN.md`：包含受限图4布光职责、固定灯位和可编辑无影墙背景基色的中文母版。
 - `versions/8.0.0/prompt.en-US.md`：面向英文模型优化的语义等价同步版。
+- `versions/9.0.0/manifest.json`：从`8.0.0`派生的绝对灯位坐标草稿清单。
+- `versions/9.0.0/prompt.zh-CN.md`：包含固定灯位地图、逐字灯位契约、身体/灯位双坐标命名空间和`#E0DFD7`背景基色的中文母版。
+- `versions/9.0.0/prompt.en-US.md`：面向英文模型优化的语义等价同步版。
 - `CHANGELOG.md`：版本变更历史。
 
 ## 修改规则

@@ -26,8 +26,8 @@
       ],
       "latest_release": "1.0.0",
       "recommended_version": "1.0.0",
-      "latest_draft": "8.0.0",
-      "current_evaluation_evidence_status": "full-visual-tested",
+      "latest_draft": "9.0.0",
+      "current_evaluation_evidence_status": "untested",
       "target_models": [
         "GPT Image 2",
         "Nano Banana 2"
@@ -96,6 +96,13 @@
           "created_at": "2026-08-24",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/8.0.0",
           "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/8.0.0/manifest.json"
+        },
+        {
+          "version": "9.0.0",
+          "status": "draft",
+          "created_at": "2026-08-24",
+          "path": "prompts/MP-ECOM-TROUSERS-001/versions/9.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/9.0.0/manifest.json"
         }
       ]
     }
