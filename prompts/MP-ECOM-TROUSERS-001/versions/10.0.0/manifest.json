@@ -1,0 +1,306 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-001",
+  "version": "10.0.0",
+  "status": "draft",
+  "created_at": "2026-08-25",
+  "parent_version": "9.0.0",
+  "title": {
+    "zh-CN": "四参考图九机位裤装电商元提示词",
+    "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT Image 2",
+    "Nano Banana 2"
+  ],
+  "input_contract": {
+    "identity_reference": "Image 1",
+    "core_trouser_product_reference": "Image 2",
+    "complete_styling_reference": "Image 3",
+    "scene_and_lighting_master": "Image 4A",
+    "clean_background_plate": "Image 4B (external post-production and QA asset; not supplied to either AI model)"
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "lighting_and_studio_contract": {
+    "image_4_role": "scene_and_lighting_master",
+    "image_4_asset_name": "Image 4A",
+    "image_4_allowed_extraction": [
+      "seamless_cyclorama_geometry_and_wall_floor_transition",
+      "actual_background_hue_saturation_and_luminance",
+      "exposure_and_white_balance_tendency",
+      "illumination_gradient_and_edge_falloff",
+      "key_light_direction_and_relative_elevation",
+      "light_hardness_tonal_contrast_and_fill_relationship",
+      "cast_shadow_travel_length_density_and_edge_behavior",
+      "contact_to_distance_penumbra_behavior",
+      "foot_contact_shadow"
+    ],
+    "image_4_forbidden_transfer": [
+      "mannequin_identity_body_face_hair_or_skin",
+      "mannequin_clothing_product_or_styling",
+      "mannequin_pose_or_expression",
+      "mannequin_composition_crop_camera_position_lens_or_perspective",
+      "gray_clay_cgi_or_monochrome_final_appearance"
+    ],
+    "fixed_scene_and_lighting_map_required": true,
+    "map_resolved_once_and_frozen_across_nine_shots": true,
+    "fixed_scene_and_lighting_contract_required_in_every_prompt": true,
+    "fixed_scene_and_lighting_contract_sentence_count": "3-6",
+    "fixed_scene_and_lighting_contract_word_for_word_identical_across_nine_prompts": true,
+    "fixed_scene_and_lighting_contract_placeholder_or_relative_reference_allowed": false,
+    "lighting_coordinate_system": "absolute_final_image_screen_coordinates_as_viewed_by_the_viewer",
+    "absolute_key_light_origin_required": true,
+    "absolute_floor_cast_shadow_travel_required": true,
+    "floor_cast_shadow_is_primary_validation_anchor": true,
+    "body_and_lighting_coordinate_namespaces_are_independent": true,
+    "body_orientation_may_redefine_lighting_coordinates": false,
+    "mirror_or_reverse_lighting_with_pose_allowed": false,
+    "natural_pose_driven_shadow_silhouette_variation_allowed": true,
+    "shadow_behavior": {
+      "foot_contact": "tight_and_dense_but_not_cutout",
+      "distance_falloff": "progressively_softer_and_lighter_away_from_contact",
+      "random_hard_vs_soft_behavior_allowed": false
+    },
+    "studio_structure": "clean_matte_seamless_cyclorama_derived_from_image_4",
+    "background_appearance_source": "actual_unobstructed_image_4_scene",
+    "hard_coded_background_color_allowed": false,
+    "each_shot_may_invent_approximate_background_color": false,
+    "white_balance": "derived_from_image_4_and_frozen_across_nine_shots",
+    "final_image_color_mode": "realistic_full_color_commercial_photography",
+    "image_4b": {
+      "role": "matching_clean_background_plate",
+      "ai_input": false,
+      "fifth_reference": false,
+      "emitted_in_final_prompts": false,
+      "source": "same_set_a_light_scene_camera_lights_exposure_white_balance_and_color_treatment_as_image_4a_with_mannequin_off",
+      "use": "photoshop_background_normalization_and_quantitative_acceptance_only"
+    }
+  },
+  "shot_plan_contract": {
+    "direction_coordinate_system": {
+      "primary": "absolute_final_image_screen_coordinates",
+      "left_term": "screen-left_as_viewed_by_the_viewer",
+      "right_term": "screen-right_as_viewed_by_the_viewer",
+      "coordinate_namespaces": [
+        "body_and_trouser_orientation_contract",
+        "fixed_lighting_contract"
+      ],
+      "body_and_lighting_coordinate_namespaces_are_independent": true,
+      "anatomical_left_right_as_primary_direction": false,
+      "cross_prompt_directional_dependencies_allowed": false,
+      "observable_cues_required": [
+        "body_axis",
+        "waistband_and_hip_perspective",
+        "knees",
+        "toes",
+        "dominant_pocket_and_side_seam",
+        "near_front_pocket_width_vs_far_front_pocket_width",
+        "real_asymmetric_front_landmark_when_present",
+        "travel_direction_when_applicable"
+      ],
+      "head_or_gaze_as_body_direction_test_for_shots_02_to_05": false,
+      "rear_profile_head_direction_contract_for_shots_06_and_07": true
+    },
+    "removed_parent_shot": "2.0.0_shot_06_standard_full_body_back_view",
+    "renumbering": {
+      "shot_06": "2.0.0_shot_07_left_rear_three_quarter_view",
+      "shot_07": "2.0.0_shot_08_right_rear_three_quarter_view"
+    },
+    "shot_02": {
+      "orientation": "screen_right_front_three_quarter_25_to_35_degrees",
+      "direction_reference": "viewer_screen_coordinates",
+      "starting_position": "front_facing",
+      "dominant_product_view": "camera_near_front_pocket_and_corresponding_side_seam",
+      "near_product_structure_screen_position": "screen_left_half_of_trouser_silhouette",
+      "far_front_pocket": "visibly_foreshortened_or_partially_visible_and_not_equal_to_near_pocket",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "primary_shot_contract_placement": "before_expanded_reference_details",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_03": {
+      "orientation": "screen_left_front_three_quarter_25_to_35_degrees",
+      "starting_position": "front_facing",
+      "dominant_product_view": "camera_near_front_pocket_and_corresponding_side_seam",
+      "near_product_structure_screen_position": "screen_right_half_of_trouser_silhouette",
+      "far_front_pocket": "visibly_foreshortened_or_partially_visible_and_not_equal_to_near_pocket",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "action": "natural_mid_stride_walking_candid",
+      "gait_contract": "visually_smaller_background_camera_far_leg_leads_toward_screen_left_while_visually_larger_foreground_camera_near_leg_trails",
+      "gait_observable_result": "screen_left_forwardmost_leg_and_shoe_are_smaller_and_camera_far_while_largest_closest_leg_and_shoe_trail_toward_screen_right",
+      "motion_treatment": "freeze_action_and_keep_trousers_sharp"
+    },
+    "shot_04": {
+      "orientation": "screen_left_front_three_quarter_40_to_50_degrees",
+      "starting_position": "front_facing",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_front_pocket_and_side_seam_dominant_far_front_pocket_55_to_70_percent_width",
+      "near_product_structure_screen_position": "screen_right_half_of_trouser_silhouette",
+      "front_structures_required_visible": [
+        "button",
+        "fly",
+        "both_front_pockets"
+      ],
+      "forbidden_result": "frontal_or_90_degree_side_profile_or_screen_right_view",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_05": {
+      "orientation": "screen_right_front_three_quarter_40_to_50_degrees",
+      "starting_position": "front_facing",
+      "absolute_direction_cues_required": true,
+      "compact_product_direction_contract": "near_front_pocket_and_side_seam_dominant_far_front_pocket_55_to_70_percent_width",
+      "near_product_structure_screen_position": "screen_left_half_of_trouser_silhouette",
+      "front_structures_required_visible": [
+        "button",
+        "fly",
+        "both_front_pockets"
+      ],
+      "forbidden_result": "frontal_or_90_degree_side_profile_or_screen_left_view",
+      "real_asymmetric_product_landmark": "preserve_true_product_side_without_mirroring_when_present",
+      "head_and_gaze_decoupled_from_body_orientation": true
+    },
+    "shot_06": {
+      "orientation": "screen_left_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_07": {
+      "orientation": "screen_right_rear_three_quarter_25_to_40_degrees",
+      "dominant_product_view": "camera_near_rear_pocket_and_corresponding_side_seam",
+      "far_rear_pocket": "foreshortened_or_partially_visible",
+      "eye_contact_with_lens_allowed": false
+    },
+    "shot_08": {
+      "orientation": "screen_left_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "shot_09": {
+      "orientation": "screen_right_slight_front_30_to_35_degrees",
+      "framing": "head_cropped_from_below_shoulders_or_lower_chest_to_shoes",
+      "visible_angle_result": "camera_near_hip_and_side_seam_prominent_with_far_front_pocket_foreshortened"
+    },
+    "action_banks": {
+      "shots": [
+        "04",
+        "05",
+        "08",
+        "09"
+      ],
+      "options_per_shot": 5,
+      "selection": "internally_select_exactly_one_and_write_only_the_selected_action",
+      "paired_non_repetition": [
+        "04_vs_05",
+        "08_vs_09"
+      ],
+      "fallback": "both_hands_on_waist_only_when_no_bank_option_is_suitable_and_product_remains_visible"
+    },
+    "visible_face_variation": {
+      "identity_features_locked": true,
+      "natural_head_gaze_and_subtle_expression_variation_required": true,
+      "shots_02_to_05_gaze_distribution": "exactly_two_direct_or_near_lens_and_two_natural_candid",
+      "all_shots_02_to_05_deliberately_avoiding_lens_allowed": false,
+      "head_gaze_may_override_body_orientation": false,
+      "rear_three_quarter_look_back_degrees": "5-15",
+      "broad_or_exaggerated_expression_allowed": false
+    },
+    "prompt_attention_contract": {
+      "shots": [
+        "02",
+        "03",
+        "04",
+        "05"
+      ],
+      "primary_shot_contract_max_sentences": 3,
+      "primary_shot_contract_placed_first": true,
+      "front_product_anchor_method_matches_shots_06_and_07": true,
+      "paired_front_pockets_equal_prominence_allowed": false,
+      "asymmetric_landmark_pairing": "internally_assign_one_near_and_one_far_per_opposing_pair_then_write_each_as_standalone_absolute_result",
+      "direction_synonym_repetition_after_contract": false,
+      "image_4_light_and_shadow_screen_coordinate_terms_repeated": true,
+      "lighting_coordinate_terms_explicitly_labeled_as_light_or_shadow": true,
+      "body_coordinate_terms_may_not_move_lighting_rig": true,
+      "fixed_lighting_contract_placed_after_primary_shot_contract": true,
+      "fixed_studio_clause_placed_after_primary_shot_contract": true
+    }
+  },
+  "priority_order": [
+    "trouser_product_accuracy",
+    "identity_and_body_consistency",
+    "complete_styling_consistency",
+    "image_4_scene_background_exposure_and_physical_lighting_continuity",
+    "real_human_state_and_natural_skin",
+    "fixed_nine_shot_framing_pose_and_camera_variation",
+    "artistic_atmosphere"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md",
+    "production_qa_zh-CN": "production-qa.zh-CN.md",
+    "production_qa_en-US": "production-qa.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Reframes Image 4A as the frozen scene-and-lighting master, moves measurable background uniformity to an external Image 4B clean-plate workflow with median DeltaE00 <= 2 and median relative luminance deviation <= 2%, and adds realistic human-state and restrained natural-skin requirements while preserving the nine-shot product and direction contracts.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:84a15b75cc34065d1696cfad8bff11244fff9d51fe99a9eec47bf3c8dbbf8707",
+    "prompt.en-US.md": "sha256:aaf7e3616f4a57da49d07c2d5e33afff92d805cf26214d4c144f24a633a0556a",
+    "production-qa.zh-CN.md": "sha256:0c2c90e4243977d05d11cfd8c77de7bb798b30d5ad08142b5f6185ccbb3b6c05",
+    "production-qa.en-US.md": "sha256:ff4c644830813a90998d5cfe757333fc19f56225f7bb9801251d339ad5ac2f3c"
+  },
+  "production_and_acceptance_contract": {
+    "image_4b_not_ai_input": true,
+    "image_4a_and_4b_alignment": "same_3_4_canvas_camera_lens_scene_lights_exposure_white_balance_background_material_and_srgb_color_treatment",
+    "post_production_background_plate_normalization_required_for_measurable_consistency": true,
+    "eligible_background_mask_excludes": [
+      "person",
+      "clothing",
+      "hair",
+      "shoes",
+      "floor_cast_shadow",
+      "foot_contact_shadow",
+      "feathered_transition_band_around_subject_and_shadow_edges"
+    ],
+    "background_acceptance": {
+      "color_metric": "CIEDE2000",
+      "median_delta_e_00_max": 2.0,
+      "median_relative_luminance_difference_max": 0.02,
+      "both_gates_required": true
+    },
+    "evidence_to_retain": [
+      "image_4b_plate",
+      "measurement_mask",
+      "numerical_results",
+      "pass_fail_conclusion"
+    ],
+    "human_state_acceptance": [
+      "credible_weight_bearing_leg_and_weight_transfer",
+      "relaxed_joints_and_plausible_mild_asymmetry",
+      "natural_hands_and_fingers",
+      "no_mannequin_rigidity_floating_palms_or_mechanical_mirroring"
+    ],
+    "skin_acceptance": [
+      "restrained_natural_microtexture_and_identity_specific_marks",
+      "natural_matte_to_soft_satin_response",
+      "controlled_rig_consistent_highlights",
+      "no_oily_glass_plastic_wax_or_over_smoothed_skin",
+      "no_exaggerated_blemishes_gritty_noise_or_artificial_pore_overlay"
+    ],
+    "ai_preflight_is_advisory": true,
+    "human_conclusion_is_final": true
+  }
+}
