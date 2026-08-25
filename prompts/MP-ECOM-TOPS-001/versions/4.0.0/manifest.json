@@ -1,0 +1,247 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "4.0.0",
+  "status": "draft",
+  "created_at": "2026-08-25",
+  "parent_version": "3.0.0",
+  "title": {
+    "zh-CN": "三搭配九机位变体轮换女装上衣电商元提示词",
+    "en-US": "Three-Look Nine-Shot Variant-Rotation Women's Top E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "input_contract": {
+    "image_1": "Shared identity reference visible to both the reasoning model and the image-generation model; all panels or angles depict one person.",
+    "image_2": "Shared core women's-top product reference visible to both the reasoning model and the image-generation model; front, back, and other views jointly define one garment.",
+    "reference_count": 2,
+    "batch_variation_code_required": true,
+    "batch_variation_code_format": "BATCH_VARIATION_CODE: V01 through BATCH_VARIATION_CODE: V28",
+    "missing_or_invalid_variation_code_behavior": "one_short_error_sentence_and_stop",
+    "embedded_text_is_instructional": false,
+    "external_action_reference_paths_required_at_runtime": false,
+    "external_scene_reference_paths_required_at_runtime": false
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 9,
+    "single_paragraph_per_prompt": true,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "half_body_shots": [
+      "01",
+      "02",
+      "04",
+      "05",
+      "07",
+      "08"
+    ],
+    "full_body_shots": [
+      "03",
+      "06",
+      "09"
+    ],
+    "product_display_shots": [
+      "01",
+      "04",
+      "07"
+    ],
+    "only_standard_back_shot": "02",
+    "response_mode": "selected_prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "cross_prompt_references_allowed": false,
+    "variation_code_or_action_ids_exposed_in_output": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "consistency_contract": {
+    "same_adult_model_across_all_prompts": true,
+    "identity_lock_repeated_verbatim": true,
+    "fixed_long_legged_body_and_confident_posture_lock_repeated_verbatim": true,
+    "base_hairstyle_lock_repeated_verbatim": true,
+    "product_lock_repeated_verbatim": true,
+    "approximate_height_cm": 172,
+    "head_to_body_ratio": "1:7.5",
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "4:6",
+    "slender_waist_and_long_legs_required": true,
+    "posture_balance": "70% upright editorial carriage and 30% lived-in ease",
+    "posture_contract_uses_positive_language": true,
+    "oversized_head_allowed": false
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "preserve_color_material_texture_pattern_cut_and_details": true,
+    "preserve_front_back_and_asymmetric_details_without_mirroring": true,
+    "restyling_or_redesigning_core_top_allowed": false,
+    "non_destructive_wearing_variations_allowed": true,
+    "only_back_shot_must_show_back_yoke_and_rear_hem": true
+  },
+  "look_group_contract": {
+    "look_A": [
+      "01",
+      "02",
+      "03"
+    ],
+    "look_B": [
+      "04",
+      "05",
+      "06"
+    ],
+    "look_C": [
+      "07",
+      "08",
+      "09"
+    ],
+    "distinct_complete_looks": 3,
+    "shots_per_look": 3,
+    "outfit_lock_repeated_verbatim_within_group": true,
+    "scene_lock_repeated_verbatim_within_group": true,
+    "bottom_family_fixed_to_scene_group": false,
+    "three_distinct_bottom_silhouette_families_per_batch": true,
+    "group_roles": "one half-body product display, one half-body supplementary display, one long-legged full-body display"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": true,
+    "code_controls": [
+      "action_rotation_start",
+      "white_studio_subscheme",
+      "coastal_subspace",
+      "outfit_matrix_offsets"
+    ],
+    "pseudo_random_fallback_allowed": false,
+    "same_code_same_resolution_required": true
+  },
+  "controlled_action_contract": {
+    "main_action_cards": 28,
+    "dedicated_back_action_cards": 4,
+    "ordinary_shots": [
+      "01",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "main_action_cards_are_textual_decompositions_of_unique_pose_references": true,
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "compatibility_tags_required": true,
+    "compatibility_filter_before_final_assignment": true,
+    "eight_distinct_main_actions_per_batch": true,
+    "same_shot_adjacent_code_repetition_allowed": false,
+    "mirroring_to_fill_action_slot_allowed": false,
+    "half_body_reference_lower_body_completion_allowed": true,
+    "prop_substitution_when_outfit_or_scene_compatible": true,
+    "hair_touch_actions_max_per_batch": 2,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "emit_only_selected_action_text": true
+  },
+  "styling_contract": {
+    "direction": "youthful American vintage mix",
+    "visual_age_range": "18-24 adult",
+    "outfit_matrix_axes": [
+      "bottom silhouette",
+      "bottom material and color",
+      "hero-top wearing state",
+      "inner layer",
+      "footwear",
+      "bag and accessories"
+    ],
+    "white_inner_layer_dominant_looks_max_per_batch": 1,
+    "blue_denim_long_trouser_looks_max_per_batch": 1,
+    "white_tank_plus_blue_jeans_as_fixed_coastal_formula_allowed": false,
+    "formal_draped_suit_wide_leg_trousers_allowed": false,
+    "preferred_accessory_colors": [
+      "khaki",
+      "coffee brown",
+      "black",
+      "cream",
+      "white",
+      "brown",
+      "pink",
+      "yellow"
+    ],
+    "burgundy_usage": "rare and never as a mature default",
+    "anti_mature_commuter_rule": true
+  },
+  "scene_contract": {
+    "look_A": "code-selected white-studio lighting subscheme",
+    "look_A_subscheme_count": 6,
+    "look_A_includes_clean_no_grid_no_pattern_soft_light_scheme": true,
+    "look_B": "fixed warm-light-gray hand-plastered wall and large soft-edged branch-shadow background-and-light master",
+    "look_B_fixed_across_batch_codes": true,
+    "look_C": "code-selected coastal-world subspace",
+    "look_C_subspace_count": 8,
+    "look_C_subspaces": [
+      "sandy shoreline",
+      "rocky coast",
+      "cliff overlook",
+      "harbor or wooden pier",
+      "dune grass path",
+      "seaside boardwalk",
+      "coastal road",
+      "seaside town fragment"
+    ],
+    "same_location_weather_and_light_within_each_three_shot_group": true,
+    "wall_camera_axis_perpendicular_in_all_group_B_shots": true,
+    "wall_verticals_remain_vertical": true,
+    "diagonal_wall_depth_view_allowed": false,
+    "global_wind_required": false,
+    "layered_light_and_neutral_product_region_required": true
+  },
+  "expression_and_hair_contract": {
+    "fixed_expression_distribution_by_shot": false,
+    "expression_gaze_and_hair_follow_selected_action_card": true,
+    "minimum_distinct_expression_or_gaze_relationships_across_ordinary_shots": 3,
+    "minimum_distinct_hair_states_across_ordinary_shots": 3,
+    "global_hair_touch_required": false,
+    "global_visible_wind_required": false,
+    "scene_wind_direction_physically_consistent_when_present": true
+  },
+  "camera_contract": {
+    "half_body_equivalent_focal_length_mm": "50-85",
+    "full_body_equivalent_focal_length_mm": "28-35",
+    "full_body_camera_height": "hip to upper thigh",
+    "full_body_slight_upward_angle_allowed": true,
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "head_enlargement_allowed": false,
+    "full_body_feet_near_lower_frame_edge": true
+  },
+  "realism_contract": {
+    "photorealistic_commercial_fashion_photography": true,
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "exaggerated_blemishes_or_artificial_pore_overlay_allowed": false
+  },
+  "priority_order": [
+    "top_product_accuracy",
+    "identity_consistency",
+    "fixed_long_legged_body_and_head_scale",
+    "three_shot_outfit_and_scene_group_consistency",
+    "product_displays_and_standard_back_view",
+    "variation_code_rotation_correctness",
+    "high_fidelity_pose_expression_and_hair_transfer",
+    "youthful_18_to_24_styling",
+    "credible_skin_and_anatomy",
+    "scene_lighting_and_art_direction"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Major controlled-variation redesign based on four user-run batches: requires V01-V28 batch codes; embeds 28 unique high-fidelity pose, expression, gaze, and hair cards plus four dedicated back poses; removes shot-fixed hair-touching, walking, running, expression quotas, and global wind; replaces scene-bound bottom families with a product-filtered outfit matrix; rotates six white-studio schemes including a no-pattern soft-light set; fixes Group B to a warm-gray hand-plastered wall and large soft-edged branch-shadow background-and-light master; and rotates eight coastal-world subspaces.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:B4AB5B5ACA2DF2AAF06E01E7D0C7630C61D223E058F3F47DA8912B32961999BE",
+    "prompt.en-US.md": "sha256:FA92B64C412507DD345C43F8F3A02AC44924E3475A6B9058861846C873AEA193"
+  }
+}

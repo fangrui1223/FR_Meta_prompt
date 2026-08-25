@@ -2,6 +2,39 @@
 
 本文件记录 `MP-ECOM-TOPS-001` 的版本变化。中文 `zh-CN` 为内容母版，英文 `en-US` 与其保持语义等价。
 
+## [4.0.0] — 2026-08-25
+
+### 状态
+
+- Lifecycle: `draft`
+- Initial evaluation evidence: `untested`
+- Parent version: `3.0.0`
+
+### Evaluation basis
+
+- 用户以`MP-ECOM-TOPS-001@3.0.0#en-US`连续运行四批，确认C组海岸背景高度相似，且海岸穿搭反复收敛为白色内搭加蓝色牛仔裤。
+- 四批中01反复撩头发、03反复向前走、09反复奔跑，说明3.0.0的机位措辞、分场景动作库、全局风感和固定表情共同形成强语义吸引，普通“随机选择”无法提供跨批次变化。
+- 用户确认模特体态需要更自信优雅，但要求仅使用正向体态描述；B组背景和光源同时以指定暖灰灰泥墙、大尺度柔边枝叶影参考为固定母版。
+- 用户提供28张互不重复的姿态参考，并确认动作卡同时复刻姿态、表情、视线和头发状态；道具可按穿搭替换，半身参考用于全身机位时可补全协调下肢。
+
+### Changed
+
+- 新增必填`BATCH_VARIATION_CODE: V01`至`V28`，以确定性起点表驱动动作轮换、A组工作室光影、C组海岸子空间和穿搭矩阵；缺失或无效代码时停止，不回退伪随机。
+- 将原10项常规、5项墙面和6项互动动作库替换为一个带兼容标签的28项全局高保真动作池，另为02保留4项代码轮换的标准背面动作。
+- 每张主动作卡完整描述身体朝向、手臂和双手关系、承重、头部、视线、表情与头发状态；同批八个普通机位不重复，同机位相邻代码不重复，镜像凑数关闭。
+- 取消每组强制撩发、九张全局风感、4/3/2固定表情配额，以及03走路、08撩发、09行走/转身/小跑等机位级动作诱导；表情与头发改为随动作卡绑定。
+- 固定长腿身材锁加入“70%挺拔时装体态＋30%生活化松弛”的纯正向体态基线；参考姿势仅做轻微颈肩与纵向线条优化。
+- 取消A短裙、B短裤、C长裤的场景固定绑定，改为由下装轮廓、材质颜色、上衣穿法、内搭、鞋履和包配组成的代码偏移矩阵；每批三套保持三种不同轮廓，限制纯白内搭和蓝色牛仔长裤各自最多一套。
+- A组增加六种代码轮换的白色工作室方案，包含无窗格、无叶影、无投影图案的纯净白色柔光方案。
+- B组固定为暖灰浅色手工灰泥墙、连续抹刀纹、大尺度柔边枝叶投影、左上前侧宽幅自然光和中低反差，并保持相机光轴垂直墙面。
+- C组扩展为沙滩、礁石、悬崖、海港/栈桥、沙丘草径、木栈道、沿海公路和海边小镇八种代码轮换子空间；同组三张仍保持同一地点、天气和光线。
+
+### Compatibility
+
+- Major input-contract change: callers must add one valid batch variation code even though the two shared image references remain unchanged.
+- Output remains nine standalone vertical `3:4` prompts with shots `01` through `09`, three complete outfits, six half-body images, and three full-body images.
+- Current version is an untested draft and is neither released nor recommended.
+
 ## [3.0.0] — 2026-08-25
 
 ### 状态
