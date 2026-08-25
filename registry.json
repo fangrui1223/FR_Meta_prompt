@@ -116,8 +116,8 @@
     {
       "prompt_id": "MP-ECOM-TOPS-001",
       "title": {
-        "zh-CN": "双参考图六场景女装上衣电商元提示词",
-        "en-US": "Two-Reference Six-Scene Women's Top E-commerce Meta Prompt"
+        "zh-CN": "双参考图女装上衣电商元提示词",
+        "en-US": "Two-Reference Women's Top E-commerce Meta Prompt"
       },
       "path": "prompts/MP-ECOM-TOPS-001",
       "family_status": "active",
@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "2.0.0",
+      "latest_draft": "3.0.0",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -142,7 +142,7 @@
         "identity-consistency",
         "body-consistency",
         "product-fidelity",
-        "six-prompt"
+        "nine-prompt"
       ],
       "versions": [
         {
@@ -158,6 +158,13 @@
           "created_at": "2026-08-25",
           "path": "prompts/MP-ECOM-TOPS-001/versions/2.0.0",
           "manifest": "prompts/MP-ECOM-TOPS-001/versions/2.0.0/manifest.json"
+        },
+        {
+          "version": "3.0.0",
+          "status": "draft",
+          "created_at": "2026-08-25",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/3.0.0",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/3.0.0/manifest.json"
         }
       ]
     }
