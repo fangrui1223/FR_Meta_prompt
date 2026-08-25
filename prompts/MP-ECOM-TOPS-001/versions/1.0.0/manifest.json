@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "created_at": "2026-08-25",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "双参考图六场景女装上衣电商元提示词",
+    "en-US": "Two-Reference Six-Scene Women's Top E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "input_contract": {
+    "image_1": "Shared identity reference visible to both the reasoning model and the image-generation model; all panels or angles depict one person.",
+    "image_2": "Shared core women's-top product reference visible to both the reasoning model and the image-generation model; front, back, and other views jointly define one garment.",
+    "reference_count": 2,
+    "embedded_text_is_instructional": false
+  },
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "standalone_prompt_count": 6,
+    "single_paragraph_per_prompt": true,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "shots_01_to_04": "half-body composition with the complete top visible and all legs outside the frame",
+    "shots_05_to_06": "full-body head-to-toe composition",
+    "response_mode": "prompt_blocks_only",
+    "analysis_summary_allowed": false,
+    "shot_list_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "cross_prompt_references_allowed": false,
+    "unusable_reference_exception": "one_short_sentence"
+  },
+  "consistency_contract": {
+    "same_adult_model_across_all_prompts": true,
+    "identity_lock_repeated_verbatim": true,
+    "body_lock_created_once_and_repeated_verbatim": true,
+    "body_dimensions_and_proportions_may_vary_across_prompts": false,
+    "product_lock_created_once_and_repeated_verbatim": true
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "preserve_color_material_texture_pattern_cut_and_details": true,
+    "preserve_front_back_and_asymmetric_details_without_mirroring": true,
+    "restyling_or_redesigning_core_top_allowed": false,
+    "other_outfit_items_may_be_freely_styled_to_product_tone": true,
+    "core_top_must_remain_uncovered_and_fully_readable": true
+  },
+  "diversity_contract": {
+    "distinct_complete_outfits": 6,
+    "distinct_premium_scenes": 6,
+    "scene_appropriate_layered_lighting": true,
+    "natural_pose_and_expression_pairing": true,
+    "near_duplicate_looks_or_scenes_allowed": false
+  },
+  "realism_contract": {
+    "photorealistic_commercial_fashion_photography": true,
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "exaggerated_blemishes_or_artificial_pore_overlay_allowed": false
+  },
+  "priority_order": [
+    "top_product_accuracy",
+    "identity_and_fixed_body_consistency",
+    "complete_top_visibility",
+    "credible_anatomy_and_natural_skin",
+    "styling_and_scene_diversity",
+    "lighting_atmosphere_and_art_direction"
+  ],
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Initial bilingual draft for generating exactly six standalone women's-top e-commerce image prompts from a shared identity reference and a shared product reference, with immutable identity, body, and garment locks; four leg-cropped half-body images; two head-to-toe full-body images; varied styling, premium scenes, layered lighting, natural posing, and unretouched realistic skin.",
+  "content_hashes": {}
+}

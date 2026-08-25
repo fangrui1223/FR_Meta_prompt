@@ -124,12 +124,29 @@ if ($null -ne $registry) {
         }
 
         Add-Check
-        if (-not (@($family.versions.version) -contains $family.latest_release)) {
+        $releasedVersions = @($family.versions | Where-Object { $_.status -eq 'released' } | ForEach-Object { $_.version })
+        if ([string]::IsNullOrWhiteSpace([string]$family.latest_release)) {
+            if ($releasedVersions.Count -gt 0) {
+                Add-ValidationError "latest_release is empty although released versions exist for $($family.prompt_id)"
+            }
+        }
+        elseif (-not (@($family.versions.version) -contains $family.latest_release)) {
             Add-ValidationError "latest_release is not registered for $($family.prompt_id): $($family.latest_release)"
         }
+        elseif (-not ($releasedVersions -contains $family.latest_release)) {
+            Add-ValidationError "latest_release does not point to a released version for $($family.prompt_id): $($family.latest_release)"
+        }
+
         Add-Check
-        if (-not (@($family.versions.version) -contains $family.recommended_version)) {
+        if (-not [string]::IsNullOrWhiteSpace([string]$family.recommended_version) -and
+            -not (@($family.versions.version) -contains $family.recommended_version)) {
             Add-ValidationError "recommended_version is not registered for $($family.prompt_id): $($family.recommended_version)"
+        }
+
+        Add-Check
+        if (-not [string]::IsNullOrWhiteSpace([string]$family.latest_draft) -and
+            -not (@($family.versions.version) -contains $family.latest_draft)) {
+            Add-ValidationError "latest_draft is not registered for $($family.prompt_id): $($family.latest_draft)"
         }
     }
 
