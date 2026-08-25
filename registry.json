@@ -277,6 +277,30 @@
       "path": "evaluations/runs/RUN-20260820-003"
     },
     {
+      "run_id": "RUN-20260820-004",
+      "created_at": "2026-08-20",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@7.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "coverage": 1.0,
+      "contact_sheet": "evaluations/runs/RUN-20260820-004/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260820-004"
+    },
+    {
       "run_id": "RUN-20260824-001",
       "created_at": "2026-08-24",
       "status": "complete",
@@ -299,6 +323,30 @@
       "coverage": 1.0,
       "contact_sheet": "evaluations/runs/RUN-20260824-001/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260824-001"
+    },
+    {
+      "run_id": "RUN-20260824-002",
+      "created_at": "2026-08-24",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@9.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "coverage": 1.0,
+      "contact_sheet": "evaluations/runs/RUN-20260824-002/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260824-002"
     }
   ],
   "comparisons": []
