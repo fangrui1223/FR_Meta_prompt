@@ -2,6 +2,38 @@
 
 本文件记录 `MP-ECOM-TOPS-001` 的版本变化。中文 `zh-CN` 为内容母版，英文 `en-US` 与其保持语义等价。
 
+## [5.0.0] — 2026-08-26
+
+### 状态
+
+- Lifecycle: `draft`
+- Initial evaluation evidence: `untested`
+- Parent version: `4.0.0`
+
+### Evaluation basis
+
+- 用户对`MP-ECOM-TOPS-001@4.0.0#en-US`首批九图总体满意，但发现生成结果中超过一半为全身图；根因是半身动作允许补齐下肢，并且`03/06/09`被预先固定为全身机位。
+- 用户确认全身图应跟随姿态参考的天然景别分布，不再为了“每套一张全身”强行补腿；整批可在2—4张全身图之间浮动，通常为2—3张。
+- 姿态参考目录在原28张基础上新增5张原生全身参考；重新核对后形成33项可执行动作卡，其中H原生半身13项、T原生七分／膝上11项、F原生全身9项。
+- 用户希望长裤搭配增加阔腿、拖地和宽松版型，但确认这些只能作为穿搭候选，不应成为固定配额或反向控制景别。
+
+### Changed
+
+- 将主动作池由28项扩展为33项，并为每张动作卡明确H、T或F原生景别；新增P29—P33五项原生全身动作卡，继续绑定姿态、手势、承重、头部、视线、表情和头发状态。
+- 禁止从H或T参考推断、补齐或发明不可见的膝部、双腿与鞋履；身材比例锁只约束当前画面中可见的人体比例，不构成扩大取景范围的许可。
+- 取消`03/06/09`固定全身：`01/04/07`保护为H或T商品主展示，`02`保持唯一标准背面半身图，`03/05/06/08/09`根据所选动作卡的原生景别自适配。
+- 整批使用2—4张F原生全身图，通常为2—3张；取消每套搭配必须包含一张全身图的要求。
+- 建立包含全部33项动作卡的景别均衡主序列，并继续使用`V01—V28`确定性起点表；任意有效八卡窗口均包含2—3项F原生全身动作，避免全身图过量或完全缺失。
+- 继续保留三套搭配各三张、组内完整穿搭和主题空间锁、唯一背面机位、A组六种白色工作室轮换、B组固定背景与光源母版、C组八种海岸子空间轮换。
+- 将年轻感阔腿裤、拖地裤和宽松长裤加入下装候选池，但不设出现配额，不用下装反向决定镜头景别，并排除成熟正式西装语境。
+
+### Compatibility
+
+- Major output-contract change: shot framing is now resolved from native action-card framing instead of the fixed six-half-body/three-full-body layout.
+- Input remains two shared references plus one required `BATCH_VARIATION_CODE: V01` through `V28`, and output remains nine standalone vertical `3:4` prompts grouped into three locked looks.
+- Output headings now describe product-display or native-framing supplementary shots rather than preassigning `03/06/09` as full-body shots.
+- Current version is an untested draft and is neither released nor recommended.
+
 ## [4.0.0] — 2026-08-25
 
 ### 状态
