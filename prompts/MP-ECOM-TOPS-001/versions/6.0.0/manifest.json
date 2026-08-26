@@ -1,0 +1,138 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "6.0.0",
+  "status": "draft",
+  "created_at": "2026-08-26",
+  "parent_version": "5.1.0",
+  "title": {
+    "zh-CN": "四图单套穿搭九机位女装上衣电商元提示词",
+    "en-US": "Four-Reference Single-Look Nine-Shot Women's Top E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": ["en-US"],
+  "target_models": ["multimodal reasoning models", "reference-image-capable image-generation models"],
+  "input_contract": {
+    "reference_count": 4,
+    "all_references_visible_to_both_models": true,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "each_prompt_is_generated_with_all_four_images": true,
+    "batch_variation_code_required": true,
+    "batch_variation_code_format": "BATCH_VARIATION_CODE: V01 through BATCH_VARIATION_CODE: V28",
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false
+  },
+  "output_contract": {
+    "standalone_prompt_count": 9,
+    "single_paragraph_per_prompt": true,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "selected_prompt_blocks_only",
+    "cross_prompt_references_allowed": false,
+    "shot_map": {
+      "01-05": "complete crown to just above knees, distinct H/T actions",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    }
+  },
+  "consistency_contract": {
+    "six_locks_repeated_verbatim": ["identity", "body_and_carriage", "base_hairstyle", "hero_top", "complete_outfit", "fixed_visual_master"],
+    "same_adult_model_across_all_prompts": true,
+    "approximate_height_cm": 172,
+    "head_to_body_ratio": "1:7.5",
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "4:6",
+    "slender_waist_long_legs_and_natural_head_scale_required": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "action_bound_hair_state_may_vary": true
+  },
+  "product_and_look_contract": {
+    "image_2_is_only_product_authority": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "distinct_complete_looks": 1,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "hero_top_state_may_vary_nondestructively": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "abc_look_groups_removed": true
+  },
+  "fixed_visual_master_contract": {
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true,
+    "background_replacement_allowed": false,
+    "horizontal_light_mirroring_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "airflow_equipment_visible": false,
+    "abc_scene_groups_removed": true
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": true,
+    "pseudo_random_fallback_allowed": false,
+    "joint_H_T_pool": {
+      "card_count": 24,
+      "shot_count": 5,
+      "start_formula": "((n-1)*5 mod 24)+1"
+    },
+    "back_B_pool": {
+      "card_count": 8,
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 8)+1",
+      "second_shot_offset": 3
+    },
+    "front_readable_F_pool": {
+      "cards": ["P05", "P25", "P29", "P30", "P31", "P32", "P33"],
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 7)+1",
+      "second_shot_offset": 2
+    },
+    "adjacent_code_same_shot_repetition": "avoid whenever compatibility permits"
+  },
+  "controlled_action_contract": {
+    "inherited_main_action_cards": 33,
+    "dedicated_back_action_cards": 8,
+    "new_back_cards_from_user_references": 6,
+    "retained_distinct_5_1_back_cards": ["R2", "R4"],
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "H_limited_completion_to_knee_up_allowed": true,
+    "H_completion_below_knees_or_feet_allowed": false,
+    "B_native_framing_preserved": true,
+    "hair_touch_actions_max_per_batch": 2,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "real_bottom_pocket_filter_required": true,
+    "short_skirt_default_pocket_state": "no_confirmed_usable_functional_pocket",
+    "pocket_may_be_added_to_fit_action": false
+  },
+  "camera_contract": {
+    "shots_01_05_equivalent_focal_length_mm": "45-70",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "head_enlargement_allowed": false
+  },
+  "realism_contract": {
+    "photorealistic_commercial_fashion_photography": true,
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Breaking four-reference redesign with one shared outfit, one shared visual master, five knee-up H/T shots, two native back shots, and two front-readable full bodies.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:9e1c24955e8f7267fb2167f5ce25d8781a32d03bfcdbd5b050fe5ce419044d44",
+    "prompt.en-US.md": "sha256:28337e3f79cd7acc07dc201b5223edb410f29b3086a82fdba351806004d80147"
+  }
+}

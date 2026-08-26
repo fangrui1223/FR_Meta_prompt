@@ -116,8 +116,8 @@
     {
       "prompt_id": "MP-ECOM-TOPS-001",
       "title": {
-        "zh-CN": "双参考图女装上衣电商元提示词",
-        "en-US": "Two-Reference Women's Top E-commerce Meta Prompt"
+        "zh-CN": "多参考图女装上衣电商元提示词",
+        "en-US": "Multi-Reference Women's Top E-commerce Meta Prompt"
       },
       "path": "prompts/MP-ECOM-TOPS-001",
       "family_status": "active",
@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "5.1.0",
+      "latest_draft": "6.0.0",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -138,7 +138,7 @@
         "e-commerce",
         "fashion",
         "women-tops",
-        "two-reference",
+        "multi-reference",
         "identity-consistency",
         "body-consistency",
         "product-fidelity",
@@ -186,6 +186,13 @@
           "created_at": "2026-08-26",
           "path": "prompts/MP-ECOM-TOPS-001/versions/5.1.0",
           "manifest": "prompts/MP-ECOM-TOPS-001/versions/5.1.0/manifest.json"
+        },
+        {
+          "version": "6.0.0",
+          "status": "draft",
+          "created_at": "2026-08-26",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/6.0.0",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.0.0/manifest.json"
         }
       ]
     }
