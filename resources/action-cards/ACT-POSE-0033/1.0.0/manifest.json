@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0033",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P33"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0033"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或静态户外兼容。身体正面，双脚略宽于髋部稳定落地，双膝自然放松并保持真实鞋底接触；双手分别停在下装腰线或两侧口袋入口，拇指与手指自然分开，肘部向外形成略不对称的开放线条；头部近正面直视，神情平静坚定；基础长发整体向后收拢，脸侧保留少量柔软碎发，几乎无风。",
+    "en-US": "F | Native full body; compatible with studio, wall, or still outdoor settings. Face front with both feet planted slightly wider than the hips, both knees naturally relaxed, and credible complete sole contact. Rest both hands at the waistband or two pocket entrances, separating thumbs and fingers naturally while the elbows open into subtly unequal lines. Keep the head near frontal with a calm resolute direct gaze. Draw the base long hair backward into a controlled settled flow with a few soft face-side strands and almost no wind."
+  },
+  "hands": {
+    "zh-CN": "双手分别停在下装腰线或两侧口袋入口，拇指与手指自然分开，肘部向外形成略不对称的开放线条；",
+    "en-US": "Rest both hands at the waistband or two pocket entrances, separating thumbs and fingers naturally while the elbows open into subtly unequal lines."
+  },
+  "head": {
+    "zh-CN": "头部近正面直视，神情平静坚定；",
+    "en-US": "Keep the head near frontal with a calm resolute direct gaze."
+  },
+  "gaze": {
+    "zh-CN": "头部近正面直视，神情平静坚定；",
+    "en-US": "Keep the head near frontal with a calm resolute direct gaze."
+  },
+  "expression": {
+    "zh-CN": "头部近正面直视，神情平静坚定；",
+    "en-US": "Keep the head near frontal with a calm resolute direct gaze."
+  },
+  "hair_state": {
+    "zh-CN": "基础长发整体向后收拢，脸侧保留少量柔软碎发，几乎无风。",
+    "en-US": "Draw the base long hair backward into a controlled settled flow with a few soft face-side strands and almost no wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P33 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P33's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:d4646ff43340fd3fcfdf748176b08b7b0fb1a17e8addbb8d9d8fce6543f69703",
+    "card.en-US.yaml": "sha256:c1060228ffcc35660c01724c633a5b5c93e2c659c957d9439615b8087d3fb2ad"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P33，保留原始中英文动作描述。",
+    "en-US": "Migrate P33 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0040",
+  "version": "1.1.0",
+  "legacy_labels": [
+    "B07"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0040"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "back",
+  "body": {
+    "zh-CN": "B｜原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。身体近正背，重心稳定，肩颈自然舒展。主要发量已自然越过同侧肩线并垂向胸前；一侧前臂以柔和弧线抬至耳后或颈侧，手腕保持顺直放松，仅以食指、中指的指腹轻拨最后几缕发丝向前，拇指只作轻微辅助，掌心半开，其余手指自然分离微曲。画面表现“整理即将完成的轻触瞬间”，手不承担发束重量；不得整把抓握、捏夹、攥拳或拉扯头发，肘部不得高抬外张。另一只手臂沿身体低位自然下落。头部只随手势轻偏数度，不形成露脸式回望，视线离开镜头。发丝不得横跨商品后背，后领、肩线、后育克、背部廓形、袖口和后下摆完整清晰。",
+    "en-US": "B | Native half-body or knee-up product-detail framing from the full head to below the garment's back hem. Keep the body nearly straight to camera from the back, with stable weight and a naturally open neck and shoulder line. Most of the base hair has already passed over the same-side shoulder and falls toward the front of the torso. Raise one forearm in a soft, relaxed curve toward the area behind the ear or at the side of the neck, keeping the wrist long and neutral. Use only the pads of the index and middle fingers to lightly sweep the final few loose strands forward; the thumb gives minimal support, the palm remains half-open, and the other fingers stay softly separated and curved. Capture the finishing touch just before the grooming gesture ends: the hand must not carry the weight of the hair. Do not clutch a full bundle, pinch, close the fist, pull the hair, or flare the elbow high and outward. Let the other arm fall naturally at a low position beside the body. Turn the head only a few degrees with the gesture, never into a face-revealing over-the-shoulder look, and keep the gaze away from camera. No hair may cross the product back; the back neckline, shoulder line, back yoke, silhouette, sleeves, and back hem must remain fully legible."
+  },
+  "hands": {
+    "zh-CN": "一侧前臂以柔和弧线抬至耳后或颈侧，手腕保持顺直放松，仅以食指、中指的指腹轻拨最后几缕发丝向前，拇指只作轻微辅助，掌心半开，其余手指自然分离微曲。画面表现“整理即将完成的轻触瞬间”，手不承担发束重量；不得整把抓握、捏夹、攥拳或拉扯头发，肘部不得高抬外张。另一只手臂沿身体低位自然下落。头部只随手势轻偏数度，不形成露脸式回望，视线离开镜头。",
+    "en-US": "Raise one forearm in a soft, relaxed curve toward the area behind the ear or at the side of the neck, keeping the wrist long and neutral. Capture the finishing touch just before the grooming gesture ends: the hand must not carry the weight of the hair. Do not clutch a full bundle, pinch, close the fist, pull the hair, or flare the elbow high and outward. Let the other arm fall naturally at a low position beside the body."
+  },
+  "head": {
+    "zh-CN": "原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。头部只随手势轻偏数度，不形成露脸式回望，视线离开镜头。",
+    "en-US": "Native half-body or knee-up product-detail framing from the full head to below the garment's back hem. Keep the body nearly straight to camera from the back, with stable weight and a naturally open neck and shoulder line. Raise one forearm in a soft, relaxed curve toward the area behind the ear or at the side of the neck, keeping the wrist long and neutral. Turn the head only a few degrees with the gesture, never into a face-revealing over-the-shoulder look, and keep the gaze away from camera."
+  },
+  "gaze": {
+    "zh-CN": "头部只随手势轻偏数度，不形成露脸式回望，视线离开镜头。",
+    "en-US": "Keep the body nearly straight to camera from the back, with stable weight and a naturally open neck and shoulder line. Turn the head only a few degrees with the gesture, never into a face-revealing over-the-shoulder look, and keep the gaze away from camera."
+  },
+  "expression": {
+    "zh-CN": "不添加完整动作描述未规定的可见表情。",
+    "en-US": "Do not add a visible expression that the complete action description does not define."
+  },
+  "hair_state": {
+    "zh-CN": "主要发量已自然越过同侧肩线并垂向胸前；一侧前臂以柔和弧线抬至耳后或颈侧，手腕保持顺直放松，仅以食指、中指的指腹轻拨最后几缕发丝向前，拇指只作轻微辅助，掌心半开，其余手指自然分离微曲。不得整把抓握、捏夹、攥拳或拉扯头发，肘部不得高抬外张。发丝不得横跨商品后背，后领、肩线、后育克、背部廓形、袖口和后下摆完整清晰。",
+    "en-US": "Most of the base hair has already passed over the same-side shoulder and falls toward the front of the torso. Capture the finishing touch just before the grooming gesture ends: the hand must not carry the weight of the hair. Do not clutch a full bundle, pinch, close the fist, pull the hair, or flare the elbow high and outward. No hair may cross the product back;"
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B07 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B07's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "b",
+    "back",
+    "e-commerce",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:4f1881f479cf469f988ea41eb28eff414d0ab3a88f5639e176c2532446013e9a",
+    "card.en-US.yaml": "sha256:acf2a8891a83864e1e73191267cc78f9747a6d7c70f991385e9dd5a60dec7d68"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "把整束抓握式移发优化为整理完成后的指尖轻触瞬间；手掌半开、手指分离、手腕顺直且不承担发束重量。",
+    "en-US": "Replace bundle-gripping hair movement with a finishing fingertip touch using a half-open palm, separated fingers, a neutral wrist, and no hair-bearing tension."
+  }
+}

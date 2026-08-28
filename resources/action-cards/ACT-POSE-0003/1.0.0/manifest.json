@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0003",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P03"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0003"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；静态工作室、墙面或户外兼容。一只手越过头侧放在后脑/发顶，肘部高抬形成明确弧线，另一只手臂沿身体自然下落；头部朝抬臂一侧微低，双眼轻闭，表情安静松弛；长发呈蓬松自然波浪，沿一侧肩胸垂落，只有轻微空气感。",
+    "en-US": "H | Native half body; compatible with still studio, wall, or outdoor settings. Pass one hand over the side of the head to the rear crown, raising the elbow into a clear arc, while the other arm falls naturally along the body. Lower the head slightly toward the raised arm and close the eyes softly with a quiet expression. Voluminous natural waves descend over one shoulder and chest with only light air movement."
+  },
+  "hands": {
+    "zh-CN": "一只手越过头侧放在后脑/发顶，肘部高抬形成明确弧线，另一只手臂沿身体自然下落；头部朝抬臂一侧微低，双眼轻闭，表情安静松弛；",
+    "en-US": "Pass one hand over the side of the head to the rear crown, raising the elbow into a clear arc, while the other arm falls naturally along the body. Lower the head slightly toward the raised arm and close the eyes softly with a quiet expression."
+  },
+  "head": {
+    "zh-CN": "一只手越过头侧放在后脑/发顶，肘部高抬形成明确弧线，另一只手臂沿身体自然下落；头部朝抬臂一侧微低，双眼轻闭，表情安静松弛；",
+    "en-US": "Pass one hand over the side of the head to the rear crown, raising the elbow into a clear arc, while the other arm falls naturally along the body. Lower the head slightly toward the raised arm and close the eyes softly with a quiet expression."
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部朝抬臂一侧微低，双眼轻闭，表情安静松弛；",
+    "en-US": "Lower the head slightly toward the raised arm and close the eyes softly with a quiet expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发呈蓬松自然波浪，沿一侧肩胸垂落，只有轻微空气感。",
+    "en-US": "Preserve the base hairstyle and change only strand behavior defined by the complete action description."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P03 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P03's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:08be21d1524db6378448c01ccfd70ff9033250e275e6429a165b0da714a5f033",
+    "card.en-US.yaml": "sha256:ea0af2d7007df798a303ac08fd8806e738c74a9618ee567a2078968cb4d0f6c9"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P03，保留原始中英文动作描述。",
+    "en-US": "Migrate P03 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

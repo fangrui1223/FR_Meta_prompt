@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/appearance-profile.schema.json",
+  "title": "Yuancipu Appearance Profile",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "appearance_id", "version",
+    "model_reference", "lifecycle_status", "source_status", "appearance_source_assets",
+    "features", "content_hash", "created_at", "change_summary"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "appearance_profile"},
+    "appearance_id": {"$ref": "./common.schema.json#/$defs/appearanceId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "model_reference": {"$ref": "./common.schema.json#/$defs/modelId"},
+    "lifecycle_status": {"$ref": "./common.schema.json#/$defs/lifecycleStatus"},
+    "source_status": {"$ref": "./common.schema.json#/$defs/sourceStatus"},
+    "appearance_source_assets": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/sourceAssetId"},
+      "uniqueItems": true
+    },
+    "features": {
+      "type": "object", "additionalProperties": false,
+      "properties": {
+        "hair_length": {"type": ["string", "null"], "maxLength": 160},
+        "hair_color": {"type": ["string", "null"], "maxLength": 160},
+        "bangs": {"type": ["string", "null"], "maxLength": 160},
+        "hairstyle": {"type": ["string", "null"], "maxLength": 500},
+        "makeup": {"type": ["string", "null"], "maxLength": 500},
+        "notes": {"type": ["string", "null"], "maxLength": 2000}
+      }
+    },
+    "content_hash": {"$ref": "./common.schema.json#/$defs/sha256"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "change_summary": {"$ref": "./common.schema.json#/$defs/bilingualText"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"source_status": {"const": "complete"}}},
+      "then": {"properties": {"appearance_source_assets": {"minItems": 1}}}
+    }
+  ]
+}

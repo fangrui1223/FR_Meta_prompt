@@ -1,0 +1,19 @@
+{
+  "$schema": "../../../schemas/yuancipu/modular-resources/source-asset.schema.json",
+  "schema_version": 1,
+  "resource_type": "source_asset",
+  "source_asset_id": "SRC-POSE-0012",
+  "asset_kind": "pose",
+  "relative_path": "resources/source-assets/SRC-POSE-0012/original.jpg",
+  "media_type": "image/jpeg",
+  "byte_length": 443347,
+  "sha256": "sha256:5475d96860c54a2c10a23289f4c596b2107dd9f41e1666d88165ef2cb0bb97c4",
+  "created_at": "2026-08-28T00:00:00+08:00",
+  "provenance": {
+    "description": "User-provided historical pose source for MP-ECOM-TOPS-001@6.0.0 legacy card P12. Filename order and pose semantics were visually verified against the action-card definition on 2026-08-28. Mapping is one source image to one legacy card.",
+    "original_filename": "P012.jpg",
+    "license_notes": "Provided by the repository owner for internal project use; external licensing was not independently verified."
+  },
+  "sensitivity": "normal",
+  "lifecycle_status": "verified"
+}

@@ -1,6 +1,36 @@
 # CHANGELOG
 
 本文件记录 `MP-ECOM-TOPS-001` 的版本变化。中文 `zh-CN` 为内容母版，英文 `en-US` 与其保持语义等价。
+## [6.1.0] — 2026-08-28
+
+### 状态
+
+- Lifecycle: `draft`
+- Initial evaluation evidence: `untested`
+- Parent version: `6.0.0`
+- Stable references: `MP-ECOM-TOPS-001@6.1.0#zh-CN`、`MP-ECOM-TOPS-001@6.1.0#en-US`
+
+### Evaluation basis
+
+- `MP-ECOM-TOPS-001@6.0.0` 的B07“把基础发丝完整带到同侧肩前”容易被模型解释为抓住并搬运整束头发，产生握掌、捏夹、弯腕、抬肘和姿态僵硬。
+- 经验证的 `ACT-POSE-0040@1.1.0` 已把动作收敛为“整理即将完成的指尖轻触瞬间”，并使用 `SRC-POSE-0040` 的AI后补参考作为完整来源证据；来源类型继续真实标记为 `ai_generated_reference`。
+- 用户确认本版本只采用该B07优化，其他未要求内容保持兼容。
+
+### Changed
+
+- B07标题更新为“正背指尖轻拢发丝至肩前”／“Straight Back, Fingertips Lightly Sweeping Hair Forward”。
+- 大部分发量预先自然落到肩前，仅以食指和中指指腹轻拨最后几缕；拇指只轻微辅助，掌心半开，其余手指自然分离微曲。
+- 明确手不承担发束重量，禁止整把抓握、捏夹、攥拳、拉扯及高抬外张肘部；手腕保持顺直放松。
+- 保持正背商品细节景别、非露脸式回望，并禁止发丝横跨商品后背。
+- 新建有序动作集 `ASET-TOPS-001@1.1.0`，41卡顺序不变，仅将B07成员替换为 `ACT-POSE-0040@1.1.0`；`6.1.0`资源锁同步精确引用该动作集与动作卡。
+- 新版本模块统一为UTF-8无BOM与LF，避免父版本历史混合换行在Windows检出时造成非语义字节漂移。
+
+### Compatibility
+
+- Minor behavior refinement：四图输入职责、九段竖版`3:4`输出、六项锁、`V01—V28`轮换公式、8卡B池顺序和B07槽位保持不变。
+- P01—P33、B01—B06、B08及其他全部规则不变；调用方无需修改输入或输出解析。
+- 当前版本为未经视觉运行评估的草稿，未发布、未设为推荐版本，模块仍为 `shadow`，canonical授权保持 `not_requested`。
+
 ## [6.0.0] — 2026-08-26
 
 ### 状态

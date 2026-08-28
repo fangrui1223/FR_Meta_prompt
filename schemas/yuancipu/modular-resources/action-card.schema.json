@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/action-card.schema.json",
+  "title": "Yuancipu Action Card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "action_card_id", "version",
+    "legacy_labels", "action_family",
+    "lifecycle_status", "source_status", "source_asset_references", "source_language",
+    "synced_languages", "native_framing", "orientation", "body", "hands", "head",
+    "gaze", "expression", "hair_state", "core_locks", "adaptable_fields",
+    "compatibility_tags", "exclusion_tags", "allowed_action_sets", "content_hashes",
+    "created_at", "updated_at", "change_summary"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "action_card"},
+    "action_card_id": {"$ref": "./common.schema.json#/$defs/actionCardId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "legacy_labels": {
+      "type": "array", "minItems": 1,
+      "items": {"type": "string", "pattern": "^[A-Z][A-Z0-9-]{0,31}$"},
+      "uniqueItems": true
+    },
+    "action_family": {"enum": ["H", "T", "F", "B", "other"]},
+    "lifecycle_status": {"$ref": "./common.schema.json#/$defs/lifecycleStatus"},
+    "source_status": {"$ref": "./common.schema.json#/$defs/sourceStatus"},
+    "source_asset_references": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/sourceAssetId"},
+      "uniqueItems": true
+    },
+    "source_language": {"const": "zh-CN"},
+    "synced_languages": {
+      "type": "array", "contains": {"const": "en-US"}, "minContains": 1,
+      "items": {"enum": ["en-US"]}, "uniqueItems": true
+    },
+    "native_framing": {
+      "enum": ["close_up", "half_body", "knee_up", "seven_eighths", "full_body", "adaptive"]
+    },
+    "orientation": {
+      "enum": ["front", "front_three_quarter", "side", "back_three_quarter", "back"]
+    },
+    "body": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "hands": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "head": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "gaze": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "expression": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "hair_state": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "core_locks": {"$ref": "./common.schema.json#/$defs/bilingualStringList"},
+    "adaptable_fields": {"$ref": "./common.schema.json#/$defs/bilingualStringList"},
+    "compatibility_tags": {"$ref": "./common.schema.json#/$defs/tags"},
+    "exclusion_tags": {"$ref": "./common.schema.json#/$defs/tags"},
+    "allowed_action_sets": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/actionSetReference"},
+      "uniqueItems": true
+    },
+    "content_hashes": {
+      "type": "object", "minProperties": 2,
+      "propertyNames": {"$ref": "./common.schema.json#/$defs/relativePath"},
+      "additionalProperties": {"$ref": "./common.schema.json#/$defs/sha256"}
+    },
+    "created_at": {"type": "string", "format": "date-time"},
+    "updated_at": {"type": "string", "format": "date-time"},
+    "change_summary": {"$ref": "./common.schema.json#/$defs/bilingualText"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"source_status": {"const": "complete"}}},
+      "then": {"properties": {"source_asset_references": {"minItems": 1}}}
+    }
+  ]
+}

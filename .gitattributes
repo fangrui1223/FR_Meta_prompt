@@ -13,5 +13,11 @@
 # Normalize text files across Windows and other platforms.
 *.md text eol=lf
 *.json text eol=lf
+*.yaml text eol=lf
+*.yml text eol=lf
 *.txt text eol=lf
 *.ps1 text eol=crlf
+
+# Preserve the frozen mixed-EOL byte layout of the 6.0.0 shadow baseline.
+prompts/MP-ECOM-TOPS-001/versions/6.0.0/source/modules/** -text -eol
+prompts/MP-ECOM-TOPS-001/versions/*/source/modules/** whitespace=-blank-at-eol,-blank-at-eof

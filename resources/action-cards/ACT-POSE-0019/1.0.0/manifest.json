@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0019",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P19"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0019"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；工作室、墙面兼容。一只手放在腰后侧/胯上，肘部向外展开；另一只手臂沿身体形成完整下垂长线，手指松弛；躯干正面轻侧转，髋部向叉腰一侧偏移；头部近正面直视，表情冷静；长发以自然大波浪落在肩胸一侧。",
+    "en-US": "T | Native three-quarter or knee-up; compatible with studio or wall. Place one hand at the rear side of the waist or hip and open that elbow outward. Let the opposite arm descend in one complete long line with relaxed fingers. Rotate the frontal torso slightly and shift the hips toward the braced-hand side. Look nearly straight at camera with a cool expression. Large natural waves fall over one shoulder and chest."
+  },
+  "hands": {
+    "zh-CN": "一只手放在腰后侧/胯上，肘部向外展开；另一只手臂沿身体形成完整下垂长线，手指松弛；",
+    "en-US": "Place one hand at the rear side of the waist or hip and open that elbow outward. Let the opposite arm descend in one complete long line with relaxed fingers. Rotate the frontal torso slightly and shift the hips toward the braced-hand side."
+  },
+  "head": {
+    "zh-CN": "头部近正面直视，表情冷静；",
+    "en-US": "Keep the head at the angle defined by the complete action description."
+  },
+  "gaze": {
+    "zh-CN": "头部近正面直视，表情冷静；",
+    "en-US": "Look nearly straight at camera with a cool expression."
+  },
+  "expression": {
+    "zh-CN": "头部近正面直视，表情冷静；",
+    "en-US": "Look nearly straight at camera with a cool expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发以自然大波浪落在肩胸一侧。",
+    "en-US": "Preserve the base hairstyle and change only strand behavior defined by the complete action description."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P19 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P19's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front-three-quarter",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:5f06eeefde9393ffe253741b3a4c1c796bd5c001739feb5144a7d4f64a879b77",
+    "card.en-US.yaml": "sha256:403b953de553c65acad795008d2a6593b0818968907b2325068a955ff9283160"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P19，保留原始中英文动作描述。",
+    "en-US": "Migrate P19 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

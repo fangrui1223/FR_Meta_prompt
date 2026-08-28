@@ -1,0 +1,87 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/generated-artifacts.schema.json",
+  "title": "Yuancipu Generated Artifacts Build Record",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "build_id", "prompt_id", "version",
+    "builder_version", "input_hashes", "artifacts", "generated_at", "validation_state",
+    "direct_edit_detected", "baseline_comparison", "blockers", "warnings"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "generated_artifacts"},
+    "build_id": {"$ref": "./common.schema.json#/$defs/buildId"},
+    "prompt_id": {"$ref": "./common.schema.json#/$defs/promptId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "builder_version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "input_hashes": {
+      "type": "object", "minProperties": 1,
+      "propertyNames": {"$ref": "./common.schema.json#/$defs/relativePath"},
+      "additionalProperties": {"$ref": "./common.schema.json#/$defs/sha256"}
+    },
+    "artifacts": {
+      "type": "object", "additionalProperties": false,
+      "required": ["zh-CN", "en-US"],
+      "properties": {
+        "zh-CN": {"$ref": "#/$defs/artifact"},
+        "en-US": {"$ref": "#/$defs/artifact"}
+      }
+    },
+    "generated_at": {"type": "string", "format": "date-time"},
+    "validation_state": {"enum": ["passed", "failed", "blocked"]},
+    "direct_edit_detected": {"type": "boolean"},
+    "baseline_comparison": {
+      "type": "object", "additionalProperties": false,
+      "required": ["mode", "state", "expected_hashes", "actual_hashes"],
+      "properties": {
+        "mode": {"enum": ["byte_equal", "semantic"]},
+        "state": {"enum": ["exact", "mismatch", "not_assessed"]},
+        "expected_hashes": {"$ref": "#/$defs/languageHashes"},
+        "actual_hashes": {"$ref": "#/$defs/languageHashes"}
+      }
+    },
+    "blockers": {
+      "type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 4000}
+    },
+    "warnings": {
+      "type": "array", "items": {"type": "string", "minLength": 1, "maxLength": 4000}
+    }
+  },
+  "$defs": {
+    "artifact": {
+      "type": "object", "additionalProperties": false,
+      "required": ["path", "byte_length", "sha256"],
+      "properties": {
+        "path": {"$ref": "./common.schema.json#/$defs/relativePath"},
+        "byte_length": {"type": "integer", "minimum": 0},
+        "sha256": {"$ref": "./common.schema.json#/$defs/sha256"}
+      }
+    },
+    "languageHashes": {
+      "type": "object", "additionalProperties": false,
+      "required": ["zh-CN", "en-US"],
+      "properties": {
+        "zh-CN": {"$ref": "./common.schema.json#/$defs/sha256"},
+        "en-US": {"$ref": "./common.schema.json#/$defs/sha256"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"validation_state": {"const": "passed"}}},
+      "then": {
+        "properties": {
+          "direct_edit_detected": {"const": false},
+          "blockers": {"maxItems": 0}
+        }
+      }
+    },
+    {
+      "if": {"properties": {"baseline_comparison": {"properties": {"state": {"const": "exact"}}}}},
+      "then": {"properties": {"direct_edit_detected": {"const": false}}}
+    }
+  ]
+}

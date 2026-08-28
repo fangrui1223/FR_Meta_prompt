@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0025",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P25"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0025"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或静态户外兼容，道具关系。一只手稳稳落在后侧腰胯，肘部向外展开，另一只手臂笔直但松弛地沿身体下落；双脚以略宽于髋部的距离分开，一侧膝盖柔和、重心偏向叉腰侧；躯干轻微侧倾，头部转向侧上方远处，嘴唇微启、神情从容；若搭配含针织贝雷帽则自然佩戴，否则保持相同头部轮廓与视线；长发平顺落在肩前后，几乎无风。",
+    "en-US": "F | Native full body; compatible with studio, wall, or still outdoor settings; prop relationship. Place one hand firmly at the rear waist or hip and open that elbow outward while the other arm descends straight but relaxed. Separate the feet slightly wider than hip width, soften one knee, and settle weight toward the braced-hand side. Incline the torso subtly and turn the head toward the upper side distance with parted lips and a composed expression. Wear a knitted beret only when the outfit includes one; otherwise preserve the same head silhouette and gaze. Hair lies smoothly before and behind the shoulders with almost no wind."
+  },
+  "hands": {
+    "zh-CN": "一只手稳稳落在后侧腰胯，肘部向外展开，另一只手臂笔直但松弛地沿身体下落；若搭配含针织贝雷帽则自然佩戴，否则保持相同头部轮廓与视线；",
+    "en-US": "Place one hand firmly at the rear waist or hip and open that elbow outward while the other arm descends straight but relaxed. Separate the feet slightly wider than hip width, soften one knee, and settle weight toward the braced-hand side."
+  },
+  "head": {
+    "zh-CN": "躯干轻微侧倾，头部转向侧上方远处，嘴唇微启、神情从容；若搭配含针织贝雷帽则自然佩戴，否则保持相同头部轮廓与视线；",
+    "en-US": "Incline the torso subtly and turn the head toward the upper side distance with parted lips and a composed expression. otherwise preserve the same head silhouette and gaze."
+  },
+  "gaze": {
+    "zh-CN": "躯干轻微侧倾，头部转向侧上方远处，嘴唇微启、神情从容；若搭配含针织贝雷帽则自然佩戴，否则保持相同头部轮廓与视线；",
+    "en-US": "Incline the torso subtly and turn the head toward the upper side distance with parted lips and a composed expression. otherwise preserve the same head silhouette and gaze."
+  },
+  "expression": {
+    "zh-CN": "躯干轻微侧倾，头部转向侧上方远处，嘴唇微启、神情从容；",
+    "en-US": "Incline the torso subtly and turn the head toward the upper side distance with parted lips and a composed expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发平顺落在肩前后，几乎无风。",
+    "en-US": "Hair lies smoothly before and behind the shoulders with almost no wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P25 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P25's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front-three-quarter",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:ea02556a26188b8a306fc55ad06b571f55d443d09c92e01e1cfa16721f7583fb",
+    "card.en-US.yaml": "sha256:e82522b94eed11979b6047f8151986e805b94cd586f070c7e6c2b6cc46c963c7"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P25，保留原始中英文动作描述。",
+    "en-US": "Migrate P25 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

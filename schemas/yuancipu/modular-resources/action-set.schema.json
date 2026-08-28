@@ -1,0 +1,70 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/action-set.schema.json",
+  "title": "Yuancipu Action Set",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "action_set_id", "version",
+    "display_name", "purpose", "lifecycle_status", "member_action_cards",
+    "member_order_semantics", "rotation_policy",
+    "selection_policy", "supported_product_types", "inherited_sets", "content_hash",
+    "created_at", "change_summary"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "action_set"},
+    "action_set_id": {"$ref": "./common.schema.json#/$defs/actionSetId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "display_name": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "purpose": {"$ref": "./common.schema.json#/$defs/bilingualText"},
+    "lifecycle_status": {"$ref": "./common.schema.json#/$defs/lifecycleStatus"},
+    "member_action_cards": {
+      "type": "array", "minItems": 1,
+      "items": {"$ref": "./common.schema.json#/$defs/actionCardReference"},
+      "uniqueItems": true
+    },
+    "member_order_semantics": {"const": "ordered"},
+    "rotation_policy": {
+      "oneOf": [
+        {"type": "null"},
+        {
+          "type": "object", "additionalProperties": false,
+          "required": [
+            "variation_count", "start_step", "selection_count",
+            "slot_start_offsets", "scan_mode", "unique_within_selection"
+          ],
+          "properties": {
+            "variation_count": {"type": "integer", "minimum": 1},
+            "start_step": {"type": "integer", "minimum": 1},
+            "selection_count": {"type": "integer", "minimum": 1},
+            "slot_start_offsets": {
+              "type": "array", "minItems": 1,
+              "items": {"type": "integer", "minimum": 0}
+            },
+            "scan_mode": {"const": "cyclic_compatible_scan"},
+            "unique_within_selection": {"type": "boolean"}
+          }
+        }
+      ]
+    },
+    "selection_policy": {
+      "type": "object", "additionalProperties": false,
+      "required": ["hard_filters", "soft_preferences", "fallback"],
+      "properties": {
+        "hard_filters": {"$ref": "./common.schema.json#/$defs/bilingualStringList"},
+        "soft_preferences": {"$ref": "./common.schema.json#/$defs/bilingualStringList"},
+        "fallback": {"$ref": "./common.schema.json#/$defs/bilingualText"}
+      }
+    },
+    "supported_product_types": {"$ref": "./common.schema.json#/$defs/tags"},
+    "inherited_sets": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/actionSetReference"},
+      "uniqueItems": true
+    },
+    "content_hash": {"$ref": "./common.schema.json#/$defs/sha256"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "change_summary": {"$ref": "./common.schema.json#/$defs/bilingualText"}
+  }
+}

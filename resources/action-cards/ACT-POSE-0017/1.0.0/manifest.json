@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0017",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P17"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0017"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；户外、工作室兼容，道具关系。双臂沿身体两侧自然放低，躯干轻微侧转；若搭配含宽檐帽则自然佩戴，若无则保持相同头颈结构；头部向侧上方抬起，视线望向远处，表情平静疏离；长发从帽檐或头侧自然垂落，发梢有轻微风。",
+    "en-US": "T | Native three-quarter or knee-up; compatible with outdoor or studio settings; prop relationship. Keep both arms low along the sides and rotate the torso slightly. Wear a wide-brim hat only if the outfit includes one; otherwise preserve the same head-neck structure. Lift the head toward the upper side and look into the distance with a calm detached expression. Hair falls naturally from beneath the brim or side of the head with lightly moving ends."
+  },
+  "hands": {
+    "zh-CN": "双臂沿身体两侧自然放低，躯干轻微侧转；若搭配含宽檐帽则自然佩戴，若无则保持相同头颈结构；长发从帽檐或头侧自然垂落，发梢有轻微风。",
+    "en-US": "Wear a wide-brim hat only if the outfit includes one;"
+  },
+  "head": {
+    "zh-CN": "若搭配含宽檐帽则自然佩戴，若无则保持相同头颈结构；头部向侧上方抬起，视线望向远处，表情平静疏离；",
+    "en-US": "otherwise preserve the same head-neck structure. Lift the head toward the upper side and look into the distance with a calm detached expression. Hair falls naturally from beneath the brim or side of the head with lightly moving ends."
+  },
+  "gaze": {
+    "zh-CN": "头部向侧上方抬起，视线望向远处，表情平静疏离；",
+    "en-US": "Lift the head toward the upper side and look into the distance with a calm detached expression."
+  },
+  "expression": {
+    "zh-CN": "头部向侧上方抬起，视线望向远处，表情平静疏离；",
+    "en-US": "Lift the head toward the upper side and look into the distance with a calm detached expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发从帽檐或头侧自然垂落，发梢有轻微风。",
+    "en-US": "Hair falls naturally from beneath the brim or side of the head with lightly moving ends."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P17 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P17's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front-three-quarter",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:b529a60ce13094fcf8a0a1dd9fa8faebf9e0d71c921777800a16cedfc95c5e81",
+    "card.en-US.yaml": "sha256:2f44224e4eb8b985e193fd0ab0d7dbb455741a15d614ed5b72aa2cfa01cd5a43"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P17，保留原始中英文动作描述。",
+    "en-US": "Migrate P17 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

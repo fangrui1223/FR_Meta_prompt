@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0020",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P20"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0020"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；户外或有风工作室兼容。身体正面，双手保持低位并留在画面下部，肩线平稳；头部正面直视镜头，表情中性且嘴唇自然；连续侧风把大部分长发从一侧吹向另一侧并向后展开，不使用手触碰头发。",
+    "en-US": "H | Native half body; compatible with outdoor or wind-enabled studio settings. Keep the body frontal, both hands low near the lower frame, and the shoulder line stable. Look directly at camera with a neutral expression and natural lips. Continuous side wind carries most of the long hair toward the other side and backward without any hand touching it."
+  },
+  "hands": {
+    "zh-CN": "身体正面，双手保持低位并留在画面下部，肩线平稳；连续侧风把大部分长发从一侧吹向另一侧并向后展开，不使用手触碰头发。",
+    "en-US": "Continuous side wind carries most of the long hair toward the other side and backward without any hand touching it."
+  },
+  "head": {
+    "zh-CN": "头部正面直视镜头，表情中性且嘴唇自然；",
+    "en-US": "Keep the head at the angle defined by the complete action description."
+  },
+  "gaze": {
+    "zh-CN": "头部正面直视镜头，表情中性且嘴唇自然；",
+    "en-US": "Look directly at camera with a neutral expression and natural lips."
+  },
+  "expression": {
+    "zh-CN": "头部正面直视镜头，表情中性且嘴唇自然；",
+    "en-US": "Look directly at camera with a neutral expression and natural lips."
+  },
+  "hair_state": {
+    "zh-CN": "户外或有风工作室兼容。连续侧风把大部分长发从一侧吹向另一侧并向后展开，不使用手触碰头发。",
+    "en-US": "compatible with outdoor or wind-enabled studio settings. Continuous side wind carries most of the long hair toward the other side and backward without any hand touching it."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P20 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P20's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:dee0de33571de10bd0956d3177ad942a89c4574dc252c7538d33ddf4ce2f751e",
+    "card.en-US.yaml": "sha256:b853ab818fe89cba12eb9728feb750a0243a057048096bff6e9171d35e5c01b3"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P20，保留原始中英文动作描述。",
+    "en-US": "Migrate P20 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

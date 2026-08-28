@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0038",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "B05"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0038"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "knee_up",
+  "orientation": "back",
+  "body": {
+    "zh-CN": "B｜原生膝上/上腿裁切。身体近正背，肩线放松，骨盆只有轻微侧移；双臂沿身体自然垂落，双手停在后侧大腿上方或下装口袋入口附近。只有图3明确存在可用后袋/侧袋时手指才可轻触入口，默认不插袋；头部保持背向，不添加表情。基础发丝整体移到一侧或肩前，完整露出核心上衣后背。",
+    "en-US": "B | Native knee-up/upper-thigh crop. Keep the body nearly direct-back, shoulders relaxed, and pelvis shifted only slightly. Let both arms hang naturally, with hands near the upper rear thighs or the bottom's pocket entrances. Fingers may touch an opening only when Image 3 proves a usable rear or side pocket; by default, do not insert either hand. Keep the head facing away and add no visible expression. Move the fixed base hair to one side or over a shoulder so the hero top's complete back remains exposed."
+  },
+  "hands": {
+    "zh-CN": "双臂沿身体自然垂落，双手停在后侧大腿上方或下装口袋入口附近。只有图3明确存在可用后袋/侧袋时手指才可轻触入口，默认不插袋；",
+    "en-US": "Let both arms hang naturally, with hands near the upper rear thighs or the bottom's pocket entrances. Fingers may touch an opening only when Image 3 proves a usable rear or side pocket; by default, do not insert either hand."
+  },
+  "head": {
+    "zh-CN": "头部保持背向，不添加表情。",
+    "en-US": "Keep the head facing away and add no visible expression."
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部保持背向，不添加表情。",
+    "en-US": "Keep the head facing away and add no visible expression."
+  },
+  "hair_state": {
+    "zh-CN": "基础发丝整体移到一侧或肩前，完整露出核心上衣后背。",
+    "en-US": "Move the fixed base hair to one side or over a shoulder so the hero top's complete back remains exposed."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B05 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B05's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "b",
+    "back",
+    "e-commerce",
+    "knee-up",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:9800762b4871bb612055424bffb5177d7ee46f086e256868a47a520ff0c072c2",
+    "card.en-US.yaml": "sha256:5882817e8bedd06e1e23c2f5b872c5707453b26d7fce9b46b2db089b313c7f93"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 B05，保留原始中英文动作描述。",
+    "en-US": "Migrate B05 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

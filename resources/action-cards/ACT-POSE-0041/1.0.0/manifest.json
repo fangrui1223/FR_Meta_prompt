@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0041",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "B08"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0041"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "back",
+  "body": {
+    "zh-CN": "B｜原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。身体正背，双手在后侧腰胯以下处于不同高度，手腕自然松开而不对称交握；肩线舒展，重心稳定，一侧髋部可有极轻微偏移；头部完全背向或仅向侧光轻偏，不添加可见表情。基础发丝移到肩前或身体一侧，后背商品结构完整可读。",
+    "en-US": "B | Native product-detail half/knee-up framing from the complete crown to just below the rear hem. Face directly away. Place both hands behind the lower waist/hip at different heights with relaxed wrists rather than a symmetric clasp. Keep shoulders open, weight stable, and allow only a slight hip bias. Keep the head fully away or tilt it only toward the side light; add no visible expression. Move the fixed base hair over the front shoulder or to one side so the complete rear construction remains legible."
+  },
+  "hands": {
+    "zh-CN": "身体正背，双手在后侧腰胯以下处于不同高度，手腕自然松开而不对称交握；",
+    "en-US": "Keep the arms and hands in the relationship defined by the complete action description, with no extra gesture."
+  },
+  "head": {
+    "zh-CN": "原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。头部完全背向或仅向侧光轻偏，不添加可见表情。",
+    "en-US": "Native product-detail half/knee-up framing from the complete crown to just below the rear hem. Keep the head fully away or tilt it only toward the side light;"
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部完全背向或仅向侧光轻偏，不添加可见表情。",
+    "en-US": "add no visible expression."
+  },
+  "hair_state": {
+    "zh-CN": "基础发丝移到肩前或身体一侧，后背商品结构完整可读。",
+    "en-US": "Move the fixed base hair over the front shoulder or to one side so the complete rear construction remains legible."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B08 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B08's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "b",
+    "back",
+    "e-commerce",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:8065e5bdaa325e8e5f60efa94e9257eb1e9dcdaa57d9d8df444578dfd1358f5c",
+    "card.en-US.yaml": "sha256:444deb2cb2f8cb43c0450dbd3b1b2684a543859d5db394924b1b5428edbcbeea"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 B08，保留原始中英文动作描述。",
+    "en-US": "Migrate B08 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

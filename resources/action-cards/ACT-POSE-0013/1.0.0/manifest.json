@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0013",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P13"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0013"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "side",
+  "body": {
+    "zh-CN": "H｜原生半身；户外互动优先。一侧手臂弯曲并越过额头上方，手掌停在后脑或耳后，肘部高抬横向展开；另一只手进入下装口袋；身体呈侧面或前侧三分之四，头部转成清晰侧面看向远处；表情坚定冷静；长发被强侧风从脸部向后吹开。",
+    "en-US": "H | Native half body; outdoor interaction preferred. Bend one arm over the brow line, placing the hand behind the head or ear and opening the raised elbow horizontally. Put the other hand in a bottom pocket. Present a clear side or front-three-quarter body angle and a strong profile gaze into the distance. Keep the expression composed and determined as strong side wind sweeps the long hair away from the face."
+  },
+  "hands": {
+    "zh-CN": "一侧手臂弯曲并越过额头上方，手掌停在后脑或耳后，肘部高抬横向展开；另一只手进入下装口袋；",
+    "en-US": "Bend one arm over the brow line, placing the hand behind the head or ear and opening the raised elbow horizontally. Put the other hand in a bottom pocket."
+  },
+  "head": {
+    "zh-CN": "一侧手臂弯曲并越过额头上方，手掌停在后脑或耳后，肘部高抬横向展开；身体呈侧面或前侧三分之四，头部转成清晰侧面看向远处；",
+    "en-US": "Bend one arm over the brow line, placing the hand behind the head or ear and opening the raised elbow horizontally."
+  },
+  "gaze": {
+    "zh-CN": "身体呈侧面或前侧三分之四，头部转成清晰侧面看向远处；",
+    "en-US": "Present a clear side or front-three-quarter body angle and a strong profile gaze into the distance."
+  },
+  "expression": {
+    "zh-CN": "表情坚定冷静；",
+    "en-US": "Keep the expression composed and determined as strong side wind sweeps the long hair away from the face."
+  },
+  "hair_state": {
+    "zh-CN": "长发被强侧风从脸部向后吹开。",
+    "en-US": "Keep the expression composed and determined as strong side wind sweeps the long hair away from the face."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P13 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P13's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "h",
+    "half-body",
+    "side",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:2b00e55eae6e5b45d5b5e5f805c9d358094585cb3e6a0c3ab1fd1df867353c7e",
+    "card.en-US.yaml": "sha256:9f44cf95935bc6d3026598cf4a4e37c6be3b74476cf72ab3c7c1314efb237c26"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P13，保留原始中英文动作描述。",
+    "en-US": "Migrate P13 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

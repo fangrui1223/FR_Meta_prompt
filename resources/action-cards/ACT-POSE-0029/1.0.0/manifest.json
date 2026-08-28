@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0029",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P29"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0029"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或静态户外兼容。身体近正面，一条腿向前斜跨并轻落地，另一条腿在后方稳定承重，双脚完整可见且步幅克制；一只手自然进入下装口袋，另一只手臂沿身体松弛下垂；肩胯随错步形成轻微反向平衡，头部近正面直视，表情平静克制；基础长发整体向后收稳，脸侧只留少量柔软碎发，几乎无风。",
+    "en-US": "F | Native full body; compatible with studio, wall, or still outdoor settings. Keep the body near frontal, place one leg diagonally forward in a restrained light step, and let the rear leg carry stable weight with both feet completely visible. Put one hand naturally into a bottom pocket and let the other arm descend loosely beside the body. Balance shoulders and hips in a slight counter-shift created by the offset step. Keep the head near frontal with a calm restrained direct gaze. Draw the base long hair backward into a controlled settled flow with only a few soft strands beside the face and almost no wind."
+  },
+  "hands": {
+    "zh-CN": "一只手自然进入下装口袋，另一只手臂沿身体松弛下垂；",
+    "en-US": "Put one hand naturally into a bottom pocket and let the other arm descend loosely beside the body."
+  },
+  "head": {
+    "zh-CN": "肩胯随错步形成轻微反向平衡，头部近正面直视，表情平静克制；",
+    "en-US": "Keep the head near frontal with a calm restrained direct gaze."
+  },
+  "gaze": {
+    "zh-CN": "肩胯随错步形成轻微反向平衡，头部近正面直视，表情平静克制；",
+    "en-US": "Keep the head near frontal with a calm restrained direct gaze."
+  },
+  "expression": {
+    "zh-CN": "肩胯随错步形成轻微反向平衡，头部近正面直视，表情平静克制；",
+    "en-US": "Keep the head near frontal with a calm restrained direct gaze."
+  },
+  "hair_state": {
+    "zh-CN": "基础长发整体向后收稳，脸侧只留少量柔软碎发，几乎无风。",
+    "en-US": "Draw the base long hair backward into a controlled settled flow with only a few soft strands beside the face and almost no wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P29 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P29's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:3ce0a85bd6db9dcd411f8d77a4797eeee32590f1a720cb0c85b708f97a61d7ab",
+    "card.en-US.yaml": "sha256:d907069bdaa236978db99679c055236d211645fd3cab30c45d8a2ec3e0b1b435"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P29，保留原始中英文动作描述。",
+    "en-US": "Migrate P29 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

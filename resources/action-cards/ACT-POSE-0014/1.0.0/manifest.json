@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0014",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P14"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0014"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；工作室、墙面或静态户外兼容。身体近正面，双手分别进入下装两侧口袋，肘部以轻微不对称角度向后打开；重心落在一侧，躯干纵线清晰；头部正面直视，表情中性克制；长发柔顺分落两肩，只有极轻微空气感。",
+    "en-US": "H | Native half body; compatible with studio, wall, or still outdoor settings. Keep the body near frontal and place both hands in the two bottom pockets, opening the elbows backward at slightly different angles. Settle weight to one side and maintain a clean torso line. Look directly at camera with a restrained neutral expression. Smooth hair falls over both shoulders with extremely light air movement."
+  },
+  "hands": {
+    "zh-CN": "身体近正面，双手分别进入下装两侧口袋，肘部以轻微不对称角度向后打开；",
+    "en-US": "Keep the arms and hands in the relationship defined by the complete action description, with no extra gesture."
+  },
+  "head": {
+    "zh-CN": "头部正面直视，表情中性克制；",
+    "en-US": "Keep the head at the angle defined by the complete action description."
+  },
+  "gaze": {
+    "zh-CN": "头部正面直视，表情中性克制；",
+    "en-US": "Look directly at camera with a restrained neutral expression."
+  },
+  "expression": {
+    "zh-CN": "头部正面直视，表情中性克制；",
+    "en-US": "Look directly at camera with a restrained neutral expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发柔顺分落两肩，只有极轻微空气感。",
+    "en-US": "Smooth hair falls over both shoulders with extremely light air movement."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P14 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P14's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:d57634bfa440261bff8490154043c3036df0b8cd39b729e66150906e27d95aa7",
+    "card.en-US.yaml": "sha256:284e090f94fe23440eda8dc9c011ca1ac115061ae29d15b731e5a4508103fd6e"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P14，保留原始中英文动作描述。",
+    "en-US": "Migrate P14 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

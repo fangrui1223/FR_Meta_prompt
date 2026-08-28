@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0032",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P32"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0032"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或静态户外兼容。身体正面，双脚以接近髋宽的距离平行落地，重量稳定分配并让一侧膝盖轻微放松；双臂在上腹至胸下自然交叉，双手分别轻扶对侧上臂，肘部保持不对称高度而不耸肩；头部正面直视，表情冷静自信、嘴唇自然；基础长发向后收稳并保持清洁脸部轮廓，无明显风。",
+    "en-US": "F | Native full body; compatible with studio, wall, or still outdoor settings. Face front with both feet parallel at approximately hip width, distribute weight steadily, and soften one knee slightly. Cross both forearms naturally between the upper abdomen and lower chest, with each hand lightly holding the opposite upper arm and the elbows at unequal heights without raising the shoulders. Look directly at camera with a cool confident expression and natural lips. Keep the base long hair settled backward with a clean facial outline and no visible wind."
+  },
+  "hands": {
+    "zh-CN": "双臂在上腹至胸下自然交叉，双手分别轻扶对侧上臂，肘部保持不对称高度而不耸肩；",
+    "en-US": "Cross both forearms naturally between the upper abdomen and lower chest, with each hand lightly holding the opposite upper arm and the elbows at unequal heights without raising the shoulders."
+  },
+  "head": {
+    "zh-CN": "头部正面直视，表情冷静自信、嘴唇自然；",
+    "en-US": "Keep the head at the angle defined by the complete action description."
+  },
+  "gaze": {
+    "zh-CN": "头部正面直视，表情冷静自信、嘴唇自然；",
+    "en-US": "Look directly at camera with a cool confident expression and natural lips."
+  },
+  "expression": {
+    "zh-CN": "头部正面直视，表情冷静自信、嘴唇自然；",
+    "en-US": "Look directly at camera with a cool confident expression and natural lips."
+  },
+  "hair_state": {
+    "zh-CN": "基础长发向后收稳并保持清洁脸部轮廓，无明显风。",
+    "en-US": "Keep the base long hair settled backward with a clean facial outline and no visible wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P32 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P32's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:e52be1bf4c0acdbc745c344218da98c239fecfd7168aec67842928dc21e0f2fb",
+    "card.en-US.yaml": "sha256:bfd4a63c623daadef53da830c3458f4063f5843fbea20246335868d2acb194e5"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P32，保留原始中英文动作描述。",
+    "en-US": "Migrate P32 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

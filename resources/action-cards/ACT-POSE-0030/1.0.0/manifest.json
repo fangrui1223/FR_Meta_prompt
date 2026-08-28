@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0030",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P30"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0030"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或静态户外兼容。身体以前侧三分之四角度站立，一条腿主要承重，另一只脚略向前外侧停住，膝盖自然放松；靠近镜头的一只手停在下装腰线或口袋入口，另一只手臂自然下垂，肩线与髋线形成克制错位；头部转回接近正面，视线平静落向镜头，嘴唇自然；基础长发向后整齐收拢，几缕发丝柔和贴近耳侧。",
+    "en-US": "F | Native full body; compatible with studio, wall, or still outdoor settings. Stand in a front three-quarter orientation, load one leg, and pause the other foot slightly forward and outward with a relaxed knee. Rest the nearer hand at the bottom waistband or pocket entrance and let the opposite arm descend naturally, creating a restrained shoulder-hip offset. Turn the head back toward near frontal and look calmly toward camera with natural lips. Keep the base long hair neatly directed backward with a few soft strands close to the ears."
+  },
+  "hands": {
+    "zh-CN": "靠近镜头的一只手停在下装腰线或口袋入口，另一只手臂自然下垂，肩线与髋线形成克制错位；",
+    "en-US": "Rest the nearer hand at the bottom waistband or pocket entrance and let the opposite arm descend naturally, creating a restrained shoulder-hip offset."
+  },
+  "head": {
+    "zh-CN": "头部转回接近正面，视线平静落向镜头，嘴唇自然；",
+    "en-US": "Turn the head back toward near frontal and look calmly toward camera with natural lips."
+  },
+  "gaze": {
+    "zh-CN": "靠近镜头的一只手停在下装腰线或口袋入口，另一只手臂自然下垂，肩线与髋线形成克制错位；头部转回接近正面，视线平静落向镜头，嘴唇自然；",
+    "en-US": "Turn the head back toward near frontal and look calmly toward camera with natural lips."
+  },
+  "expression": {
+    "zh-CN": "头部转回接近正面，视线平静落向镜头，嘴唇自然；",
+    "en-US": "Turn the head back toward near frontal and look calmly toward camera with natural lips."
+  },
+  "hair_state": {
+    "zh-CN": "基础长发向后整齐收拢，几缕发丝柔和贴近耳侧。",
+    "en-US": "Keep the base long hair neatly directed backward with a few soft strands close to the ears."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P30 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P30's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front-three-quarter",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:cd72996ac3947b3d005ecb3a476956b73c8b8152eca7a1735736de8cb11df261",
+    "card.en-US.yaml": "sha256:9a6118789686a06cdee8a569663457e726d5f6668f920d30eda77d3d656dc837"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P30，保留原始中英文动作描述。",
+    "en-US": "Migrate P30 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0015",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P15"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0015"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；工作室、墙面兼容。双手分别落在腰部两侧，手掌贴合腰线，肘部向外打开且高度略有差异；胸腔正面，髋部轻移形成清晰腰线；头部转向一侧，视线越过画面边缘，表情冷静；长发呈柔和波浪并主要垂在一侧肩前。",
+    "en-US": "H | Native half body; compatible with studio or wall. Place both palms at the two sides of the waist with elbows opening outward at slightly different heights. Keep the rib cage frontal and shift the hips lightly to define the waist. Turn the head toward one side and look beyond the edge of frame with a cool expression. Soft waves concentrate mainly over one front shoulder."
+  },
+  "hands": {
+    "zh-CN": "双手分别落在腰部两侧，手掌贴合腰线，肘部向外打开且高度略有差异；",
+    "en-US": "Keep the arms and hands in the relationship defined by the complete action description, with no extra gesture."
+  },
+  "head": {
+    "zh-CN": "头部转向一侧，视线越过画面边缘，表情冷静；",
+    "en-US": "Turn the head toward one side and look beyond the edge of frame with a cool expression."
+  },
+  "gaze": {
+    "zh-CN": "头部转向一侧，视线越过画面边缘，表情冷静；",
+    "en-US": "Turn the head toward one side and look beyond the edge of frame with a cool expression."
+  },
+  "expression": {
+    "zh-CN": "头部转向一侧，视线越过画面边缘，表情冷静；",
+    "en-US": "Turn the head toward one side and look beyond the edge of frame with a cool expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发呈柔和波浪并主要垂在一侧肩前。",
+    "en-US": "Preserve the base hairstyle and change only strand behavior defined by the complete action description."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P15 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P15's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:fb01d60e6555c5cadbe0b2e4546482731952a85a1d9ba4cbb003b3ee260c05ff",
+    "card.en-US.yaml": "sha256:9bafc278c9030aed3b298486778770fbc0c7fadcac24280898c90439fa8e62b7"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P15，保留原始中英文动作描述。",
+    "en-US": "Migrate P15 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

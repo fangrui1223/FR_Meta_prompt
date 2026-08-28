@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0034",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "B01"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0034"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "knee_up",
+  "orientation": "back",
+  "body": {
+    "zh-CN": "B｜原生膝上/上腿裁切。躯干近正背并只有轻微肩线错位，重心落向一侧；一只手停在后侧腰胯，肘部向外形成克制角度，另一只手臂在身体另一侧低位放松；头部仅朝侧方略转，视线离开镜头，可见侧脸时表情冷静中性。基础发丝随头部方向偏向一侧并完整让出上衣后背；任何大包或跨背带都移出商品背面。",
+    "en-US": "B | Native knee-up/upper-thigh crop. Keep the torso nearly direct-back with a slight shoulder offset and weight settled to one side. Rest one hand at the rear waist/hip with its elbow forming a restrained outward angle; let the opposite arm relax low. Turn the head only slightly toward the side and keep the gaze off-camera; if a trace of profile is visible, use a cool neutral expression. Shift the fixed base hair to one side to fully reveal the upper back; remove any large bag or crossing strap from the product back."
+  },
+  "hands": {
+    "zh-CN": "一只手停在后侧腰胯，肘部向外形成克制角度，另一只手臂在身体另一侧低位放松；任何大包或跨背带都移出商品背面。",
+    "en-US": "Rest one hand at the rear waist/hip with its elbow forming a restrained outward angle; let the opposite arm relax low. remove any large bag or crossing strap from the product back."
+  },
+  "head": {
+    "zh-CN": "头部仅朝侧方略转，视线离开镜头，可见侧脸时表情冷静中性。基础发丝随头部方向偏向一侧并完整让出上衣后背；",
+    "en-US": "Turn the head only slightly toward the side and keep the gaze off-camera;"
+  },
+  "gaze": {
+    "zh-CN": "头部仅朝侧方略转，视线离开镜头，可见侧脸时表情冷静中性。",
+    "en-US": "Turn the head only slightly toward the side and keep the gaze off-camera;"
+  },
+  "expression": {
+    "zh-CN": "头部仅朝侧方略转，视线离开镜头，可见侧脸时表情冷静中性。",
+    "en-US": "if a trace of profile is visible, use a cool neutral expression."
+  },
+  "hair_state": {
+    "zh-CN": "基础发丝随头部方向偏向一侧并完整让出上衣后背；",
+    "en-US": "Shift the fixed base hair to one side to fully reveal the upper back;"
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B01 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B01's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "b",
+    "back",
+    "e-commerce",
+    "knee-up",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:f05ad4cbf69c69ef61ef0c16e50711e5e56662bb74ca9e720fe15cc7f54fb3ea",
+    "card.en-US.yaml": "sha256:2468756be976188d76c09f16140dc118496f0ca2830602372d27316f8e41fe24"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 B01，保留原始中英文动作描述。",
+    "en-US": "Migrate B01 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

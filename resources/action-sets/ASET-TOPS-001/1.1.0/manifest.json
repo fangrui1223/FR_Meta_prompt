@@ -1,0 +1,97 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-set.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_set",
+  "action_set_id": "ASET-TOPS-001",
+  "version": "1.1.0",
+  "display_name": {
+    "zh-CN": "女装上衣动作集",
+    "en-US": "Women's Tops Action Set"
+  },
+  "purpose": {
+    "zh-CN": "集中管理 MP-ECOM-TOPS-001@6.1.0 使用的 41 张女装上衣动作卡；保持既有有序目录，仅采用已验证的 B07 指尖轻拢优化版本。",
+    "en-US": "Manage the 41 women's-top action cards used by MP-ECOM-TOPS-001@6.1.0 as the existing ordered catalog, adopting only the verified B07 fingertip-sweep revision."
+  },
+  "lifecycle_status": "verified",
+  "member_action_cards": [
+    "ACT-POSE-0001@1.0.0",
+    "ACT-POSE-0002@1.0.0",
+    "ACT-POSE-0003@1.0.0",
+    "ACT-POSE-0004@1.0.0",
+    "ACT-POSE-0005@1.0.0",
+    "ACT-POSE-0006@1.0.0",
+    "ACT-POSE-0007@1.0.0",
+    "ACT-POSE-0008@1.0.0",
+    "ACT-POSE-0009@1.0.0",
+    "ACT-POSE-0010@1.0.0",
+    "ACT-POSE-0011@1.0.0",
+    "ACT-POSE-0012@1.0.0",
+    "ACT-POSE-0013@1.0.0",
+    "ACT-POSE-0014@1.0.0",
+    "ACT-POSE-0015@1.0.0",
+    "ACT-POSE-0016@1.0.0",
+    "ACT-POSE-0017@1.0.0",
+    "ACT-POSE-0018@1.0.0",
+    "ACT-POSE-0019@1.0.0",
+    "ACT-POSE-0020@1.0.0",
+    "ACT-POSE-0021@1.0.0",
+    "ACT-POSE-0022@1.0.0",
+    "ACT-POSE-0023@1.0.0",
+    "ACT-POSE-0024@1.0.0",
+    "ACT-POSE-0025@1.0.0",
+    "ACT-POSE-0026@1.0.0",
+    "ACT-POSE-0027@1.0.0",
+    "ACT-POSE-0028@1.0.0",
+    "ACT-POSE-0029@1.0.0",
+    "ACT-POSE-0030@1.0.0",
+    "ACT-POSE-0031@1.0.0",
+    "ACT-POSE-0032@1.0.0",
+    "ACT-POSE-0033@1.0.0",
+    "ACT-POSE-0034@1.0.0",
+    "ACT-POSE-0035@1.0.0",
+    "ACT-POSE-0036@1.0.0",
+    "ACT-POSE-0037@1.0.0",
+    "ACT-POSE-0038@1.0.0",
+    "ACT-POSE-0039@1.0.0",
+    "ACT-POSE-0040@1.1.0",
+    "ACT-POSE-0041@1.0.0"
+  ],
+  "member_order_semantics": "ordered",
+  "rotation_policy": null,
+  "selection_policy": {
+    "hard_filters": {
+      "zh-CN": [
+        "动作必须兼容当前机位的原生景别与正面/背面职责。",
+        "动作、道具和发丝不得遮挡上衣需要展示的商品结构。"
+      ],
+      "en-US": [
+        "Require compatibility with the current shot's native framing and front/back duty.",
+        "Do not allow the action, prop, or hair to obscure required top construction."
+      ]
+    },
+    "soft_preferences": {
+      "zh-CN": [
+        "相邻机位优先采用不同的姿态轮廓与手势。",
+        "在满足商品展示后优先选择自然、松弛且不僵硬的动作。"
+      ],
+      "en-US": [
+        "Prefer different pose silhouettes and hand gestures in adjacent shots.",
+        "After product visibility is satisfied, prefer natural relaxed actions without stiffness."
+      ]
+    },
+    "fallback": {
+      "zh-CN": "没有兼容动作时停止选择并清楚报告冲突，不自动放宽硬约束。",
+      "en-US": "When no compatible action exists, stop and report the conflict without silently relaxing hard constraints."
+    }
+  },
+  "supported_product_types": [
+    "women-tops"
+  ],
+  "inherited_sets": [],
+  "content_hash": "sha256:1f44e5d66ae0121e16670fd870ed0dbf297cce94f422aa1b3bad66c6d1e9637f",
+  "created_at": "2026-08-28T11:13:11+08:00",
+  "change_summary": {
+    "zh-CN": "保持 41 卡顺序和全部筛选规则不变，仅将 B07 从 ACT-POSE-0040@1.0.0 替换为已验证的 ACT-POSE-0040@1.1.0。",
+    "en-US": "Preserve the 41-card order and all selection rules, replacing only B07 ACT-POSE-0040@1.0.0 with verified ACT-POSE-0040@1.1.0."
+  }
+}

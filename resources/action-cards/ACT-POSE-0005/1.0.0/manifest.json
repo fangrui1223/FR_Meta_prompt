@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0005",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P05"
+  ],
+  "action_family": "F",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0005"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "full_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "F｜原生全身；工作室、墙面或户外兼容。正面站立，双脚自然分开并让一条腿承担主要重量；一只手完整进入下装口袋，另一只手臂自然下落；柔软肩包垂在一侧肩部并贴近身体；头部近正面，神情平静自信；长发从中分处自然垂落并有轻微发梢风。",
+    "en-US": "F | Native full body; compatible with studio, wall, or outdoor settings. Stand frontally with feet naturally separated and primary weight on one leg. Place one hand fully in a bottom pocket and let the other arm descend naturally. A soft shoulder bag hangs close to one side of the body. Keep the head near frontal and the expression calm and self-possessed. Center-parted long hair descends naturally with lightly moving ends."
+  },
+  "hands": {
+    "zh-CN": "一只手完整进入下装口袋，另一只手臂自然下落；柔软肩包垂在一侧肩部并贴近身体；",
+    "en-US": "Place one hand fully in a bottom pocket and let the other arm descend naturally. A soft shoulder bag hangs close to one side of the body."
+  },
+  "head": {
+    "zh-CN": "头部近正面，神情平静自信；",
+    "en-US": "Keep the head near frontal and the expression calm and self-possessed."
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部近正面，神情平静自信；",
+    "en-US": "Keep the head near frontal and the expression calm and self-possessed."
+  },
+  "hair_state": {
+    "zh-CN": "长发从中分处自然垂落并有轻微发梢风。",
+    "en-US": "Center-parted long hair descends naturally with lightly moving ends."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P05 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P05's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "f",
+    "front",
+    "full-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:522fe6c75b927486787e80d8964231d74920266533a69ef8a2036dc55cc9ebf3",
+    "card.en-US.yaml": "sha256:2ae4d566a7f0a052fa06f14c8af09a8b99c609d083547a98124d13e72001b36c"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P05，保留原始中英文动作描述。",
+    "en-US": "Migrate P05 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0004",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P04"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0004"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；户外互动优先，宽阔工作室可用。身体呈前侧三分之四的刚转身或将迈步动态，髋部与画面内可见的大腿形成前后错位，构图在膝部以上结束，不描述膝下或脚位；一只手在大腿外侧低位提小包，另一只手臂沿动作方向向后舒展；头部转向身体动态的反方向看向场外，表情冷静专注；长发被运动和侧风大幅横向扬起，发梢形成清晰方向。",
+    "en-US": "T | Native three-quarter or knee-up; outdoor interaction preferred, large studio usable. Hold a front three-quarter just-turned or about-to-step dynamic, with the hips and visible thighs offset fore and aft; end the crop above the knees and state no below-knee or foot placement. Carry a compact bag low beside the outer thigh with one hand while the opposite arm extends naturally backward along the movement direction. Turn the head against the body dynamic and look off set with a focused cool expression. Motion and side wind lift the long hair strongly sideways with a coherent direction."
+  },
+  "hands": {
+    "zh-CN": "一只手在大腿外侧低位提小包，另一只手臂沿动作方向向后舒展；",
+    "en-US": "Carry a compact bag low beside the outer thigh with one hand while the opposite arm extends naturally backward along the movement direction."
+  },
+  "head": {
+    "zh-CN": "头部转向身体动态的反方向看向场外，表情冷静专注；",
+    "en-US": "Turn the head against the body dynamic and look off set with a focused cool expression."
+  },
+  "gaze": {
+    "zh-CN": "头部转向身体动态的反方向看向场外，表情冷静专注；",
+    "en-US": "Turn the head against the body dynamic and look off set with a focused cool expression."
+  },
+  "expression": {
+    "zh-CN": "头部转向身体动态的反方向看向场外，表情冷静专注；",
+    "en-US": "Turn the head against the body dynamic and look off set with a focused cool expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发被运动和侧风大幅横向扬起，发梢形成清晰方向。",
+    "en-US": "Motion and side wind lift the long hair strongly sideways with a coherent direction."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P04 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P04's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front-three-quarter",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:e0a0592cfdb73633f5142fa84234d8a7860f796874fe370d382b96d024fdd23a",
+    "card.en-US.yaml": "sha256:6542cde82a851d965fea6c2e4bfea2340de63dc7854372fbdc1306826156daf1"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P04，保留原始中英文动作描述。",
+    "en-US": "Migrate P04 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

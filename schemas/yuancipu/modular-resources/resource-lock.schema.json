@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/resource-lock.schema.json",
+  "title": "Yuancipu Resource Lock",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "prompt_id", "version",
+    "action_set_references", "action_card_references", "source_assets",
+    "model_reference", "appearance_reference", "locked_at", "integrity"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "resource_lock"},
+    "prompt_id": {"$ref": "./common.schema.json#/$defs/promptId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "action_set_references": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/actionSetReference"},
+      "uniqueItems": true
+    },
+    "action_card_references": {
+      "type": "array", "items": {"$ref": "./common.schema.json#/$defs/actionCardReference"},
+      "uniqueItems": true
+    },
+    "source_assets": {
+      "type": "array", "uniqueItems": true,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["source_asset_id", "sha256"],
+        "properties": {
+          "source_asset_id": {"$ref": "./common.schema.json#/$defs/sourceAssetId"},
+          "sha256": {"$ref": "./common.schema.json#/$defs/sha256"}
+        }
+      }
+    },
+    "model_reference": {
+      "oneOf": [{"$ref": "./common.schema.json#/$defs/modelId"}, {"type": "null"}]
+    },
+    "appearance_reference": {
+      "oneOf": [{"$ref": "./common.schema.json#/$defs/appearanceReference"}, {"type": "null"}]
+    },
+    "locked_at": {"type": "string", "format": "date-time"},
+    "integrity": {
+      "type": "object", "additionalProperties": false,
+      "required": ["algorithm", "scope", "value"],
+      "properties": {
+        "algorithm": {"const": "sha256"},
+        "scope": {"const": "canonical-json-excluding-integrity"},
+        "value": {"$ref": "./common.schema.json#/$defs/sha256"}
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"appearance_reference": {"type": "string"}}},
+      "then": {"properties": {"model_reference": {"$ref": "./common.schema.json#/$defs/modelId"}}}
+    }
+  ]
+}

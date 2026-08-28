@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/common.schema.json",
+  "title": "Yuancipu Modular Resource Common Definitions",
+  "$defs": {
+    "semanticVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "promptId": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "sourceAssetId": {
+      "type": "string",
+      "pattern": "^SRC-[A-Z0-9]+-[0-9]{4}$"
+    },
+    "actionCardId": {
+      "type": "string",
+      "pattern": "^ACT-[A-Z0-9]+-[0-9]{4}$"
+    },
+    "actionCardReference": {
+      "type": "string",
+      "pattern": "^ACT-[A-Z0-9]+-[0-9]{4}@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "actionSetId": {
+      "type": "string",
+      "pattern": "^ASET-[A-Z0-9]+-[0-9]{3}$"
+    },
+    "actionSetReference": {
+      "type": "string",
+      "pattern": "^ASET-[A-Z0-9]+-[0-9]{3}@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "modelId": {
+      "type": "string",
+      "pattern": "^MODEL-[0-9]{4}$"
+    },
+    "appearanceId": {
+      "type": "string",
+      "pattern": "^LOOK-[0-9]{4}$"
+    },
+    "appearanceReference": {
+      "type": "string",
+      "pattern": "^LOOK-[0-9]{4}@(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "buildId": {
+      "type": "string",
+      "pattern": "^BUILD-[0-9]{8}-[0-9]{3}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+    },
+    "sha256": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "lifecycleStatus": {
+      "enum": ["draft", "verified", "archived"]
+    },
+    "sourceStatus": {
+      "enum": ["complete", "source_pending", "invalid"]
+    },
+    "bilingualText": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zh-CN", "en-US"],
+      "properties": {
+        "zh-CN": {"type": "string", "minLength": 1, "maxLength": 10000},
+        "en-US": {"type": "string", "minLength": 1, "maxLength": 10000}
+      }
+    },
+    "bilingualStringList": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["zh-CN", "en-US"],
+      "properties": {
+        "zh-CN": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1, "maxLength": 2000},
+          "uniqueItems": true
+        },
+        "en-US": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1, "maxLength": 2000},
+          "uniqueItems": true
+        }
+      }
+    },
+    "tags": {
+      "type": "array",
+      "items": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]{0,63}$"},
+      "uniqueItems": true
+    }
+  }
+}

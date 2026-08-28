@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/source-asset.schema.json",
+  "title": "Yuancipu Source Asset",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema", "schema_version", "resource_type", "source_asset_id", "asset_kind",
+    "relative_path", "media_type", "byte_length", "sha256", "created_at",
+    "provenance", "sensitivity", "lifecycle_status"
+  ],
+  "properties": {
+    "$schema": {"type": "string", "minLength": 1},
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "source_asset"},
+    "source_asset_id": {"$ref": "./common.schema.json#/$defs/sourceAssetId"},
+    "asset_kind": {"enum": ["pose", "model_identity", "appearance", "other"]},
+    "relative_path": {"$ref": "./common.schema.json#/$defs/relativePath"},
+    "media_type": {"type": "string", "pattern": "^[a-z]+/[a-z0-9.+-]+$"},
+    "byte_length": {"type": "integer", "minimum": 1},
+    "sha256": {"$ref": "./common.schema.json#/$defs/sha256"},
+    "created_at": {"type": "string", "format": "date-time"},
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["description", "original_filename", "license_notes"],
+      "properties": {
+        "origin_type": {"enum": ["historical_original", "user_provided_reference", "ai_generated_reference", "derived_asset", "unknown"]},
+        "description": {"type": "string", "minLength": 1, "maxLength": 4000},
+        "original_filename": {"type": "string", "minLength": 1, "maxLength": 255},
+        "license_notes": {"type": ["string", "null"], "maxLength": 4000}
+      }
+    },
+    "sensitivity": {"enum": ["normal", "sensitive"]},
+    "lifecycle_status": {"$ref": "./common.schema.json#/$defs/lifecycleStatus"}
+  },
+  "allOf": [
+    {
+      "if": {"properties": {"asset_kind": {"enum": ["model_identity", "appearance"]}}},
+      "then": {"properties": {"sensitivity": {"const": "sensitive"}}}
+    }
+  ]
+}

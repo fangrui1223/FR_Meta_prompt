@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/yuancipu/modular-resources/source-asset.schema.json",
+  "schema_version": 1,
+  "resource_type": "source_asset",
+  "source_asset_id": "SRC-POSE-0040",
+  "asset_kind": "pose",
+  "relative_path": "resources/source-assets/SRC-POSE-0040/reference-v2.png",
+  "media_type": "image/png",
+  "byte_length": 1657026,
+  "sha256": "sha256:2f08690f14effcebfdcfdb828c203e19a08f73610125133ebdec2b527ed4b736",
+  "created_at": "2026-08-28T00:00:00+08:00",
+  "provenance": {
+    "origin_type": "ai_generated_reference",
+    "description": "AI-generated pose reference for text-defined legacy card B07, created on 2026-08-28 after the first draft produced an inelegant hair-gripping hand. This revision shows a half-open palm, separated relaxed fingers, a neutral wrist, and a light finishing touch on the last loose strands. The first draft remains preserved as original.png for traceability. The user accepted this verified supplemental image as complete source evidence; it remains explicitly distinct from a historical original.",
+    "original_filename": "exec-9e9a9216-219b-432a-9ea6-c32d13a95d40.png",
+    "license_notes": "AI-generated reference for internal project use; accepted as complete evidence for a text-defined action, not represented as a historical original."
+  },
+  "sensitivity": "normal",
+  "lifecycle_status": "verified"
+}

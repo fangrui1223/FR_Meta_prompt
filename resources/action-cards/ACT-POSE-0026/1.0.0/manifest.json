@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0026",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P26"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0026"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；墙面或户外互动兼容。一只手从额侧插入发顶并轻扶头发，肘部向外上方展开；另一只前臂或手掌在腰胯高度自然支撑墙沿、栏面或场景结构，身体以轻微斜线靠近支撑点；头部近正面并略倾，眼神柔和直视、嘴唇自然；长发被手抬起一部分，其余发丝带轻风。",
+    "en-US": "T | Native three-quarter or knee-up; compatible with wall or outdoor interaction. Insert one hand into the hair from the forehead side and support the crown, opening the elbow upward. Rest the opposite forearm or palm naturally on a wall edge, rail surface, or setting structure at waist/hip height, bringing the body toward the support point on a slight diagonal. Keep the head near frontal with a small tilt, soft direct eyes, and natural lips. The hand lifts part of the hair while the remaining strands carry a light breeze."
+  },
+  "hands": {
+    "zh-CN": "一只手从额侧插入发顶并轻扶头发，肘部向外上方展开；另一只前臂或手掌在腰胯高度自然支撑墙沿、栏面或场景结构，身体以轻微斜线靠近支撑点；长发被手抬起一部分，其余发丝带轻风。",
+    "en-US": "Insert one hand into the hair from the forehead side and support the crown, opening the elbow upward. The hand lifts part of the hair while the remaining strands carry a light breeze."
+  },
+  "head": {
+    "zh-CN": "一只手从额侧插入发顶并轻扶头发，肘部向外上方展开；头部近正面并略倾，眼神柔和直视、嘴唇自然；",
+    "en-US": "Insert one hand into the hair from the forehead side and support the crown, opening the elbow upward. Keep the head near frontal with a small tilt, soft direct eyes, and natural lips."
+  },
+  "gaze": {
+    "zh-CN": "头部近正面并略倾，眼神柔和直视、嘴唇自然；",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部近正面并略倾，眼神柔和直视、嘴唇自然；",
+    "en-US": "Keep the head near frontal with a small tilt, soft direct eyes, and natural lips."
+  },
+  "hair_state": {
+    "zh-CN": "一只手从额侧插入发顶并轻扶头发，肘部向外上方展开；长发被手抬起一部分，其余发丝带轻风。",
+    "en-US": "Insert one hand into the hair from the forehead side and support the crown, opening the elbow upward. The hand lifts part of the hair while the remaining strands carry a light breeze."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P26 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P26's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front-three-quarter",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:42444d5e4b54c1cc83f08676c78caa9f5686a2a82733081cf6435984243dd808",
+    "card.en-US.yaml": "sha256:504be0ce921a7fe6987d1593c138d5245a5cc40463ecdeeac3249d921bc82d7c"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P26，保留原始中英文动作描述。",
+    "en-US": "Migrate P26 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

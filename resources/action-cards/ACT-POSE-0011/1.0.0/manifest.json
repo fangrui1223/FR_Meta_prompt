@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0011",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P11"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0011"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；工作室、墙面兼容。一只手稳稳落在腰侧/胯上，肘部向外形成三角负空间；另一只手抬到对侧肩部或锁骨外缘轻触，手指舒展；躯干正面，头部转向另一侧看向场外；表情理性冷静；长发柔顺微卷，主要落在肩后，几乎无风。",
+    "en-US": "T | Native three-quarter or knee-up; compatible with studio or wall. Place one hand firmly at the waist or hip with its elbow creating triangular negative space. Lift the opposite hand to touch the outer shoulder or collarbone edge with extended fingers. Keep the torso frontal and turn the head to look off set in the opposite direction with a rational cool expression. Smooth softly waved hair lies mainly behind the shoulders with almost no wind."
+  },
+  "hands": {
+    "zh-CN": "一只手稳稳落在腰侧/胯上，肘部向外形成三角负空间；另一只手抬到对侧肩部或锁骨外缘轻触，手指舒展；",
+    "en-US": "Place one hand firmly at the waist or hip with its elbow creating triangular negative space. Lift the opposite hand to touch the outer shoulder or collarbone edge with extended fingers."
+  },
+  "head": {
+    "zh-CN": "躯干正面，头部转向另一侧看向场外；",
+    "en-US": "Keep the torso frontal and turn the head to look off set in the opposite direction with a rational cool expression."
+  },
+  "gaze": {
+    "zh-CN": "躯干正面，头部转向另一侧看向场外；",
+    "en-US": "Keep the torso frontal and turn the head to look off set in the opposite direction with a rational cool expression."
+  },
+  "expression": {
+    "zh-CN": "表情理性冷静；",
+    "en-US": "Keep the torso frontal and turn the head to look off set in the opposite direction with a rational cool expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发柔顺微卷，主要落在肩后，几乎无风。",
+    "en-US": "Smooth softly waved hair lies mainly behind the shoulders with almost no wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P11 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P11's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:ac6c203a967330b3b2d809abad854e3483464104981d84e32e5ef1b56bf6b62a",
+    "card.en-US.yaml": "sha256:8902b3836a004ab41f6336482dfa19382388f9ce15ede6a92d8bbf279be1c4d6"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P11，保留原始中英文动作描述。",
+    "en-US": "Migrate P11 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

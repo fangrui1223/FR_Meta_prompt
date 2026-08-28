@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0021",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P21"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0021"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；户外或有风工作室兼容。一只手插入头顶发丝并轻握发根，肘部向侧上方展开；另一只前臂抬起，手掌松弛悬停在胸侧外缘而不接触商品；头部近正面，眼神直视、嘴唇轻启；长发呈被风吹乱的蓬松卷度，少量发丝经过面侧。",
+    "en-US": "H | Native half body; compatible with outdoor or wind-enabled studio settings. Insert one hand into the crown hair and lightly hold at the roots, opening the elbow upward and sideways. Raise the opposite forearm and let its relaxed hand hover outside the chest without touching the product. Keep the head nearly frontal with direct eyes and slightly parted lips. Hair is voluminous and wind-tousled with a few strands crossing the side of the face."
+  },
+  "hands": {
+    "zh-CN": "一只手插入头顶发丝并轻握发根，肘部向侧上方展开；另一只前臂抬起，手掌松弛悬停在胸侧外缘而不接触商品；",
+    "en-US": "Insert one hand into the crown hair and lightly hold at the roots, opening the elbow upward and sideways. Raise the opposite forearm and let its relaxed hand hover outside the chest without touching the product."
+  },
+  "head": {
+    "zh-CN": "头部近正面，眼神直视、嘴唇轻启；",
+    "en-US": "Insert one hand into the crown hair and lightly hold at the roots, opening the elbow upward and sideways. Keep the head nearly frontal with direct eyes and slightly parted lips."
+  },
+  "gaze": {
+    "zh-CN": "头部近正面，眼神直视、嘴唇轻启；",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部近正面，眼神直视、嘴唇轻启；",
+    "en-US": "Keep the head nearly frontal with direct eyes and slightly parted lips."
+  },
+  "hair_state": {
+    "zh-CN": "户外或有风工作室兼容。一只手插入头顶发丝并轻握发根，肘部向侧上方展开；长发呈被风吹乱的蓬松卷度，少量发丝经过面侧。",
+    "en-US": "compatible with outdoor or wind-enabled studio settings. Insert one hand into the crown hair and lightly hold at the roots, opening the elbow upward and sideways. Hair is voluminous and wind-tousled with a few strands crossing the side of the face."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P21 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P21's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:f142c3d0ea807b8cbe7a9c0ce81b8873dfff972379f867278cb20d98d5bcdddf",
+    "card.en-US.yaml": "sha256:bfe262cfbe7b789c955d66c05bddbc965424ce6780914fc7b57b70fadb8ab44d"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P21，保留原始中英文动作描述。",
+    "en-US": "Migrate P21 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0018",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P18"
+  ],
+  "action_family": "T",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0018"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "T｜原生七分/膝上；工作室或静态户外兼容，道具关系。身体近正面并轻微错胯；一只手进入下装口袋，另一只手臂沿肩包所在一侧自然放低，肩包贴合身体；若搭配含宽檐帽则佩戴，否则用适配头饰或保持头部轮廓；头部近正面，神情平静自信；长发自然落在两侧，几乎无风。",
+    "en-US": "T | Native three-quarter or knee-up; compatible with studio or still outdoor settings; prop relationship. Keep the body near frontal with a slight hip offset. Put one hand in a bottom pocket and let the other arm descend along the shoulder-bag side while the bag stays close to the body. Wear a compatible wide-brim hat only when resolved in the outfit; otherwise use an appropriate head accessory or retain the head silhouette. Keep the head near frontal and expression calmly confident. Hair falls naturally on both sides with almost no wind."
+  },
+  "hands": {
+    "zh-CN": "一只手进入下装口袋，另一只手臂沿肩包所在一侧自然放低，肩包贴合身体；若搭配含宽檐帽则佩戴，否则用适配头饰或保持头部轮廓；",
+    "en-US": "Put one hand in a bottom pocket and let the other arm descend along the shoulder-bag side while the bag stays close to the body. Wear a compatible wide-brim hat only when resolved in the outfit;"
+  },
+  "head": {
+    "zh-CN": "若搭配含宽檐帽则佩戴，否则用适配头饰或保持头部轮廓；头部近正面，神情平静自信；",
+    "en-US": "otherwise use an appropriate head accessory or retain the head silhouette. Keep the head near frontal and expression calmly confident."
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部近正面，神情平静自信；",
+    "en-US": "Keep the head near frontal and expression calmly confident."
+  },
+  "hair_state": {
+    "zh-CN": "长发自然落在两侧，几乎无风。",
+    "en-US": "Hair falls naturally on both sides with almost no wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P18 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P18's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "e-commerce",
+    "front",
+    "t",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:1a1b41a33db1221f8d01fb1ea6a6b2d094b8304fe8f37437bafb19c13fde17c6",
+    "card.en-US.yaml": "sha256:55940cb26b2396294f8629c94038f74a0723afa4a4696d08f5756c3feaba0de4"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P18，保留原始中英文动作描述。",
+    "en-US": "Migrate P18 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

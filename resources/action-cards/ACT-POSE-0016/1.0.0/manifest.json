@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0016",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P16"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0016"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "H｜原生半身；工作室、墙面兼容。双手分别停在胯骨上方或下装腰线两侧，手腕与肘部向下形成修长线条而非高位叉腰；身体正面轻偏，重心明确；头部转向与主要髋移相反的一侧，表情清醒专注；长发自然波浪垂落，一侧发量更集中。",
+    "en-US": "H | Native half body; compatible with studio or wall. Place both hands just above the hip bones or at the two sides of the bottom waistline, with wrists and elbows descending into long lines rather than a high waist brace. Keep the body frontal with a slight angle and legible weight. Turn the head opposite the primary hip shift with an alert focused expression. Natural waves descend with more volume on one side."
+  },
+  "hands": {
+    "zh-CN": "双手分别停在胯骨上方或下装腰线两侧，手腕与肘部向下形成修长线条而非高位叉腰；",
+    "en-US": "Keep the arms and hands in the relationship defined by the complete action description, with no extra gesture."
+  },
+  "head": {
+    "zh-CN": "头部转向与主要髋移相反的一侧，表情清醒专注；",
+    "en-US": "Turn the head opposite the primary hip shift with an alert focused expression."
+  },
+  "gaze": {
+    "zh-CN": "视线遵循完整动作描述，不额外看向镜头。",
+    "en-US": "Keep the gaze defined by the complete action description and do not add camera contact."
+  },
+  "expression": {
+    "zh-CN": "头部转向与主要髋移相反的一侧，表情清醒专注；",
+    "en-US": "Turn the head opposite the primary hip shift with an alert focused expression."
+  },
+  "hair_state": {
+    "zh-CN": "长发自然波浪垂落，一侧发量更集中。",
+    "en-US": "Preserve the base hairstyle and change only strand behavior defined by the complete action description."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P16 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P16's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front-three-quarter",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:497d43faea0555fb6ce6b05380b71bef6177e7c4d38111e22fea7122949ab2cb",
+    "card.en-US.yaml": "sha256:7816ee3fc051ed08cc70cabb3e23f3cdf55a0a30de0d0daa1d4b72e8dc30bde2"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P16，保留原始中英文动作描述。",
+    "en-US": "Migrate P16 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

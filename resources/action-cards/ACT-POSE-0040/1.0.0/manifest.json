@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0040",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "B07"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0040"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "adaptive",
+  "orientation": "back",
+  "body": {
+    "zh-CN": "B｜原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。身体正背，一只手在颈侧把基础发丝完整带到同侧肩前，另一只手臂保持低位；头部随手部方向轻转但不形成露脸式回望，视线离开镜头。肩线舒展，后领、后育克、背部廓形、袖口和后下摆清晰无遮挡。",
+    "en-US": "B | Native product-detail half/knee-up framing from the complete crown to just below the rear hem. Face directly away. Use one hand at the side of the neck to move the fixed base hair fully over that shoulder toward the front; keep the other arm low. Let the head follow the hand slightly without becoming a face-revealing look-back, and keep the gaze away from camera. Open the shoulder line and reveal the rear collar, yoke, back silhouette, cuffs, and rear hem without obstruction."
+  },
+  "hands": {
+    "zh-CN": "身体正背，一只手在颈侧把基础发丝完整带到同侧肩前，另一只手臂保持低位；头部随手部方向轻转但不形成露脸式回望，视线离开镜头。",
+    "en-US": "Use one hand at the side of the neck to move the fixed base hair fully over that shoulder toward the front; keep the other arm low. Let the head follow the hand slightly without becoming a face-revealing look-back, and keep the gaze away from camera."
+  },
+  "head": {
+    "zh-CN": "原生完整头部至上衣后下摆以下的半身/膝上商品细节景别。头部随手部方向轻转但不形成露脸式回望，视线离开镜头。",
+    "en-US": "Native product-detail half/knee-up framing from the complete crown to just below the rear hem. Use one hand at the side of the neck to move the fixed base hair fully over that shoulder toward the front; Let the head follow the hand slightly without becoming a face-revealing look-back, and keep the gaze away from camera."
+  },
+  "gaze": {
+    "zh-CN": "头部随手部方向轻转但不形成露脸式回望，视线离开镜头。",
+    "en-US": "Let the head follow the hand slightly without becoming a face-revealing look-back, and keep the gaze away from camera."
+  },
+  "expression": {
+    "zh-CN": "不添加完整动作描述未规定的可见表情。",
+    "en-US": "Do not add a visible expression that the complete action description does not define."
+  },
+  "hair_state": {
+    "zh-CN": "身体正背，一只手在颈侧把基础发丝完整带到同侧肩前，另一只手臂保持低位；",
+    "en-US": "Use one hand at the side of the neck to move the fixed base hair fully over that shoulder toward the front;"
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B07 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B07's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "adaptive",
+    "b",
+    "back",
+    "e-commerce",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:b39845fd5759b0536530e5995b49c40992520ea0c5a39c8f51941e6e8d6eb50a",
+    "card.en-US.yaml": "sha256:358e7faf55fc8442c90282f1eb90d674c8cc31af1281de79242a2ef4bef8e0f6"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 B07，保留原始中英文动作描述。",
+    "en-US": "Migrate B07 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

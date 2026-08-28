@@ -1,0 +1,90 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0024",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "P24"
+  ],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0024"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "half_body",
+  "orientation": "front",
+  "body": {
+    "zh-CN": "H｜原生半身；工作室、墙面或静态户外兼容。一只手轻放在同侧肩头与锁骨外缘，手指平展，肘部向外形成柔和角度；另一只手臂沿身体自然下落；躯干正面，头部近正面直视，表情柔和、嘴唇略微分开；长发平顺微卷、均匀落肩，无明显风。",
+    "en-US": "H | Native half body; compatible with studio, wall, or still outdoor settings. Rest one hand lightly across the same-side shoulder and outer collarbone with extended fingers and a softly opened elbow. Let the other arm descend naturally. Keep the torso frontal, look nearly straight at camera with a gentle expression and slightly parted lips, and let smooth soft waves fall evenly over the shoulders without visible wind."
+  },
+  "hands": {
+    "zh-CN": "一只手轻放在同侧肩头与锁骨外缘，手指平展，肘部向外形成柔和角度；另一只手臂沿身体自然下落；",
+    "en-US": "Rest one hand lightly across the same-side shoulder and outer collarbone with extended fingers and a softly opened elbow. Let the other arm descend naturally."
+  },
+  "head": {
+    "zh-CN": "躯干正面，头部近正面直视，表情柔和、嘴唇略微分开；",
+    "en-US": "Keep the head at the angle defined by the complete action description."
+  },
+  "gaze": {
+    "zh-CN": "躯干正面，头部近正面直视，表情柔和、嘴唇略微分开；",
+    "en-US": "Keep the torso frontal, look nearly straight at camera with a gentle expression and slightly parted lips, and let smooth soft waves fall evenly over the shoulders without visible wind."
+  },
+  "expression": {
+    "zh-CN": "躯干正面，头部近正面直视，表情柔和、嘴唇略微分开；",
+    "en-US": "Keep the torso frontal, look nearly straight at camera with a gentle expression and slightly parted lips, and let smooth soft waves fall evenly over the shoulders without visible wind."
+  },
+  "hair_state": {
+    "zh-CN": "长发平顺微卷、均匀落肩，无明显风。",
+    "en-US": "Keep the torso frontal, look nearly straight at camera with a gentle expression and slightly parted lips, and let smooth soft waves fall evenly over the shoulders without visible wind."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 P24 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve P24's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "e-commerce",
+    "front",
+    "h",
+    "half-body",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "back-view",
+    "product-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:53bd2df66431267c23cb998c2963961c4bf36d439969ab8d1efb5a23cad627e8",
+    "card.en-US.yaml": "sha256:3a2a1ecb7265d4ccbc95a701ce19840579b5930fa4526d6f4f3c1b82f0fad621"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 P24，保留原始中英文动作描述。",
+    "en-US": "Migrate P24 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}

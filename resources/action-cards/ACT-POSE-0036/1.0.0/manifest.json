@@ -1,0 +1,91 @@
+{
+  "$schema": "../../../../schemas/yuancipu/modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-0036",
+  "version": "1.0.0",
+  "legacy_labels": [
+    "B03"
+  ],
+  "action_family": "B",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": [
+    "SRC-POSE-0036"
+  ],
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "native_framing": "knee_up",
+  "orientation": "back_three_quarter",
+  "body": {
+    "zh-CN": "B｜原生膝上/髋下裁切。躯干轻微背侧三分之四，双肩高度自然错开，重心稳定偏向一侧；若图3同一只包可在不遮挡商品时使用，则一侧肩臂保留轻抬的肩带关系、包体降到画外或身侧，另一只手臂低位下落；否则移除包带并保持相同肩臂几何。头部转成清楚侧面望向场外，可见侧脸时神情克制专注；基础发丝沿颈侧分开并露出后领与肩背。",
+    "en-US": "B | Native knee-up/below-hip crop. Use a slight back three-quarter torso, naturally offset shoulder heights, and stable one-sided weight. If the exact Image 3 bag can be used without hiding the product, preserve one shoulder/arm's slight strap-lifting relationship while lowering the bag to the side or below frame and letting the other arm fall low; otherwise remove the strap but retain the same shoulder-and-arm geometry. Turn the head into a clear off-frame profile with a restrained focused expression. Separate the fixed base hair along the neck to reveal the rear collar and shoulder construction."
+  },
+  "hands": {
+    "zh-CN": "若图3同一只包可在不遮挡商品时使用，则一侧肩臂保留轻抬的肩带关系、包体降到画外或身侧，另一只手臂低位下落；否则移除包带并保持相同肩臂几何。",
+    "en-US": "If the exact Image 3 bag can be used without hiding the product, preserve one shoulder/arm's slight strap-lifting relationship while lowering the bag to the side or below frame and letting the other arm fall low; otherwise remove the strap but retain the same shoulder-and-arm geometry."
+  },
+  "head": {
+    "zh-CN": "头部转成清楚侧面望向场外，可见侧脸时神情克制专注；",
+    "en-US": "Turn the head into a clear off-frame profile with a restrained focused expression. Separate the fixed base hair along the neck to reveal the rear collar and shoulder construction."
+  },
+  "gaze": {
+    "zh-CN": "头部转成清楚侧面望向场外，可见侧脸时神情克制专注；",
+    "en-US": "Turn the head into a clear off-frame profile with a restrained focused expression."
+  },
+  "expression": {
+    "zh-CN": "头部转成清楚侧面望向场外，可见侧脸时神情克制专注；",
+    "en-US": "Turn the head into a clear off-frame profile with a restrained focused expression."
+  },
+  "hair_state": {
+    "zh-CN": "基础发丝沿颈侧分开并露出后领与肩背。",
+    "en-US": "Separate the fixed base hair along the neck to reveal the rear collar and shoulder construction."
+  },
+  "core_locks": {
+    "zh-CN": [
+      "保持 B03 的原生景别和身体朝向。",
+      "手位、承重、头部/视线与发丝状态必须作为同一完整动作保留，不得拆分拼贴或镜像。"
+    ],
+    "en-US": [
+      "Preserve B03's native framing and body orientation.",
+      "Keep hand placement, weight bearing, head/gaze, and hair state as one complete action; do not splice or mirror it."
+    ]
+  },
+  "adaptable_fields": {
+    "zh-CN": [
+      "场景只可在动作卡正文明确允许的工作室、墙面或户外范围内适配。",
+      "如正文涉及道具，仅在兼容且不遮挡商品时使用；否则保留相同身体与手臂几何。"
+    ],
+    "en-US": [
+      "Adapt the setting only within the studio, wall, or outdoor range explicitly allowed by the action description.",
+      "When the description includes a prop, use it only when compatible and non-obstructive; otherwise preserve the same body and arm geometry."
+    ]
+  },
+  "compatibility_tags": [
+    "b",
+    "back-three-quarter",
+    "e-commerce",
+    "knee-up",
+    "women-tops"
+  ],
+  "exclusion_tags": [
+    "face-revealing-look-back",
+    "front-view",
+    "product-back-obstruction"
+  ],
+  "allowed_action_sets": [
+    "ASET-TOPS-001@1.0.0"
+  ],
+  "content_hashes": {
+    "card.zh-CN.yaml": "sha256:430bc018de8b38933a2549232b2ffe74b9519cea63d7aae25032ad4447fa5d9a",
+    "card.en-US.yaml": "sha256:0acd813d9570a720e9767e93f99b4449276599367ebac677dc6fd3ff547c36f6"
+  },
+  "created_at": "2026-08-28T10:00:00+08:00",
+  "updated_at": "2026-08-28T10:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "从 MP-ECOM-TOPS-001@6.0.0 影子模块无语义迁移 B03，保留原始中英文动作描述。",
+    "en-US": "Migrate B03 from the MP-ECOM-TOPS-001@6.0.0 shadow module without semantic change, preserving the original bilingual action description."
+  }
+}
