@@ -1,0 +1,29 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/impact-report.schema.json",
+  "schema_version": 1,
+  "resource_type": "modular_impact_report",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "6.2.0",
+  "parent_version": "6.1.0",
+  "changed_modules": [
+    "M40",
+    "M60"
+  ],
+  "changed_data": [
+    "source/data/shot-blueprint.json",
+    "source/data/variation-rotation.json",
+    "source/module-metadata.json"
+  ],
+  "changed_resources": [],
+  "bilingual_sync": "synced",
+  "compatibility": "none",
+  "recommended_tests": [
+    "Verify all V01-V28 deterministic pool starts.",
+    "Verify Shots 01-09 preserve their front/back and framing duties.",
+    "Verify B07 renders from ACT-POSE-0040@1.1.0 without an editable duplicate."
+  ],
+  "blockers": [],
+  "warnings": [
+    "SHADOW-01: canonical authorization remains not_requested."
+  ]
+}

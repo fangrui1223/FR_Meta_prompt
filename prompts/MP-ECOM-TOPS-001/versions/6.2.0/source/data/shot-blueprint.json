@@ -1,0 +1,18 @@
+{
+  "$schema": "../../../../../../schemas/yuancipu/modular-resources/shot-blueprint.schema.json",
+  "schema_version": 1,
+  "resource_type": "shot_blueprint",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "6.2.0",
+  "slots": [
+    {"shot_id":"01","group":"front_knee_up","framing":"complete crown to just above knees","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"joint_ht","required_visibility":["hero_top_front","primary_construction"]},
+    {"shot_id":"02","group":"front_knee_up","framing":"complete crown to just above knees","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"joint_ht","required_visibility":["hero_top_front","primary_construction"]},
+    {"shot_id":"03","group":"front_knee_up","framing":"complete crown to just above knees","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"joint_ht","required_visibility":["hero_top_front","primary_construction"]},
+    {"shot_id":"04","group":"front_knee_up","framing":"complete crown to just above knees","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"joint_ht","required_visibility":["hero_top_front","primary_construction"]},
+    {"shot_id":"05","group":"front_knee_up","framing":"complete crown to just above knees","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"joint_ht","required_visibility":["hero_top_front","primary_construction"]},
+    {"shot_id":"06","group":"back_native","framing":"native B framing; at least one of 06-07 is crown to knee-up or below rear hem","orientations":["back","back_three_quarter"],"product_view":"back","action_pool":"back_b","required_visibility":["hero_top_back","rear_neckline","rear_hem"]},
+    {"shot_id":"07","group":"back_native","framing":"native B framing; at least one of 06-07 is crown to knee-up or below rear hem","orientations":["back","back_three_quarter"],"product_view":"back","action_pool":"back_b","required_visibility":["hero_top_back","rear_neckline","rear_hem"]},
+    {"shot_id":"08","group":"front_full_body","framing":"complete crown through soles","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"front_f","required_visibility":["hero_top_front","bottom","footwear","body_proportions"]},
+    {"shot_id":"09","group":"front_full_body","framing":"complete crown through soles","orientations":["front","front_three_quarter"],"product_view":"front","action_pool":"front_f","required_visibility":["hero_top_front","bottom","footwear","body_proportions"]}
+  ]
+}

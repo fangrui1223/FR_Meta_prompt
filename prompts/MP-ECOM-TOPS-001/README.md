@@ -7,7 +7,7 @@
 
 ## 用途
 
-让具备图像理解能力的思考模型读取与下游生图模型共享的多张参考图，为同一位成年女模特和同一件女装上衣输出一组可独立使用的电商生图提示词。参考图数量、职责、机位和穿搭复用结构均由各版本清单定义；历史两图版本保持不变，6.0.0开始支持四图职责隔离，6.1.0在不改变架构的前提下优化B07背面移发动作。
+让具备图像理解能力的思考模型读取与下游生图模型共享的多张参考图，为同一位成年女模特和同一件女装上衣输出一组可独立使用的电商生图提示词。参考图数量、职责、机位和穿搭复用结构均由各版本清单定义；历史两图版本保持不变，6.0.0开始支持四图职责隔离，6.1.0优化B07背面移发动作，6.2.0在不改变提示词行为的前提下建立 hybrid modular v2 canonical 准备架构。
 
 6.0.0的四类输入职责：
 
@@ -27,15 +27,16 @@
 当前草稿：
 
 ```text
-MP-ECOM-TOPS-001@6.1.0#zh-CN
-MP-ECOM-TOPS-001@6.1.0#en-US
+MP-ECOM-TOPS-001@6.2.0#zh-CN
+MP-ECOM-TOPS-001@6.2.0#en-US
 ```
 
 ## 当前状态
 
 - 最新正式版：无
 - 推荐版本：无
-- 最新草稿：`6.1.0`
+- 最新草稿：`6.2.0`
+- `6.2.0` 当前评估证据：`untested`；完整中英文 Prompt 与 6.1.0 逐字节相等，模块仍为 `shadow`，canonical 授权为 `not_requested`
 - `6.1.0` 当前评估证据：`untested`；仅采用已验证的 `ACT-POSE-0040@1.1.0` 优化B07手势，其他契约与轮换保持兼容
 - `6.0.0` 当前评估证据：`untested`
 - `5.1.0` 当前评估证据：`untested`
@@ -48,6 +49,15 @@ MP-ECOM-TOPS-001@6.1.0#en-US
 - `2.0.0` 当前评估证据：`untested`
 - `1.0.0` 视觉运行：`RUN-20260825-002`、`RUN-20260825-003` 均完成6/6；用户确认动作、身材比例、头部尺度和部分镜头仍需修正
 - 生命周期：`draft`；需经用户确认后才能发布
+
+## 6.2.0 源架构契约
+
+- 以 `6.1.0` 为不可原地改写父版本；完整中英文 Prompt 与父版本逐字节相等，因此视觉行为、输入输出和 B07 优化均不变。
+- 使用 M10—M80 八模块：六个双语规则模块可形成待审修改；M40 由机位/轮换结构化数据渲染；M60 由精确资源锁中的动作集与41张动作卡渲染。
+- `shot-blueprint.json` 固定九机位职责，`variation-rotation.json` 固定 `V01—V28` 与24/8/7三个动作池；不再要求人工同步重复表格正文。
+- `resource-lock.json` 精确锁定 `ASET-TOPS-001@1.1.0`、41张动作卡和41个来源资产，B07继续使用 `ACT-POSE-0040@1.1.0`。
+- 元词谱和命令行只能把直接修改保存为隔离 pending change set；必须经 Codex 影响分析、双语同步、校验和新版本重建后才能进入正式版本。
+- 当前仍为 `shadow`，canonical 授权为 `not_requested`；6.2.0不是接管授权。
 
 ## 6.1.0 输出契约
 
@@ -102,9 +112,10 @@ MP-ECOM-TOPS-001@6.1.0#en-US
 - `versions/5.0.0/manifest.json`、`prompt.zh-CN.md`、`prompt.en-US.md`：33动作卡原生景别轮换历史草稿。
 - `versions/5.1.0/manifest.json`、`prompt.zh-CN.md`、`prompt.en-US.md`：历史三搭配九机位商品细节与光向修订草稿。
 - `versions/6.0.0/manifest.json`、`prompt.zh-CN.md`、`prompt.en-US.md`：四图单套穿搭与单视觉母版父草稿。
-- `versions/6.1.0/manifest.json`：当前B07指尖轻拢优化草稿版本清单。
-- `versions/6.1.0/prompt.zh-CN.md`：当前中文内容母版。
-- `versions/6.1.0/prompt.en-US.md`：当前英文语义等价优化版。
+- `versions/6.1.0/manifest.json`、`prompt.zh-CN.md`、`prompt.en-US.md`：B07指尖轻拢优化父草稿。
+- `versions/6.2.0/manifest.json`：当前 hybrid modular v2 canonical 准备草稿清单。
+- `versions/6.2.0/prompt.zh-CN.md`、`prompt.en-US.md`：当前双语完整 Prompt；与6.1.0逐字节相等。
+- `versions/6.2.0/source/`：模块、模板、结构化数据、精确资源锁及构建/同步/影响报告。
 - `CHANGELOG.md`：版本变更历史。
 
 ## 修改规则

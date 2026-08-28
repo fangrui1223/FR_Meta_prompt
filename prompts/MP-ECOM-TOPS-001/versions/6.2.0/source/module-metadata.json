@@ -1,0 +1,89 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/module-metadata.schema.json",
+  "schema_version": 1,
+  "resource_type": "module_metadata",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "6.2.0",
+  "modules": [
+    {
+      "module_id": "M10",
+      "name": "10-task-and-input.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:dcd6df197d1a7c50f131fdcfec96d702df1c4de5331a83fd4d3976670dc9a2f6",
+      "en_sha256": "sha256:2d8e048aa66d7688317082236a05b5d83310e17ff40c38c5bd9add38425a9df2",
+      "en_synced_from_zh_sha256": "sha256:dcd6df197d1a7c50f131fdcfec96d702df1c4de5331a83fd4d3976670dc9a2f6",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M20",
+      "name": "20-priority.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:a0fa2b15354141fbf94bf5a47d9b1e87bf677e0f4d21935efda718eb06f61c0f",
+      "en_sha256": "sha256:12523fe0d780b39ee2fe144eb82f81706c4ace4f3d99cd81075d6b7ec27f98ab",
+      "en_synced_from_zh_sha256": "sha256:a0fa2b15354141fbf94bf5a47d9b1e87bf677e0f4d21935efda718eb06f61c0f",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M30",
+      "name": "30-locks.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:fb896a01ae340ea87abf7b27d2ead5e08a6d394fee58210b1bf13140d3b8f72c",
+      "en_sha256": "sha256:0efd0cf65f83aa91aa5e28c261e6af958634961d457a64e38496bce9d74420f8",
+      "en_synced_from_zh_sha256": "sha256:fb896a01ae340ea87abf7b27d2ead5e08a6d394fee58210b1bf13140d3b8f72c",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M40",
+      "name": "40-rotation-and-shot-duties.md",
+      "source_kind": "template_data",
+      "editable": false,
+      "zh_sha256": "sha256:7b30718d70ef1de88cba8e20b70f38921c65d68cbe5814694fa93c84e6dfae10",
+      "en_sha256": "sha256:ecfba7cb61f83efc0c826c308657dab57330b261764bbc00b2f12f17ee936ff3",
+      "en_synced_from_zh_sha256": "sha256:7b30718d70ef1de88cba8e20b70f38921c65d68cbe5814694fa93c84e6dfae10",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M50",
+      "name": "50-action-selection-and-compatibility.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:70e99c5d4af8fe37ab2544b40ca031beb00dd375c419d234ea0f71ad2b168380",
+      "en_sha256": "sha256:4e79f9a30f487c425178a900153f01189b85ad5895846042be01450726ca982d",
+      "en_synced_from_zh_sha256": "sha256:70e99c5d4af8fe37ab2544b40ca031beb00dd375c419d234ea0f71ad2b168380",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M60",
+      "name": "60-action-cards.md",
+      "source_kind": "resource_render",
+      "editable": false,
+      "zh_sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+      "en_sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+      "en_synced_from_zh_sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M70",
+      "name": "70-shot-camera-and-realism.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:2f51eb71f36aa3301a86f8624cca9014e35047e909b18a55d034c06b63b9cab5",
+      "en_sha256": "sha256:03cfe144f5d7bcfc93ed4172984cf450010115de3d0686c9269d269208cb9c8f",
+      "en_synced_from_zh_sha256": "sha256:2f51eb71f36aa3301a86f8624cca9014e35047e909b18a55d034c06b63b9cab5",
+      "sync_state": "synced"
+    },
+    {
+      "module_id": "M80",
+      "name": "80-output-and-preflight.md",
+      "source_kind": "rule",
+      "editable": true,
+      "zh_sha256": "sha256:6e070a18be02f8bba15469aaab8653460dbc259cafebad8c3738f372c68f3a46",
+      "en_sha256": "sha256:eab27f90cbe272058e020c6e19fc8c78b2a117069e7c31134990edf8faf66ece",
+      "en_synced_from_zh_sha256": "sha256:6e070a18be02f8bba15469aaab8653460dbc259cafebad8c3738f372c68f3a46",
+      "sync_state": "synced"
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/module-metadata.schema.json",
+  "title": "Yuancipu Module Metadata",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "resource_type", "prompt_id", "version", "modules"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "module_metadata"},
+    "prompt_id": {"$ref": "./common.schema.json#/$defs/promptId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "modules": {
+      "type": "array", "minItems": 1,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["module_id", "name", "source_kind", "editable", "zh_sha256", "en_sha256", "en_synced_from_zh_sha256", "sync_state"],
+        "properties": {
+          "module_id": {"type": "string", "pattern": "^M[1-9][0-9]$"},
+          "name": {"type": "string", "minLength": 1},
+          "source_kind": {"enum": ["rule", "template_data", "resource_render"]},
+          "editable": {"type": "boolean"},
+          "zh_sha256": {"$ref": "./common.schema.json#/$defs/sha256"},
+          "en_sha256": {"$ref": "./common.schema.json#/$defs/sha256"},
+          "en_synced_from_zh_sha256": {"$ref": "./common.schema.json#/$defs/sha256"},
+          "sync_state": {"enum": ["synced", "stale", "missing", "blocked"]}
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,227 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/resource-lock.schema.json",
+  "schema_version": 1,
+  "resource_type": "resource_lock",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "6.2.0",
+  "action_set_references": [
+    "ASET-TOPS-001@1.1.0"
+  ],
+  "action_card_references": [
+    "ACT-POSE-0001@1.0.0",
+    "ACT-POSE-0002@1.0.0",
+    "ACT-POSE-0003@1.0.0",
+    "ACT-POSE-0004@1.0.0",
+    "ACT-POSE-0005@1.0.0",
+    "ACT-POSE-0006@1.0.0",
+    "ACT-POSE-0007@1.0.0",
+    "ACT-POSE-0008@1.0.0",
+    "ACT-POSE-0009@1.0.0",
+    "ACT-POSE-0010@1.0.0",
+    "ACT-POSE-0011@1.0.0",
+    "ACT-POSE-0012@1.0.0",
+    "ACT-POSE-0013@1.0.0",
+    "ACT-POSE-0014@1.0.0",
+    "ACT-POSE-0015@1.0.0",
+    "ACT-POSE-0016@1.0.0",
+    "ACT-POSE-0017@1.0.0",
+    "ACT-POSE-0018@1.0.0",
+    "ACT-POSE-0019@1.0.0",
+    "ACT-POSE-0020@1.0.0",
+    "ACT-POSE-0021@1.0.0",
+    "ACT-POSE-0022@1.0.0",
+    "ACT-POSE-0023@1.0.0",
+    "ACT-POSE-0024@1.0.0",
+    "ACT-POSE-0025@1.0.0",
+    "ACT-POSE-0026@1.0.0",
+    "ACT-POSE-0027@1.0.0",
+    "ACT-POSE-0028@1.0.0",
+    "ACT-POSE-0029@1.0.0",
+    "ACT-POSE-0030@1.0.0",
+    "ACT-POSE-0031@1.0.0",
+    "ACT-POSE-0032@1.0.0",
+    "ACT-POSE-0033@1.0.0",
+    "ACT-POSE-0034@1.0.0",
+    "ACT-POSE-0035@1.0.0",
+    "ACT-POSE-0036@1.0.0",
+    "ACT-POSE-0037@1.0.0",
+    "ACT-POSE-0038@1.0.0",
+    "ACT-POSE-0039@1.0.0",
+    "ACT-POSE-0040@1.1.0",
+    "ACT-POSE-0041@1.0.0"
+  ],
+  "source_assets": [
+    {
+      "source_asset_id": "SRC-POSE-0001",
+      "sha256": "sha256:abb8c663c77917b4d4f6d1607fab8b1407ff1957bebbf0a1d34019851401ea27"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0002",
+      "sha256": "sha256:9cf1a7be3e303bf83b40a5d89f757c8c263447beae1249e3abf1f5f942c3ac08"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0003",
+      "sha256": "sha256:6d8bd2db7e862dd9b9d97b2593f70b051cf7729699face732b72c4fd8ba09cf5"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0004",
+      "sha256": "sha256:a48876b63de6b64b67a583bf4fcc7f0db70d924b3bfbfa3c89299d56965a4350"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0005",
+      "sha256": "sha256:143a4257455f7f60a55124935c11597827b21d99eb638b6b3309b05c34bb4d37"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0006",
+      "sha256": "sha256:bf791adfc99d4973a84d88e9215744aedc7fdf47bb314e826e05f3cdb9d7ac03"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0007",
+      "sha256": "sha256:017ecc673fba3f0651fd0e2b2343872158efbb08953e44ca8cfcd30ca0ba6788"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0008",
+      "sha256": "sha256:e8492a6bfc62d383207015068a1ceed3f9d4691df5e61f4f06b9478292641c1b"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0009",
+      "sha256": "sha256:c3354545769bf073bb037101314131358cfbee3bfef33bf27f281e5f4c4cde88"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0010",
+      "sha256": "sha256:9be9b139c330283c2e730343386da1184240dfabba9508771fe32d204da9e50d"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0011",
+      "sha256": "sha256:06bd5e2596d7775d45941c2d1621f6829ec2078d9014f94bd05b8599e687fcbd"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0012",
+      "sha256": "sha256:5475d96860c54a2c10a23289f4c596b2107dd9f41e1666d88165ef2cb0bb97c4"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0013",
+      "sha256": "sha256:ef1b4a34583d15888ba7599f2e1f70c5ddb5b3ea2ccfbaef28cbb52f9c291ee6"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0014",
+      "sha256": "sha256:f134dd59773b9130d95beba948f881277c5a6ee334460841c8d57bc1b15d6db2"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0015",
+      "sha256": "sha256:36ae1233720a2fc90ecad13caa7788e737a1f379d17adbd17cf5649f0c58486b"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0016",
+      "sha256": "sha256:bd441f40fec3d3cf4add014b18484cdba6eaa216fe790fe2a3022981df8a04c8"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0017",
+      "sha256": "sha256:28f2dca291aecb104b2c432e631fe51776430932f1951b24760d952b2c45decb"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0018",
+      "sha256": "sha256:706feef690f5b837837871cb3faac4519a6d7bdc25e0c79d24369821f34f3d15"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0019",
+      "sha256": "sha256:6c7e772719d7b8ba0d02d73330ed5c013696535a6d2b24fe855a11b1c6d20405"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0020",
+      "sha256": "sha256:8097e4e7e8202de3f7fe041e58762fc187eb573ef8e37eff025e4ce75822534d"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0021",
+      "sha256": "sha256:b8ad7a9a08ba27f74e4b12d76ee57e4abc8a3e1d32513de8bb126da3dc2bcd8e"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0022",
+      "sha256": "sha256:aaa17102f2fd88b91d65cd86d6d0af9e8ed1f6e3e27175acbf7332b3c320d410"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0023",
+      "sha256": "sha256:df6c6a6b1c368139e5913a9e2cbbfeb4faf65b60b424c7d19dd2b3ccc0913f2f"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0024",
+      "sha256": "sha256:bfebf0df9d5514e2f9c8a08407711f3528482ff30b9396f3fb294aee12223437"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0025",
+      "sha256": "sha256:c74d86e3b004960105b82d070cf31661cba22c68cb9d12dd56a166608b89c7b1"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0026",
+      "sha256": "sha256:520663097f560568cca68a03535f521e94cfe44a312ac5831972937a25961ad9"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0027",
+      "sha256": "sha256:5c4020ae2a93265cff29fb2a06ce8cbcfa70aa2f164dc0bdb9370bff0f7a64e8"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0028",
+      "sha256": "sha256:7d8bf46b13a8c1cf30fd17c4b6791783a34f0906d768f6402d7e3479fa769efc"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0029",
+      "sha256": "sha256:9cb7c3ddca96bd253ba9bb61a5297b4e050aa92f00cbd8d06093e1528518e5a1"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0030",
+      "sha256": "sha256:27e10a984f99ab2e7df060e11b14ef96b7990fc8c2c0eaa2ee3c81b2775bef83"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0031",
+      "sha256": "sha256:8ec365bb086f389b8396de7cc05d7dd5ddf31dc81873fecdcbc493c8ad8558b8"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0032",
+      "sha256": "sha256:17b5f6e715882a85cea084847918115b79f0100ca5efb612fcfd45d46a1d8ec8"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0033",
+      "sha256": "sha256:3ac69089be1e500ee8a6a65d32329b80b68f3626dc3155fb03919c146a09eb1e"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0034",
+      "sha256": "sha256:280ee6f682bbdb22b2191d0c5b5ab801428adb0550d95292472b80c212cc74d6"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0035",
+      "sha256": "sha256:5509190220a964a8197d98685cfcf2b6c7dd3bdf15322b467c37f60566927c3c"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0036",
+      "sha256": "sha256:9539ad016b0cf063674e3b31ba76913e0b47c525ad26fdf3ac350db78232236f"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0037",
+      "sha256": "sha256:da17bc95d20e8e4633a8f119fac6349c5f63e199bab5dd2a9cfd5f08c19c7e8e"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0038",
+      "sha256": "sha256:d87bf53a174ca89bb25917a803d94bfdb23fdefef148ddd819225a03885e978d"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0039",
+      "sha256": "sha256:7753826aec9207cb7a4dd84ac06852b472bd6919414b03c3f9b9699ab101503c"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0040",
+      "sha256": "sha256:2f08690f14effcebfdcfdb828c203e19a08f73610125133ebdec2b527ed4b736"
+    },
+    {
+      "source_asset_id": "SRC-POSE-0041",
+      "sha256": "sha256:dd081aaa7b2b2a5e52a57d72e016101c9f484ea8b842fe69baa61fae8ccd4d39"
+    }
+  ],
+  "model_reference": null,
+  "appearance_reference": null,
+  "locked_at": "2026-08-28T11:13:11+08:00",
+  "integrity": {
+    "algorithm": "sha256",
+    "scope": "canonical-json-excluding-integrity",
+    "value": "sha256:7cbf5505b13349a6acaa3d34e7f2be4152597a0068dce729cdb1010221da937b"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/shot-blueprint.schema.json",
+  "title": "Yuancipu Shot Blueprint",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "resource_type", "prompt_id", "version", "slots"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "shot_blueprint"},
+    "prompt_id": {"$ref": "./common.schema.json#/$defs/promptId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "slots": {
+      "type": "array", "minItems": 9, "maxItems": 9,
+      "items": {
+        "type": "object", "additionalProperties": false,
+        "required": ["shot_id", "group", "framing", "orientations", "product_view", "action_pool", "required_visibility"],
+        "properties": {
+          "shot_id": {"type": "string", "pattern": "^0[1-9]$"},
+          "group": {"enum": ["front_knee_up", "back_native", "front_full_body"]},
+          "framing": {"type": "string", "minLength": 1},
+          "orientations": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+          "product_view": {"enum": ["front", "back"]},
+          "action_pool": {"enum": ["joint_ht", "back_b", "front_f"]},
+          "required_visibility": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "string", "minLength": 1}}
+        }
+      }
+    }
+  }
+}

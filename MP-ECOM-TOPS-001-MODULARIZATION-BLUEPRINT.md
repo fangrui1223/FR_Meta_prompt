@@ -1565,3 +1565,12 @@ M0-09 恢复条件固定为：补齐可核验来源图与来源关系，完成�
 - `6.1.0`资源锁同步锁定新动作集、41个精确动作卡版本和原有41个来源资产；`SRC-POSE-0040`继续保留 `ai_generated_reference` 真实来源类型。
 - 四图职责、九机位、六项锁、`V01—V28`轮换、B池八卡顺序与槽位、其他40卡正文及全部输入输出契约保持兼容。
 - 新版本模块保持 `shadow`，`canonical_authorization.state=not_requested`；本轮不发布、不推荐、不切换canonical、不删除或覆盖历史。
+
+### 35.18 MP-ECOM-TOPS-001@6.2.0 hybrid modular v2 接管准备
+
+- 以 `MP-ECOM-TOPS-001@6.1.0#zh-CN` / `#en-US` 为不可原地改写父版本，新建同步草稿 `MP-ECOM-TOPS-001@6.2.0#zh-CN` 与 `#en-US`。本版只迭代源架构，不改变 Prompt 语义或视觉行为。
+- M10—M80继续作为逻辑模块边界。M10/M20/M30/M50/M70/M80是可形成 pending change set 的双语规则模块；M40由双语模板和 `shot-blueprint.json` / `variation-rotation.json` 生成；M60由精确资源锁中的动作卡 YAML 生成。
+- `shot-blueprint.json` 固定01—09职责，`variation-rotation.json` 固定 `V01—V28`、24/8/7池及公式。41卡仍来自 `ASET-TOPS-001@1.1.0`，B07精确采用 `ACT-POSE-0040@1.1.0`。
+- 构建器新增 Schema、资源锁完整性复算、双语同步哈希、直接编辑和影响检查；`BUILD-20260828-010` 中英文均与6.1.0逐字节相等，blocker为0。
+- 用户通过元词谱表单或命令行保存时，只创建 `.fr-meta-prompt/yuancipu/pending/CHANGE-*`；Codex随后负责影响建议、中文母版修改、英文语义同步、校验和不可变新版本重建。保存动作本身不得写正式版本或注册表。
+- 当前明确保持 `modular_state=shadow` 与 `canonical_authorization.state=not_requested`。只有持续验证通过并由用户届时单独授权，才允许在未来版本中把模块源码切换为唯一 canonical 母版、把完整 Prompt 固定为构建产物。

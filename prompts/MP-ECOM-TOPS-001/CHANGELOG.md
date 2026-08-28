@@ -1,6 +1,38 @@
 # CHANGELOG
 
 本文件记录 `MP-ECOM-TOPS-001` 的版本变化。中文 `zh-CN` 为内容母版，英文 `en-US` 与其保持语义等价。
+
+## [6.2.0] — 2026-08-28
+
+### 状态
+
+- Lifecycle: `draft`
+- Initial evaluation evidence: `untested`
+- Parent version: `6.1.0`
+- Stable references: `MP-ECOM-TOPS-001@6.2.0#zh-CN`、`MP-ECOM-TOPS-001@6.2.0#en-US`
+- Source state: `shadow`; canonical authorization: `not_requested`
+
+### 变更原因
+
+- `6.1.0` 已证明八模块可以无损重建，但 M40 的九机位/轮换事实与 M60 的41张动作卡仍以可编辑 Markdown 副本存在，容易与资源库或数据表发生漂移。
+- 用户需要在元词谱中直接修改正式模块内容，但任何手动保存都必须先成为待审变更，由 Codex 给出影响、同步双语并重建新版本。
+- 最终目标是模块源码成为唯一 canonical 母版、完整 Prompt 只由构建器生成；在效果验证完成前必须保留双轨 shadow，不能提前接管。
+
+### 已解决
+
+- 新增 hybrid modular v2 包：M10—M80保持固定顺序；六个规则模块可编辑，M40改由双语模板与结构化机位/轮换数据生成，M60改由精确资源锁中的动作卡 YAML 生成。
+- 新增 `shot-blueprint.json` 与 `variation-rotation.json`，机械验证9个机位、`V01—V28`、24卡 H/T 池、8卡 B 池和7卡 F 池。
+- `resource-lock.json` 精确锁定 `ASET-TOPS-001@1.1.0`、41张动作卡和41个来源资产；B07沿用已验证的 `ACT-POSE-0040@1.1.0`，不在模块中维护第二份可编辑定义。
+- 新增 per-module 中英文同步哈希、结构化影响报告、完整 Prompt 直接编辑检测、待审变更集 Schema、命令行入口及元词谱表单入口。
+- 待审变更只写入 Git 忽略的隔离目录，不改正式版本、Prompt 或注册表；后续由 Codex执行影响分析、英文语义同步、创建不可变后续版本并重建。
+- `BUILD-20260828-010` 中英文构建结果均与父版本逐字节相等，资源锁完整性复算通过，`direct_edit_detected=false`、`blockers=[]`、`validation_state=passed`。
+
+### 兼容性
+
+- Prompt 行为变化：无。四图职责、九机位、六项锁、`V01—V28`、三个动作池、41卡顺序、B07优化、输入输出格式及全部视觉规则与6.1.0一致。
+- 维护接口变化：新增 v2 Schema、构建器、pending change set 与旁路报告；旧版本与 v1 shadow 包保持不变。
+- 没有发布、设置推荐版本、切换 canonical、覆盖父版本或删除历史。
+
 ## [6.1.0] — 2026-08-28
 
 ### 状态

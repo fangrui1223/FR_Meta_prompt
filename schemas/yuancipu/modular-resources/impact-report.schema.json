@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/modular-resources/impact-report.schema.json",
+  "title": "Yuancipu Modular Impact Report",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "resource_type", "prompt_id", "version", "parent_version", "changed_modules", "changed_data", "changed_resources", "bilingual_sync", "compatibility", "recommended_tests", "blockers", "warnings"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "resource_type": {"const": "modular_impact_report"},
+    "prompt_id": {"$ref": "./common.schema.json#/$defs/promptId"},
+    "version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "parent_version": {"$ref": "./common.schema.json#/$defs/semanticVersion"},
+    "changed_modules": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "changed_data": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "changed_resources": {"type": "array", "uniqueItems": true, "items": {"type": "string", "minLength": 1}},
+    "bilingual_sync": {"enum": ["synced", "stale", "blocked"]},
+    "compatibility": {"enum": ["none", "patch", "minor", "major"]},
+    "recommended_tests": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "blockers": {"type": "array", "items": {"type": "string", "minLength": 1}},
+    "warnings": {"type": "array", "items": {"type": "string", "minLength": 1}}
+  }
+}
