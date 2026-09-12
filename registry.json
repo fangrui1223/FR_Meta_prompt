@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-11",
+  "updated_at": "2026-09-12",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -129,7 +129,7 @@
       "latest_release": null,
       "recommended_version": null,
       "latest_draft": "7.2.1",
-      "current_evaluation_evidence_status": "untested",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "target_models": [
         "multimodal reasoning models",
         "reference-image-capable image-generation models"
@@ -287,6 +287,19 @@
       "reference_count": 4,
       "path": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0",
       "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0/reference-board.jpg"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-005",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "created_at": "2026-09-12",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_signature_version": 2,
+      "reference_signature": "f4484e682781230d4b1543221286ac58116f7be907ef4dce393081d104bcbe5a",
+      "reference_count": 5,
+      "path": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0/reference-board.jpg"
     }
   ],
   "evaluation_runs": [
@@ -472,6 +485,30 @@
       "coverage": 1.0,
       "contact_sheet": "evaluations/runs/RUN-20260824-002/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260824-002"
+    },
+    {
+      "run_id": "RUN-20260912-002",
+      "created_at": "2026-09-12",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.2.1#en-US",
+      "case_reference": "CASE-ECOM-TOPS-005@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "unparsed",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "coverage": 1.0,
+      "contact_sheet": "evaluations/runs/RUN-20260912-002/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260912-002"
     }
   ],
   "comparisons": []

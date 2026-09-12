@@ -1,0 +1,98 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260912-002",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-12T12:56:09+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_count": 9,
+    "contract_total": 9,
+    "ratio": 1.0
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": 31,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "Color blocking, zipper structure, ribbing and overall product identity are stable, but all nine shots reduce Image 5's exaggerated wide cocoon/balloon envelope to a conventional roomy track-jacket fit."
+    },
+    "identity_and_body": {
+      "score": 14,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "Identity and slender long-leg proportions remain recognizable, but facial skin is repeatedly waxy and over-smoothed with weak localized pores, vellus hair, tonal irregularity and microcontrast."
+    },
+    "styling_consistency": {
+      "score": 14,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "The white inner top, faded wide jeans, shoes and denim bag remain coherent across the batch, with only pose-appropriate accessory visibility changes."
+    },
+    "cross_image_consistency": {
+      "score": 8,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "The studio, palette, outfit and product construction are consistent; however, perceived garment width changes by pose, closure state and front/back view."
+    },
+    "pose_coverage_and_visibility": {
+      "score": 9,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "The nine-shot role structure and pose diversity are usable, but several contact or open-front poses compress the garment and do not preserve the intended free-side volume."
+    },
+    "photographic_style": {
+      "score": 2,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "The high-key studio is clean and coherent, but the facial surface reads as synthetic porcelain/CGI rather than an unretouched photograph."
+    }
+  },
+  "totals": {
+    "raw_score": 78,
+    "applicable_max_score": 100,
+    "normalized_score_100": 78
+  },
+  "issue_tags": [
+    "worn-fit-under-transferred",
+    "oversized-silhouette-normalized",
+    "pose-induced-volume-collapse",
+    "skin-over-smoothed",
+    "synthetic-identity-surface",
+    "high-key-microcontrast-loss"
+  ],
+  "per_shot_notes": {
+    "01": "Sleeves read somewhat roomy, but the torso still follows the body and reveals the waist; facial skin is waxy.",
+    "02": "Crossed arms compress the garment into a generic loose fit; the requested realistic skin texture is not visibly achieved.",
+    "03": "Open front panels fall narrow and straight; one raised sleeve keeps more volume, while the face remains porcelain-smooth.",
+    "04": "Clearest fit failure: slight waist shaping and ordinary shoulder, armhole and sleeve capacity make it read as a standard track jacket.",
+    "05": "Pose and styling are usable, but the jacket is only moderately roomy and skin texture is uniformly smooth.",
+    "06": "Closest back-view width in the batch, yet back width, sleeve volume and hem gathering still fall short of Image 5.",
+    "07": "Full back view becomes narrow and conventional; both body and sleeves lose the reference's oversized envelope.",
+    "08": "Open full-body view collapses the front panels toward the torso and loses the reference's transverse volume.",
+    "09": "Closed full-body view reads as a standard sports jacket; cocoon width, low armhole capacity and sleeve-to-cuff contrast are insufficient, and skin remains synthetic."
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Only one complete run is available for this prompt/case combination."
+  },
+  "recommendation": "needs-revision",
+  "summary": "The batch is structurally coherent and usable, but Image 5's exaggerated oversized worn-fit is consistently normalized into a conventional roomy silhouette. Skin realism is also below target due to weak repeated rendering constraints, the smooth synthetic surface signal in Image 1, and high-key fill that suppresses microcontrast."
+}
