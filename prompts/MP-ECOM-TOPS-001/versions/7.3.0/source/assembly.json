@@ -1,0 +1,51 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/prompt-source-package.schema.json",
+  "schema_version": 1,
+  "resource_type": "prompt_source_package",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.3.0",
+  "modular_state": "shadow",
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "ordered_modules": {
+    "zh-CN": [
+      "source/modules/zh-CN/10-task-and-input.md",
+      "source/modules/zh-CN/20-priority.md",
+      "source/modules/zh-CN/30-locks.md",
+      "source/modules/zh-CN/40-rotation-and-shot-duties.md",
+      "source/modules/zh-CN/50-action-selection-and-compatibility.md",
+      "source/modules/zh-CN/60-action-cards.md",
+      "source/modules/zh-CN/70-shot-camera-and-realism.md",
+      "source/modules/zh-CN/80-output-and-preflight.md"
+    ],
+    "en-US": [
+      "source/modules/en-US/10-task-and-input.md",
+      "source/modules/en-US/20-priority.md",
+      "source/modules/en-US/30-locks.md",
+      "source/modules/en-US/40-rotation-and-shot-duties.md",
+      "source/modules/en-US/50-action-selection-and-compatibility.md",
+      "source/modules/en-US/60-action-cards.md",
+      "source/modules/en-US/70-shot-camera-and-realism.md",
+      "source/modules/en-US/80-output-and-preflight.md"
+    ]
+  },
+  "structured_data_files": [
+    "source/module-map.json"
+  ],
+  "resource_lock_file": "source/resource-lock.json",
+  "generated_artifacts_file": "source/generated-artifacts.json",
+  "builder_contract_version": "1.0.0",
+  "baseline_mode": "byte_equal",
+  "baseline_hashes": {
+    "zh-CN": "sha256:cda064b74cc6abb80229cd5f2ba82130445ab4e8c10829903a9b97f930fe6e84",
+    "en-US": "sha256:40e837dd99dba95ae6151222296a1d7aa0aa548cc840674f126fa3145f019545"
+  },
+  "canonical_authorization": {
+    "state": "not_requested",
+    "decided_at": null
+  },
+  "created_at": "2026-09-12T10:00:00+08:00",
+  "updated_at": "2026-09-12T17:32:34.0998775+08:00"
+}

@@ -1,0 +1,125 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.3.0",
+  "line_count_per_language": 394,
+  "newline_profile": {
+    "zh-CN": {
+      "lf_only": 394,
+      "crlf": 0,
+      "crlf_after_lines": []
+    },
+    "en-US": {
+      "lf_only": 394,
+      "crlf": 0,
+      "crlf_after_lines": []
+    }
+  },
+  "known_blockers": [],
+  "modules": [
+    {
+      "name": "10-task-and-input.md",
+      "start_line": 1,
+      "end_line": 19,
+      "zh-CN": {
+        "byte_length": 3987,
+        "sha256": "sha256:765a659326471acdd4b69e6293792e503109735a7952bdce5fb61226b39f9f9a"
+      },
+      "en-US": {
+        "byte_length": 4624,
+        "sha256": "sha256:2c9fb7fb5c978e96edd5c7300cc1cae5ca27480bce4990bb25f9ffd161737ee7"
+      }
+    },
+    {
+      "name": "20-priority.md",
+      "start_line": 20,
+      "end_line": 34,
+      "zh-CN": {
+        "byte_length": 1177,
+        "sha256": "sha256:29eeb31b5b3ce6f45074894c9d92738e4a5af2995f7a412989cb36c96dffe6bc"
+      },
+      "en-US": {
+        "byte_length": 1235,
+        "sha256": "sha256:14e6789c9bf656460bf694479778e0fd81c6ee9bb070f0c55fce5e0863cdb5d6"
+      }
+    },
+    {
+      "name": "30-locks.md",
+      "start_line": 35,
+      "end_line": 66,
+      "zh-CN": {
+        "byte_length": 7781,
+        "sha256": "sha256:31deaa33e9824370b82a970d4470fa2c8262f9eb4d0a48745e51801270b23f88"
+      },
+      "en-US": {
+        "byte_length": 8711,
+        "sha256": "sha256:323be8da5d41e346d8cc3d4f7bbb1df5901d9f3abc7093288712d94efbb3d778"
+      }
+    },
+    {
+      "name": "40-rotation-and-shot-duties.md",
+      "start_line": 67,
+      "end_line": 94,
+      "zh-CN": {
+        "byte_length": 4235,
+        "sha256": "sha256:04d6beae217dd7ac10071911c506516acea3a867e8c5d9f783be1200c60db3c4"
+      },
+      "en-US": {
+        "byte_length": 5083,
+        "sha256": "sha256:63a1ccdc3ca184ed35c6654fe4dbcb471a946036f366f0cba35d5866f036862d"
+      }
+    },
+    {
+      "name": "50-action-selection-and-compatibility.md",
+      "start_line": 95,
+      "end_line": 124,
+      "zh-CN": {
+        "byte_length": 4960,
+        "sha256": "sha256:5661592902c6bf6068b5c11d2ebe2ac0e497ea81e930c6306607b5c497abed62"
+      },
+      "en-US": {
+        "byte_length": 6217,
+        "sha256": "sha256:5e3b474357120a53ddf4f984d9e14c23bb711b91369c9dba74ab89b45dfc76ba"
+      }
+    },
+    {
+      "name": "60-action-cards.md",
+      "start_line": 125,
+      "end_line": 293,
+      "zh-CN": {
+        "byte_length": 18028,
+        "sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c"
+      },
+      "en-US": {
+        "byte_length": 23857,
+        "sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1"
+      }
+    },
+    {
+      "name": "70-shot-camera-and-realism.md",
+      "start_line": 294,
+      "end_line": 333,
+      "zh-CN": {
+        "byte_length": 5055,
+        "sha256": "sha256:54374191275371d3bde9dd3be889c0a791d4ae2121b02fd56406f06cba060b36"
+      },
+      "en-US": {
+        "byte_length": 6179,
+        "sha256": "sha256:34a9a9cb7c309674a578d3f0cc83cef045c66a744291cf516751b5e72411e095"
+      }
+    },
+    {
+      "name": "80-output-and-preflight.md",
+      "start_line": 334,
+      "end_line": 394,
+      "zh-CN": {
+        "byte_length": 5528,
+        "sha256": "sha256:7645be5533036ae3178ab4bb6563175247861c5affc1bd28fecfbb010830029a"
+      },
+      "en-US": {
+        "byte_length": 6358,
+        "sha256": "sha256:5d27c6ca1b7d1cd46f7d59eb9b25bd5716942d8e9d25dd080d5fb68483f8809f"
+      }
+    }
+  ]
+}

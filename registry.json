@@ -128,8 +128,8 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "7.2.1",
-      "current_evaluation_evidence_status": "full-visual-tested",
+      "latest_draft": "7.3.0",
+      "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
         "reference-image-capable image-generation models"
@@ -235,6 +235,13 @@
           "created_at": "2026-09-12",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.2.1",
           "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.2.1/manifest.json"
+        },
+        {
+          "version": "7.3.0",
+          "status": "draft",
+          "created_at": "2026-09-12",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/7.3.0",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.3.0/manifest.json"
         }
       ]
     }
