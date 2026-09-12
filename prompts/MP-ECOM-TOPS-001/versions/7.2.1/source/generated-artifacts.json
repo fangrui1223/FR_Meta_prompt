@@ -1,0 +1,61 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/generated-artifacts.schema.json",
+  "schema_version": 1,
+  "resource_type": "generated_artifacts",
+  "build_id": "BUILD-20260912-001",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.2.1",
+  "builder_version": "1.0.0",
+  "input_hashes": {
+    "source/assembly.json": "sha256:cdfa2e2bd4489781975db5892cc1adffecbb016213ffb6d88a4069a4f3b70f27",
+    "source/module-map.json": "sha256:690b98f38da0d46bad94b9cfe59bbbcfed49b969e49d2d882c028e572dd98ecc",
+    "source/resource-lock.json": "sha256:52c825dcc02abfd90edc2265f859b36a04e0f70a37a40312a0a318413750a2af",
+    "source/modules/zh-CN/10-task-and-input.md": "sha256:873e79d5a8c3e7c6c9b1d86a7129305278770f545298bfd766c3ad616525e9cf",
+    "source/modules/zh-CN/20-priority.md": "sha256:f62af1142da7c59f5fcde39e0c4ec4cd1b9e86d23062c770c6f7aff8bb3917f6",
+    "source/modules/zh-CN/30-locks.md": "sha256:290c8e8211df1a162f640d5260127ce6aabe8d6dbf5376a522f66cdb0a172214",
+    "source/modules/zh-CN/40-rotation-and-shot-duties.md": "sha256:94e8f1faf4a87209dab04c0cd243e213c71ab94b0e3e9d7852e0ffbb6aafad0c",
+    "source/modules/zh-CN/50-action-selection-and-compatibility.md": "sha256:afb8821d9bd07f12ad0a44bb5491b805be110f92e8d2f055ef99160ce72fcb4a",
+    "source/modules/zh-CN/60-action-cards.md": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+    "source/modules/zh-CN/70-shot-camera-and-realism.md": "sha256:18ae71fa98231b5d5f7efbc3d7a84578fe2d7d55b4cc17cf361d0014f12023f0",
+    "source/modules/zh-CN/80-output-and-preflight.md": "sha256:a9bfd5eace85ce650ac9a6c49f2faf2480326efeb5d8f2453a012cb29aa2a9fb",
+    "source/modules/en-US/10-task-and-input.md": "sha256:77c66b70244b991a1944c7a25c5d95294d32347e7baa9faa8f6dca5c9038aa3c",
+    "source/modules/en-US/20-priority.md": "sha256:70dab4b1ff6fb0cd8a4e1823206280f5bf1c2dd3e27bb4df16efacf672863674",
+    "source/modules/en-US/30-locks.md": "sha256:624c13e1a093b92b08788f6dc4204c69e559c86a3c9f2d5aea4be53257db2d42",
+    "source/modules/en-US/40-rotation-and-shot-duties.md": "sha256:18df087710adbce9b1aa04c99d7f1e7bf4f86e0949c17d2907c82003aa7360de",
+    "source/modules/en-US/50-action-selection-and-compatibility.md": "sha256:493b882ab16b3e6ff8368c4c80688ae13dc6297de4463b184175714c00caf8e8",
+    "source/modules/en-US/60-action-cards.md": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+    "source/modules/en-US/70-shot-camera-and-realism.md": "sha256:88767ee3beeb393bdf0885dea9c714ffcbf72485a9ed2b2c8705bc3be6e5b72a",
+    "source/modules/en-US/80-output-and-preflight.md": "sha256:6604521b181e42eb0891fc8280578a1f7c94a1c1d83c54af20da505a3ef65008"
+  },
+  "artifacts": {
+    "zh-CN": {
+      "path": ".fr-meta-prompt/yuancipu/builds/MP-ECOM-TOPS-001/7.2.1/BUILD-20260912-001/prompt.zh-CN.md",
+      "byte_length": 47269,
+      "sha256": "sha256:4057bb1142a95bc26b7fd7c78cb6d58150b025598a34854cc50da150701e4169"
+    },
+    "en-US": {
+      "path": ".fr-meta-prompt/yuancipu/builds/MP-ECOM-TOPS-001/7.2.1/BUILD-20260912-001/prompt.en-US.md",
+      "byte_length": 58941,
+      "sha256": "sha256:2660b2870d0766569479523ab9cae98b2cf167fe7c4388c13a3b2d6b2be5f18d"
+    }
+  },
+  "generated_at": "2026-09-12T09:42:10.3639795+08:00",
+  "validation_state": "passed",
+  "direct_edit_detected": false,
+  "baseline_comparison": {
+    "mode": "byte_equal",
+    "state": "exact",
+    "expected_hashes": {
+      "zh-CN": "sha256:4057bb1142a95bc26b7fd7c78cb6d58150b025598a34854cc50da150701e4169",
+      "en-US": "sha256:2660b2870d0766569479523ab9cae98b2cf167fe7c4388c13a3b2d6b2be5f18d"
+    },
+    "actual_hashes": {
+      "zh-CN": "sha256:4057bb1142a95bc26b7fd7c78cb6d58150b025598a34854cc50da150701e4169",
+      "en-US": "sha256:2660b2870d0766569479523ab9cae98b2cf167fe7c4388c13a3b2d6b2be5f18d"
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "EOL-BASELINE-01: mixed LF/CRLF byte layout is preserved intentionally."
+  ]
+}

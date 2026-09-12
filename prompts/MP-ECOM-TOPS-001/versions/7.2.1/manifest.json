@@ -1,0 +1,237 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.2.1",
+  "status": "draft",
+  "created_at": "2026-09-12",
+  "parent_version": "7.2.0",
+  "title": {
+    "zh-CN": "五图拉链子部件增强与背面20°硬上限女装上衣电商元提示词",
+    "en-US": "Five-Reference Zipper-Component and 20-Degree Back-Head-Limit Women's Top E-commerce Meta Prompt"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "input_contract": {
+    "reference_count": 5,
+    "all_references_visible_to_both_models": true,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only",
+      "image_5": "worn_fit_only"
+    },
+    "batch_variation_code_required": true,
+    "batch_variation_code_format": "BATCH_VARIATION_CODE: V01 through BATCH_VARIATION_CODE: V28",
+    "missing_or_invalid_input_behavior": "images_1_to_4_missing_or_unusable_image_5_missing_or_invalid_variation_code_then_one_short_error_sentence_and_stop",
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "each_prompt_is_generated_with_all_five_images": true,
+    "incomplete_image_5_behavior": "visible_evidence_first_conservative_completion_one_shared_completion_across_all_nine"
+  },
+  "output_contract": {
+    "standalone_prompt_count": 9,
+    "single_paragraph_per_prompt": true,
+    "aspect_ratio": "3:4",
+    "single_image_per_prompt": true,
+    "response_mode": "selected_prompt_blocks_only",
+    "cross_prompt_references_allowed": false,
+    "shot_map": {
+      "01-05": "complete crown to just above knees, distinct H/T actions",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    }
+  },
+  "consistency_contract": {
+    "six_locks_repeated_verbatim": [
+      "identity",
+      "body_and_carriage",
+      "base_hairstyle",
+      "hero_top_product_and_fit",
+      "complete_outfit",
+      "fixed_visual_master"
+    ],
+    "same_adult_model_across_all_prompts": true,
+    "approximate_height_cm": 172,
+    "head_to_body_ratio": "1:7.5",
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "4:6",
+    "slender_waist_long_legs_and_natural_head_scale_required": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "action_bound_hair_state_may_vary": true
+  },
+  "product_and_look_contract": {
+    "asymmetric_details_may_be_mirrored": false,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "distinct_complete_looks": 1,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "hero_top_state_may_vary_nondestructively": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "abc_look_groups_removed": true,
+    "image_2_product_appearance_and_construction_locked": true,
+    "image_5_is_only_worn_fit_authority": true,
+    "hero_top_fit_master_shared_across_all_nine_and_all_views": true,
+    "fit_master_fields": [
+      "garment_length_and_body_landmark",
+      "overall_silhouette",
+      "chest_waist_hem_ease",
+      "shoulder_line_and_drop",
+      "sleeve_length_and_volume",
+      "body_and_hem_width",
+      "perceived_size"
+    ],
+    "qualifying_bottom_fit_transfer": "same_category_and_same_worn_layer_only",
+    "incomplete_fit_reference_completion": "visible_evidence_first_conservative_and_identical_across_all_nine",
+    "image_5_non_fit_role_leakage_allowed": false,
+    "image_2_is_only_product_appearance_and_construction_authority": true,
+    "batch_product_dna_required": true,
+    "product_dna_source": "image_2_only",
+    "product_scan_passes": [
+      "global_silhouette_construction_and_front_back",
+      "zone_by_zone_microdetail"
+    ],
+    "product_component_zones": [
+      "body_ground",
+      "outer_and_rear_outer_collar",
+      "inner_collar_lining_under_collar",
+      "placket_or_zipper_and_hardware",
+      "shoulder_and_sleeve",
+      "panels_topstitching_piping",
+      "cuffs",
+      "pockets_and_trim",
+      "hem_and_ribbing",
+      "embroidery_or_marks",
+      "front_back_and_asymmetry"
+    ],
+    "component_color_material_boundary_map_required": true,
+    "outer_inner_component_separation_required": true,
+    "all_structurally_critical_anchors_required": true,
+    "high_risk_anchor_guidance": "typically_8_to_12_not_a_hard_quota",
+    "image_5_appearance_conflict_list_required": true,
+    "generic_image_5_fit_only_disclaimer_sufficient": false,
+    "state_view_visible_component_map_required": true,
+    "shot_visible_product_checksum_anchor_count": "3-6",
+    "concrete_product_dna_frontloaded_within_prompt_fraction": 0.2,
+    "hidden_component_repetition_allowed": false,
+    "inner_color_may_spread_to_outer_component": false,
+    "zipper_scan_zones": [
+      "neckline_or_top",
+      "center",
+      "hem_or_bottom"
+    ],
+    "two_way_zipper_slider_count_and_placement_preserved": true,
+    "collective_zipper_color_labels_allowed": false,
+    "zipper_subcomponent_color_propagation_allowed": false,
+    "zipper_dna_required": true,
+    "zipper_subcomponents": [
+      "tape",
+      "teeth_or_coil",
+      "slider_body",
+      "pull_tab",
+      "top_stop",
+      "bottom_stop"
+    ],
+    "zipper_subcomponent_independent_color_material_count_position_boundary_and_confidence_required": true,
+    "uncertain_zipper_teeth_or_tape_inference": "visible_image_2_evidence_only_never_infer_from_pull_stitching_piping_or_image_5",
+    "zipper_accent_color_scope": "only_the_exact_image_2_subcomponent"
+  },
+  "fixed_visual_master_contract": {
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true,
+    "background_replacement_allowed": false,
+    "horizontal_light_mirroring_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "airflow_equipment_visible": false,
+    "abc_scene_groups_removed": true
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": true,
+    "pseudo_random_fallback_allowed": false,
+    "joint_H_T_pool": {
+      "card_count": 24,
+      "shot_count": 5,
+      "start_formula": "((n-1)*5 mod 24)+1"
+    },
+    "back_B_pool": {
+      "card_count": 8,
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 8)+1",
+      "second_shot_offset": 3
+    },
+    "front_readable_F_pool": {
+      "cards": [
+        "P05",
+        "P25",
+        "P29",
+        "P30",
+        "P31",
+        "P32",
+        "P33"
+      ],
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 7)+1",
+      "second_shot_offset": 2
+    },
+    "adjacent_code_same_shot_repetition": "avoid whenever compatibility permits"
+  },
+  "controlled_action_contract": {
+    "inherited_main_action_cards": 33,
+    "dedicated_back_action_cards": 8,
+    "new_back_cards_from_user_references": 6,
+    "retained_distinct_5_1_back_cards": [
+      "R2",
+      "R4"
+    ],
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "H_limited_completion_to_knee_up_allowed": true,
+    "H_completion_below_knees_or_feet_allowed": false,
+    "B_native_framing_preserved": true,
+    "hair_touch_actions_max_per_batch": 2,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "real_bottom_pocket_filter_required": true,
+    "short_skirt_default_pocket_state": "no_confirmed_usable_functional_pocket",
+    "pocket_may_be_added_to_fit_action": false,
+    "back_action_source_prompt": "MP-ECOM-TOPS-001@6.1.0#zh-CN",
+    "back_action_set_reference": "ASET-TOPS-001@1.1.0",
+    "back_gaze_at_camera_allowed": false,
+    "back_b07_reference": "ACT-POSE-0040@1.1.0",
+    "face_revealing_look_back_allowed": false,
+    "max_back_head_yaw_relative_to_torso_degrees": 20,
+    "added_back_torso_twist_allowed": false,
+    "back_head_yaw_limit_type": "hard_upper_bound",
+    "back_head_visual_check": "rear_head_and_rear_side_contour_dominant_no_readable_full_side_profile",
+    "looser_card_wording_override": "reduce_head_angle_only_preserve_native_torso_gesture_weight_expression_and_hair"
+  },
+  "camera_contract": {
+    "shots_01_05_equivalent_focal_length_mm": "45-70",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "head_enlargement_allowed": false
+  },
+  "realism_contract": {
+    "photorealistic_commercial_fashion_photography": true,
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Patch draft based on MP-ECOM-TOPS-001@7.2.0 and user feedback from RUN-20260912-001 Shot 06. It tightens the back-view horizontal head-yaw limit from about 30 degrees to a hard maximum of 20 degrees, requires the rear head and rear-side contour to remain dominant with no readable full side profile, and makes the hard cap override looser qualitative card wording while preserving each native B-card torso, gesture, weight, expression, and hair state. All product, fit, outfit, Image 4 visual-master, action-card text, pool order, and V01-V28 rotation rules remain unchanged.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:4057bb1142a95bc26b7fd7c78cb6d58150b025598a34854cc50da150701e4169",
+    "prompt.en-US.md": "sha256:2660b2870d0766569479523ab9cae98b2cf167fe7c4388c13a3b2d6b2be5f18d"
+  }
+}
