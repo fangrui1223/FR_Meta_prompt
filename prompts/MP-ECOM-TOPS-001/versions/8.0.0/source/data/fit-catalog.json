@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "8.0.0",
+  "default_reference_artifact_fit": "FIT-TOPS-BASE-001@1.0.0",
+  "first_reference_based_fit_status": "awaiting_user_reference",
+  "cards": [
+    {
+      "fit_reference": "FIT-TOPS-BASE-001@1.0.0",
+      "path": "resources/fit-cards/FIT-TOPS-BASE-001/1.0.0/manifest.json",
+      "sha256": "sha256:fd30e6e9ff581a580dbabfe75a75986c222add4983d352417ae160bbe60a8481"
+    }
+  ]
+}

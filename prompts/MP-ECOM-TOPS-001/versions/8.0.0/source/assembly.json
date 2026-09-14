@@ -1,0 +1,114 @@
+{
+  "schema_version": 3,
+  "resource_type": "prompt_source_package",
+  "architecture": "batch_compiled_modular_v3",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "8.0.0",
+  "parent_version": "6.2.0",
+  "modular_state": "canonical",
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "canonical_authorization": {
+    "state": "approved",
+    "decided_at": "2026-09-14",
+    "scope": "New 8.0.0 source package only; user confirmed execution after reviewing the full proposal."
+  },
+  "ordered_modules": {
+    "zh-CN": [
+      "source/modules/zh-CN/10-task-and-input.md",
+      "source/modules/zh-CN/20-decision-workflow.md",
+      "source/modules/zh-CN/30-product-structure.md",
+      "source/modules/zh-CN/35-batch-facts.md",
+      "source/modules/zh-CN/38-fit-resolution.md",
+      "source/modules/zh-CN/40-shot-and-rotation.md",
+      "source/modules/zh-CN/50-action-compatibility.md",
+      "source/modules/zh-CN/60-action-cards.md",
+      "source/modules/zh-CN/70-camera-and-realism.md",
+      "source/modules/zh-CN/80-output-contract.md",
+      "source/modules/zh-CN/90-self-check.md"
+    ],
+    "en-US": [
+      "source/modules/en-US/10-task-and-input.md",
+      "source/modules/en-US/20-decision-workflow.md",
+      "source/modules/en-US/30-product-structure.md",
+      "source/modules/en-US/35-batch-facts.md",
+      "source/modules/en-US/38-fit-resolution.md",
+      "source/modules/en-US/40-shot-and-rotation.md",
+      "source/modules/en-US/50-action-compatibility.md",
+      "source/modules/en-US/60-action-cards.md",
+      "source/modules/en-US/70-camera-and-realism.md",
+      "source/modules/en-US/80-output-contract.md",
+      "source/modules/en-US/90-self-check.md"
+    ]
+  },
+  "module_sources": {
+    "10-task-and-input.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "20-decision-workflow.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "30-product-structure.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "35-batch-facts.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "38-fit-resolution.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "40-shot-and-rotation.md": {
+      "kind": "generated",
+      "editable": false
+    },
+    "50-action-compatibility.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "60-action-cards.md": {
+      "kind": "generated",
+      "editable": false
+    },
+    "70-camera-and-realism.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "80-output-contract.md": {
+      "kind": "rule",
+      "editable": true
+    },
+    "90-self-check.md": {
+      "kind": "rule",
+      "editable": true
+    }
+  },
+  "default_variation_code": "V01",
+  "reference_artifact_fit": "FIT-TOPS-BASE-001@1.0.0",
+  "output_policy": {
+    "canvas_control": "generation_ui",
+    "emit_aspect_ratio": false,
+    "emit_pixel_dimensions": false,
+    "emit_resolution": false,
+    "emit_fixed_orientation": false,
+    "body_proportions_preserved": true,
+    "shot_framing_preserved": true,
+    "english_word_soft_range": [
+      500,
+      700
+    ]
+  },
+  "data_files": [
+    "shot-blueprint.json",
+    "variation-rotation.json",
+    "action-conditions.json",
+    "fit-catalog.json"
+  ],
+  "builder": "scripts/modular-prompt/Build-BatchPlanner.ps1"
+}

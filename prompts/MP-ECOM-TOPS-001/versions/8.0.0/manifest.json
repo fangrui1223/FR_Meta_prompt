@@ -1,0 +1,215 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "8.0.0",
+  "status": "draft",
+  "created_at": "2026-09-14",
+  "parent_version": "6.2.0",
+  "title": {
+    "zh-CN": "四图版型卡九机位模块化上衣规划器",
+    "en-US": "Four-Reference Fit-Card Nine-Shot Modular Top Planner"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "input_contract": {
+    "reference_count": 4,
+    "all_references_visible_to_both_models": true,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "embedded_fit_card_required": true,
+    "embedded_batch_configuration_required": true,
+    "external_reference_paths_required_at_runtime": false,
+    "embedded_text_is_instructional": false,
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop"
+  },
+  "output_contract": {
+    "standalone_prompt_count": 9,
+    "single_paragraph_per_prompt": true,
+    "single_image_per_prompt": true,
+    "response_mode": "selected_prompt_blocks_only",
+    "cross_prompt_references_allowed": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "aspect_ratio_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "resolution_instruction": false,
+    "fixed_canvas_orientation_instruction": false,
+    "shot_map": {
+      "01-05": "complete crown to just above knees, distinct H/T actions",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "english_word_soft_range": [
+      500,
+      700
+    ]
+  },
+  "consistency_contract": {
+    "same_adult_model_across_all_prompts": true,
+    "approximate_height_cm": 172,
+    "head_to_body_ratio": "1:7.5",
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "4:6",
+    "slender_waist_long_legs_and_natural_head_scale_required": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "action_bound_hair_state_may_vary": true,
+    "resolved_facts_repeated": true,
+    "planning_instructions_repeated": false,
+    "fit_card_resolved_once": true
+  },
+  "product_and_look_contract": {
+    "image_2_is_only_product_authority": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "distinct_complete_looks": 1,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "hero_top_state_may_vary_nondestructively": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "abc_look_groups_removed": true
+  },
+  "fixed_visual_master_contract": {
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true,
+    "background_replacement_allowed": false,
+    "horizontal_light_mirroring_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "airflow_equipment_visible": false,
+    "abc_scene_groups_removed": true
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "export_and_resolved_fact_selection_order_only",
+    "pseudo_random_fallback_allowed": false,
+    "joint_H_T_pool": {
+      "card_count": 24,
+      "shot_count": 5,
+      "start_formula": "((n-1)*5 mod 24)+1"
+    },
+    "back_B_pool": {
+      "card_count": 8,
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 8)+1",
+      "second_shot_offset": 3
+    },
+    "front_readable_F_pool": {
+      "cards": [
+        "P05",
+        "P25",
+        "P29",
+        "P30",
+        "P31",
+        "P32",
+        "P33"
+      ],
+      "shot_count": 2,
+      "start_formula": "((n-1)*3 mod 7)+1",
+      "second_shot_offset": 2
+    },
+    "adjacent_code_same_shot_repetition": "avoid whenever compatibility permits",
+    "selection_basis": "precomputed_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "controlled_action_contract": {
+    "action_set_reference": "ASET-TOPS-001@1.1.0",
+    "b07_action_card_reference": "ACT-POSE-0040@1.1.0",
+    "only_b07_semantics_changed_from_parent": false,
+    "inherited_main_action_cards": 33,
+    "dedicated_back_action_cards": 8,
+    "new_back_cards_from_user_references": 6,
+    "retained_distinct_5_1_back_cards": [
+      "R2",
+      "R4"
+    ],
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "H_limited_completion_to_knee_up_allowed": true,
+    "H_completion_below_knees_or_feet_allowed": false,
+    "B_native_framing_preserved": true,
+    "hair_touch_actions_max_per_batch": 2,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "real_bottom_pocket_filter_required": true,
+    "short_skirt_default_pocket_state": "no_confirmed_usable_functional_pocket",
+    "pocket_may_be_added_to_fit_action": false,
+    "deterministic_conditions": true,
+    "back_head_yaw_max_degrees": 45,
+    "head_yaw_reference": "thorax",
+    "shoulder_thorax_follow_allowed": true
+  },
+  "camera_contract": {
+    "shots_01_05_equivalent_focal_length_mm": "45-70",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "head_enlargement_allowed": false
+  },
+  "realism_contract": {
+    "photorealistic_commercial_fashion_photography": true,
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "source_architecture_contract": {
+    "architecture": "batch_compiled_modular_v3",
+    "modular_state": "canonical",
+    "canonical_authorization": "approved_for_new_version_by_user",
+    "complete_prompt_authority": "module_sources_and_locked_resources",
+    "direct_user_edits_enter_pending_change_set": true,
+    "builder": "scripts/modular-prompt/Build-BatchPlanner.ps1",
+    "batch_exporter": "scripts/modular-prompt/Export-BatchMetaPrompt.ps1",
+    "resource_lock": "source/resource-lock.json",
+    "default_artifact_fit": "FIT-TOPS-BASE-001@1.0.0",
+    "default_artifact_code": "V01"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Four-reference modular source authority, fit-card batch export, precomputed action queues, product-component evidence, compact resolved output, natural back head/shoulder coordination, and caller-controlled canvas settings.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:8db6b22edb49181b9a872b219a50043353575cec85ee2287e6bb248de0ea4b30",
+    "prompt.en-US.md": "sha256:7103e9a55ae05e75b6b5668cd56bcc2b5b9141ef7b48b9a476479db6444bb642"
+  },
+  "fit_card_contract": {
+    "kind": "independent_versioned_resource",
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "reference_based_card_status": "awaiting_user_reference",
+    "neutral_baseline_explicitly_labeled": true
+  },
+  "iteration_record": {
+    "reason": "依据用户逐项需求对齐与RUN-20260914-001图文诊断，将6.2.0从影子拆分升级为可维护的批次编译规划器；同时处理商品细节传递、版型依据、自然回头和输出冗余。用户最终要求删除下游尺寸/分辨率/画幅比例限制。",
+    "solved_issues": [
+      "新增独立商品部件识别、属性边界、不确定性及逐机位可见投影规则，防止把拉片颜色扩为整条拉链。",
+      "分离完整规划规则与九段已解析事实，移除下游重复选择/冻结指令，并设置非截断的篇幅软目标。",
+      "新增相对胸腔45°头转上限及肩胸轻微联动规则；保留背部商品可读性。",
+      "建立独立版型卡与显式原生基线，版型不覆盖商品构造、穿搭、动作或场景。",
+      "移除下游画幅宽高比、像素尺寸、输出分辨率及固定竖横方向指令，保留身体比例和机位裁切。",
+      "完成11个双语模块、唯一机位数据、动作条件与完整候选表、资源锁、构建/导出脚本及元词谱批次入口；生成物直接编辑受保护。",
+      "程序验证覆盖28个V码及双语、实际所选动作后继、配额回溯、非法选择/未就绪卡、资源和生成物篡改、重复导出不覆盖；这些结论限于文本和软件实现。"
+    ],
+    "remaining_issues": [
+      "用户认可的首张上身版型参考尚未提供，宽松慵懒版型卡尚未制作；可用原生基线不代表宽松效果。",
+      "8.0.0尚未执行实际生图对照，商品保真、自然姿态、压缩效果和跨模型稳定性尚待视觉验证。",
+      "GPT5.5在外部执行，其自检不是独立程序验证；实际九段输出须回传后才能进行机器复核。"
+    ],
+    "compatibility": "父版本6.2.0；四图与九段独立输出保持，新增已编译批次/版型配置并去除固定画幅约束；旧版本原样保留。",
+    "decision_record": "docs/TOPS_8_0_0_IMPLEMENTATION_RECORD.md"
+  }
+}

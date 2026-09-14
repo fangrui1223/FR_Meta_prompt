@@ -1,0 +1,407 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Independent bilingual fit card",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "resource_type",
+    "fit_id",
+    "version",
+    "status",
+    "kind",
+    "title",
+    "source_language",
+    "synced_languages",
+    "source_assets",
+    "evidence_status",
+    "applicable_categories",
+    "structural_constraints",
+    "features",
+    "created_at",
+    "notes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 1
+    },
+    "resource_type": {
+      "const": "fit_card"
+    },
+    "fit_id": {
+      "type": "string",
+      "pattern": "^FIT-[A-Z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "status": {
+      "enum": [
+        "awaiting_reference",
+        "draft",
+        "ready"
+      ]
+    },
+    "kind": {
+      "enum": [
+        "neutral_baseline",
+        "reference_derived"
+      ]
+    },
+    "title": {
+      "type": "object",
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en-US": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "source_language": {
+      "const": "zh-CN"
+    },
+    "synced_languages": {
+      "const": [
+        "en-US"
+      ]
+    },
+    "source_assets": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "path",
+          "sha256"
+        ],
+        "properties": {
+          "path": {
+            "type": "string",
+            "minLength": 1
+          },
+          "sha256": {
+            "type": "string",
+            "pattern": "^sha256:[a-f0-9]{64}$"
+          }
+        }
+      }
+    },
+    "evidence_status": {
+      "enum": [
+        "awaiting_user_reference",
+        "reference_reviewed",
+        "policy_baseline_no_visual_reference"
+      ]
+    },
+    "applicable_categories": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "structural_constraints": {
+      "type": "object",
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en-US": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "features": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "hem_landmark",
+        "shoulder_placement",
+        "sleeve_volume",
+        "sleeve_endpoint",
+        "body_ease"
+      ],
+      "properties": {
+        "hem_landmark": {
+          "type": "object",
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "zh-CN": {
+              "type": "string"
+            },
+            "en-US": {
+              "type": "string"
+            }
+          }
+        },
+        "shoulder_placement": {
+          "type": "object",
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "zh-CN": {
+              "type": "string"
+            },
+            "en-US": {
+              "type": "string"
+            }
+          }
+        },
+        "sleeve_volume": {
+          "type": "object",
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "zh-CN": {
+              "type": "string"
+            },
+            "en-US": {
+              "type": "string"
+            }
+          }
+        },
+        "sleeve_endpoint": {
+          "type": "object",
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "zh-CN": {
+              "type": "string"
+            },
+            "en-US": {
+              "type": "string"
+            }
+          }
+        },
+        "body_ease": {
+          "type": "object",
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "zh-CN": {
+              "type": "string"
+            },
+            "en-US": {
+              "type": "string"
+            }
+          }
+        }
+      }
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "notes": {
+      "type": "object",
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en-US": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "ready"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "features": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "hem_landmark",
+              "shoulder_placement",
+              "sleeve_volume",
+              "sleeve_endpoint",
+              "body_ease"
+            ],
+            "properties": {
+              "hem_landmark": {
+                "type": "object",
+                "required": [
+                  "zh-CN",
+                  "en-US"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "zh-CN": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en-US": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "shoulder_placement": {
+                "type": "object",
+                "required": [
+                  "zh-CN",
+                  "en-US"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "zh-CN": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en-US": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "sleeve_volume": {
+                "type": "object",
+                "required": [
+                  "zh-CN",
+                  "en-US"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "zh-CN": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en-US": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "sleeve_endpoint": {
+                "type": "object",
+                "required": [
+                  "zh-CN",
+                  "en-US"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "zh-CN": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en-US": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              },
+              "body_ease": {
+                "type": "object",
+                "required": [
+                  "zh-CN",
+                  "en-US"
+                ],
+                "additionalProperties": false,
+                "properties": {
+                  "zh-CN": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "en-US": {
+                    "type": "string",
+                    "minLength": 1
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "reference_derived"
+          },
+          "status": {
+            "const": "ready"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_assets": {
+            "minItems": 1
+          },
+          "evidence_status": {
+            "const": "reference_reviewed"
+          }
+        }
+      }
+    },
+    {
+      "if": {
+        "properties": {
+          "kind": {
+            "const": "neutral_baseline"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "source_assets": {
+            "maxItems": 0
+          },
+          "evidence_status": {
+            "const": "policy_baseline_no_visual_reference"
+          }
+        }
+      }
+    }
+  ]
+}

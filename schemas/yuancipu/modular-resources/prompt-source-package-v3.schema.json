@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Canonical batch planner source v3",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "resource_type",
+    "architecture",
+    "prompt_id",
+    "version",
+    "parent_version",
+    "modular_state",
+    "source_language",
+    "synced_languages",
+    "canonical_authorization",
+    "ordered_modules",
+    "module_sources",
+    "default_variation_code",
+    "reference_artifact_fit",
+    "output_policy",
+    "data_files",
+    "builder"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 3
+    },
+    "resource_type": {
+      "const": "prompt_source_package"
+    },
+    "architecture": {
+      "const": "batch_compiled_modular_v3"
+    },
+    "prompt_id": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9-]+$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "parent_version": {
+      "type": "string",
+      "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "modular_state": {
+      "const": "canonical"
+    },
+    "source_language": {
+      "const": "zh-CN"
+    },
+    "synced_languages": {
+      "const": [
+        "en-US"
+      ]
+    },
+    "canonical_authorization": {
+      "type": "object",
+      "required": [
+        "state",
+        "decided_at",
+        "scope"
+      ],
+      "properties": {
+        "state": {
+          "const": "approved"
+        },
+        "decided_at": {
+          "type": "string",
+          "format": "date"
+        },
+        "scope": {
+          "type": "string",
+          "minLength": 1
+        }
+      }
+    },
+    "ordered_modules": {
+      "type": "object",
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "zh-CN": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^source/modules/zh-CN/[0-9]{2}-[a-z-]+\\.md$"
+          }
+        },
+        "en-US": {
+          "type": "array",
+          "minItems": 1,
+          "uniqueItems": true,
+          "items": {
+            "type": "string",
+            "pattern": "^source/modules/en-US/[0-9]{2}-[a-z-]+\\.md$"
+          }
+        }
+      }
+    },
+    "module_sources": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "editable"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "rule",
+              "generated"
+            ]
+          },
+          "editable": {
+            "type": "boolean"
+          }
+        }
+      }
+    },
+    "default_variation_code": {
+      "type": "string",
+      "pattern": "^V(0[1-9]|1[0-9]|2[0-8])$"
+    },
+    "reference_artifact_fit": {
+      "type": "string",
+      "pattern": "^FIT-[A-Z0-9-]+@[0-9]+\\.[0-9]+\\.[0-9]+$"
+    },
+    "output_policy": {
+      "type": "object",
+      "required": [
+        "canvas_control",
+        "emit_aspect_ratio",
+        "emit_pixel_dimensions",
+        "emit_resolution",
+        "emit_fixed_orientation",
+        "body_proportions_preserved",
+        "shot_framing_preserved",
+        "english_word_soft_range"
+      ],
+      "properties": {
+        "canvas_control": {
+          "const": "generation_ui"
+        },
+        "emit_aspect_ratio": {
+          "const": false
+        },
+        "emit_pixel_dimensions": {
+          "const": false
+        },
+        "emit_resolution": {
+          "const": false
+        },
+        "emit_fixed_orientation": {
+          "const": false
+        },
+        "body_proportions_preserved": {
+          "const": true
+        },
+        "shot_framing_preserved": {
+          "const": true
+        },
+        "english_word_soft_range": {
+          "const": [
+            500,
+            700
+          ]
+        }
+      }
+    },
+    "data_files": {
+      "const": [
+        "shot-blueprint.json",
+        "variation-rotation.json",
+        "action-conditions.json",
+        "fit-catalog.json"
+      ]
+    },
+    "builder": {
+      "const": "scripts/modular-prompt/Build-BatchPlanner.ps1"
+    }
+  }
+}

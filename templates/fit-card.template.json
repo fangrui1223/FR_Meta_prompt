@@ -1,0 +1,52 @@
+{
+  "schema_version": 1,
+  "resource_type": "fit_card",
+  "fit_id": "FIT-TOPS-LOOSE-001",
+  "version": "0.1.0",
+  "status": "awaiting_reference",
+  "kind": "reference_derived",
+  "title": {
+    "zh-CN": "待制作：宽松慵懒版型",
+    "en-US": "Pending: loose relaxed fit"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "source_assets": [],
+  "evidence_status": "awaiting_user_reference",
+  "applicable_categories": [
+    "tops"
+  ],
+  "structural_constraints": {
+    "zh-CN": "保持图2袖型、肩袖拼接、罗纹与开合结构；不增加设计。",
+    "en-US": "Preserve Image 2 sleeve type, shoulder/sleeve seams, ribbing, and closure; add no design."
+  },
+  "features": {
+    "hem_landmark": {
+      "zh-CN": "",
+      "en-US": ""
+    },
+    "shoulder_placement": {
+      "zh-CN": "",
+      "en-US": ""
+    },
+    "sleeve_volume": {
+      "zh-CN": "",
+      "en-US": ""
+    },
+    "sleeve_endpoint": {
+      "zh-CN": "",
+      "en-US": ""
+    },
+    "body_ease": {
+      "zh-CN": "",
+      "en-US": ""
+    }
+  },
+  "created_at": "2026-09-14",
+  "notes": {
+    "zh-CN": "模板不可导出；收到认可的上身参考后填充并复核中英文。",
+    "en-US": "Not exportable; populate from an approved on-body reference and review both languages."
+  }
+}

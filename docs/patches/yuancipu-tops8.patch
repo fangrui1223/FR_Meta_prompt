@@ -1,0 +1,372 @@
+diff --git a/apps/yuancipu-desktop/src/components/ModularSourcePanel.tsx b/apps/yuancipu-desktop/src/components/ModularSourcePanel.tsx
+index 764fadc..fdfde09 100644
+--- a/apps/yuancipu-desktop/src/components/ModularSourcePanel.tsx
++++ b/apps/yuancipu-desktop/src/components/ModularSourcePanel.tsx
+@@ -2,6 +2,7 @@ import { useEffect, useState } from "react";
+ import { invoke } from "@tauri-apps/api/core";
+ import { Button, Spinner } from "@fluentui/react-components";
+ import { CheckmarkCircleRegular, CodeRegular, DismissCircleRegular, DismissRegular, EditRegular, LockClosedRegular, SaveRegular, WarningRegular } from "@fluentui/react-icons";
++import { BatchExportPanel } from "./BatchExportPanel";
+ import type { FamilyIndex, VersionIndex } from "../App";
+ 
+ type Props = {
+@@ -160,16 +161,16 @@ export function ModularSourcePanel({ family, version, repositoryPath, isTauri }:
+     <section className="modular-source-panel" aria-label="模块与构建">
+       <header className="modular-summary-head">
+         <div>
+-          <div className="modular-eyebrow"><CodeRegular /><span>只读模块源包</span><b>{stateLabel(summary.modularState)}</b></div>
++          <div className="modular-eyebrow"><CodeRegular /><span>{summary.modularState === "canonical" ? "模块化维护母版" : "只读模块源包"}</span><b>{stateLabel(summary.modularState)}</b></div>
+           <h3>{summary.stableReference}</h3>
+           <p>源母版 {summary.sourceLanguage} · 同步语言 {summary.syncedLanguages.join("、") || "无"} · 正文仅在选择模块后加载</p>
+         </div>
+-        <span className="readonly-badge"><LockClosedRegular />不执行构建</span>
++        <span className="readonly-badge"><LockClosedRegular />{summary.modularState === "canonical" ? "完整文件由源码生成" : "不执行构建"}</span>
+       </header>
+ 
+       <div className="modular-status-grid">
+         <StatusCard tone="neutral" label="模块" value={`${summary.modules.length} 个 · 双语`} note="不在版本树中渲染" />
+-        <StatusCard tone={baselineExact ? "success" : "warning"} label="基线" value={baselineExact ? "字节完全一致" : build ? "需要检查" : "尚无报告"} note={build?.buildId ?? "未执行影子构建"} />
++        <StatusCard tone={baselineExact ? "success" : "warning"} label="基线" value={baselineExact ? (summary.modularState === "canonical" ? "源码重建一致" : "字节完全一致") : build ? "需要检查" : "尚无报告"} note={build?.buildId ?? "未执行影子构建"} />
+         <StatusCard tone={summary.resourceLock.state === "ready" ? "success" : "warning"} label="资源锁" value={resourceLockLabel(summary.resourceLock.state)} note={summary.resourceLock.present ? "已检测到文件" : "等待原始证据"} />
+         <StatusCard tone={blocked ? "danger" : build ? "success" : "neutral"} label="构建状态" value={blocked ? "已阻断" : build ? "可验证" : "尚无报告"} note={build ? formatDate(build.generatedAt) : "无 generated-artifacts"} />
+       </div>
+@@ -181,6 +182,8 @@ export function ModularSourcePanel({ family, version, repositoryPath, isTauri }:
+         </div>
+       )}
+ 
++      {summary.modularState === "canonical" && <BatchExportPanel key={`${family.promptId}@${version.version}`} repositoryPath={repositoryPath} promptId={family.promptId} version={version.version} isTauri={isTauri} />}
++
+       <div className="modular-browser">
+         <aside>
+           <div className="modular-list-head"><div><b>模块目录</b><span>按构建顺序</span></div><div className="module-language-switch" aria-label="模块语言"><Button size="small" appearance={language === "zh-CN" ? "primary" : "subtle"} onClick={() => changeLanguage("zh-CN")}>中文</Button><Button size="small" appearance={language === "en-US" ? "primary" : "subtle"} onClick={() => changeLanguage("en-US")}>英文</Button></div></div>
+@@ -216,7 +219,7 @@ function StatusCard({ tone, label, value, note }: { tone: "neutral" | "success"
+ }
+ 
+ function stateLabel(state: string) {
+-  return ({ shadow: "影子模块", canonical: "正式模块", draft: "草稿模块" } as Record<string, string>)[state] ?? state;
++  return ({ shadow: "影子模块", canonical: "维护母版", draft: "草稿模块" } as Record<string, string>)[state] ?? state;
+ }
+ 
+ function resourceLockLabel(state: string) {
+@@ -225,7 +228,7 @@ function resourceLockLabel(state: string) {
+ 
+ function moduleTitle(name: string) {
+   const key = name.slice(0, 2);
+-  return ({ "10": "任务与输入", "20": "优先级", "30": "锁定规则", "40": "轮换与机位职责", "50": "动作选择与兼容性", "60": "动作卡", "70": "机位、相机与真实感", "80": "输出与预检" } as Record<string, string>)[key] ?? name;
++  return ({ "10": "任务与输入", "20": "优先级", "30": "商品结构与证据", "35": "批次固定事实", "38": "上身版型", "90": "最终自检", "40": "轮换与机位职责", "50": "动作选择与兼容性", "60": "动作卡", "70": "机位、相机与真实感", "80": "输出与预检" } as Record<string, string>)[key] ?? name;
+ }
+ 
+ function formatBytes(value: number) {
+diff --git a/apps/yuancipu-desktop/src-tauri/src/lib.rs b/apps/yuancipu-desktop/src-tauri/src/lib.rs
+index dd152e1..df4e4a7 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/lib.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/lib.rs
+@@ -1,3 +1,4 @@
++mod batch_planner;
+ mod codex_task;
+ mod comparison_control;
+ mod comparison_draft;
+@@ -21,6 +22,7 @@ mod skill_intake;
+ mod thumbnail;
+ mod watcher;
+ 
++use batch_planner::{export_batch_meta_prompt, list_batch_fit_cards};
+ use codex_task::{build_codex_task, list_version_comparisons};
+ use comparison_control::assess_comparison_controls;
+ use comparison_draft::{load_comparison_draft, save_comparison_draft};
+@@ -85,6 +87,8 @@ pub fn run() {
+         .manage(RepositoryWatcherState::default())
+         .invoke_handler(tauri::generate_handler![
+             health_check,
++            list_batch_fit_cards,
++            export_batch_meta_prompt,
+             build_codex_task,
+             list_version_comparisons,
+             assess_comparison_controls,
+diff --git a/apps/yuancipu-desktop/src-tauri/src/modular.rs b/apps/yuancipu-desktop/src-tauri/src/modular.rs
+index 2761279..adc3aa7 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/modular.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/modular.rs
+@@ -384,8 +384,8 @@ fn create_modular_change_set_path(
+         .map_err(|error| format!("无法解析仓库路径：{error}"))?;
+     let version_root = registered_version_root(repository_path, prompt_id, parent_version)?;
+     let assembly = read_json_limited(&version_root.join("source/assembly.json"), "assembly.json")?;
+-    if assembly.get("schema_version").and_then(Value::as_u64) != Some(2) {
+-        return Err("只有 v2 模块包可以创建表单化 pending 变更集。".into());
++    if !matches!(assembly.get("schema_version").and_then(Value::as_u64), Some(2 | 3)) {
++        return Err("只有 v2/v3 模块包可以创建表单化 pending 变更集。".into());
+     }
+     let source = assembly
+         .pointer(&format!("/module_sources/{module_name}"))
+@@ -455,7 +455,7 @@ fn create_modular_change_set_path(
+         "updated_at": timestamp
+     });
+     let task = format!(
+-        "请在当前 FR_Meta_prompt 仓库中处理模块化 pending 变更集。\n\n- 变更集：{change_id}\n- 工作台：{workspace_relative}\n- 父版本：{prompt_id}@{parent_version}#{language}\n- 建议目标版本：{prompt_id}@{proposed_version}\n- 模块：{module_name}\n- 用户说明：{}\n\n执行要求：读取 AGENTS.md 和混合模块化计划书；先做影响分析，再以中文为母版完成英文语义同步；更新必要的数据、资源锁和 Manifest；用 canonical-prep 构建器渲染完整双语 Prompt；全部校验通过后才原子化创建新草稿。不得直接覆盖父版本，不得发布、推荐、切换 canonical 或删除历史。\n",
++        "请在当前 FR_Meta_prompt 仓库中处理模块化 pending 变更集。\n\n- 变更集：{change_id}\n- 工作台：{workspace_relative}\n- 父版本：{prompt_id}@{parent_version}#{language}\n- 建议目标版本：{prompt_id}@{proposed_version}\n- 模块：{module_name}\n- 用户说明：{}\n\n执行要求：读取 AGENTS.md 和混合模块化计划书；先做影响分析，再以中文为母版完成英文语义同步；更新必要的数据、资源锁和 Manifest；按父版本 assembly.json 指定的构建器渲染完整双语 Prompt（v3 使用 scripts/modular-prompt/Build-BatchPlanner.ps1）；全部校验通过后才原子化创建新草稿。不得直接覆盖父版本，不得发布、推荐、切换 canonical 或删除历史。\n",
+         summary.trim()
+     );
+ 
+diff --git a/apps/yuancipu-desktop/src-tauri/src/draft_editor.rs b/apps/yuancipu-desktop/src-tauri/src/draft_editor.rs
+index 4c65043..bba2e65 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/draft_editor.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/draft_editor.rs
+@@ -722,6 +722,9 @@ fn resolve_prompt_draft(
+             .ok_or("版本记录缺少 manifest。")?,
+     )?;
+     let manifest = read_json(&manifest_path, "Manifest")?;
++    if manifest.pointer("/source_architecture_contract/modular_state").and_then(Value::as_str) == Some("canonical") {
++        return Err("完整提示词由模块源码生成，请在“模块与构建”创建变更集。".into());
++    }
+     let content_type = manifest
+         .get("content_type")
+         .and_then(Value::as_str)
+diff --git a/scripts/Set-YuancipuPromptDraftContent.ps1 b/scripts/Set-YuancipuPromptDraftContent.ps1
+index c348504..28e8812 100644
+--- a/scripts/Set-YuancipuPromptDraftContent.ps1
++++ b/scripts/Set-YuancipuPromptDraftContent.ps1
+@@ -113,6 +113,9 @@ if (-not (Test-Path -LiteralPath $manifestPath -PathType Leaf)) {
+     throw "Manifest is missing: $manifestPath"
+ }
+ $manifest = Read-JsonPreserveStrings -Path $manifestPath
++if ($manifest.source_architecture_contract.modular_state -eq 'canonical') {
++    throw 'Complete prompt is generated from canonical modules; create a modular change set instead.'
++}
+ $contentType = [string]$manifest.content_type
+ if ([string]::IsNullOrWhiteSpace($contentType)) { $contentType = 'prompt' }
+ if (@('prompt', 'skill') -notcontains $contentType -or [string]$manifest.prompt_id -ne $PromptId -or [string]$manifest.version -ne $Version -or [string]$manifest.status -ne 'draft') {
+diff --git a/docs/YUANCIPU_PROJECT_PLAN.md b/docs/YUANCIPU_PROJECT_PLAN.md
+index 2fc268c..227150f 100644
+--- a/docs/YUANCIPU_PROJECT_PLAN.md
++++ b/docs/YUANCIPU_PROJECT_PLAN.md
+@@ -6,11 +6,11 @@
+ 
+ | 字段 | 当前值 |
+ |---|---|
+-| 计划版本 | `0.64.0` |
++| 计划版本 | `0.65.0` |
+ | 创建日期 | `2026-08-25` |
+ | 最近更新 | `2026-09-14` |
+ | 总体状态 | `P4/P5/P6 已完成；M0-13 已确认文字定义动作的后补参考可作为完整来源，41/41 来源 complete，技术 blocker 为 0` |
+-| 当前阶段 | `P7 已全部完成；P8-01—P8-10 已完成；P8-11 进行中：r6c 家族名称管理、回归与便携复验已完成，等待用户最终验收` |
++| 当前阶段 | `P7 已全部完成；P8-01—P8-10 已完成；P8-11 进行中：r6d 五项交互与资源安全修复已登记并开始实施` |
+ | 产品负责人 | 用户 |
+ | 实施协作者 | Codex |
+ | 第一版平台 | Windows 便携版 |
+@@ -561,7 +561,7 @@ Git / Git LFS / Test-PromptRepository.ps1
+ | P8-08 | 浅色完整视觉验收 | 已完成 | 所有主要页面、空状态、错误状态无明显视觉缺陷 | 建立 `YUANCIPU_P8_LIGHT_VISUAL_ACCEPTANCE_V1.md`。七个主页面完成 960×700 与 1280×800 双视口，页面/主区横向溢出均为 0；覆盖家族/树空状态、诊断失败、Skill 发布阻断、A/B 风险与逐机位状态，以及详情/管理/Codex/新家族对话框。截图复查关闭“新建家族”换行；新增根级模态焦点管理，修复 Tab 逃到背景并验证嵌套大图逐层恢复。构建、7115/1011 双校验及 Edge 控制台全部通过 |
+ | P8-09 | 深色关键流程视觉验收 | 已完成 | 版本树、详情和 A/B 对比通过用户确认 | 建立 `YUANCIPU_P8_DARK_VISUAL_ACCEPTANCE_V1.md`。版本树、完整详情、A/B 风险确认和逐机位工作区在 960×700 下页面/主区零横向溢出；主文字 15.90:1、次文字 7.41:1、强调色 5.88:1，真实键盘焦点为 3 px 外轮廓。四张深色截图、前端检查/构建、7115/1011 双校验和 Edge 控制台均通过 |
+ | P8-10 | Windows 便携包兼容测试 | 已完成 | 解压即用、中文诊断、无开发环境依赖 | 建立 `YUANCIPU_P8_PORTABLE_COMPATIBILITY_V1.md`。P8-10 基线候选 r3 通过 Windows PowerShell 5.1、中文/空格路径、5 个包内哈希、WebView2、无 Node/Rust、冷/热启动和 12 秒 RSS；关闭 ASCII 中文文件名和 UTF-8 无 BOM 两项分发缺陷。P8-11 r4、r5、r6a、r6b、r6c 均完成便携复验，当前 r6c ZIP SHA-256 `9D323F2FB4600A9AA814502C9B182EA70C2416FB8012BEAAA641C3C1810F10CE` |
+-| P8-11 | 用户验收与问题关闭 | 进行中（r6c 用户验收） | 验收清单逐项确认；遗留项有明确后续归属 | r6c 在 r6b 自动迭代总结之上增加家族显示名称与备注编辑；家族卡片、版本树、收件、对比、草稿选择器和 Codex 任务统一使用显示名称，稳定 ID 与注册表正式标题不变。TypeScript、2181 模块构建、104/0/1 Rust、11251/1261 双校验、Playwright 控制台 0 错误/警告和 Windows 便携复验全部通过；P8-11 仍由用户最终确认，不由 Codex 自动关闭 |
++| P8-11 | 用户验收与问题关闭 | 进行中（r6d 实施） | 验收清单逐项确认；遗留项有明确后续归属 | r6c 已完成家族名称管理；r6d 按 `YUANCIPU_P8_R6D_INTERACTION_AND_RESOURCE_FIXES_V1.md` 修复 TXT/MD 拖放、全局统一下拉、版本树锚点缩放、动作类型/动作集筛选及动作卡版本折叠。审计确认截图中的 B07 是 `ACT-POSE-0040@1.0.0` 与 `@1.1.0` 两个合法版本，必须保留历史并按资源 ID 聚合展示，不作为重复文件删除 |
+ | P8-12 | 第一版交付记录 | 未开始 | 版本、文件、校验结果、已知限制和恢复方法完整 |  |
+ 
+ ### M0：模块化与仓库级资源库并行试点
+@@ -915,3 +915,7 @@ Git / Git LFS / Test-PromptRepository.ps1
+ 无人值守流程已完成 `P4-01—P4-11`、P4 全量回归、`P5-01—P5-12`、`P6-01—P6-07`、`P7-01—P7-12` 和 `P8-01—P8-10`。P8 的单元/Schema、写入安全、当前仓库端到端、released 不可变、Git/LFS、50 节点性能、图片缓存压力、明暗视觉基线和 Windows 便携兼容性已由独立矩阵/报告固定。当前处于 `P8-11`：r3 首轮问题已在 r4 关闭，r4 第二轮反馈已在 r5 关闭，r5 第三轮反馈已在 r6a 关闭；r6b 已增加自动迭代总结，r6c 已增加安全的家族显示名称与备注管理，两者均完成全量回归与便携复验。下一步只等待用户对 r6c 核心流程、流畅度和界面审美的最终确认，自动化不能替代该结论。
+ 
+ 本轮非阻塞轨道的 `M0-01—M0-08`、补充步骤 `P4-11`、来源恢复 `M0-10`、B07 修订 `M0-11`、正式资源落库 `M0-12` 与后补证据政策 `M0-13` 已完成。当前 41/41 来源完整、42 个动作卡版本和唯一“女装上衣动作集”均已验证、resource-lock 有效，`BUILD-20260828-005` 技术 blocker 为 0。canonical 仍未启动的唯一原因是用户尚未单独明确授权接管；其他动作集等软件完成后由用户自行创建。P7 的编辑、语言状态、发布和推荐流程不会被解释为 canonical 接管授权。
++
++## TOPS 8.0.0 批次导出扩展（2026-09-14）
++
++canonical源包的模块页增加版型卡、V码和语言选择，固定后端编译命令返回完整文本及已保存文件位置。普通全文编辑阻止修改canonical生成物；模块修改继续进入pending工作台。模板尚缺用户上身参考时明确显示等待，不伪造宽松卡。实施记录见 `TOPS_8_0_0_IMPLEMENTATION_RECORD.md`。
+diff --git a/apps/yuancipu-desktop/src/components/BatchExportPanel.tsx b/apps/yuancipu-desktop/src/components/BatchExportPanel.tsx
+new file mode 100644
+index 0000000..2e1da49
+--- /dev/null
++++ b/apps/yuancipu-desktop/src/components/BatchExportPanel.tsx
+@@ -0,0 +1,73 @@
++import { useEffect, useRef, useState } from "react";
++import { invoke } from "@tauri-apps/api/core";
++import { writeText } from "@tauri-apps/plugin-clipboard-manager";
++import { Button, Spinner } from "@fluentui/react-components";
++import "./BatchExportPanel.css";
++
++type Props = { repositoryPath: string | null; promptId: string; version: string; isTauri: boolean };
++type FitCard = { fitReference: string; title: string; kind: string; notes: string };
++type Catalog = { cards: FitCard[]; variationCodes: string[]; defaultVariationCode: string; awaitingReference: boolean };
++type Batch = { batchId: string; promptReference: string; fitReference: string; variationCode: string; path: string; recordPath: string; sha256: string; text: string; fitKind: string };
++
++export function BatchExportPanel({ repositoryPath, promptId, version, isTauri }: Props) {
++  const [catalog, setCatalog] = useState<Catalog | null>(null);
++  const [fitReference, setFitReference] = useState("");
++  const [variationCode, setVariationCode] = useState("V01");
++  const [language, setLanguage] = useState("en-US");
++  const [batch, setBatch] = useState<Batch | null>(null);
++  const [busy, setBusy] = useState(false);
++  const [error, setError] = useState("");
++  const [copied, setCopied] = useState(false);
++  const generation = useRef(0);
++  useEffect(() => {
++    const current = ++generation.current;
++    setCatalog(null); setBatch(null); setFitReference(""); setError(""); setBusy(false);
++    if (!isTauri || !repositoryPath) return;
++    void invoke<Catalog>("list_batch_fit_cards", { repositoryPath, promptId, version })
++      .then((value) => { if (current === generation.current) { setCatalog(value); setVariationCode(value.defaultVariationCode); } })
++      .catch((reason: unknown) => { if (current === generation.current) setError(message(reason)); });
++    return () => { generation.current++; };
++  }, [repositoryPath, promptId, version, isTauri]);
++
++  const selected = catalog?.cards.find((card) => card.fitReference === fitReference);
++  function clearResult() { setBatch(null); setCopied(false); setError(""); }
++  async function exportBatch() {
++    const current = generation.current;
++    setBusy(true); clearResult();
++    try {
++      const value = await invoke<Batch>("export_batch_meta_prompt", { repositoryPath, promptId, version, fitReference, variationCode, language });
++      if (current === generation.current) setBatch(value);
++    } catch (reason) { if (current === generation.current) setError(message(reason)); }
++    finally { if (current === generation.current) setBusy(false); }
++  }
++  async function copyBatch() {
++    if (!batch) return;
++    try { await writeText(batch.text); setCopied(true); }
++    catch (reason) { setError(message(reason)); }
++  }
++  return <section className="batch-export-panel" aria-label="批次元提示词导出">
++    <header><h3>导出本批元提示词</h3><p>选择版型、动作轮换和语言，获得可直接配合四张参考图提交的完整文件。</p></header>
++    {!isTauri ? <p>浏览器预览不读取仓库，请在桌面版使用批次导出。</p> : <>
++      {!catalog && !error && <Spinner size="small" label="正在检查版本与版型卡…" />}
++      {catalog && <>
++        <div className="batch-export-fields">
++          <label>上身版型<select aria-label="上身版型" disabled={busy} value={fitReference} onChange={(event) => { setFitReference(event.target.value); clearResult(); }}><option value="">请选择版型卡</option>{catalog.cards.map((card) => <option key={card.fitReference} value={card.fitReference}>{card.title} · {card.fitReference}</option>)}</select></label>
++          <label>动作轮换<select aria-label="动作轮换" disabled={busy} value={variationCode} onChange={(event) => { setVariationCode(event.target.value); clearResult(); }}>{catalog.variationCodes.map((code) => <option key={code}>{code}</option>)}</select></label>
++          <label>提示词语言<select aria-label="提示词语言" disabled={busy} value={language} onChange={(event) => { setLanguage(event.target.value); clearResult(); }}><option value="en-US">English</option><option value="zh-CN">中文</option></select></label>
++        </div>
++        {catalog.awaitingReference && <p className="batch-fit-note">宽松版型卡待提供并审核上身参考图。当前“商品原生基线”不代表已确认的宽大慵懒版型。</p>}
++        {selected && <p>{selected.notes}</p>}
++        <Button appearance="primary" disabled={busy || !selected} onClick={() => void exportBatch()}>{busy ? "正在检查并导出…" : "生成完整元提示词"}</Button>
++      </>}
++      {error && <p role="alert" className="batch-export-error">{error}</p>}
++      {batch && <div className="batch-export-result" role="status">
++        <b>{batch.promptReference} · {batch.variationCode}</b>
++        <p>{batch.fitReference}</p>
++        <Button onClick={() => void copyBatch()}>{copied ? "已复制完整元提示词" : "复制完整元提示词"}</Button>
++        <details><summary>查看完整文本</summary><textarea aria-label="完整元提示词" value={batch.text} readOnly spellCheck={false} /></details>
++        <label>已保存文件<input aria-label="已保存文件" readOnly value={batch.path} onFocus={(event) => event.target.select()} /></label>
++      </div>}
++    </>}
++  </section>;
++}
++function message(reason: unknown) { return typeof reason === "object" && reason && "message" in reason ? String(reason.message) : String(reason); }
+diff --git a/apps/yuancipu-desktop/src/components/BatchExportPanel.css b/apps/yuancipu-desktop/src/components/BatchExportPanel.css
+new file mode 100644
+index 0000000..2a1091c
+--- /dev/null
++++ b/apps/yuancipu-desktop/src/components/BatchExportPanel.css
+@@ -0,0 +1,13 @@
++.batch-export-panel { padding: 20px; border: 1px solid var(--colorNeutralStroke2, #d9dfe7); border-radius: 12px; background: var(--colorNeutralBackground1, #fff); margin: 16px 0; }
++.batch-export-panel h3 { margin: 0; }
++.batch-export-panel p { color: var(--colorNeutralForeground2, #526070); line-height: 1.6; }
++.batch-export-fields { display: grid; grid-template-columns: minmax(240px, 3fr) minmax(100px, 1fr) minmax(120px, 1fr); gap: 12px; margin: 16px 0; }
++.batch-export-panel label { display: grid; gap: 6px; font-weight: 600; }
++.batch-export-panel select, .batch-export-panel input, .batch-export-panel textarea { width: 100%; min-width: 0; box-sizing: border-box; padding: 8px; color: inherit; background: var(--colorNeutralBackground1, #fff); border: 1px solid var(--colorNeutralStroke1, #bcc6d0); border-radius: 6px; font: inherit; }
++.batch-export-panel .batch-fit-note { padding: 10px 12px; background: var(--colorNeutralBackground2, #f4f6f8); border-radius: 6px; }
++.batch-export-panel .batch-export-error { color: var(--colorPaletteRedForeground1, #a4262c); }
++.batch-export-result { display: grid; gap: 12px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--colorNeutralStroke2, #d9dfe7); }
++.batch-export-result p { margin: 0; }
++.batch-export-result button { justify-self: start; }
++.batch-export-result textarea { height: 320px; margin-top: 10px; font-family: Consolas, monospace; font-size: 12px; }
++@media (max-width: 800px) { .batch-export-fields { grid-template-columns: 1fr; } }
+diff --git a/apps/yuancipu-desktop/src-tauri/src/batch_planner.rs b/apps/yuancipu-desktop/src-tauri/src/batch_planner.rs
+new file mode 100644
+index 0000000..e63dbc2
+--- /dev/null
++++ b/apps/yuancipu-desktop/src-tauri/src/batch_planner.rs
+@@ -0,0 +1,96 @@
++use crate::error::CommandError;
++use crate::repository::validate_repository_path;
++use serde_json::Value;
++use std::{path::Path, process::Command};
++
++fn validate_selection(prompt_id: &str, version: &str, selection: Option<(&str, &str, &str)>) -> Result<(), String> {
++    if !prompt_id.starts_with("MP-") || !prompt_id.bytes().all(|c| c.is_ascii_uppercase() || c.is_ascii_digit() || c == b'-') {
++        return Err("Invalid Prompt ID".into());
++    }
++    let parts: Vec<_> = version.split('.').collect();
++    if parts.len() != 3 || parts.iter().any(|part| part.is_empty() || !part.bytes().all(|c| c.is_ascii_digit())) {
++        return Err("Invalid version".into());
++    }
++    if let Some((fit, code, language)) = selection {
++        if !fit.starts_with("FIT-") || !fit.bytes().all(|c| c.is_ascii_uppercase() || c.is_ascii_digit() || b"-@.".contains(&c)) {
++            return Err("Invalid fit-card reference".into());
++        }
++        if !(1..=28).any(|n| code == format!("V{n:02}")) || !["zh-CN", "en-US"].contains(&language) {
++            return Err("Invalid variation code or language".into());
++        }
++    }
++    Ok(())
++}
++
++fn run_batch_script(root: &Path, prompt_id: &str, version: &str, selection: Option<(&str, &str, &str)>) -> Result<Value, String> {
++    validate_selection(prompt_id, version, selection)?;
++    let repository = validate_repository_path(root).map_err(|error| error.to_string())?;
++    let root = root.canonicalize().map_err(|error| error.to_string())?;
++    let filename = if selection.is_some() { "Export-BatchMetaPrompt.ps1" } else { "Get-BatchFitCatalog.ps1" };
++    let script = root.join("scripts/modular-prompt").join(filename).canonicalize().map_err(|error| error.to_string())?;
++    if !script.starts_with(&root) { return Err("Compiler path escaped repository".into()); }
++    // PowerShell 5.1 cannot dot-source through a verbatim \\?\ path.
++    let execution_root = Path::new(&repository.path);
++    let execution_script = execution_root.join("scripts/modular-prompt").join(filename);
++    let mut command = Command::new("powershell.exe");
++    command.args(["-NoProfile", "-NonInteractive", "-ExecutionPolicy", "Bypass", "-File"])
++        .arg(execution_script).arg("-RepositoryRoot").arg(execution_root).arg("-PromptId").arg(prompt_id).arg("-Version").arg(version).current_dir(execution_root);
++    if let Some((fit, code, language)) = selection {
++        command.arg("-FitReference").arg(fit).arg("-VariationCode").arg(code).arg("-Language").arg(language);
++    }
++    #[cfg(windows)]
++    { use std::os::windows::process::CommandExt; command.creation_flags(0x08000000); }
++    let output = command.output().map_err(|error| format!("Cannot start batch compiler: {error}"))?;
++    if !output.status.success() {
++        return Err(format!("批次检查未通过：{}", String::from_utf8_lossy(&output.stderr).trim()));
++    }
++    serde_json::from_slice(&output.stdout).map_err(|error| format!("Invalid compiler response: {error}"))
++}
++
++#[tauri::command]
++pub async fn list_batch_fit_cards(repository_path: String, prompt_id: String, version: String) -> Result<Value, CommandError> {
++    tauri::async_runtime::spawn_blocking(move || run_batch_script(Path::new(&repository_path), &prompt_id, &version, None))
++        .await.map_err(|e| CommandError::new("BATCH_WORKER", e.to_string(), true))?
++        .map_err(|e| CommandError::new("BATCH_CATALOG", e, true))
++}
++
++#[tauri::command]
++pub async fn export_batch_meta_prompt(repository_path: String, prompt_id: String, version: String, fit_reference: String, variation_code: String, language: String) -> Result<Value, CommandError> {
++    tauri::async_runtime::spawn_blocking(move || run_batch_script(Path::new(&repository_path), &prompt_id, &version, Some((&fit_reference, &variation_code, &language))))
++        .await.map_err(|e| CommandError::new("BATCH_WORKER", e.to_string(), true))?
++        .map_err(|e| CommandError::new("BATCH_EXPORT", e, true))
++}
++
++#[cfg(test)]
++mod tests {
++    use super::*;
++    #[test]
++    fn rejects_untrusted_arguments_before_running_a_process() {
++        for code in ["V00", "V29", "v01", "V01;echo"] { assert!(validate_selection("MP-ECOM-TOPS-001", "8.0.0", Some(("FIT-TOPS-BASE-001@1.0.0", code, "en-US"))).is_err()); }
++        assert!(validate_selection("../MP", "8.0.0", None).is_err());
++        assert!(validate_selection("MP-ECOM-TOPS-001", "../8", None).is_err());
++        assert!(validate_selection("MP-ECOM-TOPS-001", "8.0.0", Some(("FIT-X;whoami", "V01", "en-US"))).is_err());
++    }
++    #[cfg(windows)]
++    #[test]
++    fn real_catalog_and_export_use_the_same_validated_compiler() {
++        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..");
++        let catalog = run_batch_script(&root, "MP-ECOM-TOPS-001", "8.0.0", None).unwrap();
++        assert!(catalog["cards"][0]["title"].as_str().unwrap_or_else(|| panic!("Unexpected catalog: {catalog}")).contains("非宽松"));
++        assert_eq!(catalog["variationCodes"].as_array().unwrap().len(), 28);
++        let batch = run_batch_script(&root, "MP-ECOM-TOPS-001", "8.0.0", Some(("FIT-TOPS-BASE-001@1.0.0", "V28", "zh-CN"))).unwrap();
++        assert!(batch["text"].as_str().unwrap().contains("BATCH_VARIATION_CODE: V28"));
++        assert!(Path::new(batch["path"].as_str().unwrap()).is_file());
++    }
++    #[test]
++    fn canonical_source_is_readable_and_fulltext_edit_is_blocked() {
++        let root = Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..");
++        let path = root.to_string_lossy().to_string();
++        let summary = crate::modular::read_modular_package_summary(path.clone(), "MP-ECOM-TOPS-001".into(), "8.0.0".into()).unwrap();
++        let summary = serde_json::to_value(summary).unwrap();
++        assert_eq!(summary["modularState"], "canonical");
++        assert_eq!(summary["modules"].as_array().unwrap().len(), 11);
++        let error = crate::draft_editor::read_prompt_draft(path, "MP-ECOM-TOPS-001".into(), "8.0.0".into(), "zh-CN".into()).unwrap_err();
++        assert!(error.message.contains("模块源码"));
++    }
++}
