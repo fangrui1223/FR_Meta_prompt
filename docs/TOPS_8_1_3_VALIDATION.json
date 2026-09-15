@@ -1,0 +1,89 @@
+{
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "8.1.3",
+  "parent_version": "8.1.2",
+  "status": "draft",
+  "languages": [
+    {
+      "language": "zh-CN",
+      "bytes": 52069,
+      "parent_bytes": 44870,
+      "action_cards": 9,
+      "reassembly": "exact",
+      "hash": "sha256:24c18e95bf066ea6200b5102385f94c6bac88bdc493e377497f31335ab18f7cd",
+      "semantic_review": "reviewed against final user decisions"
+    },
+    {
+      "language": "en-US",
+      "bytes": 67035,
+      "parent_bytes": 57945,
+      "action_cards": 9,
+      "reassembly": "exact",
+      "hash": "sha256:e0fc819f2d2b8aa44877437bb77a3a0d2fabc752cf81c6eec365ca384fa8b7fc",
+      "semantic_review": "reviewed against final user decisions"
+    }
+  ],
+  "selected_resources": [
+    {
+      "id": "ACT-POSE-0001",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0002",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0003",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0005",
+      "revision": 2
+    },
+    {
+      "id": "ACT-POSE-0006",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0007",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0030",
+      "revision": 2
+    },
+    {
+      "id": "ACT-POSE-0034",
+      "revision": 1
+    },
+    {
+      "id": "ACT-POSE-0035",
+      "revision": 1
+    },
+    {
+      "id": "FIT-CARD-0001",
+      "revision": 3
+    }
+  ],
+  "actions_unchanged": true,
+  "parent_files_unchanged": 35,
+  "validation": {
+    "repository": {
+      "checks": 2126,
+      "warnings": 0,
+      "errors": 0
+    },
+    "resource_composition": {
+      "checks": 582,
+      "result": "passed"
+    },
+    "visual": "not_tested",
+    "freshness": "passed; checked again immediately before active-context update and commit"
+  },
+  "user_confirmed_decisions": {
+    "product_colors": "retain",
+    "action_selection": "unchanged",
+    "leaning": "wall consistent with Image 4 scene/material/light direction/tonal modeling",
+    "front_open_zipper_retained_side": "image-right / wearer-left for the confirmed product"
+  }
+}

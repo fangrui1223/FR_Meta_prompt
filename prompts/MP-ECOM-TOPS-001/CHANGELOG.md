@@ -1,3 +1,15 @@
+## [8.1.3] — 2026-09-15
+
+- Lifecycle: draft; Parent version: 8.1.2; Evidence: untested.
+- 原因：RUN-20260915-002及用户复核确认图4场景光影不足、头顶拥挤、本款08全开滑块错边。
+- 图4：具体空间、主光、投影去向与明暗层次形成短描述逐段复用；保留商品本色，避免斜条/窗格和无依据影调。
+- 构图：约5%—8%头顶留白，举手轮廓净空，原生裁切、成年体格和版型保持。
+- 商品：本款正面全开双滑块及各自拉片连接画面右侧门襟（穿着者左侧）同一链带下端，对侧无滑块。
+- 用户最终决定：全部动作不变，靠墙按图4相同材料与光影适配，局部接触阴影物理变化。
+- Compatibility: same four-image/nine-shot contract, selected action IDs/order and current fit revision 3; no canvas-size/aspect-ratio constraints; generic card standards unchanged.
+- 构建依赖：sha256:0fea11c1ddcb69cfcdce1e1b8c51817da01f6bfbdc0852afdf4331df10367a79；当前资源新鲜度检查通过。
+- 详细记录：[8.1.3实施记录](../../docs/TOPS_8_1_3_IMPLEMENTATION_RECORD.md)。视觉改善仍待实测。
+
 <!-- composition:CMP-1789387319995275700-51908@8.1.2 -->
 - 原因：RUN-20260915-001的用户复核确认宽大不足、敞开双拉链分侧、头大身小；本轮完成规则与编译修订，尚未确认新成图改善。
 - 版型：当前FIT-CARD-0001更新为revision 3，保存一次撤销；明确肩袖和衣身宽大量级，并为修身/贴身卡保留相反的贴合目标。

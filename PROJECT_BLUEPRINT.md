@@ -243,3 +243,7 @@ FR_Meta_prompt/
 ## 2026-09-15 — TOPS 8.1.2 版型与成像规则迭代
 
 依据RUN-20260915-001及用户确认，创建`MP-ECOM-TOPS-001@8.1.2#zh-CN`与`MP-ECOM-TOPS-001@8.1.2#en-US`；FIT-CARD-0001更新为revision 3。已实现参考松紧程度保持、双向拉链敞开滑块连接、自然成年体态逐段传递以及软件可复用规则输入。新版本仍draft/untested，不修改旧Run评分，不宣称视觉问题已被验证解决。详见docs/TOPS_8_1_2_IMPLEMENTATION_RECORD.md。
+
+## 2026-09-15 — TOPS 8.1.3 场景、留白与拉链侧别
+
+创建`MP-ECOM-TOPS-001@8.1.3#zh-CN` / `MP-ECOM-TOPS-001@8.1.3#en-US`，父版本8.1.2。图4具体空间/光影逐段传递，保留商品颜色；增加适度头顶留白，本款全开双滑块明确画面右侧；用户确认保留全部动作，靠墙按参考场景与光影适配。已重编当前9张动作与FIT-CARD-0001 revision3；draft/untested。详见[实施记录](docs/TOPS_8_1_3_IMPLEMENTATION_RECORD.md)。
