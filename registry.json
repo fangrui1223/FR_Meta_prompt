@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.6",
+      "latest_draft": "8.1.7",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -304,6 +304,14 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.6",
           "status": "draft",
           "version": "8.1.6"
+        },
+        {
+          "composition_id": "CMP-1789470936980865100-34096-0",
+          "created_at": "2026-09-15",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.7/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.7",
+          "status": "draft",
+          "version": "8.1.7"
         }
       ]
     }
@@ -681,6 +689,12 @@
       "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5 · 8.1.6",
       "path": "compositions/CMP-1789467104904448600-71952-0.json",
       "updated_at": "2026-09-15T10:11:45.5479688Z"
+    },
+    {
+      "id": "CMP-1789470936980865100-34096-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作",
+      "path": "compositions/CMP-1789470936980865100-34096-0.json",
+      "updated_at": "2026-09-15T11:28:10.1815352Z"
     }
   ]
 }
