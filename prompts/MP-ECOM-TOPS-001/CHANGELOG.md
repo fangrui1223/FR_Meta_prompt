@@ -1,3 +1,29 @@
+<!-- composition:CMP-1789387319995275700-51908@8.1.2 -->
+- 原因：RUN-20260915-001的用户复核确认宽大不足、敞开双拉链分侧、头大身小；本轮完成规则与编译修订，尚未确认新成图改善。
+- 版型：当前FIT-CARD-0001更新为revision 3，保存一次撤销；明确肩袖和衣身宽大量级，并为修身/贴身卡保留相反的贴合目标。
+- 商品与人体：补充双向可分离拉链同侧滑块关系及开合状态区分；逐段传递自然成年肩胸、躯干和头部尺度。
+- 兼容：输入四图、九机位、既有动作卡、版型五字段和画幅设置职责不变。
+- 详细记录：docs/TOPS_8_1_2_IMPLEMENTATION_RECORD.md。
+## [8.1.2] — 2026-09-15
+
+- Lifecycle: draft; Parent version: 8.1.1; Evidence: untested.
+- 组合 CMP-1789387319995275700-51908：卫衣 ins 宽松慵懒感 V1 验收组合。所选结构化资源替换原动作池；01—05保持原生半身／膝上，不补造不可见肢体。
+- 保留四图职责、商品构造优先级、九段独立输出及不输出画幅／尺寸／分辨率规则。
+- Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.
+- 维护规则：tops-fit-body-closure-v1；构建只验证结构与双语传递，视觉改善仍待实测。
+- 本次依赖摘要：sha256:524b13e23679ee5963d4d1de3918e644c7eefffaea5ec3781dd76c79685c309e。仅未发布且未关联Run的当前融合草稿允许原地重建。
+<!-- /composition:CMP-1789387319995275700-51908@8.1.2 -->
+
+<!-- composition:CMP-1789387319995275700-51908@8.1.1 -->
+## [8.1.1] — 2026-09-14
+
+- Lifecycle: draft; Parent version: 8.0.0; Evidence: untested.
+- 组合 CMP-1789387319995275700-51908：卫衣 ins 宽松慵懒感 V1 验收组合。所选结构化资源替换原动作池；01—05保持原生半身／膝上，不补造不可见肢体。
+- 保留四图职责、商品构造优先级、九段独立输出及不输出画幅／尺寸／分辨率规则。
+- Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.
+- 本次依赖摘要：sha256:88ee7ea91746213aeddf343c19d1239859dbc831139b0bb18428c04bca05fb90。仅未发布且未关联Run的当前融合草稿允许原地重建。
+<!-- /composition:CMP-1789387319995275700-51908@8.1.1 -->
+
 # CHANGELOG
 
 本文件记录 `MP-ECOM-TOPS-001` 的版本变化。中文 `zh-CN` 为内容母版，英文 `en-US` 与其保持语义等价。

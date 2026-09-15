@@ -1,0 +1,74 @@
+{
+  "previous": {
+    "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。",
+    "fit": {
+      "applicability": {
+        "en-US": "Applicable to long-sleeved sweatshirts, including zip-up, pullover and hooded styles. Neckline and sleeve seam types do not themselves restrict the applicable range; application must be compatible with the product structure in Image 2.",
+        "zh-CN": "适用于通用长袖卫衣，包括拉链、套头或连帽款。领型和袖型接缝本身不限定适用范围，具体应用须与图2商品结构兼容。"
+      },
+      "applicable_categories": [
+        "tops"
+      ],
+      "evidence_scope": {
+        "en-US": "A single near-frontal reference shows the front of the top and part of its side silhouette. Hair obscures parts of the shoulders, and the hands obscure parts of the cuffs. Hands in pockets may push out the sides, while bent elbows cause sleeve bunching; these local changes cannot be treated as fixed panel shapes. The back is not shown, so back length, rear hem shape and precise measurements cannot be established from this image.",
+        "zh-CN": "单张近正面参考图，可见上衣正面与部分侧向轮廓。肩部部分被头发遮挡，手部遮住部分袖口；插袋可能撑开侧身，屈肘会造成袖管堆叠，这些局部变化不能视为固定裁片形状。背面未展示，不能据此确认背长、后摆形状或精确尺寸。"
+      },
+      "features": {
+        "body_ease": {
+          "en-US": "The front body has substantial ease from the chest and abdomen through the waist and hips, standing away from the torso without pronounced fitted shaping at the waist.",
+          "zh-CN": "正面胸腹至腰胯处的衣身有明显松量，整体宽松离体，腰部没有明显贴身收束。"
+        },
+        "hem_landmark": {
+          "en-US": "The front hem extends below the waist and covers the hips, ending around the lower hip near the upper thigh.",
+          "zh-CN": "正面下摆越过腰线并覆盖髋部，落在髋部偏下、接近大腿上段的位置。"
+        },
+        "shoulder_placement": {
+          "en-US": "The outer shoulder contour is rounded and broadened laterally relative to the natural shoulder position, with a relaxed, gradual transition into the upper arms.",
+          "zh-CN": "肩部外轮廓圆顺并向两侧放宽，相对自然肩部位置呈宽松外扩，肩至上臂的过渡平缓。"
+        },
+        "sleeve_endpoint": {
+          "en-US": "The sleeves reach approximately the wrists. The exact cuff endpoints are obscured by the hands, so no hand-covering length is specified.",
+          "zh-CN": "袖长延伸至腕部附近；袖口的精确落点受手部遮挡，不设定遮手长度。"
+        },
+        "sleeve_volume": {
+          "en-US": "The sleeves have ample room around both the upper arms and forearms without closely following the arm contours, with a relatively narrower silhouette near the wrists.",
+          "zh-CN": "上臂与前臂处的袖管均有明显余量，不贴合手臂线条，靠近腕部的轮廓相对收拢。"
+        }
+      },
+      "kind": "reference_fit",
+      "structural_constraints": {
+        "en-US": "Image 2 is the sole authority for product structure. Preserve its actual neckline, placket or zipper and closure configuration, pockets, sleeve construction and seams, ribbing and other design details. Apply the five fit targets only where compatible with those designs. A rounded, broadened shoulder contour does not prescribe raglan or dropped-shoulder construction or permit adding designs absent from the product. If incompatible, use another fit card or explain the specific conflict.",
+        "zh-CN": "图2是商品结构的唯一依据，须保留实际领口、门襟／拉链及开合方式、口袋、袖型与接缝、罗纹等设计，仅在兼容范围内应用五项版型目标。圆顺外扩的肩部轮廓不指定插肩袖或落肩袖，也不能添加商品没有的设计。无法兼容时须换用版型卡或说明具体冲突。"
+      }
+    },
+    "id": "FIT-CARD-0001",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_reference": null,
+    "readiness": "ready",
+    "resource_type": "fit_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-FIT-0001"
+    ],
+    "title": {
+      "en-US": "Instagram-style loose, relaxed sweatshirt fit V1",
+      "zh-CN": "卫衣 ins 宽松慵懒感 V1"
+    },
+    "unknowns": [
+      "背面未展示，背长与后摆形状未知。",
+      "手部局部遮挡袖口，精确袖口落点及其与手背的关系未知。",
+      "插袋与屈肘影响局部轮廓，自然垂臂时的侧身外扩及袖管堆叠程度无法由本图确认。"
+    ],
+    "update_summary": "依据附图完成五项版型事实与逐字段双语整理，明确通用长袖卫衣适用范围、证据限制及图2商品结构优先边界；局部遮挡与背面未知保留。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:ed01dedef40c8c04b1e68258087bd0cd290952afe705b7c130f5b892bce66358",
+  "target_revision": 3
+}

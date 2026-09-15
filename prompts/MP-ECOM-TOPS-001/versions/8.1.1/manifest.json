@@ -1,0 +1,208 @@
+{
+  "camera_contract": {
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "head_enlargement_allowed": false,
+    "shots_01_05_equivalent_focal_length_mm": "45-70"
+  },
+  "change_summary": "Replace the action pool with selected structured resources; preserve native half-body/knee-up evidence and four-image product rules.",
+  "consistency_contract": {
+    "action_bound_hair_state_may_vary": true,
+    "approximate_height_cm": 172,
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "4:6",
+    "fit_card_resolved_once": true,
+    "head_to_body_ratio": "1:7.5",
+    "planning_instructions_repeated": false,
+    "resolved_facts_repeated": true,
+    "same_adult_model_across_all_prompts": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "slender_waist_long_legs_and_natural_head_scale_required": true
+  },
+  "content_hashes": {
+    "prompt.en-US.md": "sha256:4a90ab1d17d89d5ef2c1f8f396fdcdc6bc06db7d42c70adb180c4252145b0246",
+    "prompt.zh-CN.md": "sha256:378e94c22c266fcd33ed0791581f7c1390927ab818b396b0c934a2887709b784"
+  },
+  "controlled_action_contract": {
+    "H_limited_completion_to_knee_up_allowed": false,
+    "action_card_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "action_set_ids": [],
+    "back_head_yaw_max_degrees": 45,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "hair_touch_actions_max_per_batch": 2,
+    "head_yaw_reference": "thorax",
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "real_bottom_pocket_filter_required": true,
+    "resource_schema_version": 2,
+    "selection_mode": "replace_candidate_pool",
+    "shoulder_thorax_follow_allowed": true,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "unseen_limb_completion_allowed": false
+  },
+  "created_at": "2026-09-14",
+  "files": {
+    "en-US": "prompt.en-US.md",
+    "zh-CN": "prompt.zh-CN.md"
+  },
+  "fit_card_contract": {
+    "kind": "current_stable_id_revision",
+    "neutral_baseline_explicitly_labeled": true,
+    "reference_based_card_status": "selected_current_reference_fit",
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "selected_fit_id": "FIT-CARD-0001",
+    "selected_fit_kind": "reference_fit"
+  },
+  "fixed_visual_master_contract": {
+    "abc_scene_groups_removed": true,
+    "airflow_equipment_visible": false,
+    "background_replacement_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "horizontal_light_mirroring_allowed": false,
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true
+  },
+  "fusion": {
+    "base_prompt_reference": "MP-ECOM-TOPS-001@8.0.0#zh-CN",
+    "base_prompt_references": [
+      "MP-ECOM-TOPS-001@8.0.0#zh-CN",
+      "MP-ECOM-TOPS-001@8.0.0#en-US"
+    ],
+    "composition_id": "CMP-1789387319995275700-51908",
+    "dependency_fingerprint": "sha256:88ee7ea91746213aeddf343c19d1239859dbc831139b0bb18428c04bca05fb90",
+    "previous_artifact_reference": "MP-ECOM-TOPS-001@8.1.1#zh-CN",
+    "previous_artifact_references": [
+      "MP-ECOM-TOPS-001@8.1.1#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.1#en-US"
+    ]
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "input_contract": {
+    "all_references_visible_to_both_models": true,
+    "embedded_batch_configuration_required": true,
+    "embedded_fit_card_required": true,
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "reference_count": 4
+  },
+  "iteration_record": {
+    "compatibility": "以8.0.0四图九机位为基础；所选动作池完全替换原池，原生半身不再扩展到膝上。",
+    "decision_record": "docs/RESOURCE_COMPOSITION_IMPLEMENTATION_PLAN.md",
+    "reason": "依据组合方案「卫衣 ins 宽松慵懒感 V1 验收组合」中用户已确认的资源选择与统一资源规范，生成双语融合草稿。",
+    "remaining_issues": [
+      "尚未运行本融合版本的实际生图与重复稳定性评估。",
+      "商品、口袋、支撑、移动空间、道具和遮挡仍需运行时按四图判断。",
+      "搭配卡与图3的输入关系仍暂缓，不能由编译器自行猜测。"
+    ],
+    "solved_issues": [
+      "所选结构化资源替换原动作池，动作段落不再编译旧长描述。",
+      "01—05 按动作卡原生半身／膝上取景，不补造不可见肢体。",
+      "记录本次资源修订、内容摘要、来源与构建结果，资源更新后仅主动重建。",
+      "所选参考版型「卫衣 ins 宽松慵懒感 V1」（FIT-CARD-0001）的五项版型字段与适用范围、可见证据及限制由同一卡片生成双语版型模块；图2兼容性仍需运行时判断，尚未经过实际生图验证。"
+    ],
+    "supplemental_decision_records": [
+      "docs/RESOURCE_CREATION_AND_FIT_V1_IMPLEMENTATION.md"
+    ]
+  },
+  "output_contract": {
+    "aspect_ratio_instruction": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "cross_prompt_references_allowed": false,
+    "english_word_soft_range": [
+      500,
+      700
+    ],
+    "fixed_canvas_orientation_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "resolution_instruction": false,
+    "response_mode": "selected_prompt_blocks_only",
+    "shot_map": {
+      "01-05": "native half-body or knee-up per selected card; never complete unseen anatomy",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "single_image_per_prompt": true,
+    "single_paragraph_per_prompt": true,
+    "standalone_prompt_count": 9
+  },
+  "parent_version": "8.0.0",
+  "product_and_look_contract": {
+    "abc_look_groups_removed": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "distinct_complete_looks": 1,
+    "hero_top_state_may_vary_nondestructively": true,
+    "image_2_is_only_product_authority": true,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "realism_contract": {
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "photorealistic_commercial_fashion_photography": true
+  },
+  "schema_version": 1,
+  "source_architecture_contract": {
+    "architecture": "fusion_current_v1",
+    "builder": "yuancipu::composition::build_composition",
+    "complete_prompt_authority": "structured_current_resources_and_selected_base_rules",
+    "composition_id": "CMP-1789387319995275700-51908",
+    "direct_user_edits_enter_pending_change_set": false,
+    "modular_state": "canonical",
+    "resource_interface_reference": {
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_schema_version": 2,
+      "version": "8.0.0"
+    },
+    "resource_lock": "source/resource-lock.json"
+  },
+  "source_language": "zh-CN",
+  "status": "draft",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "title": {
+    "en-US": "卫衣 ins 宽松慵懒感 V1 验收组合 · Fusion draft",
+    "zh-CN": "卫衣 ins 宽松慵懒感 V1 验收组合 · 融合草稿"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "candidate_order_only",
+    "pool_lengths": "resolved_at_build",
+    "pseudo_random_fallback_allowed": false,
+    "selection_basis": "complete_selected_pool_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "version": "8.1.1"
+}

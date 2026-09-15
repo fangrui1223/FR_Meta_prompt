@@ -1,0 +1,20 @@
+{
+  "$schema": "../../../schemas/yuancipu/modular-resources/source-asset.schema.json",
+  "asset_kind": "fit",
+  "byte_length": 323493,
+  "created_at": "2026-09-14T11:58:35.4414665Z",
+  "lifecycle_status": "draft",
+  "media_type": "image/jpeg",
+  "provenance": {
+    "description": "用户创建资源卡 FIT-CARD-0001 时提供的原始参考图；只作本卡事实提炼依据。",
+    "license_notes": null,
+    "origin_type": "user_provided_reference",
+    "original_filename": "详情图_33.jpg"
+  },
+  "relative_path": "resources/source-assets/SRC-FIT-0001/original.jpg",
+  "resource_type": "source_asset",
+  "schema_version": 1,
+  "sensitivity": "normal",
+  "sha256": "sha256:fb7be619e768f5b0329aea4a148f2eb535248dc5c38587e325eb3a457e061d50",
+  "source_asset_id": "SRC-FIT-0001"
+}

@@ -1,0 +1,69 @@
+{
+  "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。",
+  "fit": {
+    "applicability": {
+      "en-US": "Applicable to long-sleeved sweatshirts, including zip-up, pullover and hooded styles. Neckline and sleeve seam types do not themselves restrict the applicable range; application must be compatible with the product structure in Image 2.",
+      "zh-CN": "适用于通用长袖卫衣，包括拉链、套头或连帽款。领型和袖型接缝本身不限定适用范围，具体应用须与图2商品结构兼容。"
+    },
+    "applicable_categories": [
+      "tops"
+    ],
+    "evidence_scope": {
+      "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views.",
+      "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。"
+    },
+    "features": {
+      "body_ease": {
+        "en-US": "An explicitly oversized fit matching the overall volume visible in the pink reference: broad lateral body volume and substantial separation across the chest, abdomen, waist, hips and side panels, concealing the waist outline and becoming relatively narrower near the hem. This is not merely relaxed or regular fit. Lowered arms, different poses and an open front retain the same panel capacity and overall oversized intensity; only contact areas, front-panel drape and local folds change. Do not shrink the wearer to fake garment volume.",
+        "zh-CN": "明确宽大型（oversized），以粉色参考呈现的整体宽大量级为固定目标：胸腹、腰胯和两侧衣身明显离体，横向宽阔，腰线被宽大衣身遮蔽，宽阔衣身在下摆附近相对收拢；不是普通宽松或合身。垂臂、换动作及敞开时仍保持同一裁片容量与整体宽大量级，只让接触区、前片悬垂和局部褶皱随动作改变，不缩小人体来制造宽大感。"
+      },
+      "hem_landmark": {
+        "en-US": "The hem extends below the waist over the hips to the lower hip near the upper thigh, retaining the coverage of a longer oversized sweatshirt rather than a fitted jacket ending at the jeans waistband.",
+        "zh-CN": "下摆越过腰线并覆盖髋部，落至髋部偏下、接近大腿上段；呈较长的宽大卫衣覆盖关系，不缩短为仅到裤腰的合身夹克。"
+      },
+      "shoulder_placement": {
+        "en-US": "The rounded outer shoulder silhouette extends visibly beyond the natural shoulder line on both sides, forming a broad shoulder-to-upper-arm volume instead of hugging narrow shoulders; preserve the product's actual sleeve seam construction.",
+        "zh-CN": "肩部外轮廓圆顺且明显向自然肩部两侧外扩，宽阔肩袖体积平缓过渡至上臂；不贴着窄肩收拢，具体袖型接缝仍服从商品。"
+      },
+      "sleeve_endpoint": {
+        "en-US": "Sleeves reach approximately the wrists, with ample sleeve volume gathering naturally near the wrist. The hands obscure the precise cuff-to-hand relationship, so no fixed hand-covering length is prescribed.",
+        "zh-CN": "袖长延伸至腕部附近，并以充足袖管容量在腕部附近自然收拢；手部遮挡使精确袖口与手背关系未知，不固定遮手长度。"
+      },
+      "sleeve_volume": {
+        "en-US": "Clearly oversized sleeves retain substantial space around upper arms and forearms, with full broad sleeve volume visibly wider than the wrist opening. Lowering the arms preserves that capacity; bending the elbows changes local bunching without turning them into regular fitted sleeves.",
+        "zh-CN": "袖管为明显宽大型：上臂和前臂四周都有充足余量，形成饱满的宽袖体积，袖管相对腕部收口明显更宽；自然垂臂仍保留容量，屈肘只改变局部堆褶，不退化为普通直筒合身袖。"
+      }
+    },
+    "kind": "reference_fit",
+    "structural_constraints": {
+      "en-US": "Image 2 is the sole authority for product structure. Preserve its actual neckline, placket or zipper and closure configuration, pockets, sleeve construction and seams, ribbing and other design details. Apply the five fit targets only where compatible with those designs. A rounded, broadened shoulder contour does not prescribe raglan or dropped-shoulder construction or permit adding designs absent from the product. If incompatible, use another fit card or explain the specific conflict. Product construction and on-body fit have separate authority: when compatible, apply this card's explicit oversized intensity fully rather than shrinking it to regular fit from flat-lay appearance or a slender physique.",
+      "zh-CN": "图2是商品结构的唯一依据，须保留实际领口、门襟／拉链及开合方式、口袋、袖型与接缝、罗纹等设计，仅在兼容范围内应用五项版型目标。圆顺外扩的肩部轮廓不指定插肩袖或落肩袖，也不能添加商品没有的设计。无法兼容时须换用版型卡或说明具体冲突。 商品构造与上身松紧是不同职责：兼容时必须完整应用本卡明确宽大量级，不能由平铺图或纤细身材把它收成合身。"
+    }
+  },
+  "id": "FIT-CARD-0001",
+  "maintenance_basis": {
+    "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+    "prompt_id": "MP-ECOM-TOPS-001",
+    "resource_format": 2,
+    "specification_hash": "sha256:ea92cca33e4a95a9fdb3f046704206b1ad1475a34eada2cc9673d50659a49ba1",
+    "version": "8.0.0"
+  },
+  "origin_reference": null,
+  "readiness": "ready",
+  "resource_type": "fit_card",
+  "revision": 3,
+  "schema_version": 2,
+  "source_asset_references": [
+    "SRC-FIT-0001"
+  ],
+  "title": {
+    "en-US": "Instagram-style oversized relaxed sweatshirt fit V1",
+    "zh-CN": "卫衣 ins 宽松慵懒感 V1"
+  },
+  "unknowns": [
+    "背部未展示，具体背部设计、精确背长和后摆形状未知；整体松紧量级保持本卡目标。",
+    "手部遮挡部分袖口，精确袖口落点与手背关系未知。",
+    "局部鼓包和堆褶随动作变化，不固定复制参考姿态。"
+  ],
+  "update_summary": "依据用户确认强化参考整体宽大量级：扩大衣身和肩袖的明确视觉容量，保持下摆覆盖；垂臂及敞开不降级。保留五字段、商品结构边界与局部未知。"
+}

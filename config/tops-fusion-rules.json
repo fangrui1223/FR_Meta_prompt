@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "rule_revision": "tops-fit-body-closure-v1",
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.0.0",
+  "parent_version": "8.1.1",
+  "module_overrides": {
+    "20-decision-workflow.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/20-decision-workflow.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/20-decision-workflow.md"
+    },
+    "30-product-structure.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/30-product-structure.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/30-product-structure.md"
+    },
+    "35-batch-facts.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/35-batch-facts.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/35-batch-facts.md"
+    },
+    "38-fit-resolution.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/38-fit-resolution.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/38-fit-resolution.md"
+    },
+    "70-camera-and-realism.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/70-camera-and-realism.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/70-camera-and-realism.md"
+    },
+    "80-output-contract.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/80-output-contract.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/80-output-contract.md"
+    },
+    "90-self-check.md": {
+      "zh-CN": "config/prompt-rules/tops-fit-body-closure-v1/zh-CN/90-self-check.md",
+      "en-US": "config/prompt-rules/tops-fit-body-closure-v1/en-US/90-self-check.md"
+    }
+  },
+  "reason": "依据 RUN-20260915-001 九张图及用户确认，保持参考版型的宽大或贴身程度，补齐双向拉链完全敞开连接关系，并把自然成年人体态传入每段。",
+  "solved_issues": [
+    "版型应用规则区分整体松紧程度与局部褶皱，禁止宽大降级或贴身被放宽。",
+    "增加双向可分离拉链开合状态及同侧双滑块关系。",
+    "取消固定头数与上下身4:6要求，逐段传递自然成年头肩、胸廓与躯干约束。",
+    "当前版型与规则模块参与融合依赖检查，后续主动重建沿用修订规则。"
+  ],
+  "remaining_issues": [
+    "本次为规则与编译修订，尚未进行新一轮实际生图及重复稳定性验证。",
+    "图2未清楚显示双向拉链留置侧时只固定同侧关系，不臆造穿着者左右。",
+    "搭配卡与图3的输入关系继续暂缓。"
+  ]
+}

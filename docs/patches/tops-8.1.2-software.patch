@@ -1,0 +1,278 @@
+diff --git a/apps/yuancipu-desktop/src-tauri/src/composition.rs b/apps/yuancipu-desktop/src-tauri/src/composition.rs
+index 131981b..8fc8c07 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/composition.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/composition.rs
+@@ -317,6 +317,7 @@ struct Resolved {
+     cards: Vec<Value>,
+     fit: Value,
+     base_manifest: Value,
++    rule_pack: Value,
+     base_modules: BTreeMap<String, String>,
+     report: Value,
+ }
+@@ -340,6 +341,34 @@ fn maintenance_blocks_build(card: &Value, errors: &mut Vec<String>) -> bool {
+     }
+     errors.len() != before
+ }
++// Optional explicit maintenance rules for this supported interface. Source modules remain immutable.
++fn apply_rule_pack(root: &Path, modules: &mut BTreeMap<String, String>, hashes: &mut BTreeMap<String, String>) -> Result<Value, String> {
++    let relative = "config/tops-fusion-rules.json";
++    let file = root.join(relative);
++    if !file.exists() { return Ok(Value::Null); }
++    let raw = fs::read(&file).map_err(|e| e.to_string())?;
++    let rules: Value = serde_json::from_slice(&raw).map_err(|e| format!("融合维护规则无效：{e}"))?;
++    if rules["schema_version"] != 1 || text(&rules,"base_prompt_id") != BASE_ID || text(&rules,"base_version") != BASE_VERSION || text(&rules,"rule_revision").is_empty() {
++        return Err("融合维护规则必须明确匹配当前基础接口。".into());
++    }
++    hashes.insert(relative.into(), bytes_hash(&raw));
++    let overrides = rules["module_overrides"].as_object().ok_or("维护规则缺少 module_overrides。")?;
++    for (name, paths) in overrides {
++        if !MODULES.contains(&name.as_str()) || matches!(name.as_str(), "40-shot-and-rotation.md" | "50-action-compatibility.md" | "60-action-cards.md") {
++            return Err(format!("维护规则不能替换生成式动作模块：{name}"));
++        }
++        for lang in LANGUAGES {
++            let relative = text(paths,lang);
++            if !relative.starts_with("config/prompt-rules/") { return Err("规则模块必须位于 config/prompt-rules。".into()); }
++            let raw = fs::read(safe_join(root,relative)?).map_err(|e| format!("规则模块缺失 {relative}: {e}"))?;
++            let content = String::from_utf8(raw.clone()).map_err(|e| e.to_string())?;
++            if content.trim().is_empty() { return Err(format!("规则模块为空：{relative}")); }
++            hashes.insert(relative.into(), bytes_hash(&raw));
++            modules.insert(format!("source/modules/{lang}/{name}"),content.replace("\r\n","\n"));
++        }
++    }
++    Ok(rules)
++}
+ fn resolve(root: &Path, input: &Value) -> Result<Resolved, String> {
+     let recipe = normalize(input, false)?;
+     let mut errors: Vec<String> = vec![];
+@@ -519,6 +548,7 @@ fn resolve(root: &Path, input: &Value) -> Result<Resolved, String> {
+             }
+         }
+     }
++    let rule_pack = if base_manifest.is_null() { Value::Null } else { apply_rule_pack(root, &mut base_modules, &mut base_hashes)? };
+     let pools = Pools::from_cards(&cards);
+     if pools.front.len() < 5 {
+         errors.push(format!(
+@@ -578,12 +608,13 @@ fn resolve(root: &Path, input: &Value) -> Result<Resolved, String> {
+     let previous =
+         recipe_current(root, text(&recipe, "id"))?.and_then(|v| v.get("last_build").cloned());
+     let changes = changes(previous.as_ref(), &dependencies, &expanded, &fingerprint);
+-    let report = json!({"valid":errors.is_empty(),"compiler_hash":bytes_hash(include_bytes!("composition.rs")),"errors":errors,"warnings":warnings,"fingerprint":fingerprint,"expanded_ids":expanded,"selection_sources":provenance,"dependencies":dependencies,"base_hashes":base_hashes,"changes":changes,"pools":pools.as_json(&cards),"preview_selection":selection.iter().enumerate().map(|(s,i)|json!({"shot":format!("{:02}",s+1),"id":cards[*i]["id"],"native_framing":cards[*i]["facts"]["native_framing"]})).collect::<Vec<_>>(),"runtime_compatibility":"requires_four_reference_images","visual_stability":"not_assessed"});
++    let report = json!({"valid":errors.is_empty(),"rule_revision":rule_pack["rule_revision"],"compiler_hash":bytes_hash(include_bytes!("composition.rs")),"errors":errors,"warnings":warnings,"fingerprint":fingerprint,"expanded_ids":expanded,"selection_sources":provenance,"dependencies":dependencies,"base_hashes":base_hashes,"changes":changes,"pools":pools.as_json(&cards),"preview_selection":selection.iter().enumerate().map(|(s,i)|json!({"shot":format!("{:02}",s+1),"id":cards[*i]["id"],"native_framing":cards[*i]["facts"]["native_framing"]})).collect::<Vec<_>>(),"runtime_compatibility":"requires_four_reference_images","visual_stability":"not_assessed"});
+     Ok(Resolved {
+         recipe,
+         cards,
+         fit,
+         base_manifest,
++        rule_pack,
+         base_modules,
+         report,
+     })
+@@ -928,9 +959,9 @@ fn render_modules(resolved: &Resolved, lang: &str) -> Result<Vec<(String, String
+             }
+             if has_context {
+                 body.push_str(if lang == "zh-CN" {
+-                    "\n先按本卡适用范围核对图2商品的真实品类与构造。当前商品不满足适用范围、无法确认关键适用条件，或目标版型与图2领口、开合、口袋、肩袖等真实结构不兼容时，只输出一句具体错误并要求换用兼容版型卡，然后停止；不得为套用本卡改款或强加结构。五个 features 字段是唯一版型几何目标，适用范围和证据限制只约束这些目标的使用，不另造一份版型。参考动作造成的局部撑开、插袋受力、褶皱及遮挡不自动变成每个机位必须保持的固定松量；不可见背面及其他未知部位不得被补造为确定版型。仅传递五字段有证据支持的目标，并保留图2可见结构和原生连续关系。\n"
++                    "\n先按本卡适用范围核对图2商品的真实品类与构造。当前商品不满足适用范围、无法确认关键适用条件，或目标版型与图2领口、开合、口袋、肩袖等真实结构不兼容时，只输出一句具体错误并要求换用兼容版型卡，然后停止；不得为套用本卡改款或强加结构。五个 features 字段是唯一版型几何目标，适用范围和证据限制只约束这些目标的使用，不另造一份版型。参考动作的具体鼓包和褶皱随动作变化，但五字段确定的整体宽大、宽松或贴身程度必须保持；未知背部设计与精确尺寸不编造，同一衣服的整体松紧量级沿真实结构连续保持。图2构造不授权把版型目标统一改成合身。\n"
+                 } else {
+-                    "\nFirst compare Image 2's actual garment category and construction against this card's applicability. If the product is outside that scope, a necessary applicability condition cannot be established, or the fit target conflicts with Image 2's real collar, closure, pockets, shoulder/sleeve construction or other structure, output one specific error asking for a compatible fit card and stop. Never redesign the product or impose new construction to force this card to fit. The five features fields are the sole geometric fit targets; applicability and evidence limitations constrain their use rather than defining another fit. Local spreading, pocket-insertion tension, folds or occlusion caused by the reference action do not become permanent ease required in every shot. Do not invent definite fit geometry for an unseen back or other unknown regions. Transfer only evidence-supported targets from the five fields while preserving Image 2's visible construction and native continuity.\n"
++                    "\nFirst compare Image 2's actual garment category and construction against this card's applicability. If the product is outside that scope, a necessary applicability condition cannot be established, or the fit target conflicts with Image 2's real collar, closure, pockets, shoulder/sleeve construction or other structure, output one specific error asking for a compatible fit card and stop. Never redesign the product or impose new construction to force this card to fit. The five features fields are the sole geometric fit targets; applicability and evidence limitations constrain their use rather than defining another fit. Specific pose-induced bulges and folds may change, but preserve the overall oversized, relaxed or close-fitting intensity established by the five fields. Do not invent unseen back designs or precise measurements; continue the same garment's overall fit intensity through its real construction. Image 2 construction does not authorize normalizing every fit target to regular fit.\n"
+                 });
+             }
+         }
+@@ -987,7 +1018,15 @@ fn render_package(
+     let recipe = &resolved.recipe;
+     let recipe_id = text(recipe, "id");
+     let now = timestamp();
++    let parent_version = if resolved.rule_pack.is_null() { BASE_VERSION.to_string() } else {
++        let prior = previous.map(|p| text(p,"version")).unwrap_or("");
++        if prior == version && stage.join("manifest.json").is_file() {
++            text(&read_json(&stage.join("manifest.json"))?,"parent_version").to_string()
++        } else if !prior.is_empty() { prior.to_string() } else { text(&resolved.rule_pack,"parent_version").to_string() }
++    };
+     let mut assembly = json!({"schema_version":4,"resource_type":"prompt_source_package","architecture":ARCHITECTURE,"prompt_id":BASE_ID,"version":version,"parent_version":BASE_VERSION,"modular_state":"canonical","source_language":"zh-CN","synced_languages":["en-US"],"canonical_authorization":{"state":"approved","scope":"User-authorized current-resource fusion draft"},"ordered_modules":{},"module_sources":{},"composition_id":recipe_id,"builder":"yuancipu::composition::build_composition","output_policy":{"emit_aspect_ratio":false,"emit_pixel_dimensions":false,"emit_resolution":false,"emit_fixed_orientation":false},"header":{}});
++    assembly["parent_version"] = json!(&parent_version);
++    assembly["rule_revision"] = resolved.rule_pack["rule_revision"].clone();
+     let mut module_map =
+         json!({"schema_version":4,"prompt_id":BASE_ID,"version":version,"modules":[]});
+     let mut artifacts = json!({});
+@@ -1036,7 +1075,7 @@ fn render_package(
+     }
+     let mut manifest = resolved.base_manifest.clone();
+     manifest["version"] = json!(version);
+-    manifest["parent_version"] = json!(BASE_VERSION);
++    manifest["parent_version"] = json!(&parent_version);
+     manifest["status"] = json!("draft");
+     manifest["created_at"] = json!(&now[..10]);
+     manifest["title"] = json!({"zh-CN":format!("{} · 融合草稿",text(recipe,"name")),"en-US":format!("{} · Fusion draft",text(recipe,"name"))});
+@@ -1073,8 +1112,26 @@ fn render_package(
+         manifest["iteration_record"]["supplemental_decision_records"] =
+             json!(["docs/RESOURCE_CREATION_AND_FIT_V1_IMPLEMENTATION.md"]);
+     }
++    if !resolved.rule_pack.is_null() {
++        manifest["consistency_contract"]["head_to_body_ratio"] = json!("natural adult proportions; no mandatory head count");
++        manifest["consistency_contract"]["crown_to_crotch_vs_crotch_to_soles_ratio"] = json!("natural adult torso and limb proportions; no fixed 4:6");
++        manifest["consistency_contract"]["slender_waist_long_legs_and_natural_head_scale_required"] = json!(false);
++        manifest["consistency_contract"]["natural_adult_shoulders_ribcage_torso_required"] = json!(true);
++        manifest["fit_card_contract"]["reference_fit_intensity_preserved"] = json!(true);
++        manifest["fit_card_contract"]["pose_changes_local_folds_not_fit_intensity"] = json!(true);
++        manifest["product_and_look_contract"]["separating_two_way_zipper_sliders_same_retained_half"] = json!(true);
++        manifest["output_contract"]["required_execution_anchors"] = json!(["visible_fit_intensity_and_geometry","natural_adult_shoulders_ribcage_torso","visible_resolved_closure_and_slider_attachment"]);
++        manifest["source_architecture_contract"]["maintenance_rule_config"] = json!("config/tops-fusion-rules.json");
++        manifest["source_architecture_contract"]["rule_revision"] = resolved.rule_pack["rule_revision"].clone();
++        manifest["change_summary"] = json!("Preserve reference fit intensity, resolve separating two-way zipper attachment, and transmit natural adult physique in each output.");
++        manifest["iteration_record"]["reason"] = resolved.rule_pack["reason"].clone();
++        manifest["iteration_record"]["solved_issues"] = resolved.rule_pack["solved_issues"].clone();
++        manifest["iteration_record"]["remaining_issues"] = resolved.rule_pack["remaining_issues"].clone();
++        manifest["iteration_record"]["decision_record"] = json!("docs/TOPS_8_1_2_IMPLEMENTATION_RECORD.md");
++        manifest["iteration_record"]["selected_fit_revision"] = resolved.fit["revision"].clone();
++    }
+     let build_id = unique("BUILD");
+-    let report = json!({"schema_version":4,"resource_type":"generated_artifacts","architecture":ARCHITECTURE,"prompt_id":BASE_ID,"version":version,"build_id":build_id,"generated_at":now,"builder_version":"1.0.0","compiler_hash":resolved.report["compiler_hash"],"validation_state":"passed","direct_edit_detected":false,"blockers":[],"warnings":resolved.report["warnings"],"fingerprint":resolved.report["fingerprint"],"artifacts":artifacts,"baseline_comparison":{"mode":"structured_fusion_assembly","state":"exact"},"base_hashes":resolved.report["base_hashes"],"checks":{"structured_fields_only":true,"native_framing":true,"static_nine_shot_solution":true,"bilingual_fields_present":true,"visual_validation":"not_assessed"}});
++    let report = json!({"schema_version":4,"resource_type":"generated_artifacts","architecture":ARCHITECTURE,"prompt_id":BASE_ID,"version":version,"build_id":build_id,"generated_at":now,"builder_version":"1.1.0","rule_revision":resolved.rule_pack["rule_revision"],"compiler_hash":resolved.report["compiler_hash"],"validation_state":"passed","direct_edit_detected":false,"blockers":[],"warnings":resolved.report["warnings"],"fingerprint":resolved.report["fingerprint"],"artifacts":artifacts,"baseline_comparison":{"mode":"structured_fusion_assembly","state":"exact"},"base_hashes":resolved.report["base_hashes"],"checks":{"structured_fields_only":true,"native_framing":true,"static_nine_shot_solution":true,"bilingual_fields_present":true,"visual_validation":"not_assessed"}});
+     write_json(&stage.join("manifest.json"), &manifest)?;
+     write_json(&stage.join("source/assembly.json"), &assembly)?;
+     write_json(&stage.join("source/module-map.json"), &module_map)?;
+@@ -1113,7 +1170,7 @@ fn render_package(
+             return Err("融合模块重组与完整双语文件不一致。".into());
+         }
+     }
+-    Ok(json!({"report":report,"text_zh":texts["zh-CN"],"text_en":texts["en-US"]}))
++    Ok(json!({"parent_version":parent_version,"report":report,"text_zh":texts["zh-CN"],"text_en":texts["en-US"]}))
+ }
+ 
+ #[tauri::command]
+@@ -1181,11 +1238,13 @@ pub fn build_composition(repository_path: String, recipe: Value) -> Result<Value
+     let changelog = String::from_utf8(changelog_original.clone()).map_err(|e| e.to_string())?;
+     let marker = format!("<!-- composition:{}@{} -->", text(&saved, "id"), version);
+     let end_marker = format!("<!-- /composition:{}@{} -->", text(&saved, "id"), version);
++    let parent_version = text(&package,"parent_version");
+     let entry = format!(
+-        "{marker}\n## [{version}] — {}\n\n- Lifecycle: draft; Parent version: {BASE_VERSION}; Evidence: untested.\n- 组合 {}：{}。所选结构化资源替换原动作池；01—05保持原生半身／膝上，不补造不可见肢体。\n- 保留四图职责、商品构造优先级、九段独立输出及不输出画幅／尺寸／分辨率规则。\n- Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.\n- 本次依赖摘要：{}。仅未发布且未关联Run的当前融合草稿允许原地重建。\n{end_marker}\n",
++        "{marker}\n## [{version}] — {}\n\n- Lifecycle: draft; Parent version: {parent_version}; Evidence: untested.\n- 组合 {}：{}。所选结构化资源替换原动作池；01—05保持原生半身／膝上，不补造不可见肢体。\n- 保留四图职责、商品构造优先级、九段独立输出及不输出画幅／尺寸／分辨率规则。\n- Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.\n- 维护规则：{}；构建只验证结构与双语传递，视觉改善仍待实测。\n- 本次依赖摘要：{}。仅未发布且未关联Run的当前融合草稿允许原地重建。\n{end_marker}\n",
+         &timestamp()[..10],
+         text(&saved, "id"),
+         text(&saved, "name"),
++        text(&resolved.rule_pack, "rule_revision"),
+         text(&resolved.report, "fingerprint")
+     );
+     let new_changelog =
+@@ -1682,6 +1741,47 @@ mod tests {
+     fn path(root: &Fixture) -> String {
+         root.0.to_string_lossy().into()
+     }
++    #[test]
++    fn maintenance_rules_preserve_fit_and_invalidate_builds() {
++        let fixture=fixture();
++        let before=build_composition(path(&fixture),recipe()).unwrap();
++        let source=Path::new(env!("CARGO_MANIFEST_DIR")).join("../../..");
++        let config=read_json(&source.join("config/tops-fusion-rules.json")).unwrap();
++        write_json(&fixture.0.join("config/tops-fusion-rules.json"),&config).unwrap();
++        for paths in config["module_overrides"].as_object().unwrap().values() {
++            for lang in LANGUAGES {
++                let relative=text(paths,lang);
++                write_bytes(&fixture.0.join(relative),&fs::read(source.join(relative)).unwrap()).unwrap();
++            }
++        }
++        assert_eq!(list_compositions(path(&fixture)).unwrap()["recipes"][0]["stale"],true);
++        let after=build_composition(path(&fixture),before["recipe"].clone()).unwrap();
++        assert!(!text(&after,"text_en").contains("approximately 1:7.5"));
++        assert!(text(&after,"text_en").contains("adult ribcage volume"));
++        assert!(text(&after,"text_en").contains("BOTH sliders together near the bottom of ONE zipper half"));
++        assert!(text(&after,"text_zh").contains("修身/贴身保持相应贴合程度"));
++        let fit_path=fixture.0.join("resources/fit-cards/FIT-TOPS-BASE-001/current.json");
++        let mut fit=read_json(&fit_path).unwrap();
++        fit["fit"]["features"]["body_ease"]=json!({"zh-CN":"修身贴身，胸腰沿人体轮廓贴合，不加入宽大空气层。","en-US":"Close-fitting through chest and waist, following the body without an oversized air gap."});
++        fit["revision"]=json!(2);
++        write_json(&fit_path,&fit).unwrap();
++        let fitted=build_composition(path(&fixture),after["recipe"].clone()).unwrap();
++        assert!(text(&fitted,"text_en").contains("Close-fitting through chest and waist"));
++        let rule_path=fixture.0.join(text(&config["module_overrides"]["35-batch-facts.md"],"en-US"));
++        let old_text=fs::read_to_string(&rule_path).unwrap();
++        write_bytes(&rule_path,format!("{old_text}\nChanged maintenance requirement.\n").as_bytes()).unwrap();
++        assert_eq!(list_compositions(path(&fixture)).unwrap()["recipes"][0]["stale"],true);
++        let rebuilt=build_composition(path(&fixture),fitted["recipe"].clone()).unwrap();
++        assert!(text(&rebuilt,"text_en").contains("Changed maintenance requirement."));
++        assert!(text(&rebuilt,"text_en").contains("Close-fitting through chest and waist"));
++        let registry_before=fs::read(fixture.0.join("registry.json")).unwrap();
++        let mut invalid=config;
++        invalid["module_overrides"]["35-batch-facts.md"]["en-US"]=json!("../outside.md");
++        write_json(&fixture.0.join("config/tops-fusion-rules.json"),&invalid).unwrap();
++        assert!(build_composition(path(&fixture),rebuilt["recipe"].clone()).is_err());
++        assert_eq!(fs::read(fixture.0.join("registry.json")).unwrap(),registry_before);
++    }
++
+     #[test]
+     fn fixture_build_rebuild_staleness_and_run_freeze() {
+         let fixture = fixture();
+@@ -1931,9 +2031,13 @@ mod tests {
+             let mut resource = read_json(&resource_path).unwrap();
+             resource["source_review_required"] = json!(true);
+             resource["revision"] = json!(2);
+-            assert_eq!(resource["readiness"], "ready");
++            resource["readiness"] = json!("needs_information");
+             write_json(&resource_path, &resource).unwrap();
+             assert_maintenance_block_preserves_artifacts(&fixture, &built, id, "复核");
++            // A manually forged ready value is also rejected by the resource reader.
++            resource["readiness"] = json!("ready");
++            write_json(&resource_path, &resource).unwrap();
++            assert_maintenance_block_preserves_artifacts(&fixture, &built, id, "参考图");
+             resource["source_review_required"] = json!(false);
+             resource["revision"] = json!(3);
+             write_json(&resource_path, &resource).unwrap();
+@@ -2032,7 +2136,7 @@ mod tests {
+         }
+         assert!(text(&rebuilt, "text_zh").contains("要求换用兼容版型卡，然后停止"));
+         assert!(text(&rebuilt, "text_en").contains("asking for a compatible fit card and stop"));
+-        assert!(text(&rebuilt, "text_zh").contains("不可见背面及其他未知部位不得被补造"));
++        assert!(text(&rebuilt, "text_zh").contains("未知背部设计与精确尺寸不编造"));
+         let manifest = read_json(&fixture.0.join(format!(
+             "prompts/{BASE_ID}/versions/{}/manifest.json",
+             text(&rebuilt, "version")
+diff --git a/apps/yuancipu-desktop/src-tauri/src/resource_updates.rs b/apps/yuancipu-desktop/src-tauri/src/resource_updates.rs
+index d4caf01..05739c4 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/resource_updates.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/resource_updates.rs
+@@ -141,7 +141,7 @@ fn prompt(input: &Input, rules: &Value) -> String {
+     };
+     let type_rules = match input.card["resource_type"].as_str().unwrap_or("") {
+         "fit_card" => {
+-            "本次为版型卡：仅提炼衣长落点、肩部轮廓与位置、袖管容量、袖长落点、衣身松量这五项几何事实；分别写入 fit.features。fit.applicable_categories 使用通用品类（上衣为 tops），fit.applicability 双语说明适用服装范围；依据用户已明确的范围，不把参考图的拉链、套头、连帽或袖型接缝限制擅自复制成范围。fit.evidence_scope 双语说明参考图可见方向、遮挡及姿态影响，不是第六份几何正文。没有参考图时只能使用用户明确给出的事实，不能声称有图像证据。五项正文必须可独立使用，不能写「同参考图」或「沿用原描述」。\n只迁移可观察的宽松关系，不复制参考图人物、颜色、图案、材质、领口、拉链、口袋、插肩接缝、下装、配饰或手势。肩部圆顺外扩不是擅自把商品改为插肩袖/落肩袖。手插袋或屈肘会撑开侧身/堆叠袖管，不能把姿态造成的局部外扩当作固定裁片形状；手遮住的袖口落点不要猜成遮手长度。前视图不能证明背长、后摆形状或精确量体尺寸。使用相对身体落点，禁止虚构精确厘米、比例或角度。\nfit.structural_constraints 必须说明图2商品结构优先，保留领口、门襟/拉链、口袋、袖型接缝、罗纹等实际设计，只在兼容范围内应用版型目标；不能兼容时需要换版型卡或说明冲突，不能强加商品没有的设计。不能把 unknowns 中的未知事实写成确定几何。五项主要几何与适用范围清楚时可 ready；背面未展示、手遮住精确袖口等非关键细节可保留未知并限制应用，不必假造全视角来就绪。尚无法描述任何一项主要几何时 needs_information。旧 neutral_baseline 应继续保持商品原生基线身份，不凭空变成参考款。不要重复保存旧版型manifest的标题、版本、source_assets或长正文；新卡 fit 只需 kind、applicable_categories、applicability、evidence_scope、features、structural_constraints。"
++            "本次为版型卡：仅提炼衣长落点、肩部轮廓与位置、袖管容量、袖长落点、衣身松量这五项几何事实；分别写入 fit.features。fit.applicable_categories 使用通用品类（上衣为 tops），fit.applicability 双语说明适用服装范围；依据用户已明确的范围，不把参考图的拉链、套头、连帽或袖型接缝限制擅自复制成范围。fit.evidence_scope 双语说明参考图可见方向、遮挡及姿态影响，不是第六份几何正文。没有参考图时只能使用用户明确给出的事实，不能声称有图像证据。五项正文必须可独立使用，不能写「同参考图」或「沿用原描述」。\n完整迁移参考确定的松紧程度：宽大保持宽大、宽松保持宽松、修身或贴身保持对应贴合程度，不能一律常规合身或一律oversized。在body_ease明确整体程度，并通过肩部、袖管、衣长字段具体表达。只迁移可观察且由用户确认的松紧关系，不复制参考图人物、颜色、图案、材质、领口、拉链、口袋、插肩接缝、下装、配饰或手势。肩部圆顺外扩不是擅自把商品改为插肩袖/落肩袖。手插袋或屈肘会撑开侧身/堆叠袖管，具体鼓包和堆褶随动作变化，不固定复制；用户已确认的整体宽大量级在垂臂、换动作及敞开穿着时仍须保持，不能以去除姿态影响为理由弱化版型；手遮住的袖口落点不要猜成遮手长度。前视图不能证明背长、后摆形状或精确量体尺寸。使用相对身体落点，禁止虚构精确厘米、比例或角度。\nfit.structural_constraints 必须说明图2商品结构优先，保留领口、门襟/拉链、口袋、袖型接缝、罗纹等实际设计，只在兼容范围内应用版型目标；不能兼容时需要换版型卡或说明冲突，不能强加商品没有的设计。不能把 unknowns 中的未知事实写成确定几何。五项主要几何与适用范围清楚时可 ready；背面未展示、手遮住精确袖口等非关键细节可保留未知并限制应用，不必假造全视角来就绪。尚无法描述任何一项主要几何时 needs_information。旧 neutral_baseline 应继续保持商品原生基线身份，不凭空变成参考款。不要重复保存旧版型manifest的标题、版本、source_assets或长正文；新卡 fit 只需 kind、applicable_categories、applicability、evidence_scope、features、structural_constraints。"
+         }
+         "action_set" => {
+             "本次为动作集：只维护有序稳定 ACT- ID 成员与 strategy:base_rotation，不复制动作正文，不虚构成员，不新增机位或批次配额。"
+diff --git a/apps/yuancipu-desktop/src-tauri/examples/maintain_resources.rs b/apps/yuancipu-desktop/src-tauri/examples/maintain_resources.rs
+new file mode 100644
+--- /dev/null
++++ b/apps/yuancipu-desktop/src-tauri/examples/maintain_resources.rs
+@@ -0,0 +1,29 @@
++//! Explicit local maintenance using the same resource and composition transactions as the UI.
++#![allow(dead_code)]
++#[path = "../src/error.rs"] mod error;
++#[path = "../src/repository.rs"] mod repository;
++#[path = "../src/resource_current.rs"] mod resource_current;
++#[path = "../src/composition.rs"] mod composition;
++use serde_json::{Value, json};
++use std::{fs, path::PathBuf};
++fn read(p: &std::path::Path) -> Value { serde_json::from_slice(&fs::read(p).unwrap()).unwrap() }
++fn main() -> Result<(), Box<dyn std::error::Error>> {
++    let args: Vec<String> = std::env::args().collect();
++    if args.len() != 7 { return Err("Usage: maintain_resources ROOT check|apply CANDIDATE EXPECTED_CARD RECIPE_ID RESULT_PATH".into()); }
++    let root=PathBuf::from(&args[1]).canonicalize()?;
++    let candidate=read(&PathBuf::from(&args[3]));
++    let expected=read(&PathBuf::from(&args[4]));
++    resource_current::validate(&candidate)?;
++    let current=resource_current::read(&root,candidate["id"].as_str().ok_or("Missing ID")?)?;
++    if resource_current::hash(&current)!=resource_current::hash(&expected) { return Err("Current resource changed since the candidate was prepared.".into()); }
++    let recipe=read(&root.join(format!("compositions/{}.json",args[5])));
++    let checked=composition::check_composition(root.to_string_lossy().into(),recipe.clone())?;
++    if checked["valid"]!=true { return Err(format!("Composition rejected: {}",checked["errors"]).into()); }
++    if args[2]=="check" { println!("{}",json!({"valid":true,"rule_revision":checked["rule_revision"],"current_revision":current["revision"]}));return Ok(()); }
++    if args[2]!="apply" { return Err("Mode must be check or apply.".into()); }
++    let saved=resource_current::save(&root,candidate,expected["revision"].as_u64().ok_or("Missing revision")?,&resource_current::hash(&expected))?;
++    let built=composition::build_composition(root.to_string_lossy().into(),recipe)?;
++    fs::write(&args[6],serde_json::to_vec_pretty(&built)?)?;
++    println!("{}",json!({"updated_resource":saved["id"],"revision":saved["revision"],"prompt_references":built["prompt_references"],"version_path":built["path"],"rule_revision":built["report"]["rule_revision"]}));
++    Ok(())
++}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-12",
+  "updated_at": "2026-09-15",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.0.0",
+      "latest_draft": "8.1.2",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -256,6 +256,22 @@
           "created_at": "2026-09-14",
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.0.0",
           "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.0.0/manifest.json"
+        },
+        {
+          "composition_id": "CMP-1789387319995275700-51908",
+          "created_at": "2026-09-14",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.1/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.1",
+          "status": "draft",
+          "version": "8.1.1"
+        },
+        {
+          "composition_id": "CMP-1789387319995275700-51908",
+          "created_at": "2026-09-15",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.2/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.2",
+          "status": "draft",
+          "version": "8.1.2"
         }
       ]
     }
@@ -383,7 +399,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260820-001/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260820-001"
     },
@@ -407,7 +423,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260820-002/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260820-002"
     },
@@ -431,7 +447,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260820-003/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260820-003"
     },
@@ -455,7 +471,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260820-004/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260820-004"
     },
@@ -479,7 +495,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260824-001/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260824-001"
     },
@@ -503,7 +519,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260824-002/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260824-002"
     },
@@ -527,7 +543,7 @@
         "08",
         "09"
       ],
-      "coverage": 1.0,
+      "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260912-002/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260912-002"
     }
@@ -540,6 +556,14 @@
       "status": "ready",
       "kind": "neutral_baseline",
       "created_at": "2026-09-14"
+    }
+  ],
+  "compositions": [
+    {
+      "id": "CMP-1789387319995275700-51908",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合",
+      "path": "compositions/CMP-1789387319995275700-51908.json",
+      "updated_at": "2026-09-15T03:28:15.7857967Z"
     }
   ]
 }
