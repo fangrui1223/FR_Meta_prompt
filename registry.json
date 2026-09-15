@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.4",
+      "latest_draft": "8.1.3",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
