@@ -1,0 +1,312 @@
+{
+  "camera_contract": {
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "crown_headroom_percent": [
+      5,
+      8
+    ],
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "head_enlargement_allowed": false,
+    "raised_gesture_clearance_required": true,
+    "shots_01_05_equivalent_focal_length_mm": "45-70"
+  },
+  "change_summary": "Restrict background changes to framing and necessary local wall contact; preserve current Image 4 lighting and product/fit rules; transmit one idealized small-head, long-leg adult model baseline without a fixed 4:6 ratio.",
+  "consistency_contract": {
+    "action_bound_hair_state_may_vary": true,
+    "approximate_height_cm": 172,
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "idealized elongated model proportions with sufficient adult torso and coordinated long legs; no fixed 4:6",
+    "fit_card_resolved_once": true,
+    "head_to_body_ratio": "coordinated relatively small head against adult shoulders/chest and whole body; no fixed head count",
+    "idealized_adult_model_physique_required": true,
+    "natural_adult_shoulders_ribcage_torso_required": true,
+    "physique_changes_may_override_product_fit_or_outfit": false,
+    "planning_instructions_repeated": false,
+    "resolved_facts_repeated": true,
+    "same_adult_model_across_all_prompts": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "same_body_baseline_in_all_nine_shots": true,
+    "slender_waist_long_legs_and_natural_head_scale_required": true
+  },
+  "content_hashes": {
+    "prompt.en-US.md": "sha256:01f24caba5a126337980784b6719ed140c7d21812bb0eb50398739a371a665a8",
+    "prompt.zh-CN.md": "sha256:85c9bb4cfc70e5be6dc4fa2aa9a2718bf6cb6b5355355bba8d0cdce792ffd0eb"
+  },
+  "controlled_action_contract": {
+    "H_limited_completion_to_knee_up_allowed": false,
+    "action_card_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "action_set_ids": [],
+    "back_head_yaw_max_degrees": 45,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "hair_touch_actions_max_per_batch": 2,
+    "head_yaw_reference": "thorax",
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "real_bottom_pocket_filter_required": true,
+    "resource_schema_version": 2,
+    "selection_mode": "replace_candidate_pool",
+    "shoulder_thorax_follow_allowed": true,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "unseen_limb_completion_allowed": false
+  },
+  "created_at": "2026-09-15",
+  "files": {
+    "en-US": "prompt.en-US.md",
+    "zh-CN": "prompt.zh-CN.md"
+  },
+  "fit_card_contract": {
+    "fold_generation_inputs": [
+      "image_2_material_evidence",
+      "card_fit_geometry_and_ease",
+      "current_pose",
+      "gravity",
+      "real_contact_and_support",
+      "closure_and_hem_construction"
+    ],
+    "fold_shading_follows_current_image_4": true,
+    "kind": "current_stable_id_revision",
+    "neutral_baseline_explicitly_labeled": true,
+    "pose_changes_local_folds_not_fit_intensity": true,
+    "reference_based_card_status": "selected_current_reference_fit",
+    "reference_crease_map_copied": false,
+    "reference_fit_intensity_preserved": true,
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "selected_fit_id": "FIT-CARD-0001",
+    "selected_fit_kind": "reference_fit",
+    "uncompressed_fit_capacity_preserved": true
+  },
+  "fixed_visual_master_contract": {
+    "abc_scene_groups_removed": true,
+    "airflow_equipment_visible": false,
+    "background_replacement_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "horizontal_light_mirroring_allowed": false,
+    "image_4_master_shared_across_all_nine": true,
+    "leaning_wall_adaptation": "Only the support-dependent shot may receive a necessary continuous contact wall with Image 4-evidenced surface and visual character; retain existing structures, add no unsupported corner/turn/column/recess/distinct wall-floor boundary.",
+    "monochrome_reference_keeps_product_colors": true,
+    "non_support_shots_reproduce_reference_layout": true,
+    "pose_specific_surface_modeling_required": true,
+    "position_and_camera_variation_scope": "Same viewing direction, subject area and background relationships; native framing/headroom adjustments and only action-required local displacement.",
+    "preset_light_or_shadow_count_allowed": false,
+    "preset_scene_or_lighting_values_allowed": false,
+    "replacement_image_4_invalidates_prior_visual_facts": true,
+    "resolve_fresh_on_every_invocation": true,
+    "resolved_spatial_lighting_sentences_reused_verbatim": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "scene_geometry_presence_follows_current_image_4": true,
+    "scope": "current_nine_shot_batch_only",
+    "shadow_edge_softness_separate_from_depth_of_field": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true,
+    "support_adaptation_propagates_to_other_shots": false,
+    "visible_effects_precede_light_setup_inference": true
+  },
+  "fusion": {
+    "base_prompt_reference": "MP-ECOM-TOPS-001@8.1.5#zh-CN",
+    "base_prompt_references": [
+      "MP-ECOM-TOPS-001@8.1.5#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.5#en-US"
+    ],
+    "composition_id": "CMP-1789467104904448600-71952-0",
+    "dependency_fingerprint": "sha256:49331dba5a4367e71a14a0443a2b5c4605a398dd1b181d5c6d4a03a34b46b0c4",
+    "previous_artifact_reference": "MP-ECOM-TOPS-001@8.1.6#zh-CN",
+    "previous_artifact_references": [
+      "MP-ECOM-TOPS-001@8.1.6#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.6#en-US"
+    ]
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "input_contract": {
+    "all_references_visible_to_both_models": true,
+    "embedded_batch_configuration_required": true,
+    "embedded_fit_card_required": true,
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "historical_image_4_facts_reused": false,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "reference_count": 4,
+    "visual_master_scope": "current_batch_only"
+  },
+  "iteration_record": {
+    "compatibility": "父版8.1.5；四图、九机位、V01、9张所选动作及顺序、FIT-CARD-0001 revision 3、约5%—8%头顶留白、光影/商品/版型/穿搭职责保留。本轮只改基础规则，不修订通用资源规范、不增加画幅或尺寸要求。",
+    "completion_status": "compiled_and_structurally_validated",
+    "decision_record": "docs/TOPS_8_1_6_IMPLEMENTATION_RECORD.md",
+    "evidence_run_ids": [
+      "RUN-20260915-004"
+    ],
+    "evidence_type": "user_confirmed_qualitative_feedback_and_conversation",
+    "reason": "用户对MP-ECOM-TOPS-001@8.1.5批次反馈光影优于8.1.4，但普通动作背景变化偏多、08/09腿显短且人物普遍头偏大。逐问确认后，目标为主动塑造协调的小头长腿模特体态，数字可调整、不强制4:6；图4无转角等结构时，靠墙只提供必要接触墙面并延续参考材质与视觉效果。",
+    "remaining_issues": [
+      "8.1.6尚无新的九段思考输出或实际生图，文本与编译检查不能证明背景复刻或身材表现已改善。",
+      "理想化幅度采用定性目标，仍需用同一案例对照08/09及半身机位判断协调性；遮挡和姿态透视影响视觉腿长，稳定性为not_assessed。",
+      "图4未显示的支撑面仅按本次授权最小适配，其具体物理接触及影子仍需运行时依据图像和动作解析。"
+    ],
+    "selected_fit_revision": 3,
+    "solved_issues": [
+      "规则层将普通无支撑机位限定为复刻当批图4背景结构、布局、观看侧与表面连接，只作原生景别/留白适配。",
+      "靠墙例外限定在需要支撑的单张，缺少支撑时仅补必要连续接触墙面；图4已有结构保留、没有的墙角/转折/立柱/凹槽/明显墙地分界不新增。",
+      "身体目标从泛化自然匀称改为九张共用的理想化小头长腿成年模特，明确相对头肩尺度、充分胸廓/躯干与协调腿长，不设硬性4:6或头数。",
+      "双语输出及自检逐段传递身体与背景边界，08/09检查完整头身与躯干/腿部关系；原生裁切、商品设计、版型及图3穿搭继续有效。",
+      "沿用已绑定的9张当前动作卡与FIT-CARD-0001 revision 3，通过资源编译路径生成双语；保留8.1.5本批图4光影解析、商品构造与自然褶皱规则。"
+    ]
+  },
+  "output_contract": {
+    "aspect_ratio_instruction": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "cross_prompt_references_allowed": false,
+    "english_word_soft_range": [
+      500,
+      700
+    ],
+    "fixed_canvas_orientation_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "required_execution_anchors": [
+      "explicit_four_reference_roles",
+      "fresh_batch_image_4_scene_and_lighting",
+      "evidenced_tonal_and_shadow_definition",
+      "pose_specific_surface_modeling",
+      "visible_product_and_collar_structure",
+      "material_fit_force_based_local_folds",
+      "visible_fit_intensity_and_geometry",
+      "natural_adult_shoulders_ribcage_torso",
+      "visible_resolved_closure_and_slider_attachment",
+      "parent_crown_and_raised_gesture_clearance"
+    ],
+    "resolution_instruction": false,
+    "response_mode": "selected_prompt_blocks_only",
+    "shot_map": {
+      "01-05": "native half-body or knee-up per selected card; never complete unseen anatomy",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "single_image_per_prompt": true,
+    "single_paragraph_per_prompt": true,
+    "standalone_prompt_count": 9
+  },
+  "parent_version": "8.1.5",
+  "product_and_look_contract": {
+    "abc_look_groups_removed": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "collar_capability_separate_from_one_shot_state": true,
+    "collar_foldability_requires_evidence": true,
+    "collar_shape_height_layers_and_attachment_from_image_2": true,
+    "confirmed_retained_half": {
+      "front_view": "image_right",
+      "other_products": "resolve independently from Image 2",
+      "scope": "the tested light heather-gray/navy/red-detail separating two-way zip sweatshirt only",
+      "sliders": "both on the same retained lower tape; none on the opposite half",
+      "source": "explicit_user_confirmation",
+      "wearer_side": "left"
+    },
+    "distinct_complete_looks": 1,
+    "hero_top_state_may_vary_nondestructively": true,
+    "image_2_is_only_product_authority": true,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "intrinsic_color_separate_from_illumination": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "separating_two_way_zipper_sliders_same_retained_half": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "realism_contract": {
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "photorealistic_commercial_fashion_photography": true
+  },
+  "resource_selection": {
+    "action_card_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "action_set_ids": [],
+    "base_prompt_id": "MP-ECOM-TOPS-001",
+    "base_version": "8.1.5",
+    "fit_card_id": "FIT-CARD-0001",
+    "id": "CMP-1789467104904448600-71952-0",
+    "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5 · 8.1.6",
+    "notes": "",
+    "output_target": "portable_prompt",
+    "resource_type": "resource_composition",
+    "schema_version": 1,
+    "selection_mode": "replace_candidate_pool",
+    "styling_card_ids": [],
+    "variation_code": "V01"
+  },
+  "resource_standard": {
+    "content_hash": "sha256:ed69af30fdf244f0bd22a4d309ef90026d9a8fed90751532adbfeb6487f0aa2d",
+    "resource_format": 2,
+    "revision": 1,
+    "schema_hash": "sha256:c337585d0cc0637c63cfe753e440361c664240f7340782f05ffdb68fc5dcd5fc",
+    "specification_hash": "sha256:e1998a38ebbfac51f09ada3d193cf86f594c5a2fdbfbdc639d2ba9e1517c26f4",
+    "standard_id": "FR-RESOURCE-CARD",
+    "title": "通用资源卡维护规范"
+  },
+  "schema_version": 1,
+  "source_architecture_contract": {
+    "architecture": "fusion_current_v1",
+    "builder": "yuancipu::composition::build_composition",
+    "complete_prompt_authority": "structured_current_resources_and_selected_base_rules",
+    "composition_id": "CMP-1789467104904448600-71952-0",
+    "direct_user_edits_enter_pending_change_set": false,
+    "iteration_protocol": "current_resources_v1",
+    "modular_state": "canonical",
+    "resource_interface_reference": {
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_schema_version": 2,
+      "version": "8.0.0"
+    },
+    "resource_lock": "source/resource-lock.json"
+  },
+  "source_language": "zh-CN",
+  "status": "draft",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "title": {
+    "en-US": "Nine-shot planner: faithful backgrounds and coordinated small-head, long-leg model proportions",
+    "zh-CN": "四图九机位：背景忠实复刻与小头长腿模特体态"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "candidate_order_only",
+    "pool_lengths": "resolved_at_build",
+    "pseudo_random_fallback_allowed": false,
+    "selection_basis": "complete_selected_pool_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "version": "8.1.6"
+}

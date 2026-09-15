@@ -1,3 +1,13 @@
+## [8.1.6] — 2026-09-15
+
+- Lifecycle: draft; Parent version: 8.1.5; Evidence: untested.
+- 原因：用户确认8.1.5光影改善，但普通动作背景变化偏多、08/09腿显短且人物普遍头偏大；逐问确认主动理想化模特体态、数字可调整，并限定缺少空间转折证据时仅补必要接触墙面。
+- 背景：普通无支撑机位保持当批图4布局、观看方向与表面连接，只作原生景别/留白适配。靠墙仅在需要支撑的单张提供连续接触墙；图4已有转角/转折按证据保留，没有的墙角、立柱、凹槽或明显墙地分界不新增。
+- 身体：九张共用协调的小头长腿成年模特基准，明确相对头肩尺度、充分胸廓/躯干及协调腿长，不设硬性4:6或固定头数；半身只检查可见范围，08/09检查完整头身与躯干/腿部关系。
+- 输出/自检：逐段携带实际背景结构及体态事实，隔离单张支撑例外；保留服装设计、衣长/腰位、版型容量、原生裁切与约5%—8%头顶留白，避免以改衣或极端透视补偿身材。
+- Compatibility: same four images, nine shots, V01, selected action IDs/order and FIT-CARD-0001 revision 3. Image 4 lighting interpretation, product construction, fit, natural folds and closure rules retained. Base-rule changes only; no common card-standard or software change, no output-size/aspect instructions.
+- 当前资源摘要：sha256:49331dba5a4367e71a14a0443a2b5c4605a398dd1b181d5c6d4a03a34b46b0c4。沿用9张当前动作卡与FIT-CARD-0001 revision 3并重新编译双语。详见[8.1.6实施记录](../../docs/TOPS_8_1_6_IMPLEMENTATION_RECORD.md)。视觉改善尚待新批次验证。
+
 ## [8.1.5] — 2026-09-15
 
 - Lifecycle: draft; Parent version: 8.1.3; Evidence: untested.
