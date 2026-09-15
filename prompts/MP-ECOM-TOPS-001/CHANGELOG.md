@@ -1,3 +1,13 @@
+## [8.1.4] — 2026-09-15
+
+- Lifecycle: draft; Parent version: 8.1.3; Evidence: untested.
+- 原因：RUN-20260915-003直接生图仍出现主体明暗不足、08/09异向长影与留白不足；实际九段丢失图4显式指向、留白分母及禁止洗平补光的限制。
+- 主体光影：区分相机前侧/后侧光，逐姿态写出脸部/衣身可见亮暗面，固有色保真不再等于均匀曝光；保留当前图4正侧光及暗部层次。
+- 投影：同一主光一套方向性投影，允许腿部分叉、鞋底接触暗部和墙地折转；无第二套异向长人影，按可见接收面只描述一次。
+- 留白：最高发顶至上沿为最终画面高度5%—8%，完整测量句逐段传递；源卡裁头不继承，允许整个人物投影等比缩放，原生下缘与成人比例/衣服容量不变。
+- Compatibility: four images, nine shots, selected resource IDs/order, fit revision 3, leaning-wall adaptation, intrinsic colors and confirmed zipper handedness retained; no canvas-size/aspect instructions; no common card-standard revision.
+- 当前依赖：sha256:ca02e3c807f96753ff74db3b0d8565ae980ac4f30c2f68b4b8b12f2aaca5c32b。详细记录：[8.1.4实施记录](../../docs/TOPS_8_1_4_IMPLEMENTATION_RECORD.md)与[诊断](../../docs/TOPS_8_1_4_DIAGNOSIS.md)。规则修订尚待新批次视觉验证。
+
 ## [8.1.3] — 2026-09-15
 
 - Lifecycle: draft; Parent version: 8.1.2; Evidence: untested.

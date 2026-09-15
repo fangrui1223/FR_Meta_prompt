@@ -1,0 +1,294 @@
+{
+  "camera_contract": {
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "crown_headroom_percent": [
+      5,
+      8
+    ],
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "head_enlargement_allowed": false,
+    "raised_gesture_clearance_required": true,
+    "shots_01_05_equivalent_focal_length_mm": "45-70",
+    "crown_headroom_denominator": "final_image_height",
+    "crown_headroom_measurement": "top_edge_to_highest_hair_crown",
+    "source_crown_crop_overridden": true,
+    "uniform_projected_figure_scaling_allowed": true,
+    "anatomical_proportions_unchanged": true,
+    "raised_gesture_can_silently_expand_headroom": false
+  },
+  "change_summary": "Clarify Image 4 subject illumination and single-key shadow relationships; enforce 5–8% final-image-height crown headroom in every standalone prompt. Preserve selected actions, fit, product color and zipper handedness.",
+  "consistency_contract": {
+    "action_bound_hair_state_may_vary": true,
+    "approximate_height_cm": 172,
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "natural adult torso and limb proportions; no fixed 4:6",
+    "fit_card_resolved_once": true,
+    "head_to_body_ratio": "natural adult proportions; no mandatory head count",
+    "natural_adult_shoulders_ribcage_torso_required": true,
+    "planning_instructions_repeated": false,
+    "resolved_facts_repeated": true,
+    "same_adult_model_across_all_prompts": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "slender_waist_long_legs_and_natural_head_scale_required": false
+  },
+  "content_hashes": {
+    "prompt.en-US.md": "sha256:e2fad9753d5675e1cc938f27c6c1186eda64a217d1b3482881c2ad07951eecee",
+    "prompt.zh-CN.md": "sha256:7ac57e5c207a5c029810a79f028612f1afb64964fd19aadd423d5a38428c8736"
+  },
+  "controlled_action_contract": {
+    "H_limited_completion_to_knee_up_allowed": false,
+    "action_card_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "action_set_ids": [],
+    "back_head_yaw_max_degrees": 45,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "hair_touch_actions_max_per_batch": 2,
+    "head_yaw_reference": "thorax",
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "real_bottom_pocket_filter_required": true,
+    "resource_schema_version": 2,
+    "selection_mode": "replace_candidate_pool",
+    "shoulder_thorax_follow_allowed": true,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "unseen_limb_completion_allowed": false
+  },
+  "created_at": "2026-09-15",
+  "files": {
+    "en-US": "prompt.en-US.md",
+    "zh-CN": "prompt.zh-CN.md"
+  },
+  "fit_card_contract": {
+    "kind": "current_stable_id_revision",
+    "neutral_baseline_explicitly_labeled": true,
+    "pose_changes_local_folds_not_fit_intensity": true,
+    "reference_based_card_status": "selected_current_reference_fit",
+    "reference_fit_intensity_preserved": true,
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "selected_fit_id": "FIT-CARD-0001",
+    "selected_fit_kind": "reference_fit"
+  },
+  "fixed_visual_master_contract": {
+    "abc_scene_groups_removed": true,
+    "airflow_equipment_visible": false,
+    "background_replacement_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "horizontal_light_mirroring_allowed": false,
+    "image_4_master_shared_across_all_nine": true,
+    "leaning_wall_adaptation": "user-confirmed Image 4-consistent material, luminance and fixed key/fill; projections respond to receiving-surface geometry",
+    "monochrome_reference_keeps_product_colors": true,
+    "resolved_spatial_lighting_sentences_reused_verbatim": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true,
+    "key_front_side_or_rear_position_resolved": true,
+    "pose_specific_subject_lit_and_shadow_planes_required": true,
+    "intrinsic_color_separate_from_exposure": true,
+    "frontal_fill_washing_out_modeling_allowed": false,
+    "current_master_cast_shadow_policy": "one coherent single-key family; contact darkening, limb lobes and wall/floor projection allowed; no second distinct long human shadow in another direction"
+  },
+  "fusion": {
+    "base_prompt_reference": "MP-ECOM-TOPS-001@8.1.3#zh-CN",
+    "base_prompt_references": [
+      "MP-ECOM-TOPS-001@8.1.3#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.3#en-US"
+    ],
+    "composition_id": "CMP-1789457868251561200-22792-0",
+    "dependency_fingerprint": "sha256:ca02e3c807f96753ff74db3b0d8565ae980ac4f30c2f68b4b8b12f2aaca5c32b",
+    "previous_artifact_reference": "MP-ECOM-TOPS-001@8.1.4#zh-CN",
+    "previous_artifact_references": [
+      "MP-ECOM-TOPS-001@8.1.4#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.4#en-US"
+    ]
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "input_contract": {
+    "all_references_visible_to_both_models": true,
+    "embedded_batch_configuration_required": true,
+    "embedded_fit_card_required": true,
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "reference_count": 4
+  },
+  "iteration_record": {
+    "reason": "RUN-20260915-003及用户确认：8.1.3直接生图原图的主体正面明暗不足，08/09存在两套长投影，头顶留白未落实。检查实际九段发现图4显式归属、留白分母和禁止洗平的补光限制丢失，源卡裁头与最终取景存在权限冲突；按用户要求维持最终画面高度5%—8%。",
+    "solved_issues": [
+      "规则层明确图4在相机坐标中的主光前后方位、逐姿态主体亮暗面及补光边界；本次正侧光母版不再只归纳为左上光。",
+      "规则层区分商品固有色与受光亮度，排除其他参考的平光移入和为看清商品而洗平阴影。",
+      "输出规则将图4显式绑定、主体受光和补光限制传入每段；可见投影只描述一次，同主光投影族允许接触暗部与跨墙地变化，排除第二套异向长人影。",
+      "留白规定最高发顶至上沿间距为最终画面高度5%—8%，逐段保留完整测量句，覆盖源卡裁头；允许整个人物投影等比调整，保留原生下缘、成人比例与版型。",
+      "沿用9张已选动作及FIT-CARD-0001 revision 3，以当前资源重新编译双语；保留靠墙适配、商品本色及本款双滑块画面右侧连接规则。"
+    ],
+    "remaining_issues": [
+      "8.1.4尚无新的思考模型九段输出或实际生图；文本校验不证明光影、留白或拉链视觉表现已经改善。",
+      "本次尚不能将生图节点内处理、参考权重或模型执行偏差与文本因素逐一分离，稳定性为not_assessed。",
+      "5%—8%是有明确定义的输出规则与图片验收标准，不能仅凭元提示词保证所有生成原图量测达标；建议先核对01与08。",
+      "通用动作/版型规范不变；未来高于头冠很远的动作若与原生下缘和留白范围几何不兼容，须报告冲突，不能静默改动作或百分比。"
+    ],
+    "compatibility": "四图、九机位、已选资源ID与顺序、版型五字段、靠墙动作、真实商品颜色及拉链侧别保持；无输出比例/像素/分辨率要求。本轮仅调整基础光影、构图和输出规则，不升级通用卡片规范。",
+    "decision_record": "docs/TOPS_8_1_4_IMPLEMENTATION_RECORD.md",
+    "supplemental_decision_records": [
+      "docs/TOPS_8_1_4_DIAGNOSIS.md"
+    ],
+    "evidence_run_ids": [
+      "RUN-20260915-003"
+    ]
+  },
+  "output_contract": {
+    "aspect_ratio_instruction": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "cross_prompt_references_allowed": false,
+    "english_word_soft_range": [
+      500,
+      700
+    ],
+    "fixed_canvas_orientation_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "required_execution_anchors": [
+      "explicit_image_1_2_3_4_roles",
+      "resolved_image_4_set_key_contrast_and_fill",
+      "pose_specific_visible_subject_modeling",
+      "single_description_of_visible_projected_shadow_family",
+      "crown_gap_5_to_8_percent_of_final_image_height",
+      "visible_fit_intensity_and_geometry",
+      "natural_adult_shoulders_ribcage_torso",
+      "visible_resolved_closure_and_slider_attachment"
+    ],
+    "resolution_instruction": false,
+    "response_mode": "selected_prompt_blocks_only",
+    "shot_map": {
+      "01-05": "native half-body or knee-up per selected card; never complete unseen anatomy",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "single_image_per_prompt": true,
+    "single_paragraph_per_prompt": true,
+    "standalone_prompt_count": 9,
+    "headroom_sentence": {
+      "zh-CN": "最高发顶到画面上沿留出最终画面高度的5%—8%连续背景。",
+      "en-US": "Leave 5–8% of the final image height as clear background between the highest hair crown and the top edge."
+    }
+  },
+  "parent_version": "8.1.3",
+  "product_and_look_contract": {
+    "abc_look_groups_removed": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "confirmed_retained_half": {
+      "front_view": "image_right",
+      "other_products": "resolve independently from Image 2",
+      "scope": "the tested light heather-gray/navy/red-detail separating two-way zip sweatshirt only",
+      "sliders": "both on the same retained lower tape; none on the opposite half",
+      "source": "explicit_user_confirmation",
+      "wearer_side": "left"
+    },
+    "distinct_complete_looks": 1,
+    "hero_top_state_may_vary_nondestructively": true,
+    "image_2_is_only_product_authority": true,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "separating_two_way_zipper_sliders_same_retained_half": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "realism_contract": {
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "photorealistic_commercial_fashion_photography": true
+  },
+  "resource_selection": {
+    "action_card_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "action_set_ids": [],
+    "base_prompt_id": "MP-ECOM-TOPS-001",
+    "base_version": "8.1.3",
+    "fit_card_id": "FIT-CARD-0001",
+    "id": "CMP-1789457868251561200-22792-0",
+    "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.4",
+    "notes": "",
+    "output_target": "portable_prompt",
+    "resource_type": "resource_composition",
+    "schema_version": 1,
+    "selection_mode": "replace_candidate_pool",
+    "styling_card_ids": [],
+    "variation_code": "V01"
+  },
+  "resource_standard": {
+    "content_hash": "sha256:ed69af30fdf244f0bd22a4d309ef90026d9a8fed90751532adbfeb6487f0aa2d",
+    "resource_format": 2,
+    "revision": 1,
+    "schema_hash": "sha256:c337585d0cc0637c63cfe753e440361c664240f7340782f05ffdb68fc5dcd5fc",
+    "specification_hash": "sha256:e1998a38ebbfac51f09ada3d193cf86f594c5a2fdbfbdc639d2ba9e1517c26f4",
+    "standard_id": "FR-RESOURCE-CARD",
+    "title": "通用资源卡维护规范"
+  },
+  "schema_version": 1,
+  "source_architecture_contract": {
+    "architecture": "fusion_current_v1",
+    "builder": "yuancipu::composition::build_composition",
+    "complete_prompt_authority": "structured_current_resources_and_selected_base_rules",
+    "composition_id": "CMP-1789457868251561200-22792-0",
+    "direct_user_edits_enter_pending_change_set": false,
+    "iteration_protocol": "current_resources_v1",
+    "modular_state": "canonical",
+    "resource_interface_reference": {
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_schema_version": 2,
+      "version": "8.0.0"
+    },
+    "resource_lock": "source/resource-lock.json"
+  },
+  "source_language": "zh-CN",
+  "status": "draft",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "title": {
+    "zh-CN": "四图九机位：主体侧向明暗、统一投影与可测量留白",
+    "en-US": "Nine-shot four-reference planner: subject modeling, coherent shadows and measured headroom"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "candidate_order_only",
+    "pool_lengths": "resolved_at_build",
+    "pseudo_random_fallback_allowed": false,
+    "selection_basis": "complete_selected_pool_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "version": "8.1.4"
+}

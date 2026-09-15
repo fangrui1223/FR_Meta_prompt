@@ -1,0 +1,141 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0001",
+    "ACT-POSE-0002",
+    "ACT-POSE-0003",
+    "ACT-POSE-0005",
+    "ACT-POSE-0006",
+    "ACT-POSE-0007",
+    "ACT-POSE-0030",
+    "ACT-POSE-0034",
+    "ACT-POSE-0035"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.3",
+  "created_at": "2026-09-15T07:37:48.7227626Z",
+  "fit_card_id": "FIT-CARD-0001",
+  "id": "CMP-1789457868251561200-22792-0",
+  "last_build": {
+    "artifact_hashes": {
+      "en-US": {
+        "byte_length": 68396,
+        "path": "prompt.en-US.md",
+        "sha256": "sha256:e2fad9753d5675e1cc938f27c6c1186eda64a217d1b3482881c2ad07951eecee"
+      },
+      "zh-CN": {
+        "byte_length": 52797,
+        "path": "prompt.zh-CN.md",
+        "sha256": "sha256:7ac57e5c207a5c029810a79f028612f1afb64964fd19aadd423d5a38428c8736"
+      }
+    },
+    "built_at": "2026-09-15T07:50:56.3559471Z",
+    "dependencies": [
+      {
+        "content_hash": "sha256:bfbf0de28e40056e43a2eb19a89a7917befeeb46de2875c8096fe58ca238a483",
+        "id": "ACT-POSE-0001",
+        "origin_reference": "ACT-POSE-0001@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:b7739348cd1c5977e7a3f0162520865c49b35266b37a17e5622bda17001503ae",
+        "id": "ACT-POSE-0002",
+        "origin_reference": "ACT-POSE-0002@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:8b68e59f0fb585b0303c030a27defd8871a11273bca2b9c17b2461ea2b061f28",
+        "id": "ACT-POSE-0003",
+        "origin_reference": "ACT-POSE-0003@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:cbf8b2a9224976fca2fbfee822ec73693eac2b6ed2fe7900535d68f29b2a572d",
+        "id": "ACT-POSE-0005",
+        "origin_reference": "ACT-POSE-0005@1.0.0",
+        "resource_type": "action_card",
+        "revision": 2,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:05d315ea985cd0cb118ba34f6a9c53445da9a1313b005bc84e8c695384e71891",
+        "id": "ACT-POSE-0006",
+        "origin_reference": "ACT-POSE-0006@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:3f42e8d5c549245f326216792e40d8cbb3075ae019cd979ef8f6974b7fe528c0",
+        "id": "ACT-POSE-0007",
+        "origin_reference": "ACT-POSE-0007@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:2418b7dbcb0036720295489836d181e17e788abfee1a13c1a0f9a944511e4a6c",
+        "id": "ACT-POSE-0030",
+        "origin_reference": "ACT-POSE-0030@1.0.0",
+        "resource_type": "action_card",
+        "revision": 2,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:0a228c6a5b54a87c4a4094c7bcdb6d366d616b4a3754a5c11ed20364515b1b44",
+        "id": "ACT-POSE-0034",
+        "origin_reference": "ACT-POSE-0034@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:8434c3b4fd9cf6d0b4e838457e5a2049e25eb53c8e24ed798ea1fa20352adc76",
+        "id": "ACT-POSE-0035",
+        "origin_reference": "ACT-POSE-0035@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:ed01dedef40c8c04b1e68258087bd0cd290952afe705b7c130f5b892bce66358",
+        "id": "FIT-CARD-0001",
+        "origin_reference": null,
+        "resource_type": "fit_card",
+        "revision": 3,
+        "schema_version": 2
+      }
+    ],
+    "expanded_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0006",
+      "ACT-POSE-0007",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "fingerprint": "sha256:ca02e3c807f96753ff74db3b0d8565ae980ac4f30c2f68b4b8b12f2aaca5c32b",
+    "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.4",
+    "prompt_id": "MP-ECOM-TOPS-001",
+    "version": "8.1.4"
+  },
+  "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.4",
+  "notes": "",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "revision": 1,
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "updated_at": "2026-09-15T07:37:48.7227637Z",
+  "variation_code": "V01"
+}
