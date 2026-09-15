@@ -1,0 +1,26 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0001",
+    "ACT-POSE-0002",
+    "ACT-POSE-0003",
+    "ACT-POSE-0005",
+    "ACT-POSE-0006",
+    "ACT-POSE-0007",
+    "ACT-POSE-0030",
+    "ACT-POSE-0034",
+    "ACT-POSE-0035"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.3",
+  "fit_card_id": "FIT-CARD-0001",
+  "id": "CMP-1789462050986360800-10476-0",
+  "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5",
+  "notes": "",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "variation_code": "V01"
+}

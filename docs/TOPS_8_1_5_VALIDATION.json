@@ -1,0 +1,168 @@
+{
+  "date": "2026-09-15",
+  "prompt_references": [
+    "MP-ECOM-TOPS-001@8.1.5#zh-CN",
+    "MP-ECOM-TOPS-001@8.1.5#en-US"
+  ],
+  "parent_version": "8.1.3",
+  "prior_versions_unchanged_files": 106,
+  "resource_dependencies": [
+    {
+      "content_hash": "sha256:bfbf0de28e40056e43a2eb19a89a7917befeeb46de2875c8096fe58ca238a483",
+      "id": "ACT-POSE-0001",
+      "origin_reference": "ACT-POSE-0001@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:b7739348cd1c5977e7a3f0162520865c49b35266b37a17e5622bda17001503ae",
+      "id": "ACT-POSE-0002",
+      "origin_reference": "ACT-POSE-0002@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:8b68e59f0fb585b0303c030a27defd8871a11273bca2b9c17b2461ea2b061f28",
+      "id": "ACT-POSE-0003",
+      "origin_reference": "ACT-POSE-0003@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:cbf8b2a9224976fca2fbfee822ec73693eac2b6ed2fe7900535d68f29b2a572d",
+      "id": "ACT-POSE-0005",
+      "origin_reference": "ACT-POSE-0005@1.0.0",
+      "resource_type": "action_card",
+      "revision": 2,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:05d315ea985cd0cb118ba34f6a9c53445da9a1313b005bc84e8c695384e71891",
+      "id": "ACT-POSE-0006",
+      "origin_reference": "ACT-POSE-0006@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:3f42e8d5c549245f326216792e40d8cbb3075ae019cd979ef8f6974b7fe528c0",
+      "id": "ACT-POSE-0007",
+      "origin_reference": "ACT-POSE-0007@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:2418b7dbcb0036720295489836d181e17e788abfee1a13c1a0f9a944511e4a6c",
+      "id": "ACT-POSE-0030",
+      "origin_reference": "ACT-POSE-0030@1.0.0",
+      "resource_type": "action_card",
+      "revision": 2,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:0a228c6a5b54a87c4a4094c7bcdb6d366d616b4a3754a5c11ed20364515b1b44",
+      "id": "ACT-POSE-0034",
+      "origin_reference": "ACT-POSE-0034@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:8434c3b4fd9cf6d0b4e838457e5a2049e25eb53c8e24ed798ea1fa20352adc76",
+      "id": "ACT-POSE-0035",
+      "origin_reference": "ACT-POSE-0035@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:ed01dedef40c8c04b1e68258087bd0cd290952afe705b7c130f5b892bce66358",
+      "id": "FIT-CARD-0001",
+      "origin_reference": null,
+      "resource_type": "fit_card",
+      "revision": 3,
+      "schema_version": 2
+    }
+  ],
+  "artifacts": {
+    "zh-CN": {
+      "byte_length": 59454,
+      "whitespace_words": 561,
+      "sha256": "sha256:5d16605507d6f9b476bea7d3bb72a9be04f5b8b4d8ab48484fb3e871a181cb43",
+      "source_assembly_matches": true
+    },
+    "en-US": {
+      "byte_length": 76203,
+      "whitespace_words": 11255,
+      "sha256": "sha256:fff4acb7ef9af636d971502f9c1fb882beddfe2fda4e66f466495a1623ad7882",
+      "source_assembly_matches": true
+    }
+  },
+  "rule_source_changes": {
+    "zh-CN": [
+      "10-task-and-input.md",
+      "20-decision-workflow.md",
+      "30-product-structure.md",
+      "35-batch-facts.md",
+      "38-fit-resolution.md",
+      "50-action-compatibility.md",
+      "70-camera-and-realism.md",
+      "80-output-contract.md",
+      "90-self-check.md"
+    ],
+    "en-US": [
+      "10-task-and-input.md",
+      "20-decision-workflow.md",
+      "30-product-structure.md",
+      "35-batch-facts.md",
+      "38-fit-resolution.md",
+      "50-action-compatibility.md",
+      "70-camera-and-realism.md",
+      "80-output-contract.md",
+      "90-self-check.md"
+    ]
+  },
+  "checks": {
+    "known_case_leakage_regression": {
+      "zh-CN": {
+        "parent_detected": [
+          "空旷无缝影棚",
+          "浅灰至近白",
+          "主光来自画面左上方",
+          "远端高于脚底基线",
+          "错误增加窗格/斜条"
+        ],
+        "current_detected": []
+      },
+      "en-US": {
+        "parent_detected": [
+          "empty seamless studio",
+          "pale-gray to near-white",
+          "single directional key from upper frame left",
+          "far end above the foot-contact baseline",
+          "no added window/diagonal bands"
+        ],
+        "current_detected": []
+      }
+    },
+    "current_resource_modules_equal_parent": true,
+    "fit_geometry_targets_preserved": true,
+    "closure_and_confirmed_product_handedness_preserved": true,
+    "parent_headroom_rules_preserved": true,
+    "nine_output_format_preserved": true,
+    "bilingual_semantic_review": "manual text review; no external reasoning-model or image-generation test"
+  },
+  "visual_status": "untested",
+  "reasoning_output_status": "not_generated",
+  "stability": "not_assessed",
+  "repository_checks": 2354,
+  "repository_warnings": 0,
+  "repository_errors": 0,
+  "resource_composition_checks": 754,
+  "current_resource_freshness": "passed",
+  "validation_scope": "static rules, artifacts and resource consistency; image-following behavior not yet tested"
+}

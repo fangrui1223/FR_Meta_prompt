@@ -1,0 +1,174 @@
+{
+  "base_reference": "MP-ECOM-TOPS-001@8.1.3#zh-CN",
+  "base_references": [
+    "MP-ECOM-TOPS-001@8.1.3#zh-CN",
+    "MP-ECOM-TOPS-001@8.1.3#en-US"
+  ],
+  "behavior_changes": [
+    "所选结构化资源替换原动作池，动作段落不再编译旧长描述。",
+    "01—05 按动作卡原生半身／膝上取景，不补造不可见肢体。",
+    "记录本次资源修订、内容摘要、来源与构建结果，资源更新后仅主动重建。",
+    "所选参考版型「卫衣 ins 宽松慵懒感 V1」（FIT-CARD-0001）的五项版型字段与适用范围、可见证据及限制由同一卡片生成双语版型模块；图2兼容性仍需运行时判断，尚未经过实际生图验证。"
+  ],
+  "modules": [
+    {
+      "base_hash": "sha256:16779bfe6cc63a89a69339db9dcd855e31befeb7360550a6d29ef73b93e3bc87",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "10-task-and-input.md",
+      "result_hash": "sha256:16779bfe6cc63a89a69339db9dcd855e31befeb7360550a6d29ef73b93e3bc87"
+    },
+    {
+      "base_hash": "sha256:db5fb60b6dd7ac9d6fa34efeab8bf5646dee0986d6df28160c7672bb031631c7",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "20-decision-workflow.md",
+      "result_hash": "sha256:db5fb60b6dd7ac9d6fa34efeab8bf5646dee0986d6df28160c7672bb031631c7"
+    },
+    {
+      "base_hash": "sha256:682dcf339eba325a12aad6a7f1574566c167d7be1a75e6cf320ea7182c445697",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "30-product-structure.md",
+      "result_hash": "sha256:682dcf339eba325a12aad6a7f1574566c167d7be1a75e6cf320ea7182c445697"
+    },
+    {
+      "base_hash": "sha256:d217300c989ef386dfd3008a16db0130dd907cf4751d6bdd81ce04c86e6efa95",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "35-batch-facts.md",
+      "result_hash": "sha256:d217300c989ef386dfd3008a16db0130dd907cf4751d6bdd81ce04c86e6efa95"
+    },
+    {
+      "base_hash": "sha256:83b6790a0d76b4511ad41a61f0b9c0e51cc0877da7c535ac2291e858453b1986",
+      "change": "replaced_or_adapted",
+      "language": "zh-CN",
+      "module": "38-fit-resolution.md",
+      "result_hash": "sha256:d9d228170966645ed965cf0d7bfb5aa378cdc437f6d768714793ace05ff996d3"
+    },
+    {
+      "base_hash": "sha256:acbfd564744c4058aac404b7dbc8f18bea3c013c805b20590792e1dc7704f681",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "40-shot-and-rotation.md",
+      "result_hash": "sha256:acbfd564744c4058aac404b7dbc8f18bea3c013c805b20590792e1dc7704f681"
+    },
+    {
+      "base_hash": "sha256:775e308ff54a8bfe11991953507052e7b84bc21e7465db2d316e788f0b2e5589",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "50-action-compatibility.md",
+      "result_hash": "sha256:775e308ff54a8bfe11991953507052e7b84bc21e7465db2d316e788f0b2e5589"
+    },
+    {
+      "base_hash": "sha256:8b9d62600258a00d307287327ede828cd0072a18075327a8e97c089fe48458bf",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "60-action-cards.md",
+      "result_hash": "sha256:8b9d62600258a00d307287327ede828cd0072a18075327a8e97c089fe48458bf"
+    },
+    {
+      "base_hash": "sha256:b879a1ca2cf3ebb4a0109995e2495182e1b1ce2ce019b87725bd32f87c604c84",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "70-camera-and-realism.md",
+      "result_hash": "sha256:b879a1ca2cf3ebb4a0109995e2495182e1b1ce2ce019b87725bd32f87c604c84"
+    },
+    {
+      "base_hash": "sha256:f1625248007aad35f2f48d1c139ec23e6b7420395ebde434295abe404d2e474e",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "80-output-contract.md",
+      "result_hash": "sha256:f1625248007aad35f2f48d1c139ec23e6b7420395ebde434295abe404d2e474e"
+    },
+    {
+      "base_hash": "sha256:cc6aa12685607cd38ac0aacd77b8fee31268fc8f92659fdcf090c3250c1552c3",
+      "change": "preserved",
+      "language": "zh-CN",
+      "module": "90-self-check.md",
+      "result_hash": "sha256:cc6aa12685607cd38ac0aacd77b8fee31268fc8f92659fdcf090c3250c1552c3"
+    },
+    {
+      "base_hash": "sha256:994aa06acb6f76b7d4ac44e5fc0a970a11f75d07f2d8beaf4397f78aea50588b",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "10-task-and-input.md",
+      "result_hash": "sha256:994aa06acb6f76b7d4ac44e5fc0a970a11f75d07f2d8beaf4397f78aea50588b"
+    },
+    {
+      "base_hash": "sha256:526c5c292d04d656f53695f6c269cd4974f01becf8c45b86c336015900375257",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "20-decision-workflow.md",
+      "result_hash": "sha256:526c5c292d04d656f53695f6c269cd4974f01becf8c45b86c336015900375257"
+    },
+    {
+      "base_hash": "sha256:7c389a1700e38a2cc3ece2dae761c2164971289f922904a6355ed0345f517f5a",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "30-product-structure.md",
+      "result_hash": "sha256:7c389a1700e38a2cc3ece2dae761c2164971289f922904a6355ed0345f517f5a"
+    },
+    {
+      "base_hash": "sha256:cf19fdf5bc58f2804615c9e6fd65df1b1cb7828ca079f8a5638e91358dfb9da1",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "35-batch-facts.md",
+      "result_hash": "sha256:cf19fdf5bc58f2804615c9e6fd65df1b1cb7828ca079f8a5638e91358dfb9da1"
+    },
+    {
+      "base_hash": "sha256:cba8f8d3169734dfafc88f56bf7e94948e3e1bbfc84ff2ec2618140b75af6abb",
+      "change": "replaced_or_adapted",
+      "language": "en-US",
+      "module": "38-fit-resolution.md",
+      "result_hash": "sha256:ec778f71afc2570de314252ab63700aaf541c0cf2e2d93f527aab6e5a2cbf3dc"
+    },
+    {
+      "base_hash": "sha256:464a80167f418bcddb31a32a467bb1c19068469d77d961d0c4f598d4edbd9b7d",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "40-shot-and-rotation.md",
+      "result_hash": "sha256:464a80167f418bcddb31a32a467bb1c19068469d77d961d0c4f598d4edbd9b7d"
+    },
+    {
+      "base_hash": "sha256:0f2b8fea07d75a7d97a0b1f83b9f31684e9467f8566e941b97df18f029c17c01",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "50-action-compatibility.md",
+      "result_hash": "sha256:0f2b8fea07d75a7d97a0b1f83b9f31684e9467f8566e941b97df18f029c17c01"
+    },
+    {
+      "base_hash": "sha256:b6f863cfb363b150d31ac08ad3765491539aacfcfc4d3adda9e92f0089d8b708",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "60-action-cards.md",
+      "result_hash": "sha256:b6f863cfb363b150d31ac08ad3765491539aacfcfc4d3adda9e92f0089d8b708"
+    },
+    {
+      "base_hash": "sha256:454bae629bde3aa334f1a82c9fb97391565c718a0696c68cd18d3441ccdf36e8",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "70-camera-and-realism.md",
+      "result_hash": "sha256:454bae629bde3aa334f1a82c9fb97391565c718a0696c68cd18d3441ccdf36e8"
+    },
+    {
+      "base_hash": "sha256:d990ab07a321f3bc2f273478a984733b619f336287f6a6d1ec81657e1225ed50",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "80-output-contract.md",
+      "result_hash": "sha256:d990ab07a321f3bc2f273478a984733b619f336287f6a6d1ec81657e1225ed50"
+    },
+    {
+      "base_hash": "sha256:fb2ca54391a8acdc2e71dabbcd220b136cdcbfbcc6bc299d6abafb8777bb90f1",
+      "change": "preserved",
+      "language": "en-US",
+      "module": "90-self-check.md",
+      "result_hash": "sha256:fb2ca54391a8acdc2e71dabbcd220b136cdcbfbcc6bc299d6abafb8777bb90f1"
+    }
+  ],
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "resource_changes": [
+    "组合设置或基础规则内容已变化。"
+  ],
+  "version": "8.1.5"
+}

@@ -1,3 +1,13 @@
+## [8.1.5] — 2026-09-15
+
+- Lifecycle: draft; Parent version: 8.1.3; Evidence: untested.
+- 原因：用户要求基于8.1.3逐批重读图4，详细描述场景/光向/层次/阴影虚实，仅单批九张一致；同时强化商品构造和版型相关自然褶皱。
+- 图4：移除旧影棚、背景色、光位与影向答案及旧案例禁令；按实际图像解析，不固定灯数/投影数/反差。观察与成因推断分开。
+- 一致性：当前批次复用场景/光照核心句，逐姿态重算表面受光、褶面明暗和投影；换图4不继承历史值。
+- 图2/版型：领高、围合、支撑、层次连接和翻折能力按证据描述，当前领口状态唯一；下摆、关节与接触褶皱由材质、松量和受力形成，保留自由区容量及结构连续。
+- Compatibility: selected resources and 8.1.3 camera/headroom/closure behavior retained; no card-standard or software change, no new image input or canvas-size/aspect requirement. Not based on 8.1.4.
+- 当前资源摘要：sha256:1bfc45bd026e42c49cbba7d3ef131a24d503fbc86a4c0402bfee512674019d16；9张动作与FIT-CARD-0001 revision 3。详见[8.1.5实施记录](../../docs/TOPS_8_1_5_IMPLEMENTATION_RECORD.md)。视觉跟随性尚待实际跨图4测试。
+
 ## 2026-09-15 — 从8.1.4回退使用8.1.3
 
 - 用户明确反馈：更换参考图4后已重新生成九段提示词，但光影仍固定；拒绝8.1.4并要求恢复上一版。

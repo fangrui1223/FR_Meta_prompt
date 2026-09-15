@@ -1,0 +1,86 @@
+{
+  "architecture": "fusion_current_v1",
+  "artifacts": {
+    "en-US": {
+      "byte_length": 76203,
+      "path": "prompt.en-US.md",
+      "sha256": "sha256:fff4acb7ef9af636d971502f9c1fb882beddfe2fda4e66f466495a1623ad7882"
+    },
+    "zh-CN": {
+      "byte_length": 59454,
+      "path": "prompt.zh-CN.md",
+      "sha256": "sha256:5d16605507d6f9b476bea7d3bb72a9be04f5b8b4d8ab48484fb3e871a181cb43"
+    }
+  },
+  "base_hashes": {
+    "iteration_rules/en-US/10-task-and-input.md": "sha256:994aa06acb6f76b7d4ac44e5fc0a970a11f75d07f2d8beaf4397f78aea50588b",
+    "iteration_rules/en-US/20-decision-workflow.md": "sha256:526c5c292d04d656f53695f6c269cd4974f01becf8c45b86c336015900375257",
+    "iteration_rules/en-US/30-product-structure.md": "sha256:7c389a1700e38a2cc3ece2dae761c2164971289f922904a6355ed0345f517f5a",
+    "iteration_rules/en-US/35-batch-facts.md": "sha256:cf19fdf5bc58f2804615c9e6fd65df1b1cb7828ca079f8a5638e91358dfb9da1",
+    "iteration_rules/en-US/38-fit-resolution.md": "sha256:cba8f8d3169734dfafc88f56bf7e94948e3e1bbfc84ff2ec2618140b75af6abb",
+    "iteration_rules/en-US/50-action-compatibility.md": "sha256:0f2b8fea07d75a7d97a0b1f83b9f31684e9467f8566e941b97df18f029c17c01",
+    "iteration_rules/en-US/70-camera-and-realism.md": "sha256:454bae629bde3aa334f1a82c9fb97391565c718a0696c68cd18d3441ccdf36e8",
+    "iteration_rules/en-US/80-output-contract.md": "sha256:d990ab07a321f3bc2f273478a984733b619f336287f6a6d1ec81657e1225ed50",
+    "iteration_rules/en-US/90-self-check.md": "sha256:fb2ca54391a8acdc2e71dabbcd220b136cdcbfbcc6bc299d6abafb8777bb90f1",
+    "iteration_rules/zh-CN/10-task-and-input.md": "sha256:16779bfe6cc63a89a69339db9dcd855e31befeb7360550a6d29ef73b93e3bc87",
+    "iteration_rules/zh-CN/20-decision-workflow.md": "sha256:db5fb60b6dd7ac9d6fa34efeab8bf5646dee0986d6df28160c7672bb031631c7",
+    "iteration_rules/zh-CN/30-product-structure.md": "sha256:682dcf339eba325a12aad6a7f1574566c167d7be1a75e6cf320ea7182c445697",
+    "iteration_rules/zh-CN/35-batch-facts.md": "sha256:d217300c989ef386dfd3008a16db0130dd907cf4751d6bdd81ce04c86e6efa95",
+    "iteration_rules/zh-CN/38-fit-resolution.md": "sha256:83b6790a0d76b4511ad41a61f0b9c0e51cc0877da7c535ac2291e858453b1986",
+    "iteration_rules/zh-CN/50-action-compatibility.md": "sha256:775e308ff54a8bfe11991953507052e7b84bc21e7465db2d316e788f0b2e5589",
+    "iteration_rules/zh-CN/70-camera-and-realism.md": "sha256:b879a1ca2cf3ebb4a0109995e2495182e1b1ce2ce019b87725bd32f87c604c84",
+    "iteration_rules/zh-CN/80-output-contract.md": "sha256:f1625248007aad35f2f48d1c139ec23e6b7420395ebde434295abe404d2e474e",
+    "iteration_rules/zh-CN/90-self-check.md": "sha256:cc6aa12685607cd38ac0aacd77b8fee31268fc8f92659fdcf090c3250c1552c3",
+    "manifest.json": "sha256:6eda9c9096652feb87154f9b1d745aad693119353ac640b1bbbccb1b39606b50",
+    "source/modules/en-US/40-shot-and-rotation.md": "sha256:464a80167f418bcddb31a32a467bb1c19068469d77d961d0c4f598d4edbd9b7d",
+    "source/modules/en-US/60-action-cards.md": "sha256:b6f863cfb363b150d31ac08ad3765491539aacfcfc4d3adda9e92f0089d8b708",
+    "source/modules/zh-CN/40-shot-and-rotation.md": "sha256:acbfd564744c4058aac404b7dbc8f18bea3c013c805b20590792e1dc7704f681",
+    "source/modules/zh-CN/60-action-cards.md": "sha256:8b9d62600258a00d307287327ede828cd0072a18075327a8e97c089fe48458bf",
+    "source/rules/en-US/10-task-and-input.md": "sha256:9a0bf5ac4fb7cbd8e2f8c3070367c33bcf2fb552973d203a6ba4a1e57a0836c8",
+    "source/rules/en-US/20-decision-workflow.md": "sha256:1a8d62a1680958cb3d66d42e10b63b57b769b3481b4689da2c12a270900c172a",
+    "source/rules/en-US/30-product-structure.md": "sha256:8d554362288946b668108874ce591d020c02215d0d046c48bc4ef72930953cf1",
+    "source/rules/en-US/35-batch-facts.md": "sha256:57c705aa1daa80ef17224c093b2781ecf9f858d3764d496f30fd09b2e14ca119",
+    "source/rules/en-US/38-fit-resolution.md": "sha256:71d76fde38e6a7fa3d63b95cd554966d3e31ac2431ccad9e2f65ff5b68054646",
+    "source/rules/en-US/50-action-compatibility.md": "sha256:4878e87cc528a5ef3746167b4320b3d8898174c15a0bc4094a931307a95fd0fe",
+    "source/rules/en-US/70-camera-and-realism.md": "sha256:188e078b3d28c15f27df7754d3475a5000d9b8e232d16c5238f24826864a13f1",
+    "source/rules/en-US/80-output-contract.md": "sha256:9417bc0f51fe36de0ca639e438748849abf250e877af8df7f306bf3e804098b2",
+    "source/rules/en-US/90-self-check.md": "sha256:7d9a41bfbf8bafe2ed6b1eb5a5b7905d39838e392cae1647c50d1ea5f02761a8",
+    "source/rules/zh-CN/10-task-and-input.md": "sha256:2f1d47a23a77200f2e6147bd4d22665f649b013de5ba4ad5363caaf26a00548e",
+    "source/rules/zh-CN/20-decision-workflow.md": "sha256:663ee007c3bba81776b07867346da50e8b730eca7c563217efefbcea998db21f",
+    "source/rules/zh-CN/30-product-structure.md": "sha256:42837fff3dccb1a9d9a6c34642952a1acf0fa5bcf5f0cb404f9824cac10d56cc",
+    "source/rules/zh-CN/35-batch-facts.md": "sha256:bd49bbd62a35d0cc1b59b14c063d88766638d42e32054d8e9bff9a633f04a9af",
+    "source/rules/zh-CN/38-fit-resolution.md": "sha256:e351d98acd0755b80b363057ce193919fece1fbf8241c92b948efb1d66b3083b",
+    "source/rules/zh-CN/50-action-compatibility.md": "sha256:57bb2cea2935ef4827c4b071850f24013b931808765de5b5610e4b7391bbcb2a",
+    "source/rules/zh-CN/70-camera-and-realism.md": "sha256:16e8c5e74b27347c265eb86a62b7288b577553030e44819517e3510ca1fa3bba",
+    "source/rules/zh-CN/80-output-contract.md": "sha256:ef93aaa4850d850642993f0ecf2b49224d7b925adb21c4d3d9265fc4d3a0359d",
+    "source/rules/zh-CN/90-self-check.md": "sha256:7ba5b1ea46da65cbea0dce67fa836a2614d3e7952cea2196357b7481021fa94b"
+  },
+  "baseline_comparison": {
+    "mode": "structured_fusion_assembly",
+    "state": "exact"
+  },
+  "blockers": [],
+  "build_id": "BUILD-1789462934448561100-81844-1",
+  "builder_version": "1.1.0",
+  "checks": {
+    "bilingual_fields_present": true,
+    "native_framing": true,
+    "static_nine_shot_solution": true,
+    "structured_fields_only": true,
+    "visual_validation": "not_assessed"
+  },
+  "compiler_hash": "sha256:eced39fd4ed5fbbd92918b03d13153e37936170b1dd725a55ff80d4298010f5b",
+  "direct_edit_detected": false,
+  "fingerprint": "sha256:1bfc45bd026e42c49cbba7d3ef131a24d503fbc86a4c0402bfee512674019d16",
+  "generated_at": "2026-09-15T09:02:14.2403962Z",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "resource_type": "generated_artifacts",
+  "rule_revision": null,
+  "schema_version": 4,
+  "validation_state": "passed",
+  "version": "8.1.5",
+  "warnings": [
+    "静态覆盖检查不等同于生图验证；口袋、支撑、移动空间、道具及商品遮挡仍须按本批四图判断。",
+    "参考版型的适用范围及证据限制已纳入编译；实际商品是否满足这些条件仍须运行时核对图2，不能仅因同属tops而判定兼容。"
+  ]
+}
