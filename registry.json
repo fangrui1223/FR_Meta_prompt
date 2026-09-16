@@ -338,7 +338,7 @@
             "zh-CN",
             "en-US"
           ],
-          "latest_draft": "1.0.0",
+          "latest_draft": "1.1.0",
           "latest_release": null,
           "path": "prompts/MP-ECOM-REFSWAP-001",
           "prompt_id": "MP-ECOM-REFSWAP-001",
@@ -358,16 +358,23 @@
             "Banana 2"
           ],
           "title": {
-            "zh-CN": "以参考图换装换人",
-            "en-US": "Reference-Guided Clothing and Person Replacement"
+            "en-US": "Reference-Guided Clothing and Person Replacement",
+            "zh-CN": "以参考图换装换人"
           },
           "versions": [
             {
-              "version": "1.0.0",
-              "status": "draft",
               "created_at": "2026-09-16",
+              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0/manifest.json",
               "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0",
-              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0/manifest.json"
+              "status": "draft",
+              "version": "1.0.0"
+            },
+            {
+              "created_at": "2026-09-16",
+              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0/manifest.json",
+              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0",
+              "status": "draft",
+              "version": "1.1.0"
             }
           ]
         }
@@ -459,6 +466,19 @@
       "reference_count": 5,
       "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0",
       "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0/reference-board.jpg"
+    },
+    {
+      "case_id": "CASE-ECOM-REFSWAP-001",
+      "created_at": "2026-09-16",
+      "path": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0",
+      "prompt_family": "MP-ECOM-REFSWAP-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0/reference-board.jpg",
+      "reference_count": 3,
+      "reference_signature": "2c06b0ae75d2eddfac7ceaecb3b33634ef84a13ca9b03995f6a6620d81349ca1",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-REFSWAP-001",
+      "version": "1.0.0"
     }
   ],
   "evaluation_runs": [
@@ -714,6 +734,22 @@
       "prompt_reference": "MP-ECOM-TOPS-001@8.1.3#en-US",
       "reference_evidence_status": "linked",
       "run_id": "RUN-20260915-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-003",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-003",
       "run_mode": "full",
       "status": "complete"
     }

@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-003",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-16T12:33:27.1279280+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01"
+    ],
+    "generated_count": 1,
+    "contract_total": 1,
+    "ratio": 1
+  },
+  "hard_gates": {
+    "critical_product_mismatch": true,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "01：产品参考上下端可辨暗红色拉片及主体闭合段的面料覆盖；成片拉片外观、下端对应表现和闭合段明显外露银色链齿不一致。实际提示词遗漏这些关系，并将产品误写为连帽。详见review.md；本次定性评估，不计算数字分。"
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "人物身份与发型替换的主要外观可辨；本次未进行身份或身体比例量化评分。"
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "下装、腰侧挂件及内搭大体延续改动基础；本次未量化评分。"
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": false,
+      "evidence": "仅一张成片，无重复运行或等价样本，不评估跨图稳定性。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "01已生成，覆盖1/1；整体抬手及另一手靠近口袋的姿势、自然发丝遮挡得到保留，不将遮挡视为强制露出失败。"
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "成片保持浅色背景与柔和棚拍观感；本次不据此推定像素级背景或光影一致。"
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [
+    "product_fidelity",
+    "fastener_detail_mismatch",
+    "component_attribute_omission",
+    "closure_coverage_mismatch",
+    "reasoning_structure_misidentification"
+  ],
+  "per_shot_notes": {
+    "01": "拉链细节不一致得到图像支持；思考输出的连帽命名属于独立可确认错误。保留成片，不将用户反馈擅自改写为rejected_output。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single generated image in a single run; no repeats or equivalent samples."
+  },
+  "recommendation": "revise_prompt",
+  "summary": "产品结构与提示词传递链路专项定性评估：关键产品不一致成立，需修订元提示词并重新测试。数字分与总分保持null；不覆盖人工评分。"
+}

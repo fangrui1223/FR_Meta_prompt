@@ -1,0 +1,75 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-003",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-09-16",
+  "prompt_reference": "MP-ECOM-REFSWAP-001@1.0.0#en-US",
+  "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "Banana 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 1,
+    "planned_shots": [
+      "01"
+    ],
+    "selected_for_test": [
+      "01"
+    ],
+    "generated_shots": [
+      "01"
+    ],
+    "coverage": {
+      "generated_count": 1,
+      "contract_total": 1,
+      "ratio": 1
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.jpg",
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": "e7b3dbd500a2036f3db369b8eb9ea82b4a08d7e15b8e066ba839f9de81cb44c7",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2318479,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": "evaluation/ai-score.json",
+    "human_score": null,
+    "review": "evaluation/review.md"
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260916-18d5b0dc3f290c38",
+  "notes": "Run名称：测试批次 2026-09-16；批次变体码：无变体码；是否重试：否；备注：产品拉链细节没有还原；本次对话确认：三张原图分别输入，实际生图模型为Banana 2；已完成产品结构专项AI定性评估，数字人工评分未改动。",
+  "metadata_corrections": [
+    {
+      "field": "image_generation.model",
+      "imported_value": "gpt image 2.5",
+      "confirmed_value": "Banana 2",
+      "authority": "explicit_user_confirmation_in_conversation",
+      "corrected_at": "2026-09-16T12:33:27.1279280+08:00",
+      "original_source": "source-info.txt"
+    }
+  ]
+}

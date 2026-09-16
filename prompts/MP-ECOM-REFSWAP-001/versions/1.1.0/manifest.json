@@ -1,0 +1,126 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-REFSWAP-001",
+  "version": "1.1.0",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "以参考图换装换人",
+    "en-US": "Reference-Guided Clothing and Person Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity and hairstyle reference.",
+    "image_2": "The sole authority for target garment construction, color placement, and design details; multiple views describe the same product.",
+    "image_3": "Base image for editing: pose, camera angle, composition, setting, wearing state, garment looseness and volume, environmental lighting, and content outside the replacement scope.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false,
+    "separately_supplied_original_images": true
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "followup_for_unconfirmed_product_areas": false
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "image_3_worn_looseness_and_volume_preserved_within_product_construction": true,
+    "local_outline_adjustment_allowed_for_correct_product_construction": true,
+    "wearing_state_from_image_3_when_supported_by_product": true,
+    "topology_and_relative_component_positions_preserved_under_pose_and_perspective": true,
+    "old_garment_construction_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue conservatively from known form, material, and color without questions; do not invent or borrow product construction.",
+    "occlusion_policy": "Preserve natural hair, hand, accessory, and garment occlusion; require fidelity in visible portions without forcing all details into view.",
+    "lighting_policy": "Keep base lighting characteristics; rebuild folds, highlights, and shadows for the target construction and pose.",
+    "pose_exception": "Only the minimum adjustment needed when the original action depends on a structure absent from the target product."
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Minor bilingual revision: evidence-based component recognition, conditional small-part inspection, target wearing-state mapping, and bidirectional output verification. Three variable references and one Chinese paragraph remain unchanged.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:16998243df807d1a2b8fd56735f3933e726519ded6495a8db5cd65ce63e1e74a",
+    "prompt.en-US.md": "sha256:fdb3d0340d3a3e600e80b24bd75a25ecc008641d3d61880d8595c4392a926ada"
+  },
+  "iteration_record": {
+    "reason": "依据RUN-20260916-003，1.0.0实际思考输出存在产品结构名称误读、拉链等关键小部件属性及覆盖关系遗漏，成片拉链与产品不一致。用户确认三张原图分别输入、实际由Banana 2生成，仍要求只输出一段中文，所有识图和核对在内部进行，具体产品事实不得固化。",
+    "solved_issues": [
+      "规则层增加图片2独立识别、多视图交叉复核和先观察边界/形态/连接再命名，区分可见事实、状态转换推断及未知内容。",
+      "规则层增加按实际产品触发的组成级检查，覆盖可确认数量、形状、局部颜色、材质、位置、连接和遮盖；拉链是条件化分支，不预设产品必须有拉链。",
+      "规则层区分固定属性与可动部件、开合显露和遮挡变化，要求分离段、闭合段及连接处相容，避免复制产品参考像素位置或泛化外露链齿。",
+      "增加图片到文字的关键事实覆盖检查、文字到图片的证据核对及最终状态一致性检查，禁止用总括性的还原要求替代具体事实。",
+      "中英文同步保持三图职责、单段中文输出、穿着体积、自然遮挡和未知部位保守延续；仅描述已实施的文本规则，不宣称视觉问题已解决。"
+    ],
+    "remaining_issues": [
+      "1.1.0尚无思考模型实际输出或Banana 2新成片；无法确认拉链、结构命名或其他产品细节已有实测改善。",
+      "原图分别输入不保证思考模型每次都正确解析小部件；未知区域仍须保守处理，不能由规则补出不可见事实。",
+      "仍需同案例验证和不同产品/改动基础的泛化检查；无重复或等价样本，稳定性未评估。"
+    ],
+    "compatibility": "父版本1.0.0保持不变。普通非资源草稿，不增加动作/版型资源绑定；中英文都只输出一段中文，不展示分析或核对表。三张参考图内容可变，仅图片1人物、图片2产品、图片3改动基础的职责固定。未发布、未推荐。",
+    "evidence_type": "user_confirmed_requirements_and_reviewed_run_images_and_prompt",
+    "evidence_run_ids": [
+      "RUN-20260916-003"
+    ],
+    "completion_status": "text_and_repository_validated"
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "product_observation_independent_of_base_garment": true,
+    "structure_names_require_visible_shape_and_connections": true,
+    "multi_view_cross_check_when_available": true,
+    "evidence_classes": [
+      "confirmed_visual_fact",
+      "limited_target_state_inference",
+      "unknown"
+    ],
+    "component_attributes": [
+      "composition",
+      "confirmable_count",
+      "shape",
+      "relative_size",
+      "color_scope",
+      "visible_material",
+      "location",
+      "endpoints",
+      "adjacent_boundaries",
+      "connections",
+      "coverage"
+    ],
+    "fastener_inspection": "conditional_on_actual_product",
+    "movable_component_positions_follow_target_wearing_state": true,
+    "closed_and_separated_sections_checked_independently": true,
+    "output_checks": [
+      "image_to_text_coverage",
+      "text_to_image_evidence",
+      "target_state_consistency"
+    ],
+    "fixed_component_quota": false,
+    "case_specific_product_attributes_hardcoded": false
+  }
+}

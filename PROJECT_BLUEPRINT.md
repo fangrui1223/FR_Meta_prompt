@@ -271,3 +271,7 @@ FR_Meta_prompt/
 ## 2026-09-16 — TOPS 8.1.9 直接版型参考与松弛阔腿
 
 创建`MP-ECOM-TOPS-001@8.1.9#zh-CN` / `MP-ECOM-TOPS-001@8.1.9#en-US`，父版本8.1.8。用户确认光影满意并保持模特体型；新增第5张直接上衣版型参考，FIT-CARD-0001 revision 5落实原参考量级的上衣容量/垂坠及长裤基本盖鞋、少量前堆叠、后侧略拖地。五图案例为`CASE-ECOM-TOPS-008@1.1.0`；旧版与旧案例保留。原动作、镜头、光影与输出结构保持，资源规范revision 2不变；新版本draft/untested，详见[实施记录](docs/TOPS_8_1_9_IMPLEMENTATION_RECORD.md)。
+
+## 2026-09-16：以参考图换装换人 1.1.0
+
+完成 `RUN-20260916-003` 对 `MP-ECOM-REFSWAP-001@1.0.0#en-US` 的产品结构专项定性评估，覆盖1/1；确认拉链细节不一致及实际思考输出结构误读，用户确认生图模型为Banana 2，原始导入信息与人工评分保留。创建 `MP-ECOM-REFSWAP-001@1.1.0#zh-CN` 与 `MP-ECOM-REFSWAP-001@1.1.0#en-US`，增加独立识图、组成级核对、目标状态映射和图片/文字双向检查。三张原图内容可变，仅人物、产品、改动基础职责固定；仍只输出一段中文。普通非资源草稿，未新增资源依赖。新版本为draft/untested，无新输出或生图测试，不宣称已解决视觉问题。详见[评估报告](evaluations/runs/RUN-20260916-003/evaluation/review.md)及[家族说明](prompts/MP-ECOM-REFSWAP-001/README.md)。

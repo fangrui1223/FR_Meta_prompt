@@ -1,0 +1,78 @@
+{
+    "schema_version":  2,
+    "case_id":  "CASE-ECOM-REFSWAP-001",
+    "version":  "1.0.0",
+    "status":  "released",
+    "title":  "Reference case for MP-ECOM-REFSWAP-001",
+    "created_at":  "2026-09-16",
+    "prompt_family":  "MP-ECOM-REFSWAP-001",
+    "domain":  "ecom",
+    "subject":  "refswap",
+    "reference_signature_version":  2,
+    "reference_signature":  "2c06b0ae75d2eddfac7ceaecb3b33634ef84a13ca9b03995f6a6620d81349ca1",
+    "required_reference_roles":  [
+                                     "identity",
+                                     "other",
+                                     "product"
+                                 ],
+    "reference_roles":  {
+                            "identity":  [
+                                             {
+                                                 "sequence":  1,
+                                                 "path":  "references/identity/0001-____26_.jpg",
+                                                 "file_name":  "0001-____26_.jpg",
+                                                 "width":  1792,
+                                                 "height":  2400,
+                                                 "bytes":  2011738,
+                                                 "sha256":  "849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0"
+                                             }
+                                         ],
+                            "other":  [
+                                          {
+                                              "sequence":  1,
+                                              "path":  "references/other/0001-1_1___3.jpg",
+                                              "file_name":  "0001-1_1___3.jpg",
+                                              "width":  1115,
+                                              "height":  1486,
+                                              "bytes":  532612,
+                                              "sha256":  "3b494fbdbbbe0980836686850e7f9860632b7350e199ca65ffc75786f9dded97"
+                                          }
+                                      ],
+                            "product":  [
+                                            {
+                                                "sequence":  1,
+                                                "path":  "references/product/0001-1782987823899-image-edit___.jpg",
+                                                "file_name":  "0001-1782987823899-image-edit___.jpg",
+                                                "width":  5424,
+                                                "height":  3000,
+                                                "bytes":  4772814,
+                                                "sha256":  "9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9"
+                                            }
+                                        ]
+                        },
+    "reference_board":  "reference-board.jpg",
+    "source_references":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260916-18d5b0dc3f290c38\\references",
+    "notes":  "Imported from a unified inbox package; original source files were copied and not deleted.",
+    "content_hashes":  {
+                           "references/identity/0001-____26_.jpg":  "sha256:849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0",
+                           "references/other/0001-1_1___3.jpg":  "sha256:3b494fbdbbbe0980836686850e7f9860632b7350e199ca65ffc75786f9dded97",
+                           "references/product/0001-1782987823899-image-edit___.jpg":  "sha256:9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9"
+                       },
+    "reference_role_definitions":  {
+                                       "identity":  {
+                                                        "display_name":  "人物身份",
+                                                        "description":  "",
+                                                        "required":  true
+                                                    },
+                                       "other":  {
+                                                     "display_name":  "其他参考",
+                                                     "description":  "",
+                                                     "required":  true
+                                                 },
+                                       "product":  {
+                                                       "display_name":  "商品",
+                                                       "description":  "",
+                                                       "required":  true
+                                                   }
+                                   }
+}
