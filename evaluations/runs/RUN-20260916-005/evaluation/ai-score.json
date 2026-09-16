@@ -1,0 +1,82 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-005",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-16T15:30:24.0499236+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01"
+    ],
+    "generated_count": 1,
+    "contract_total": 1,
+    "ratio": 1
+  },
+  "hard_gates": {
+    "critical_product_mismatch": true,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "生成图连续链齿呈酒红色、胸前新增长带状附件、闭合段出现连续显眼齿列；产品参考中的小件形状/比例与门襟覆盖没有保留。实际输出遗漏链齿/链带独立外观，使用含混的细长下垂拉片描述，敞开与闭合段覆盖未分别说明。详见 review.md。"
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "整体可见人物身份与发型替换；本轮聚焦拉链，不对该维度作数字评分或完整身份一致性结论。"
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "保留了大体半开穿法、宽松体积和原搭配；局部产品偏差不能由整体穿着相似抵消。"
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": false,
+      "evidence": "仅一张生成图，无重复或等价样本，不适用。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "计划 01、生成 01，覆盖 1/1；拉头、闭合段和下端均有可检查的可见区域。"
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "维持浅色棚拍背景和照片呈现；本轮不对摄影风格数值评分。"
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [
+    "component_color_bleed",
+    "unsupported_pull_extension",
+    "pull_shape_and_scale_mismatch",
+    "closed_section_coverage_mismatch",
+    "critical_output_omission",
+    "ambiguous_component_wording"
+  ],
+  "per_shot_notes": {
+    "01": "链齿颜色扩散仍存在；胸前拉片下方多出两条长带状末端，原图无相应长附件；拉头以下闭合齿列过于显露。实际文字已有检查项的关键事实未充分落地，单次测试无法确定全部因果贡献。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "同一版本仅一次单张输出；没有重复或等价样本。"
+  },
+  "recommendation": "revise_prompt",
+  "summary": "三处明确产品偏差：链齿串色、额外长带、闭合段覆盖变化。1.1.1 内部检查未充分体现为实际提示词的具体事实；本轮记录诊断，不创建下一版本。数字评分与人工结论留空。"
+}

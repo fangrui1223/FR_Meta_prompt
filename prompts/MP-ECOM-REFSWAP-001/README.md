@@ -39,7 +39,7 @@
 - `1.0.0` 收录最初对话确认的中文元提示词并完成英文同步。
 - `RUN-20260916-003` 使用 `MP-ECOM-REFSWAP-001@1.0.0#en-US` 与 `CASE-ECOM-REFSWAP-001@1.0.0`，覆盖 1/1；确认存在产品开合细节不一致及思考输出结构误读。该 Run 生图模型已按用户说明更正为 Banana 2，原始导入信息保留。
 - `RUN-20260916-004` 使用 `MP-ECOM-REFSWAP-001@1.1.0#en-US` 与同一 Case，覆盖 1/1；小件颜色已进入实际提示词，但相邻链条区域发生串色。已进行定性评估；模型字段差异见该 Run 报告。
-- `1.1.1` 根据上述第二次评估与用户反馈强化检查，状态为 `draft / untested`，尚无新输出或生成测试。
+- `RUN-20260916-005` 使用 `MP-ECOM-REFSWAP-001@1.1.1#en-US` 与同一 Case，由 Banana 2 生成，覆盖 1/1；已复核链齿串色、附加长拉带与闭合段覆盖偏差，并定位实际输出的漏项及含混措辞。1.1.1 仍为 `draft`，已有完整视觉测试证据，但产品一致性未通过；其 Manifest 的初始未测试记录保留。
 - 单次运行不用于计算稳定性；人工评分保持原样。
 
 ## 稳定引用
@@ -49,3 +49,4 @@
 - [Manifest](versions/1.1.1/manifest.json) · [变更记录](CHANGELOG.md)
 - [1.0.0 评估报告](../../evaluations/runs/RUN-20260916-003/evaluation/review.md)
 - [1.1.0 评估报告](../../evaluations/runs/RUN-20260916-004/evaluation/review.md)
+- [1.1.1 评估报告](../../evaluations/runs/RUN-20260916-005/evaluation/review.md)

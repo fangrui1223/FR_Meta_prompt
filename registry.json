@@ -340,7 +340,7 @@
       ]
     },
         {
-          "current_evaluation_evidence_status": "untested",
+          "current_evaluation_evidence_status": "full-visual-tested",
           "family_status": "active",
           "languages": [
             "zh-CN",
@@ -783,6 +783,22 @@
       "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260916-004/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260916-004"
+    },
+    {
+      "run_id": "RUN-20260916-005",
+      "created_at": "2026-09-16",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.1#en-US",
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260916-005/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260916-005"
     }
   ],
   "comparisons": [],
