@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.7",
+      "latest_draft": "8.1.8",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -312,6 +312,14 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.7",
           "status": "draft",
           "version": "8.1.7"
+        },
+        {
+          "composition_id": "CMP-1789523564984869100-62080-0",
+          "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.8/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.8",
+          "status": "draft",
+          "version": "8.1.8"
         }
       ]
     },
@@ -735,6 +743,12 @@
       "name": "四图九机位 8.1.7：固定场景光场与无依托动作",
       "path": "compositions/CMP-1789470936980865100-34096-0.json",
       "updated_at": "2026-09-15T11:28:10.1815352Z"
+    },
+    {
+      "id": "CMP-1789523564984869100-62080-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8",
+      "path": "compositions/CMP-1789523564984869100-62080-0.json",
+      "updated_at": "2026-09-16T01:52:45.6504882Z"
     }
   ]
 }

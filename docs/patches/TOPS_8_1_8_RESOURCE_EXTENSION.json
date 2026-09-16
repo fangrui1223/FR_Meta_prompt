@@ -1,0 +1,49 @@
+{
+  "prompt_reference": "MP-ECOM-TOPS-001@8.1.8#zh-CN",
+  "created_at": "2026-09-16",
+  "scope": "Exact changes against pre-existing untracked working-tree files; not a standalone app baseline",
+  "patch": "docs/patches/TOPS_8_1_8_RESOURCE_EXTENSION.patch",
+  "verification": "git apply --check, git apply, and SHA256 equality on all eight baseline files passed",
+  "files": [
+    {
+      "path": "config/resource-card-standard.json",
+      "baseline_sha256": "e97abe91028427a50f5e4e55b7f0030849c04faa0e0ee0d8af69c18341ee4b9e",
+      "result_sha256": "96e330ce8925a9398e30222b01ae2c2a0a2d47043542147fe57560e9a8e0e74b"
+    },
+    {
+      "path": "schemas/yuancipu/modular-resources/current-resource.schema.json",
+      "baseline_sha256": "c337585d0cc0637c63cfe753e440361c664240f7340782f05ffdb68fc5dcd5fc",
+      "result_sha256": "1470c25d783e360f423700d80580dd79eb1d940905705d81df7067e27e4e4b01"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src-tauri/src/composition.rs",
+      "baseline_sha256": "3c81378d161da7971c6170ce6c9164438ba58ca992736f9551706143390d3292",
+      "result_sha256": "0c4ab39bf3b6b3c7c22a5a5eb8a33e1bda4014ba7ed4a4f8efe747bc78d3da4c"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src-tauri/src/resource_current.rs",
+      "baseline_sha256": "9e30a31986e83c50d8976e42ba4e32139178baef8cb327d29d457c638cf38973",
+      "result_sha256": "f04daa499fdce94fd6523df1d6893ad77bac924263cdddcf86837438163db26d"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src-tauri/src/resource_updates.rs",
+      "baseline_sha256": "94b0bf3abd869884b66cd95cc723489de963081b86f9011b60cd2db8f7881b59",
+      "result_sha256": "8c6433eebc01619476299d43f0abdc7c56516f3406789fce4b83950c5240c54e"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs",
+      "baseline_sha256": "38ac364b7dc4299ce18663521d43b3f9089145689864bbc9e88742ea05820752",
+      "result_sha256": "43b0562e28fa4653f7e671bceb868953441d9c01d3ff239591fdb07f7a41bb54"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src/components/currentResourceTypes.ts",
+      "baseline_sha256": "c4afd13d8fb2cf081ec85fb57ac7fe0e688f95301e71247bbad8cab289f7b1cc",
+      "result_sha256": "88247048554ba3f7c3fb2916015697ffb9da8f6424d3daba38143828a9e9328b"
+    },
+    {
+      "path": "apps/yuancipu-desktop/src/components/CurrentResourceWorkspace.tsx",
+      "baseline_sha256": "2f0d79568968e535a68997ae0b741838f415a0f9cf426ca5b810b869c199db8f",
+      "result_sha256": "cbc084779f0b2ce8527dba7c441db22fbe4e103f58c16810ae87f89e6af1ecbf"
+    }
+  ]
+}

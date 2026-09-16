@@ -1,0 +1,2 @@
+# Preserve exact mixed-EOL patch bytes and intentional patch context whitespace.
+TOPS_8_1_8_RESOURCE_EXTENSION.patch -text whitespace=-blank-at-eol,-blank-at-eof
