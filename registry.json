@@ -339,67 +339,6 @@
         }
       ]
     },
-        {
-          "current_evaluation_evidence_status": "untested",
-          "family_status": "active",
-          "languages": [
-            "zh-CN",
-            "en-US"
-          ],
-          "latest_draft": "1.1.2",
-          "latest_release": null,
-          "path": "prompts/MP-ECOM-REFSWAP-001",
-          "prompt_id": "MP-ECOM-REFSWAP-001",
-          "recommended_version": null,
-          "source_language": "zh-CN",
-          "tags": [
-            "e-commerce",
-            "fashion",
-            "reference-editing",
-            "person-replacement",
-            "clothing-replacement",
-            "product-fidelity",
-            "three-reference"
-          ],
-          "target_models": [
-            "multimodal reasoning models",
-            "Banana 2"
-          ],
-          "title": {
-            "en-US": "Reference-Guided Clothing and Person Replacement",
-            "zh-CN": "以参考图换装换人"
-          },
-          "versions": [
-            {
-              "created_at": "2026-09-16",
-              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0/manifest.json",
-              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0",
-              "status": "draft",
-              "version": "1.0.0"
-            },
-            {
-              "created_at": "2026-09-16",
-              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0/manifest.json",
-              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0",
-              "status": "draft",
-              "version": "1.1.0"
-            },
-            {
-              "version": "1.1.1",
-              "status": "draft",
-              "created_at": "2026-09-16",
-              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1",
-              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1/manifest.json"
-            },
-            {
-              "version": "1.1.2",
-              "status": "draft",
-              "created_at": "2026-09-16",
-              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2",
-              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json"
-            }
-          ]
-        },
     {
       "current_evaluation_evidence_status": "untested",
       "family_status": "active",
@@ -407,7 +346,68 @@
         "zh-CN",
         "en-US"
       ],
-      "latest_draft": "1.1.0",
+      "latest_draft": "1.1.2",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-REFSWAP-001",
+      "prompt_id": "MP-ECOM-REFSWAP-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "reference-editing",
+        "person-replacement",
+        "clothing-replacement",
+        "product-fidelity",
+        "three-reference"
+      ],
+      "target_models": [
+        "multimodal reasoning models",
+        "Banana 2"
+      ],
+      "title": {
+        "en-US": "Reference-Guided Clothing and Person Replacement",
+        "zh-CN": "以参考图换装换人"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
+        },
+        {
+          "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0/manifest.json",
+          "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.0",
+          "status": "draft",
+          "version": "1.1.0"
+        },
+        {
+          "version": "1.1.1",
+          "status": "draft",
+          "created_at": "2026-09-16",
+          "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1/manifest.json"
+        },
+        {
+          "version": "1.1.2",
+          "status": "draft",
+          "created_at": "2026-09-16",
+          "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json"
+        }
+      ]
+    },
+    {
+      "current_evaluation_evidence_status": "untested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "1.2.0",
       "latest_release": null,
       "path": "prompts/MP-ECOM-TOPFIT-001",
       "prompt_id": "MP-ECOM-TOPFIT-001",
@@ -443,10 +443,17 @@
           "created_at": "2026-09-16",
           "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0",
           "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0/manifest.json"
+        },
+        {
+          "version": "1.2.0",
+          "status": "draft",
+          "created_at": "2026-09-16",
+          "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.2.0",
+          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.2.0/manifest.json"
         }
       ]
     }
-    ],
+  ],
   "evaluation_cases": [
     {
       "case_id": "CASE-ECOM-TROUSERS-001",
@@ -547,6 +554,19 @@
       "status": "released",
       "title": "Reference case for MP-ECOM-REFSWAP-001",
       "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPFIT-001",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPFIT-001",
+      "created_at": "2026-09-16",
+      "prompt_family": "MP-ECOM-TOPFIT-001",
+      "reference_signature_version": 2,
+      "reference_signature": "16d48da1ba379c27945a57915c1cd1b2c474a5ecc2a93221f9c402b1019fb2f6",
+      "reference_count": 3,
+      "path": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0/reference-board.jpg"
     }
   ],
   "evaluation_runs": [
@@ -852,6 +872,22 @@
       "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260916-005/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260916-005"
+    },
+    {
+      "run_id": "RUN-20260916-008",
+      "created_at": "2026-09-16",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TOPFIT-001@1.1.0#en-US",
+      "case_reference": "CASE-ECOM-TOPFIT-001@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260916-008/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260916-008"
     }
   ],
   "comparisons": [],

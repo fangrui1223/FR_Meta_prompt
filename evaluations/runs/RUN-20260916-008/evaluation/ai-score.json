@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-008",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-16T16:30:57.2961707+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01"
+    ],
+    "generated_count": 1,
+    "contract_total": 1,
+    "ratio": 1
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false,
+    "pose_preservation_failed": true,
+    "wearing_state_preservation_failed": true,
+    "fixed_frame_preservation_failed": true
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "黑色亮面充绒、分格和紫色小件等主体特征可辨认；本轮不对全部产品细节做通过结论或数字评分。闭合穿法的失败在穿着状态维度单列。"
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "人物大体面貌与卷发类别接近，但不是原照片不变的证据；躯干更正面、动作改动明确。本轮不判定严重身份替换。"
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "图2胸前门襟敞开并露出白T，成片拉链闭合到颈部，白T领口及胸前消失。裤装和星纹挂饰只保留大体类别，未严格沿用原像。"
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": false,
+      "evidence": "本版本仅一张成片，无重复或等价样本；不适用，不扣缺失机位分。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "覆盖1/1；原画面左侧手被衣袋区域遮住，生成后手臂下垂并露出手腕和手指，违反原动作及禁露手指令。画面右侧只保留大体屈肘意图。"
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "保留浅色摄影背景，但人物占幅和视角观感有变；原图3500x4500与生成1792x2400宽高比不同，平台尺寸参数未记录。"
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [
+    "pose_drift",
+    "hidden_hand_exposed",
+    "wearing_state_drift",
+    "front_opening_closed",
+    "inner_layer_visibility_lost",
+    "ambiguous_pose_wording",
+    "construction_state_conflation",
+    "frame_aspect_ratio_changed"
+  ],
+  "per_shot_notes": {
+    "01": "左手外露及前襟从敞开变全闭是主要不通过项。实际提示词姿态描述含混、未明确开合状态；生成同时违反禁露手和保留白T的已有要求。不能把单次失败全部归因于一个层级。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "1.1.0仅一次单张测试；1.0.0运行不构成本版本重复或等价样本。"
+  },
+  "recommendation": "revise_prompt",
+  "summary": "未达到原姿势和原穿着状态保持要求：左手由隐藏变外露，原敞开门襟变为拉至颈部闭合，白T消失。记录元提示词穿着状态契约缺失、思考输出动作含混和生图执行偏差；定性评估，数字评分留空。",
+  "assessment_mode": "qualitative"
+}

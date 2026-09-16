@@ -1,0 +1,96 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TOPFIT-001",
+  "version": "1.2.0",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": "1.1.0",
+  "title": {
+    "zh-CN": "三图上衣换装与版型迁移",
+    "en-US": "Three-Image Top Try-On and Fit Transfer"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Product top: design and construction, not mandatory photographic opening/closure state.",
+    "image_2": "Original model photograph: preserve its opening/closure state, pose, appearance, hair, inner layer, trousers and remaining image.",
+    "image_3": "Worn size, body length, body width, sleeve length and sleeve width.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "action_or_fit_resource_binding_required": false
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "concise_editing_prompt_only",
+    "target_sentence_count": "2–3",
+    "input_labels": [
+      "图1",
+      "图2",
+      "图3"
+    ],
+    "content": [
+      "what_to_replace",
+      "what_old_garment_remnants_to_remove",
+      "fit_reference",
+      "original_wearing_state_and_pose_preserved",
+      "everything_else_preserved"
+    ],
+    "required_closing": "其他全部保留",
+    "exhaustive_person_pose_or_component_redescription_allowed": false,
+    "unseen_detail_inference_allowed": false,
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false
+  },
+  "preservation_contract": {
+    "base": "image_2",
+    "wearing_state_source": "image_2",
+    "pose_source": "image_2",
+    "fit_source": "image_3",
+    "product_design_source": "image_1",
+    "image_1_display_state_overrides_image_2": false,
+    "editable_scope": "Replace only the target top and remove its old design elements and remnants; preserve all other content.",
+    "pose_adjustment_allowed": false,
+    "canvas_extension_allowed": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Concise bilingual rewrite: 2–3 Chinese sentences covering replacement, removal, Image 3 fit, Image 2 wearing state and pose, and preservation of everything else.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:cf69dcaa6366477a06d8b0eaf1f6e10c8babf17c7e1e6757cd886bbae5ef5510",
+    "prompt.en-US.md": "sha256:4c30a03db508266d03279aaf1f0359f40142cb30351be2f5122b5ae872d4ae58"
+  },
+  "iteration_record": {
+    "reason": "RUN-20260916-008 的姿势及穿着状态未保持；用户提供同工作流首次生成的手写短提示词对照，并最终要求简化为换什么、移除什么、其他全部保留。",
+    "solved_issues": [
+      "文本层删除长篇人物、产品和关节描述及重复保护清单，降低转述图片时引入多余细节的机会。",
+      "输出收缩为2—3句，限定替换旧上衣、移除旧衣残留及图3尺寸版型职责。",
+      "明确图2原开合穿法与动作保留，图1的产品设计与商品拍摄时开合状态分开。",
+      "完成中英文语义同步及登记；以上为规则修改，不宣称生图已改善。"
+    ],
+    "remaining_issues": [
+      "1.2.0尚未实际调用思考模型或Banana 2测试。",
+      "用户手写对照为单次结果，不能证明简短策略对所有输入都更稳定。",
+      "产品细节、版型精度与非上衣内容保真仍需后续成片检查。"
+    ],
+    "compatibility": "父版本1.1.0保留；三图顺序和中文单段输出不变，显著简化输出策略。普通非资源草稿，未发布或推荐。",
+    "evidence_type": "reviewed_run_and_user_supplied_single_short_prompt_comparison_and_final_requirements",
+    "evidence_run_ids": [
+      "RUN-20260916-008"
+    ],
+    "evidence_file": "iteration-evidence.md"
+  }
+}
