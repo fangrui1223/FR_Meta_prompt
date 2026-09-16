@@ -340,13 +340,13 @@
       ]
     },
         {
-          "current_evaluation_evidence_status": "full-visual-tested",
+          "current_evaluation_evidence_status": "untested",
           "family_status": "active",
           "languages": [
             "zh-CN",
             "en-US"
           ],
-          "latest_draft": "1.1.1",
+          "latest_draft": "1.1.2",
           "latest_release": null,
           "path": "prompts/MP-ECOM-REFSWAP-001",
           "prompt_id": "MP-ECOM-REFSWAP-001",
@@ -390,6 +390,13 @@
               "created_at": "2026-09-16",
               "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1",
               "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1/manifest.json"
+            },
+            {
+              "version": "1.1.2",
+              "status": "draft",
+              "created_at": "2026-09-16",
+              "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2",
+              "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json"
             }
           ]
         }

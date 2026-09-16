@@ -1,0 +1,188 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-REFSWAP-001",
+  "version": "1.1.2",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": "1.1.1",
+  "title": {
+    "zh-CN": "以参考图换装换人",
+    "en-US": "Reference-Guided Clothing and Person Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity and hairstyle reference.",
+    "image_2": "The sole authority for target garment construction, color placement, and design details; multiple views describe the same product.",
+    "image_3": "Base image for editing: pose, camera angle, composition, setting, wearing state, garment looseness and volume, environmental lighting, and content outside the replacement scope.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false,
+    "separately_supplied_original_images": true
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "followup_for_unconfirmed_product_areas": false
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "image_3_worn_looseness_and_volume_preserved_within_product_construction": true,
+    "local_outline_adjustment_allowed_for_correct_product_construction": true,
+    "wearing_state_from_image_3_when_supported_by_product": true,
+    "topology_and_relative_component_positions_preserved_under_pose_and_perspective": true,
+    "old_garment_construction_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue only supported form, material, and color within the same confirmed component or panel; do not inherit attributes across component or inside/outside boundaries. Continue without questions and do not invent design details.",
+    "occlusion_policy": "Preserve natural hair, hand, accessory, and garment occlusion; require fidelity in visible portions without forcing all details into view.",
+    "lighting_policy": "Keep base lighting characteristics; rebuild folds, highlights, and shadows for the target construction and pose.",
+    "pose_exception": "Only the minimum adjustment needed when the original action depends on a structure absent from the target product."
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Bilingual patch: evidence-based small-part geometry and attachment proportions, explicit coverage per target-state section, and fact-to-wording mapping with candidate-paragraph reconstruction and rewrite checks. Input roles and single Chinese paragraph output unchanged.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:393484b4fde64b5baf57953ebcdcf3d42594fd4b75a8375178311035c32b59b9",
+    "prompt.en-US.md": "sha256:8091670dbfc554a3f525f4ba78aec7d00b1bf359071d54e05f751e66476ffcc6"
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "product_observation_independent_of_base_garment": true,
+    "structure_names_require_visible_shape_and_connections": true,
+    "multi_view_cross_check_when_available": true,
+    "evidence_classes": [
+      "confirmed_visual_fact",
+      "limited_target_state_inference",
+      "unknown"
+    ],
+    "component_attributes": [
+      "composition",
+      "confirmable_count",
+      "outline",
+      "terminal_features",
+      "visible_openings",
+      "relative_size_with_supported_reference",
+      "intrinsic_color_and_visible_appearance",
+      "attribute_scope",
+      "location",
+      "endpoints",
+      "adjacent_boundaries",
+      "connections",
+      "attachments",
+      "coverage"
+    ],
+    "fastener_inspection": "conditional_on_actual_product",
+    "movable_component_positions_follow_target_wearing_state": true,
+    "closed_and_separated_sections_checked_independently": true,
+    "output_checks": [
+      "critical_fact_to_wording_coverage",
+      "candidate_text_geometry_and_composition",
+      "attribute_to_component_boundary",
+      "section_specific_coverage",
+      "text_to_image_evidence_and_target_state",
+      "exclusion_effectiveness"
+    ],
+    "fixed_component_quota": false,
+    "case_specific_product_attributes_hardcoded": false,
+    "attribute_ownership_record": [
+      "parent_assembly",
+      "specific_component",
+      "own_supported_attributes",
+      "attribute_region_and_endpoint",
+      "adjacent_component_appearance",
+      "boundary",
+      "evidence_status",
+      "target_visibility",
+      "final_wording"
+    ],
+    "adjacent_attributes_independently_verified": true,
+    "automatic_cross_component_or_surface_inheritance": false,
+    "same_color_components_allowed_when_independently_supported": true,
+    "exposure_does_not_substitute_for_intrinsic_attribute_check": true,
+    "unknown_color_is_not_confirmed_difference": true,
+    "gap_tone_is_not_hidden_component_color_evidence": true,
+    "missing_high_risk_neighbor_policy": "Reinspect current images and rewrite supported component-specific wording before output; do not replace the check with generic fidelity demands.",
+    "candidate_paragraph_fact_map_required": true,
+    "candidate_text_reconstruction_before_output": true,
+    "keyword_presence_is_insufficient": true,
+    "supported_fact_states": [
+      "confirmed_and_concretely_written",
+      "not_required_to_be_exposed",
+      "insufficient_evidence_resolved_conservatively"
+    ],
+    "small_part_geometry_checks": [
+      "outline",
+      "visible_form",
+      "terminal_features",
+      "distinguishable_openings",
+      "attachment_points",
+      "supported_relative_proportions",
+      "part_vs_added_accessory"
+    ],
+    "section_coverage_record": [
+      "actual_section_endpoints",
+      "overlying_fabric_or_edge",
+      "underlying_component",
+      "what_covers_what",
+      "gap_vs_component_visibility",
+      "exposure_extent",
+      "section_transition"
+    ],
+    "rewrite_triggers": [
+      "missing_confirmed_critical_fact",
+      "material_shape_or_attachment_ambiguity",
+      "cross_component_attribute_spread",
+      "section_coverage_conflict"
+    ],
+    "uncertainty_does_not_erase_supported_appearance": true,
+    "extensions_and_holes_are_conditional_not_prescribed": true,
+    "exact_physical_dimensions_without_scale_evidence_allowed": false,
+    "uniform_tooth_exposure_or_concealment_prescribed": false
+  },
+  "iteration_record": {
+    "reason": "依据 RUN-20260916-005 对 MP-ECOM-REFSWAP-001@1.1.1#en-US 的评估，实际文字仍遗漏链齿/链带独立外观，拉片形状与比例含混，开合区段覆盖未分别表达；成片出现链齿串色、额外长带与闭合段覆盖失真。用户要求按此次诊断迭代，故强化关键事实进入最终文字的检查。",
+    "solved_issues": [
+      "规则层增加轮廓、末端特征、可辨开口、相对比例与本体/附加件独立核对，不以小型或细长等概括词替代当前图片事实。",
+      "规则层为实际存在且覆盖不同的目标区段记录上下层、谁覆盖谁、可见内容与衔接，要求分别写入提示词，不强制所有产品隐藏或暴露链齿。",
+      "重写输出阶段：从本次图片提取关键事实，逐项映射到候选段落，再仅依文字还原其表达的组成、形状、比例、属性和覆盖，检查是否与证据相符。",
+      "将已确认关键事实漏写、明显形状/附件歧义、跨部件属性扩散和分段冲突设为回查重写条件；仅有术语或自称检查完成不算有效传递。",
+      "强化未知本色与可见外观的区分，避免精确色名不明导致已可确认的形状、反光、对比和覆盖信息一起遗漏；检查组合排除是否仍放过其他产品变化。",
+      "同步中英文并保留三图内容可变、单段中文输出、自然遮挡及穿着体积；以上为文本实现，未宣称视觉错误已经解决。"
+    ],
+    "remaining_issues": [
+      "1.1.2 尚无实际思考输出或 Banana 2 成片，串色、附加件和闭合段覆盖的改善仍需实测。",
+      "输出核对属于模型内部指令，无法由仓库校验保证每次正确执行；下一轮应先审查实际提示词，再评价生图结果。",
+      "被遮挡或分辨率不足的区域仍可能无法确认，不得为完成检查而补造颜色、尺寸或结构。",
+      "需不同产品、具有真实附加带/开孔的产品、相邻同色部件及无拉链产品验证条件分支，避免对当前案例过拟合；稳定性尚未评估。"
+    ],
+    "compatibility": "父版本 MP-ECOM-REFSWAP-001@1.1.1#zh-CN 与 MP-ECOM-REFSWAP-001@1.1.1#en-US 以及 RUN-20260916-005 均保留。普通非资源草稿，固定三图职责但不固定内容；两种语言都只输出一段中文。未发布、未推荐。",
+    "evidence_type": "user_requested_iteration_from_reviewed_run",
+    "evidence_run_ids": [
+      "RUN-20260916-005"
+    ],
+    "completion_status": "text_and_repository_validated"
+  }
+}
