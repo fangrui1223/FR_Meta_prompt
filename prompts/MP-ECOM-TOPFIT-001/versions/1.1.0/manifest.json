@@ -1,0 +1,136 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TOPFIT-001",
+  "version": "1.1.0",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "三图上衣换装与版型迁移",
+    "en-US": "Three-Image Top Try-On and Fit Transfer"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Top product: sole authority for garment identity, construction, component attributes, color placement, graphics, and fabric appearance.",
+    "image_2": "Sole fixed original editing photograph: preserve original person, appearance, hair, body, exact pose and gestures, trousers, accessories, background, camera, frame and crop.",
+    "image_3": "Worn fit only: body ease, garment length, sleeve length, and sleeve width relative to the wearer's body.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "separately_supplied_original_images": true,
+    "action_or_fit_resource_binding_required": false
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "input_labels": [
+      "图1",
+      "图2",
+      "图3"
+    ],
+    "image_result": "One image created by localized replacement of the target top in the original Image 2 photograph; no subject reconstruction or reframing.",
+    "fixed_preservation_opening_required": true,
+    "observed_pose_anchors_and_trouser_protection_required": true,
+    "localized_edit_scope_closing_required": true
+  },
+  "fit_transfer_contract": {
+    "dimensions": [
+      "body_ease",
+      "garment_length",
+      "sleeve_length",
+      "sleeve_width"
+    ],
+    "mapping": "Anatomical landmarks and garment-to-body relationships mapped to Image 2, accounting for pose, perspective, and physique differences.",
+    "product_construction_authority": "image_1",
+    "person_and_body_authority": "image_2",
+    "worn_fit_authority": "image_3_within_image_1_construction",
+    "original_image_2_top_fit_preserved": false,
+    "image_3_identity_design_scene_transfer_allowed": false,
+    "body_reshaping_to_fake_fit_allowed": false,
+    "unsupported_absolute_measurements_allowed": false,
+    "fit_descriptions_require_visible_evidence": true,
+    "unknown_fit_regions_default_to_old_top": false,
+    "styling_and_pose_effects_separated_from_intrinsic_length": true,
+    "construction_conflict_policy": "Lock Image 2 protected content and original action first, preserve Image 1 construction second, then match achievable Image 3 fit. Never adjust pose or invent components; qualify infeasible fit locally.",
+    "image_3_styling_policy": "Only when supported by Image 1 and compatible with all Image 2 protection constraints; never move hands, waistband or inner layer.",
+    "rendering_policy": "Rebuild only target garment and strictly necessary edges with Image 1 fabric under original Image 2 lighting; no face relighting, skin retouching, hair edits or trouser recoloring."
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Bilingual minor version: strict Image 2 photo, identity, hairstyle, pose and trouser locks; local top-only edit boundaries and explicit pose anchors; removed all pose-adjustment and canvas-extension exceptions.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:cc90bc4c3fbcd872e204020a2b0056b2bc9be080c913a1cc670599f0e410c301",
+    "prompt.en-US.md": "sha256:814d2104ae3e0edd00f41fdac3b783e98db09a4baf766c92d4ee25b704ab93d5"
+  },
+  "edit_scope_contract": {
+    "base_image": "image_2_original_photograph",
+    "operation": "localized_target_top_replacement",
+    "editable_regions": [
+      "target_top",
+      "strictly_necessary_silhouette_transitions"
+    ],
+    "protected_regions": [
+      "face_and_skin_detail",
+      "hair_and_hair_silhouette",
+      "body_proportions",
+      "head_direction_expression_gaze",
+      "arm_elbow_wrist_and_hand_positions",
+      "hand_visibility_and_gestures",
+      "leg_stance",
+      "trousers_and_attached_accessories",
+      "inner_layer_shoes_jewelry",
+      "background_lighting_camera_and_crop"
+    ],
+    "pose_adjustment_allowed": false,
+    "canvas_extension_allowed": false,
+    "recentering_or_rescaling_allowed": false,
+    "similar_person_regeneration_allowed": false,
+    "whole_upper_body_rectangle_repaint_allowed": false,
+    "occlusion_policy": "Only physically necessary new top silhouette coverage may change; preserve original position, design and remaining visible protected content.",
+    "conflict_priority": [
+      "image_2_locked_content_and_action",
+      "image_1_product_construction",
+      "achievable_image_3_fit"
+    ],
+    "output_pose_anchors_required": true
+  },
+  "iteration_record": {
+    "reason": "依据 RUN-20260916-006 和用户确认，1.0.0 成片改变了图2模特相貌与动作；对照还观察到发型轮廓、裤装和挂饰偏移。用户明确要求仅替换上衣并参考图3版型，其他内容保持原样。本轮收紧原有默认保留、动作微调与扩图权限。",
+    "solved_issues": [
+      "文本契约将图2设为唯一固定原照片，禁止重新生成相似人物或重构试穿场景。",
+      "新增相貌、发型、头颈、左右臂与手势、站姿、裤子及挂饰、内搭和画面的逐项保护要求，限定上衣及必要边缘为可编辑区域。",
+      "要求最终提示词输出当前图2的具体动作锚点与裤装保护细节，并以固定保留句开头、局部编辑边界收尾。",
+      "删除最小动作调整和扩图例外，冲突时优先保留图2原动作及非上衣内容，再保图1结构、匹配图3可实现版型。",
+      "同步中英文正文及输入、输出、编辑范围元数据；上述为实际文本修改，未宣称人物或动作偏移已实测解决。"
+    ],
+    "remaining_issues": [
+      "1.1.0 尚无新的思考输出或生成结果，人物、动作、发型和裤装保真效果仍待测试。",
+      "纯文本约束不能作为像素级不变的实测保证；局部衣物轮廓和遮挡衔接仍需检查。",
+      "固定手位与目标服装结构真实冲突时不能兼得所有要求，需按规则保留原动作并限定可实现的版型部分。",
+      "父版本只有一次本案例运行，不能确定单一措辞的因果作用，稳定性未评估。"
+    ],
+    "compatibility": "父版本 1.0.0 不变；三图顺序、四项版型职责及中文单段输出不变，严格收紧非上衣编辑权限。普通非资源草稿，未发布或设为推荐。",
+    "evidence_type": "user_confirmed_feedback_and_reviewed_run_images_and_prompt",
+    "evidence_run_ids": [
+      "RUN-20260916-006"
+    ],
+    "evidence_file": "iteration-evidence.md"
+  }
+}

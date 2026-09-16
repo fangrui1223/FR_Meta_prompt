@@ -399,7 +399,53 @@
               "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json"
             }
           ]
+        },
+    {
+      "current_evaluation_evidence_status": "untested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "1.1.0",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-TOPFIT-001",
+      "prompt_id": "MP-ECOM-TOPFIT-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "top-try-on",
+        "fit-transfer",
+        "product-fidelity",
+        "three-reference"
+      ],
+      "target_models": [
+        "multimodal reasoning models",
+        "Banana 2"
+      ],
+      "title": {
+        "zh-CN": "三图上衣换装与版型迁移",
+        "en-US": "Three-Image Top Try-On and Fit Transfer"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
+        },
+        {
+          "version": "1.1.0",
+          "status": "draft",
+          "created_at": "2026-09-16",
+          "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0",
+          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0/manifest.json"
         }
+      ]
+    }
     ],
   "evaluation_cases": [
     {
