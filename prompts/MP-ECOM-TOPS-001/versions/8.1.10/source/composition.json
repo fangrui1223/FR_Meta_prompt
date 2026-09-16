@@ -1,0 +1,26 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0001",
+    "ACT-POSE-0002",
+    "ACT-POSE-0003",
+    "ACT-POSE-0005",
+    "ACT-POSE-0007",
+    "ACT-POSE-0017",
+    "ACT-POSE-0030",
+    "ACT-POSE-0034",
+    "ACT-POSE-0035"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.8",
+  "fit_card_id": "FIT-CARD-0001",
+  "id": "CMP-1789533242946044600-14744-0",
+  "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.10",
+  "notes": "用户确认：以ACT-POSE-0017替换ACT-POSE-0006，其他动作和版型选择保留；资源内容由当前编译器重新解析。",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "variation_code": "V01"
+}

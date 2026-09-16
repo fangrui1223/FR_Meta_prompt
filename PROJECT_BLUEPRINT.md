@@ -275,3 +275,8 @@ FR_Meta_prompt/
 ## 2026-09-16：以参考图换装换人 1.1.0
 
 完成 `RUN-20260916-003` 对 `MP-ECOM-REFSWAP-001@1.0.0#en-US` 的产品结构专项定性评估，覆盖1/1；确认拉链细节不一致及实际思考输出结构误读，用户确认生图模型为Banana 2，原始导入信息与人工评分保留。创建 `MP-ECOM-REFSWAP-001@1.1.0#zh-CN` 与 `MP-ECOM-REFSWAP-001@1.1.0#en-US`，增加独立识图、组成级核对、目标状态映射和图片/文字双向检查。三张原图内容可变，仅人物、产品、改动基础职责固定；仍只输出一段中文。普通非资源草稿，未新增资源依赖。新版本为draft/untested，无新输出或生图测试，不宣称已解决视觉问题。详见[评估报告](evaluations/runs/RUN-20260916-003/evaluation/review.md)及[家族说明](prompts/MP-ECOM-REFSWAP-001/README.md)。
+
+
+## 2026-09-16：8.1.10回到四图并强化版型输出
+
+用户反馈8.1.9引入图5后背景错乱、问题增多，明确回到`MP-ECOM-TOPS-001@8.1.8#zh-CN`。新建同步双语`MP-ECOM-TOPS-001@8.1.10#zh-CN` / `MP-ECOM-TOPS-001@8.1.10#en-US`，父版8.1.8；保持光影、体型、相机、9动作和V01，只强化文字版型几何与盖鞋裤脚目标，恢复四图运行案例`CASE-ECOM-TOPS-008@1.0.0`。当前FIT-CARD-0001 revision 6保留已确认上衣和裤装几何，清除额外版型图许可；资源规范revision 2、软件不变。用户截图独立归档而非虚构Run。当前状态draft/untested，详见[实施记录](docs/TOPS_8_1_10_IMPLEMENTATION_RECORD.md)。

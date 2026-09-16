@@ -1,0 +1,141 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0001",
+    "ACT-POSE-0002",
+    "ACT-POSE-0003",
+    "ACT-POSE-0005",
+    "ACT-POSE-0007",
+    "ACT-POSE-0017",
+    "ACT-POSE-0030",
+    "ACT-POSE-0034",
+    "ACT-POSE-0035"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.8",
+  "created_at": "2026-09-16T04:34:03.3502712Z",
+  "fit_card_id": "FIT-CARD-0001",
+  "id": "CMP-1789533242946044600-14744-0",
+  "last_build": {
+    "artifact_hashes": {
+      "en-US": {
+        "byte_length": 102342,
+        "path": "prompt.en-US.md",
+        "sha256": "sha256:0e1f2ebf3cae6f735597bc77b893a98bb9ed522949317d65382789c2ba44622b"
+      },
+      "zh-CN": {
+        "byte_length": 80167,
+        "path": "prompt.zh-CN.md",
+        "sha256": "sha256:64fedb68d582471d748b27f0f0b3c94d932912371206a8018cf14d2bb7c618aa"
+      }
+    },
+    "built_at": "2026-09-16T04:37:11.3652619Z",
+    "dependencies": [
+      {
+        "content_hash": "sha256:bfbf0de28e40056e43a2eb19a89a7917befeeb46de2875c8096fe58ca238a483",
+        "id": "ACT-POSE-0001",
+        "origin_reference": "ACT-POSE-0001@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:b7739348cd1c5977e7a3f0162520865c49b35266b37a17e5622bda17001503ae",
+        "id": "ACT-POSE-0002",
+        "origin_reference": "ACT-POSE-0002@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:8b68e59f0fb585b0303c030a27defd8871a11273bca2b9c17b2461ea2b061f28",
+        "id": "ACT-POSE-0003",
+        "origin_reference": "ACT-POSE-0003@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:cbf8b2a9224976fca2fbfee822ec73693eac2b6ed2fe7900535d68f29b2a572d",
+        "id": "ACT-POSE-0005",
+        "origin_reference": "ACT-POSE-0005@1.0.0",
+        "resource_type": "action_card",
+        "revision": 2,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:3f42e8d5c549245f326216792e40d8cbb3075ae019cd979ef8f6974b7fe528c0",
+        "id": "ACT-POSE-0007",
+        "origin_reference": "ACT-POSE-0007@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:c2cb536b64685bf95ff9968a13cbf9a432bbc08cdc221c12da13f10e09c5ee9e",
+        "id": "ACT-POSE-0017",
+        "origin_reference": "ACT-POSE-0017@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:2418b7dbcb0036720295489836d181e17e788abfee1a13c1a0f9a944511e4a6c",
+        "id": "ACT-POSE-0030",
+        "origin_reference": "ACT-POSE-0030@1.0.0",
+        "resource_type": "action_card",
+        "revision": 2,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:0a228c6a5b54a87c4a4094c7bcdb6d366d616b4a3754a5c11ed20364515b1b44",
+        "id": "ACT-POSE-0034",
+        "origin_reference": "ACT-POSE-0034@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:8434c3b4fd9cf6d0b4e838457e5a2049e25eb53c8e24ed798ea1fa20352adc76",
+        "id": "ACT-POSE-0035",
+        "origin_reference": "ACT-POSE-0035@1.0.0",
+        "resource_type": "action_card",
+        "revision": 1,
+        "schema_version": 2
+      },
+      {
+        "content_hash": "sha256:a4fd1fe1ff9495cf8d6d6b16e600ffbc53fd471c28d72a1bece3e4ff6239fb7b",
+        "id": "FIT-CARD-0001",
+        "origin_reference": null,
+        "resource_type": "fit_card",
+        "revision": 6,
+        "schema_version": 2
+      }
+    ],
+    "expanded_ids": [
+      "ACT-POSE-0001",
+      "ACT-POSE-0002",
+      "ACT-POSE-0003",
+      "ACT-POSE-0005",
+      "ACT-POSE-0007",
+      "ACT-POSE-0017",
+      "ACT-POSE-0030",
+      "ACT-POSE-0034",
+      "ACT-POSE-0035"
+    ],
+    "fingerprint": "sha256:2fbc23bf2d782c6d13ed728eb2f993d0877fe17f7017adab5ce0444a45205615",
+    "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.10",
+    "prompt_id": "MP-ECOM-TOPS-001",
+    "version": "8.1.10"
+  },
+  "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.10",
+  "notes": "用户确认：以ACT-POSE-0017替换ACT-POSE-0006，其他动作和版型选择保留；资源内容由当前编译器重新解析。",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "revision": 1,
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "updated_at": "2026-09-16T04:34:03.3502721Z",
+  "variation_code": "V01"
+}

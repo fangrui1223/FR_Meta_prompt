@@ -1,0 +1,20 @@
+{
+  "source": "user_provided_screenshot_in_conversation",
+  "prompt_language_in_actual_run": "not_confirmed",
+  "file": "docs/evidence/TOPS_8_1_10/8.1.9-user-screenshot.png",
+  "sha256": "d4311b130cd38902ca03281c2ba103d54611a921408bb421fff9e2e7db2e54f3",
+  "original_filename": "codex-clipboard-eb92ad53-0636-4096-aaf9-efda31c22977.png",
+  "user_feedback": "加图5后问题更多、背景错乱；回到MP-ECOM-TOPS-001@8.1.8#zh-CN基础，仅加强版型输出。",
+  "observations": [
+    "截图多张可见墙面边框、底部线条/踢脚线及背景关系变化。"
+  ],
+  "limitations": [
+    "只有界面截图，没有本批独立原图或实际九条提示词。",
+    "不能仅据此确定唯一成因；未创建Run、未给视觉质量或稳定性评分。"
+  ],
+  "reported_prompt": {
+    "prompt_id": "MP-ECOM-TOPS-001",
+    "version": "8.1.9",
+    "language": null
+  }
+}

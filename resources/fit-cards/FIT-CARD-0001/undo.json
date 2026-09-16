@@ -1,6 +1,6 @@
 {
   "previous": {
-    "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。 用户2026-09-16明确确认：本卡长期附带兼容长裤的阔腿与盖鞋面目标，后侧裤脚可轻触地面；不是从原上衣参考复制牛仔裤，采用独立可选裤装几何字段。",
+    "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。 用户2026-09-16明确确认：本卡长期附带兼容长裤的阔腿与盖鞋面目标，后侧裤脚可轻触地面；不是从原上衣参考复制牛仔裤，采用独立可选裤装几何字段。 本轮用户确认：保持8.1.8体型与光影，上衣完整还原原参考宽松程度并直接提供版型图；裤装阔度来自自身余量，基本盖鞋、少量前堆叠、后侧略拖地。",
     "fit": {
       "applicability": {
         "en-US": "Applicable to long-sleeved sweatshirts, including zip-up, pullover and hooded styles. Neckline and sleeve seam types do not themselves restrict the applicable range; application must be compatible with the product structure in Image 2.",
@@ -15,16 +15,16 @@
           "zh-CN": "本卡附带的长期裤装几何目标。仅当本次穿搭参考实际选择的是构造兼容的长裤时应用，包含牛仔裤和其他允许此松量与裤长的长裤；不新增长裤、不将裙装或短裤变成长裤。已有紧身或束脚等不能兼容的结构不得为套用目标而改造。"
         },
         "evidence_scope": {
-          "en-US": "Based on the user's explicit text request on 2026-09-16 for wider trouser legs, hems covering shoe uppers and rear hems allowed to lightly touch the floor, retained with this card for compatible long trousers. This is a user-defined target, not a claim that the original top-fit image established trouser geometry. No exact opening width or inseam measurement was supplied; invent no measurements.",
-          "zh-CN": "来源为用户2026-09-16明确文字要求：裤装更阔腿、裤脚覆盖鞋面、后侧可轻微接地，并随本卡长期用于兼容长裤。这是用户指定目标，不宣称原上衣版型参考已证明裤装几何；未指定精确裤口宽度或厘米裤长，不虚构尺寸。"
+          "en-US": "Based on the user's explicit 2026-09-16 request and this iteration's clarifications: retain the 8.1.8 model physique, derive width from ample trouser capacity, cover almost all of each shoe except a little toe, with small natural front stacks and slight rear floor drag while retaining drape. This persistent target applies to compatible long trousers with this card. It is not copied incidentally from trousers in the top-fit reference. No opening width or inseam measurements were specified; invent none.",
+          "zh-CN": "来源为用户2026-09-16及本轮逐问确认的文字目标：保持8.1.8模特体型，阔度来自裤子自身充足容量；基本盖住整只鞋、仅露少量鞋尖，前侧少量自然堆叠、后侧略拖地且仍有垂坠感。本目标随本卡长期用于兼容长裤；不从上衣版型参考中顺带复制裤装。未指定裤口宽度或裤长厘米数，不虚构测量。"
         },
         "hem_landmark": {
-          "en-US": "When the trousers hang naturally, the front hems cover the shoe uppers/instep and form a restrained soft break over them; a little toe may remain visible, without exposed ankles. Rear hems approach floor level and may lightly brush it with the pose, without trailing a long distance, heavy pooling, or intersecting the shoe, sole or floor. Steps and weight shifts may momentarily lift part of a hem; do not demand ground contact in every pose. Transmit these landmarks only when visible, without widening a half-body crop to show trouser length.",
-          "zh-CN": "长裤自然垂落时，前侧裤脚覆盖鞋面/脚背，在鞋面上形成克制的一至少量柔和折落；鞋尖可少量露出，不露脚踝。后侧裤脚接近地面，允许随姿态轻微触地，但不长距离拖地、不形成厚重积堆，不穿过鞋体、鞋底或地面。步态和承重可让局部裤脚暂时抬起，不能要求每个姿态都贴地。仅在裤脚入镜时传递这些可见落点，不为展示裤长扩大半身裁切。"
+          "en-US": "In a relaxed grounded stance with naturally hanging legs, the hems cover almost the entire shoes, leaving only small portions of the toes visible. The fronts settle into a small amount of soft natural stacking over the shoes, while the rear lower edges drag lightly on the floor and the overall legs retain vertical drape. Small stacks and slight rear floor drag are positive targets, never to be rewritten as a blanket ban on stacking, pooling or dragging. Avoid bulky heaps, long trailing hems and intersections with shoes, soles or floor; do not shrink feet/shoes to obtain coverage. Steps may locally lift a hem without changing base length. Describe only visible landmarks; do not turn the model to reveal hidden rear hems or widen half-body framing.",
+          "zh-CN": "自然站立、裤腿垂落时，裤脚基本盖住整只鞋，仅留少量鞋尖可见；前侧在鞋面上形成少量柔和自然堆叠，后侧下缘轻微拖地，并保持整体纵向垂坠。轻微堆叠和后侧略拖地是正向目标，不能简化为完全禁止堆叠或拖地。避免厚重团状积堆、长距离拖尾以及穿过鞋体、鞋底或地面；不靠缩小鞋脚实现覆盖。步态可局部抬起裤脚，但不改变基础裤长。仅描述当前可见落点，后侧不可见不强行转身展示；半身不扩大裁切。"
         },
         "leg_volume": {
-          "en-US": "An explicitly wide-leg silhouette with substantial stand-off ease from below the hips through the thighs, knees and leg openings, forming continuously broad, naturally hanging trouser legs. Do not taper below the knee into regular straight or narrow openings, or widen only the hems into flares. Keep normal leg anatomy and the original waistband position; volume comes from the trouser cut. Pose changes local drape and folds without reducing the width of uncompressed areas.",
-          "zh-CN": "明确阔腿，髋下至大腿、膝部和裤口都保留充足离体余量，形成连续宽阔而自然垂落的裤管；膝下不明显收窄为普通直筒或窄裤口，也不只把裤脚张开成喇叭裤。保留人体正常腿部体量与原有腰头位置，松量来自裤管容量；动作只改变局部垂坠和褶皱，不减少自由侧阔度。"
+          "en-US": "Use an unmistakably ample wide-leg cut. Each leg is a broad tube of cloth independent of the anatomical leg contour, hanging continuously from below the hips through thighs and knees to a wide opening, with clear surplus on free inner and outer sides. Trouser edges do not trace the outer thigh and knee segment by segment or form a taut bulge over the knee; allow local deformation only at real contacts. Material-appropriate lengthwise drape, broad fold planes and modest settling express surplus cloth instead of smooth solid columns filled by thick legs. Keep the same normal model physique: neither thicken nor slim the legs, move the waistband, nor widen only the hems into flares. Steps change local folds while free areas retain ample width.",
+          "zh-CN": "明确而充分的阔腿容量：裤管作为独立于腿形的宽阔布筒，从髋下经大腿、膝部连续垂落至宽裤口，内外侧自由区域均保留明显余量。裤管轮廓不沿大腿外侧或膝盖逐段贴合，膝部不形成被腿撑出的紧绷包形；只在真实接触处允许局部形变。用符合实际裤料的纵向垂坠、宽褶面和适量折落表现多余布量，不将宽阔裤筒画成装满粗腿的平滑实心柱。保持同一正常模特体型，不能加粗或缩细腿、改腰位，也不能只扩大裤脚成喇叭裤。步态改变局部褶皱，自由侧持续保持阔度。"
         },
         "structural_constraints": {
           "en-US": "the current outfit reference retains authority over trouser color, material, wash, pattern, waistband, pockets, seams and other construction, plus footwear and styling. This extension controls only leg ease and hem length for compatible long trousers. Do not achieve width or shoe coverage by substituting another garment, raising the waist, shrinking legs/feet or changing shoes. Where explicit cuffed or close-fitting construction conflicts, this companion target does not apply and the current outfit reference construction remains intact; the top fit remains active.",
@@ -32,29 +32,29 @@
         }
       },
       "evidence_scope": {
-        "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views.",
-        "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。"
+        "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views. In this iteration the user reconfirmed that the reference itself is sufficiently oversized and should be fully reproduced rather than enlarged further. It may be supplied directly to the image model as a separate top-fit reference, without authority over identity, color, product design, trousers or setting.",
+        "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。 本轮用户再次确认参考图本身的宽松程度已经足够，应完整还原而非继续加大；允许该上衣参考作为独立版型图直接交给生图模型，身份、颜色、商品设计、裤装及背景不由该图决定。"
       },
       "features": {
         "body_ease": {
-          "en-US": "An explicitly oversized fit matching the overall volume visible in the pink reference: broad lateral body volume and substantial separation across the chest, abdomen, waist, hips and side panels, concealing the waist outline and becoming relatively narrower near the hem. This is not merely relaxed or regular fit. Lowered arms, different poses and an open front retain the same panel capacity and overall oversized intensity; only contact areas, front-panel drape and local folds change. Do not shrink the wearer to fake garment volume.",
-          "zh-CN": "明确宽大型（oversized），以粉色参考呈现的整体宽大量级为固定目标：胸腹、腰胯和两侧衣身明显离体，横向宽阔，腰线被宽大衣身遮蔽，宽阔衣身在下摆附近相对收拢；不是普通宽松或合身。垂臂、换动作及敞开时仍保持同一裁片容量与整体宽大量级，只让接触区、前片悬垂和局部褶皱随动作改变，不缩小人体来制造宽大感。"
+          "en-US": "Match the overall oversized intensity of this card's confirmed top-fit reference without arbitrarily enlarging it. Broad front and back panels enclose the chest, abdomen, waist and hips with clear lateral surplus; free body panels do not trace the bust, waist or abdomen. When closed, the broad front hangs loosely from the shoulders/chest and settles into a wide soft arc with modest folds above the hem. The silhouette narrows relatively near the hem without gripping the waist or becoming a fitted jacket. Lowered arms, new poses and an open front retain the same panel width, lateral capacity and coverage length. Opening separates broad panels rather than turning them into narrow strips against the torso. Ample cloth, stand-off space and gravity-driven drape appropriate to the actual material produce the relaxed fit; avoid a rigid inflated shell and never enlarge or shrink the wearer to substitute for garment capacity.",
+          "zh-CN": "以本卡已确认上衣参考的整体宽大量级为目标，不任意放大：胸腹至腰胯由宽阔前后裁片包容，躯干两侧保留清楚的横向余量，衣身自由区不描出胸腰或腹部轮廓。闭合时前片从肩胸宽松悬落，在下摆上方形成自然宽弧与少量柔和折落；下摆附近相对收拢，但不能勒回腰部或收成合身夹克。垂臂、换动作和敞开仍保留同一裁片宽度、侧向容量与覆盖长度；敞开只是前片分离，不能变成两条狭窄贴身衣片。松弛感由充足布量、离体空间和符合实际面料的重力垂坠共同形成，不把衣身撑成僵硬鼓壳，不加粗或缩小模特来代替服装容量。"
         },
         "hem_landmark": {
-          "en-US": "The hem extends below the waist over the hips to the lower hip near the upper thigh, retaining the coverage of a longer oversized sweatshirt rather than a fitted jacket ending at the jeans waistband.",
-          "zh-CN": "下摆越过腰线并覆盖髋部，落至髋部偏下、接近大腿上段；呈较长的宽大卫衣覆盖关系，不缩短为仅到裤腰的合身夹克。"
+          "en-US": "Keep the confirmed reference's coverage length: the hem passes the waist and covers the hips, reaching the lower hip near the upper thigh. In closed wear with naturally lowered arms it does not end at the trouser waistband or expose the waist/abdomen. Opening, raising an arm or turning may locally lift or offset the hem while the same garment retains its base length; do not turn the oversized sweatshirt into a cropped jacket. Its real ribbed hem settles naturally around the hip area with ample cloth above it, without pulling it up or cinching the waist to create bunching.",
+          "zh-CN": "保持已确认上衣参考的覆盖长度：下摆越过腰线并覆盖髋部，落至髋部偏下、接近大腿上段；闭合和自然垂臂时不缩到裤腰或露出腰腹。敞开、抬臂和转身可产生合理的局部提拉或前后高低差，但同一件衣服的基础长度不变，不能把整件宽大卫衣改成短夹克。真实罗纹下摆在髋部附近自然围合，保留其上方宽松布量，不以强行上提或勒腰获得堆积。"
         },
         "shoulder_placement": {
-          "en-US": "The rounded outer shoulder silhouette extends visibly beyond the natural shoulder line on both sides, forming a broad shoulder-to-upper-arm volume instead of hugging narrow shoulders; preserve the product's actual sleeve seam construction.",
-          "zh-CN": "肩部外轮廓圆顺且明显向自然肩部两侧外扩，宽阔肩袖体积平缓过渡至上臂；不贴着窄肩收拢，具体袖型接缝仍服从商品。"
+          "en-US": "Follow the top-fit reference's rounded outer shoulder contour extending visibly beyond both natural shoulders, with broad shoulder-to-upper-arm capacity and a gentle transition into the sleeves rather than a close outline of narrow anatomical shoulders. The extension belongs to the garment, not raised or widened shoulder bones. Preserve the product's actual sleeve seam construction without inventing dropped-shoulder seams. Let the shoulder/sleeve cloth settle softly rather than forming rigid shoulder pads.",
+          "zh-CN": "依据上衣参考，肩部外轮廓圆顺并明显向自然肩部两侧外扩，宽阔肩袖体积平缓过渡到上臂，不沿人体窄肩紧贴收拢。外扩来自衣服容量，不抬高或拓宽人体肩骨，也不增加商品没有的落肩缝；具体袖型接缝仍服从商品。肩袖有柔和悬垂，不成为硬挺垫肩。"
         },
         "sleeve_endpoint": {
           "en-US": "Sleeves reach approximately the wrists, with ample sleeve volume gathering naturally near the wrist. The hands obscure the precise cuff-to-hand relationship, so no fixed hand-covering length is prescribed.",
           "zh-CN": "袖长延伸至腕部附近，并以充足袖管容量在腕部附近自然收拢；手部遮挡使精确袖口与手背关系未知，不固定遮手长度。"
         },
         "sleeve_volume": {
-          "en-US": "Clearly oversized sleeves retain substantial space around upper arms and forearms, with full broad sleeve volume visibly wider than the wrist opening. Lowering the arms preserves that capacity; bending the elbows changes local bunching without turning them into regular fitted sleeves.",
-          "zh-CN": "袖管为明显宽大型：上臂和前臂四周都有充足余量，形成饱满的宽袖体积，袖管相对腕部收口明显更宽；自然垂臂仍保留容量，屈肘只改变局部堆褶，不退化为普通直筒合身袖。"
+          "en-US": "Match the reference's oversized sleeves: substantial surplus around upper arms and forearms, with sleeve tubes visibly broader than their wrist openings and free sleeve edges that do not continuously trace the cylindrical arms. With arms lowered, retain broad sleeve capacity and let gravity form natural lengthwise drape and soft folds near the wrists. Bending an elbow or making local contact compresses that region only; other sleeve segments remain full. Ample cloth creates relaxed wide sleeves without thickening the arms, rigid inflation or uniformly dense wrinkles.",
+          "zh-CN": "匹配上衣参考的宽大袖管：从上臂到前臂均有显著余量，袖管明显宽于腕部收口，衣袖自由边缘不连续描出上臂和前臂的柱状轮廓。垂臂时保留宽袖容量，并随重力形成自然纵向垂坠与腕部附近柔和折落；屈肘或局部接触只压缩对应区域，其他袖段不随之收窄。充足布量形成松弛宽袖，不能靠加粗手臂、僵硬充气或统一密集褶皱表现。"
         }
       },
       "kind": "reference_fit",
@@ -75,7 +75,7 @@
     "origin_reference": null,
     "readiness": "ready",
     "resource_type": "fit_card",
-    "revision": 4,
+    "revision": 5,
     "schema_version": 2,
     "source_asset_references": [
       "SRC-FIT-0001"
@@ -89,9 +89,9 @@
       "手部遮挡部分袖口，精确袖口落点与手背关系未知。",
       "局部鼓包和堆褶随动作变化，不固定复制参考姿态。"
     ],
-    "update_summary": "经用户确认增加可选伴随长裤几何：裤管持续阔腿、前侧盖鞋面、后侧可轻触地面；上衣五项保持原样，穿搭来源继续决定裤装设计和鞋款。未进行新图视觉验证。"
+    "update_summary": "依据本轮确认明确参考上衣的宽阔衣身/肩袖/覆盖长度与柔和垂坠；保持人体体型，强化长裤独立宽裤筒、基本盖鞋、少量前堆叠和后侧略拖地。原参考强度不额外放大，尚未验证新图。"
   },
   "schema_version": 1,
-  "target_hash": "sha256:50c1a2052fe502d9a8d7a8b6caed9ac8002cd0bad2cf0ba3ecf52c60cc6c6876",
-  "target_revision": 5
+  "target_hash": "sha256:a4fd1fe1ff9495cf8d6d6b16e600ffbc53fd471c28d72a1bece3e4ff6239fb7b",
+  "target_revision": 6
 }

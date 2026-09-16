@@ -1,5 +1,5 @@
 {
-  "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。 用户2026-09-16明确确认：本卡长期附带兼容长裤的阔腿与盖鞋面目标，后侧裤脚可轻触地面；不是从原上衣参考复制牛仔裤，采用独立可选裤装几何字段。 本轮用户确认：保持8.1.8体型与光影，上衣完整还原原参考宽松程度并直接提供版型图；裤装阔度来自自身余量，基本盖鞋、少量前堆叠、后侧略拖地。",
+  "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。 用户2026-09-16明确确认：本卡长期附带兼容长裤的阔腿与盖鞋面目标，后侧裤脚可轻触地面；不是从原上衣参考复制牛仔裤，采用独立可选裤装几何字段。 本轮用户确认：保持8.1.8体型与光影，上衣完整还原原参考宽松程度并直接提供版型图；裤装阔度来自自身余量，基本盖鞋、少量前堆叠、后侧略拖地。 用户随后反馈8.1.9新增版型图后问题更多且背景错乱，明确回到8.1.8四图流程，仅加强版型文字输出；此前五图方案已停止用于本轮。已确认上衣/裤装几何目标保留。",
   "fit": {
     "applicability": {
       "en-US": "Applicable to long-sleeved sweatshirts, including zip-up, pullover and hooded styles. Neckline and sleeve seam types do not themselves restrict the applicable range; application must be compatible with the product structure in Image 2.",
@@ -31,8 +31,8 @@
       }
     },
     "evidence_scope": {
-      "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views. In this iteration the user reconfirmed that the reference itself is sufficiently oversized and should be fully reproduced rather than enlarged further. It may be supplied directly to the image model as a separate top-fit reference, without authority over identity, color, product design, trousers or setting.",
-      "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。 本轮用户再次确认参考图本身的宽松程度已经足够，应完整还原而非继续加大；允许该上衣参考作为独立版型图直接交给生图模型，身份、颜色、商品设计、裤装及背景不由该图决定。"
+      "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views. In this iteration the user reconfirmed that the reference itself is sufficiently oversized and should be fully reproduced rather than enlarged further. The original top-fit image is source evidence used during card maintenance to derive these textual geometry facts. The card does not prescribe runtime image count or roles; the selected prompt input contract governs them.",
+      "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。 本轮用户再次确认参考图本身的宽松程度已经足够，应完整还原而非继续加大；本卡的原始上衣参考用于维护阶段提炼这些文字几何事实，本身不规定运行时上传图片的数量或职责；实际输入由所用提示词契约决定。"
     },
     "features": {
       "body_ease": {
@@ -74,7 +74,7 @@
   "origin_reference": null,
   "readiness": "ready",
   "resource_type": "fit_card",
-  "revision": 5,
+  "revision": 6,
   "schema_version": 2,
   "source_asset_references": [
     "SRC-FIT-0001"
@@ -88,5 +88,5 @@
     "手部遮挡部分袖口，精确袖口落点与手背关系未知。",
     "局部鼓包和堆褶随动作变化，不固定复制参考姿态。"
   ],
-  "update_summary": "依据本轮确认明确参考上衣的宽阔衣身/肩袖/覆盖长度与柔和垂坠；保持人体体型，强化长裤独立宽裤筒、基本盖鞋、少量前堆叠和后侧略拖地。原参考强度不额外放大，尚未验证新图。"
+  "update_summary": "保留已确认的上衣宽大垂坠及长裤阔腿/盖整鞋/少量堆叠/略拖地目标，移除证据范围中直接上传额外版型图的流程许可；参考来源与运行时输入契约分开。几何字段保持revision 5，新提示词恢复四图。"
 }
