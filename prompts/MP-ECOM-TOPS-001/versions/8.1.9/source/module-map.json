@@ -1,0 +1,128 @@
+{
+  "modules": [
+    {
+      "en-US": {
+        "byte_length": 3448,
+        "sha256": "sha256:cec9a0974dce2273b1537029f6559a286be93335a6f8700463b4afdaf3ddded9"
+      },
+      "name": "10-task-and-input.md",
+      "zh-CN": {
+        "byte_length": 2828,
+        "sha256": "sha256:33dca947bda49683571b6bb276a9503866ed809e200e3fbfeddd1a0031390e58"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 3350,
+        "sha256": "sha256:abf81488ad39cc5e8639b79929b130a24131cfc66baef23a0e7585d6dcf676ce"
+      },
+      "name": "20-decision-workflow.md",
+      "zh-CN": {
+        "byte_length": 2676,
+        "sha256": "sha256:6f79817c3e8877bc0289e20f629b5a4ed9bff9efe39a4689b59f31293994a09e"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 8134,
+        "sha256": "sha256:75f6d50d214a23be1c3c063a76dec1392f4432087994566d1890ec44be5f5179"
+      },
+      "name": "30-product-structure.md",
+      "zh-CN": {
+        "byte_length": 6757,
+        "sha256": "sha256:83019e8e58386761a1547e61d4acfb29016cfe8d08fb6df852e802989a074c94"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 10790,
+        "sha256": "sha256:317fe7c6506a5b8854bcc8f5e0f506860dbe756c532b758814fdc6bd4c362a48"
+      },
+      "name": "35-batch-facts.md",
+      "zh-CN": {
+        "byte_length": 8730,
+        "sha256": "sha256:dfbbf1370af904265e1c6f43f60de8de14bc6239fc8dc8625d47067956fe4887"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 17565,
+        "sha256": "sha256:24370c42103417bda40e253d5e9f110796300e440c66227fbed065b81f63b003"
+      },
+      "name": "38-fit-resolution.md",
+      "zh-CN": {
+        "byte_length": 13960,
+        "sha256": "sha256:0d6f9639695c813245863edfbf6fc8696d23d9b5fae57cd529b722f430550a69"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 2337,
+        "sha256": "sha256:5ef0a91bd6daccf0f4711ba8b6afff7f07ed8f90519dee4398ce0059869c535e"
+      },
+      "name": "40-shot-and-rotation.md",
+      "zh-CN": {
+        "byte_length": 2139,
+        "sha256": "sha256:42ec02ab8d6fd07d67b6fd91b054810c687db9a9ee8b51b54fbc416895a6cee0"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 3952,
+        "sha256": "sha256:f617fed7761937e1acfbe623e814ec1bb957469846bc4552a00a9517cdedb142"
+      },
+      "name": "50-action-compatibility.md",
+      "zh-CN": {
+        "byte_length": 3173,
+        "sha256": "sha256:317a88169ab40992f07825f983d52c072e56cf4ba3c31a0fc6ba4289930309d4"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 27723,
+        "sha256": "sha256:c6e441ad47f3fc4334aa37e74f0feb4ca1120150f02437659f2dc2d86c995269"
+      },
+      "name": "60-action-cards.md",
+      "zh-CN": {
+        "byte_length": 19983,
+        "sha256": "sha256:4543d891d10c4a2df7d5360080d2603990831f6a8cb209edc3c2df8436a436dd"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 6823,
+        "sha256": "sha256:fc6f572d56633d1be3b296c16286776cf06a055f75076f79373e12a9ae2704db"
+      },
+      "name": "70-camera-and-realism.md",
+      "zh-CN": {
+        "byte_length": 5273,
+        "sha256": "sha256:bed4957e2bb234be16022435e7943825a75d8141a2f6929086fc79a949dfe802"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 8871,
+        "sha256": "sha256:654551dbbbac6ed12326bc82a33c8bd76b77e750341465bde5182014a328db97"
+      },
+      "name": "80-output-contract.md",
+      "zh-CN": {
+        "byte_length": 7069,
+        "sha256": "sha256:00640f170ca520f936e1bc6081f7510fc08d7914951516f0304ffbf20095dc12"
+      }
+    },
+    {
+      "en-US": {
+        "byte_length": 9141,
+        "sha256": "sha256:a70d52acba7bbcf1ba0e39a42a0ffba1384ecc0d1f8d5e0d1591c319561526b3"
+      },
+      "name": "90-self-check.md",
+      "zh-CN": {
+        "byte_length": 7589,
+        "sha256": "sha256:a2e773ca6b37b85feb32cebbd11f2ef6c0f77585c00a531eb99947128e4d5800"
+      }
+    }
+  ],
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "schema_version": 4,
+  "version": "8.1.9"
+}

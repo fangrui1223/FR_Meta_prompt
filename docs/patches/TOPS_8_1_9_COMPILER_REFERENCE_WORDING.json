@@ -1,0 +1,14 @@
+{
+  "prompt_reference": "MP-ECOM-TOPS-001@8.1.9#zh-CN",
+  "created_at": "2026-09-16",
+  "scope": "Only three reference-count wording changes against existing untracked compiler source",
+  "patch": "docs/patches/TOPS_8_1_9_COMPILER_REFERENCE_WORDING.patch",
+  "verification": "git apply --check, git apply, exact SHA256 equality",
+  "files": [
+    {
+      "path": "apps/yuancipu-desktop/src-tauri/src/composition.rs",
+      "baseline_sha256": "0c4ab39bf3b6b3c7c22a5a5eb8a33e1bda4014ba7ed4a4f8efe747bc78d3da4c",
+      "result_sha256": "4a3e829fdfd27063aab8194c0b0994ffd7c59b1e0a592475ef46ea49dd974145"
+    }
+  ]
+}

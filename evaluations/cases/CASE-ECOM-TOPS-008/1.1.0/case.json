@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "case_id": "CASE-ECOM-TOPS-008",
+  "version": "1.1.0",
+  "status": "released",
+  "title": "TOPS 8.1.9：同批四图加原上衣版型参考",
+  "created_at": "2026-09-16",
+  "prompt_family": "MP-ECOM-TOPS-001",
+  "domain": "ecom",
+  "subject": "tops",
+  "reference_signature_version": 2,
+  "reference_signature": "7f1e69f28c6fb3e71a66cadcba0494aa59ffc14a59866d625db69e7283d4d239",
+  "required_reference_roles": [
+    "identity",
+    "product",
+    "styling",
+    "style",
+    "fit"
+  ],
+  "reference_roles": {
+    "identity": [
+      {
+        "sequence": 1,
+        "path": "references/identity/01-identity.jpg",
+        "file_name": "01-identity.jpg",
+        "width": 1792,
+        "height": 2400,
+        "bytes": 2547860,
+        "sha256": "5a8223b630e9ddddb238cb1dba66d831f0c8df0581da13cd7805e47e4768e269"
+      }
+    ],
+    "product": [
+      {
+        "sequence": 1,
+        "path": "references/product/02-product.jpg",
+        "file_name": "02-product.jpg",
+        "width": 5424,
+        "height": 3000,
+        "bytes": 4772814,
+        "sha256": "9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9"
+      }
+    ],
+    "styling": [
+      {
+        "sequence": 1,
+        "path": "references/styling/03-styling.jpg",
+        "file_name": "03-styling.jpg",
+        "width": 1792,
+        "height": 1344,
+        "bytes": 1303224,
+        "sha256": "4dacc8044a0e057ae0b97a3295362c0f5777621c2611a4e406508cd86c342cc9"
+      }
+    ],
+    "style": [
+      {
+        "sequence": 1,
+        "path": "references/style/04-style.jpg",
+        "file_name": "04-style.jpg",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 589844,
+        "sha256": "acb503253b0b40359f24f2ce9bf0a4dda12ad9d677153471b6f7cf32a13f9087"
+      }
+    ],
+    "fit": [
+      {
+        "sequence": 1,
+        "path": "references/fit/05-fit.jpg",
+        "file_name": "05-fit.jpg",
+        "width": 790,
+        "height": 1053,
+        "bytes": 323493,
+        "sha256": "fb7be619e768f5b0329aea4a148f2eb535248dc5c38587e325eb3a457e061d50"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\.fr-meta-prompt\\iteration-8.1.9\\five-image-references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/01-identity.jpg": "sha256:5a8223b630e9ddddb238cb1dba66d831f0c8df0581da13cd7805e47e4768e269",
+    "references/product/02-product.jpg": "sha256:9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9",
+    "references/styling/03-styling.jpg": "sha256:4dacc8044a0e057ae0b97a3295362c0f5777621c2611a4e406508cd86c342cc9",
+    "references/style/04-style.jpg": "sha256:acb503253b0b40359f24f2ce9bf0a4dda12ad9d677153471b6f7cf32a13f9087",
+    "references/fit/05-fit.jpg": "sha256:fb7be619e768f5b0329aea4a148f2eb535248dc5c38587e325eb3a457e061d50"
+  },
+  "reference_role_definitions": {
+    "identity": {
+      "display_name": "图1：人物身份",
+      "description": "沿用CASE-ECOM-TOPS-008@1.0.0中相同原图及原职责。",
+      "required": true
+    },
+    "product": {
+      "display_name": "图2：上衣商品",
+      "description": "沿用CASE-ECOM-TOPS-008@1.0.0中相同原图及原职责。",
+      "required": true
+    },
+    "styling": {
+      "display_name": "图3：完整穿搭",
+      "description": "沿用CASE-ECOM-TOPS-008@1.0.0中相同原图及原职责。",
+      "required": true
+    },
+    "style": {
+      "display_name": "图4：场景光影",
+      "description": "沿用CASE-ECOM-TOPS-008@1.0.0中相同原图及原职责。",
+      "required": true
+    },
+    "fit": {
+      "display_name": "图5：上衣版型",
+      "description": "仅提供已选版型卡的上衣宽松程度、外轮廓、肩袖容量和衣长；不提供裤装、身份、设计、颜色或场景光影。",
+      "required": true
+    }
+  }
+}

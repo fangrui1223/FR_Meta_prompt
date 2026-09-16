@@ -1,6 +1,6 @@
 {
   "previous": {
-    "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。",
+    "creation_input": "用户已确认：这张图用于通用长袖卫衣的 ins 宽松慵懒感 V1 版型，可用于拉链、套头或连帽款。仅提炼衣长落点、肩部轮廓、袖管容量、袖长落点、衣身松量。图2实际商品的领口、开合、口袋、袖型接缝及罗纹等设计优先，不复制本图粉色、插肩缝、模特、发型、牛仔裤或插袋动作。手插袋可能撑开侧身，屈肘影响堆袖，不能把这些姿态影响当作固定裁片形状；手遮住的精确袖口和未展示的背面保持未知。只描述相对松量与身体落点，不虚构精确尺寸或比例。 用户2026-09-15补充确认：完全遵循参考的整体宽大量级，垂臂和敞开亦保持；只让局部褶皱变化。通用规则同样适用于修身贴身卡，不能一律宽松。 用户2026-09-16明确确认：本卡长期附带兼容长裤的阔腿与盖鞋面目标，后侧裤脚可轻触地面；不是从原上衣参考复制牛仔裤，采用独立可选裤装几何字段。",
     "fit": {
       "applicability": {
         "en-US": "Applicable to long-sleeved sweatshirts, including zip-up, pullover and hooded styles. Neckline and sleeve seam types do not themselves restrict the applicable range; application must be compatible with the product structure in Image 2.",
@@ -9,6 +9,28 @@
       "applicable_categories": [
         "tops"
       ],
+      "companion_trousers": {
+        "applicability": {
+          "en-US": "A persistent companion-trouser geometry target attached to this card. Apply only to structurally compatible long trousers actually selected in the current outfit reference, including jeans and other trousers supporting this ease and length. Do not add trousers or convert skirts or shorts. Do not redesign incompatible close-fitting or cuffed construction to force the target.",
+          "zh-CN": "本卡附带的长期裤装几何目标。仅当本次穿搭参考实际选择的是构造兼容的长裤时应用，包含牛仔裤和其他允许此松量与裤长的长裤；不新增长裤、不将裙装或短裤变成长裤。已有紧身或束脚等不能兼容的结构不得为套用目标而改造。"
+        },
+        "evidence_scope": {
+          "en-US": "Based on the user's explicit text request on 2026-09-16 for wider trouser legs, hems covering shoe uppers and rear hems allowed to lightly touch the floor, retained with this card for compatible long trousers. This is a user-defined target, not a claim that the original top-fit image established trouser geometry. No exact opening width or inseam measurement was supplied; invent no measurements.",
+          "zh-CN": "来源为用户2026-09-16明确文字要求：裤装更阔腿、裤脚覆盖鞋面、后侧可轻微接地，并随本卡长期用于兼容长裤。这是用户指定目标，不宣称原上衣版型参考已证明裤装几何；未指定精确裤口宽度或厘米裤长，不虚构尺寸。"
+        },
+        "hem_landmark": {
+          "en-US": "When the trousers hang naturally, the front hems cover the shoe uppers/instep and form a restrained soft break over them; a little toe may remain visible, without exposed ankles. Rear hems approach floor level and may lightly brush it with the pose, without trailing a long distance, heavy pooling, or intersecting the shoe, sole or floor. Steps and weight shifts may momentarily lift part of a hem; do not demand ground contact in every pose. Transmit these landmarks only when visible, without widening a half-body crop to show trouser length.",
+          "zh-CN": "长裤自然垂落时，前侧裤脚覆盖鞋面/脚背，在鞋面上形成克制的一至少量柔和折落；鞋尖可少量露出，不露脚踝。后侧裤脚接近地面，允许随姿态轻微触地，但不长距离拖地、不形成厚重积堆，不穿过鞋体、鞋底或地面。步态和承重可让局部裤脚暂时抬起，不能要求每个姿态都贴地。仅在裤脚入镜时传递这些可见落点，不为展示裤长扩大半身裁切。"
+        },
+        "leg_volume": {
+          "en-US": "An explicitly wide-leg silhouette with substantial stand-off ease from below the hips through the thighs, knees and leg openings, forming continuously broad, naturally hanging trouser legs. Do not taper below the knee into regular straight or narrow openings, or widen only the hems into flares. Keep normal leg anatomy and the original waistband position; volume comes from the trouser cut. Pose changes local drape and folds without reducing the width of uncompressed areas.",
+          "zh-CN": "明确阔腿，髋下至大腿、膝部和裤口都保留充足离体余量，形成连续宽阔而自然垂落的裤管；膝下不明显收窄为普通直筒或窄裤口，也不只把裤脚张开成喇叭裤。保留人体正常腿部体量与原有腰头位置，松量来自裤管容量；动作只改变局部垂坠和褶皱，不减少自由侧阔度。"
+        },
+        "structural_constraints": {
+          "en-US": "the current outfit reference retains authority over trouser color, material, wash, pattern, waistband, pockets, seams and other construction, plus footwear and styling. This extension controls only leg ease and hem length for compatible long trousers. Do not achieve width or shoe coverage by substituting another garment, raising the waist, shrinking legs/feet or changing shoes. Where explicit cuffed or close-fitting construction conflicts, this companion target does not apply and the current outfit reference construction remains intact; the top fit remains active.",
+          "zh-CN": "本次穿搭参考继续决定裤子的颜色、材质、洗水、图案、腰头、口袋、接缝与其他设计，以及鞋款和搭配；本扩展仅控制兼容长裤的裤管松量和裤长落点。阔腿与盖鞋不能靠改成另一条裤子、抬高腰线、缩小腿脚或改变鞋款实现。与明确束脚、紧身等结构冲突时，此附加目标不适用并保持本次穿搭参考结构；上衣版型仍照常生效。"
+        }
+      },
       "evidence_scope": {
         "en-US": "A near-frontal reference shows visibly oversized garment volume. On 2026-09-15 the user confirmed this overall intensity as the target across poses, including lowered arms and open wear. Specific pocket-insertion bulges, tension and elbow folds may change without weakening the overall target. Hair partly covers the shoulders and hands partly cover the cuffs. The back is unseen, so back design, exact rear length and measurements remain unconfirmed, while the same garment retains its overall oversized intensity across views.",
         "zh-CN": "单张近正面参考显示明显宽大的上衣体积，用户于2026-09-15确认该整体宽大量级为跨动作的目标，包括自然垂臂和敞开穿着。插袋与屈肘产生的具体鼓包、拉扯及褶皱可变化，不据此削弱整体目标。肩部被头发局部遮挡，手部遮住部分袖口；背面未展示，不能确认背部设计、精确背长或量体尺寸，但同一衣服的整体宽大量级贯穿正侧背。"
@@ -43,16 +65,17 @@
     },
     "id": "FIT-CARD-0001",
     "maintenance_basis": {
-      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
-      "prompt_id": "MP-ECOM-TOPS-001",
+      "content_hash": "sha256:6edda9a9618720a400c2fcfbad7d579d8a52ec575471f5fbc46dde8e7f927292",
       "resource_format": 2,
-      "specification_hash": "sha256:ea92cca33e4a95a9fdb3f046704206b1ad1475a34eada2cc9673d50659a49ba1",
-      "version": "8.0.0"
+      "revision": 2,
+      "schema_hash": "sha256:1470c25d783e360f423700d80580dd79eb1d940905705d81df7067e27e4e4b01",
+      "specification_hash": "sha256:2e3fe1b91ea529bde7506563f6863804eea90bb061b26c6b2129197db0d652e7",
+      "standard_id": "FR-RESOURCE-CARD"
     },
     "origin_reference": null,
     "readiness": "ready",
     "resource_type": "fit_card",
-    "revision": 3,
+    "revision": 4,
     "schema_version": 2,
     "source_asset_references": [
       "SRC-FIT-0001"
@@ -66,9 +89,9 @@
       "手部遮挡部分袖口，精确袖口落点与手背关系未知。",
       "局部鼓包和堆褶随动作变化，不固定复制参考姿态。"
     ],
-    "update_summary": "依据用户确认强化参考整体宽大量级：扩大衣身和肩袖的明确视觉容量，保持下摆覆盖；垂臂及敞开不降级。保留五字段、商品结构边界与局部未知。"
+    "update_summary": "经用户确认增加可选伴随长裤几何：裤管持续阔腿、前侧盖鞋面、后侧可轻触地面；上衣五项保持原样，穿搭来源继续决定裤装设计和鞋款。未进行新图视觉验证。"
   },
   "schema_version": 1,
-  "target_hash": "sha256:70609800bb9456308acf149d0d702bb1ad6118ae9b0c213b5e5b726e5334ce0d",
-  "target_revision": 4
+  "target_hash": "sha256:50c1a2052fe502d9a8d7a8b6caed9ac8002cd0bad2cf0ba3ecf52c60cc6c6876",
+  "target_revision": 5
 }

@@ -1,0 +1,11 @@
+{
+  "languages": [
+    "zh-CN",
+    "en-US"
+  ],
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "semantic_review": "resource_maintenance_responsibility",
+  "state": "structured_field_pairing_checked",
+  "version": "8.1.9",
+  "visual_evidence": "not_assessed"
+}

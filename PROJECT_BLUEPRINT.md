@@ -267,3 +267,7 @@ FR_Meta_prompt/
 ## 2026-09-16 — TOPS 8.1.8 逐景别投影与可选裤装版型
 
 创建`MP-ECOM-TOPS-001@8.1.8#zh-CN` / `MP-ECOM-TOPS-001@8.1.8#en-US`，父版本8.1.7。按用户确认移除共享段的人物投影要求，逐机位排除画外地影并保留图4真实入镜墙影；原镜头范围内辅助取景。经明确批准扩展FR-RESOURCE-CARD revision 2、编辑界面与编译器；FIT-CARD-0001 revision 4仅新增兼容长裤阔腿、盖鞋面及后侧可轻触地面的长期目标，上衣五项几何不变。仍为draft/untested，保留历史版本及待处理Run。构建/检查边界和软件精确差异归档见[实施记录](docs/TOPS_8_1_8_IMPLEMENTATION_RECORD.md)。
+
+## 2026-09-16 — TOPS 8.1.9 直接版型参考与松弛阔腿
+
+创建`MP-ECOM-TOPS-001@8.1.9#zh-CN` / `MP-ECOM-TOPS-001@8.1.9#en-US`，父版本8.1.8。用户确认光影满意并保持模特体型；新增第5张直接上衣版型参考，FIT-CARD-0001 revision 5落实原参考量级的上衣容量/垂坠及长裤基本盖鞋、少量前堆叠、后侧略拖地。五图案例为`CASE-ECOM-TOPS-008@1.1.0`；旧版与旧案例保留。原动作、镜头、光影与输出结构保持，资源规范revision 2不变；新版本draft/untested，详见[实施记录](docs/TOPS_8_1_9_IMPLEMENTATION_RECORD.md)。

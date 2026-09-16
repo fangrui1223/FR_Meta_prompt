@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.8",
+      "latest_draft": "8.1.9",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -320,6 +320,14 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.8",
           "status": "draft",
           "version": "8.1.8"
+        },
+        {
+          "composition_id": "CMP-1789530345608397600-57428-0",
+          "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.9/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.9",
+          "status": "draft",
+          "version": "8.1.9"
         }
       ]
     },
@@ -438,6 +446,19 @@
       "status": "released",
       "title": "Reference case for MP-ECOM-TOPS-001",
       "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-008",
+      "version": "1.1.0",
+      "status": "released",
+      "title": "TOPS 8.1.9：同批四图加原上衣版型参考",
+      "created_at": "2026-09-16",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_signature_version": 2,
+      "reference_signature": "7f1e69f28c6fb3e71a66cadcba0494aa59ffc14a59866d625db69e7283d4d239",
+      "reference_count": 5,
+      "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0/reference-board.jpg"
     }
   ],
   "evaluation_runs": [
@@ -749,6 +770,12 @@
       "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8",
       "path": "compositions/CMP-1789523564984869100-62080-0.json",
       "updated_at": "2026-09-16T01:52:45.6504882Z"
+    },
+    {
+      "id": "CMP-1789530345608397600-57428-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.9",
+      "path": "compositions/CMP-1789530345608397600-57428-0.json",
+      "updated_at": "2026-09-16T03:45:46.3072818Z"
     }
   ]
 }

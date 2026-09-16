@@ -1,0 +1,25 @@
+diff --git a/apps/yuancipu-desktop/src-tauri/src/composition.rs b/apps/yuancipu-desktop/src-tauri/src/composition.rs
+index 1f985d7..1cfed0b 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/composition.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/composition.rs
+@@ -539,7 +539,7 @@ fn resolve(root: &Path, input: &Value) -> Result<Resolved, String> {
+     let recipe = normalize(input, false)?;
+     let mut errors: Vec<String> = vec![];
+     let mut warnings: Vec<String> = vec![
+-        "静态覆盖检查不等同于生图验证；口袋、支撑、移动空间、道具及商品遮挡仍须按本批四图判断。"
++        "静态覆盖检查不等同于生图验证；口袋、支撑、移动空间、道具及商品遮挡仍须按本批参考图判断。"
+             .into(),
+     ];
+     let mut cards = vec![];
+@@ -967,9 +967,9 @@ fn render_queues(resolved: &Resolved, lang: &str) -> String {
+         .parse::<usize>()
+         .unwrap_or(1);
+     let mut out: String = if zh {
+-        "## 九机位与本批完整候选队列\n01—05：五张不同的正面／前三分之四动作；严格采用该卡原生半身或膝上取景，完整头顶入框，不将半身扩展到膝上，不推断参考未显示的腿脚。45—70 mm，腰至胸部机位，适配图4透视。\n06—07：两张不同的背面／后三分之四动作，均保持原生景别，至少一张为半身／膝上背面商品细节；细节50—85 mm、中背高度，全身35—50 mm、腰附近高度。\n08—09：两张不同的正面／前三分之四原生全身动作，完整头顶至鞋底及真实接地；28—50 mm，胯至大腿上段高度，克制仰拍，保持自然头部尺度。\n商品真实支持时，七张正向机位覆盖完全闭合、局部打开、敞开各至少一次，每段只有一个确定状态；不强造不支持的状态。\n全批上限：触发／触发头发动作2张，明确移动1张，双手腰胯2张。背面头相对胸腔转角最多45°，肩胸可小幅协调跟随；上限不是动作目标。\n以下顺序已按本次所选池长度和V码预计算。只在这里列出的资源中选择；未列入的原动作池全部退出。候补是完整循环列表，遇到不适用项继续，不能更换四图事实。\n".into()
++        "## 九机位与本批完整候选队列\n01—05：五张不同的正面／前三分之四动作；严格采用该卡原生半身或膝上取景，完整头顶入框，不将半身扩展到膝上，不推断参考未显示的腿脚。45—70 mm，腰至胸部机位，适配图4透视。\n06—07：两张不同的背面／后三分之四动作，均保持原生景别，至少一张为半身／膝上背面商品细节；细节50—85 mm、中背高度，全身35—50 mm、腰附近高度。\n08—09：两张不同的正面／前三分之四原生全身动作，完整头顶至鞋底及真实接地；28—50 mm，胯至大腿上段高度，克制仰拍，保持自然头部尺度。\n商品真实支持时，七张正向机位覆盖完全闭合、局部打开、敞开各至少一次，每段只有一个确定状态；不强造不支持的状态。\n全批上限：触发／触发头发动作2张，明确移动1张，双手腰胯2张。背面头相对胸腔转角最多45°，肩胸可小幅协调跟随；上限不是动作目标。\n以下顺序已按本次所选池长度和V码预计算。只在这里列出的资源中选择；未列入的原动作池全部退出。候补是完整循环列表，遇到不适用项继续，不能更换本批参考图事实。\n".into()
+     } else {
+-        "## Nine shots and complete candidate queues for this batch\n01–05: five distinct front/front-three-quarter actions. Keep each card's native half-body or knee-up crop with the complete crown visible. Never expand half-body evidence to knee-up or invent unseen legs/feet. Use 45–70 mm and waist-to-chest camera height consistent with Image 4.\n06–07: two distinct back/back-three-quarter actions at native framing, with at least one half-body/knee-up back product detail. Detail: 50–85 mm at mid-back height; full body: 35–50 mm near waist height.\n08–09: two distinct front/front-three-quarter native full-body actions, crown through soles with real contact. Use 28–50 mm near hip/upper-thigh height, restrained upward view and natural head scale.\nWhen the real product supports them, cover fully closed, partly open and open at least once across the seven front-readable shots; resolve exactly one state per paragraph and never manufacture an unsupported state.\nBatch maxima: trigger/hair-touch 2, explicit locomotion 1, two-hand waist/hip 2. Back head yaw relative to thorax is capped at 45 degrees with small coordinated shoulder/thorax follow; the limit is not a target.\nThe following complete circular queues are precomputed for the selected pool lengths and V code. Select only embedded resources; the base version's former pool is replaced in full. Continue through alternatives when a candidate fails without changing the four-image facts.\n".into()
++        "## Nine shots and complete candidate queues for this batch\n01–05: five distinct front/front-three-quarter actions. Keep each card's native half-body or knee-up crop with the complete crown visible. Never expand half-body evidence to knee-up or invent unseen legs/feet. Use 45–70 mm and waist-to-chest camera height consistent with Image 4.\n06–07: two distinct back/back-three-quarter actions at native framing, with at least one half-body/knee-up back product detail. Detail: 50–85 mm at mid-back height; full body: 35–50 mm near waist height.\n08–09: two distinct front/front-three-quarter native full-body actions, crown through soles with real contact. Use 28–50 mm near hip/upper-thigh height, restrained upward view and natural head scale.\nWhen the real product supports them, cover fully closed, partly open and open at least once across the seven front-readable shots; resolve exactly one state per paragraph and never manufacture an unsupported state.\nBatch maxima: trigger/hair-touch 2, explicit locomotion 1, two-hand waist/hip 2. Back head yaw relative to thorax is capped at 45 degrees with small coordinated shoulder/thorax follow; the limit is not a target.\nThe following complete circular queues are precomputed for the selected pool lengths and V code. Select only embedded resources; the base version's former pool is replaced in full. Continue through alternatives when a candidate fails without changing the reference-image facts.\n".into()
+     };
+     let list = |indices: Vec<usize>| {
+         indices
