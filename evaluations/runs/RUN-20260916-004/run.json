@@ -1,0 +1,65 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-004",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-09-16",
+  "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.0#en-US",
+  "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2.5",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 1,
+    "planned_shots": [
+      "01"
+    ],
+    "selected_for_test": [
+      "01"
+    ],
+    "generated_shots": [
+      "01"
+    ],
+    "coverage": {
+      "generated_count": 1,
+      "contract_total": 1,
+      "ratio": 1
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.jpg",
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": "4cd2c3be2952d8835cd1c44d73f230c2e225a6635a1fd5af175f4cede240f0c9",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2296958,
+      "notes": "定性评估：拉链局部小件颜色向连续链条区域扩散，详见 evaluation/review.md；保留 generated 状态。"
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": "evaluation/ai-score.json",
+    "human_score": null,
+    "review": "evaluation/review.md"
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260916-18d5b7e286b9b2e8",
+  "notes": "Run名称：测试批次 2026-09-16；批次变体码：无变体；是否重试：否；已按用户反馈完成局部属性与实际提示词定性评估，覆盖 1/1，数字评分留空，稳定性未评估。导入生图模型字段与此前确认工作流的差异详见 review.md，原字段保留。"
+}

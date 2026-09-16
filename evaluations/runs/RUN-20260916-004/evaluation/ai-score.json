@@ -1,0 +1,80 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260916-004",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-16T14:21:29.4279442+08:00",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01"
+    ],
+    "generated_count": 1,
+    "contract_total": 1,
+    "ratio": 1
+  },
+  "hard_gates": {
+    "critical_product_mismatch": true,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "用户确认局部拉链头为红色，链条不应继承该色；生成图的连续链条区域也呈红/酒红色。实际文字已说明小件颜色，但未充分表达链齿与链带自身属性及相邻边界。原图暗缝不足以确认被遮住链齿的精确色名。详见 review.md。"
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "整体可见人物与发型替换；本轮聚焦产品局部串色，不给人物和身体维度数字评分，也不据此宣称身份完全一致。"
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "保留了改动基础的大体穿着状态与宽松体积；本次仅作背景观察，不抵消产品颜色边界错误。"
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": false,
+      "evidence": "单张生成图，没有跨图等价样本，无法评估。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "计划 01、生成 01，覆盖 1/1；生成图延续抬臂和插袋的大体姿势，链条相关区域可见。覆盖率不代表视觉合格。"
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "可见浅色背景和摄影呈现；本轮不进行该维度数值评估。"
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [
+    "component_color_bleed",
+    "adjacent_component_underdescription",
+    "attribute_scope_omission",
+    "zipper_detail_mismatch"
+  ],
+  "per_shot_notes": {
+    "01": "局部拉片颜色已进入输出文字和成片，但连续链条区域也被着为近似强调色。链齿显露程度描述不能代替自身颜色与边界描述；单样本无法确定文字与图像执行各自贡献。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "仅有一次单张输出；未进行重复或等价样本测试。"
+  },
+  "recommendation": "revise_prompt",
+  "summary": "定性检查确认产品局部颜色扩散；加强部件属性归属、相邻独立外观、未知证据处理与最终修饰范围检查。数字评分和人工评分不代填。"
+}

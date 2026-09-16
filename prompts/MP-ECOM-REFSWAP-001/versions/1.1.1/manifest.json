@@ -1,0 +1,147 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-REFSWAP-001",
+  "version": "1.1.1",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": "1.1.0",
+  "title": {
+    "zh-CN": "以参考图换装换人",
+    "en-US": "Reference-Guided Clothing and Person Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity and hairstyle reference.",
+    "image_2": "The sole authority for target garment construction, color placement, and design details; multiple views describe the same product.",
+    "image_3": "Base image for editing: pose, camera angle, composition, setting, wearing state, garment looseness and volume, environmental lighting, and content outside the replacement scope.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false,
+    "separately_supplied_original_images": true
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "followup_for_unconfirmed_product_areas": false
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "image_3_worn_looseness_and_volume_preserved_within_product_construction": true,
+    "local_outline_adjustment_allowed_for_correct_product_construction": true,
+    "wearing_state_from_image_3_when_supported_by_product": true,
+    "topology_and_relative_component_positions_preserved_under_pose_and_perspective": true,
+    "old_garment_construction_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue only supported form, material, and color within the same confirmed component or panel; do not inherit attributes across component or inside/outside boundaries. Continue without questions and do not invent design details.",
+    "occlusion_policy": "Preserve natural hair, hand, accessory, and garment occlusion; require fidelity in visible portions without forcing all details into view.",
+    "lighting_policy": "Keep base lighting characteristics; rebuild folds, highlights, and shadows for the target construction and pose.",
+    "pose_exception": "Only the minimum adjustment needed when the original action depends on a structure absent from the target product."
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Bilingual patch: explicit component attribute ownership, independent adjacent-region checks, uncertainty boundaries, and output attribute-scope verification. Three variable references and one Chinese output paragraph remain unchanged.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:ef13dc2d38ae19df666510943937553439dbad9d28cee91845e3f1aafb4e87fd",
+    "prompt.en-US.md": "sha256:3425bf9b11388a26efdbca59cd17e7791e785d0088b47943b7d5e2b026e90e33"
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "product_observation_independent_of_base_garment": true,
+    "structure_names_require_visible_shape_and_connections": true,
+    "multi_view_cross_check_when_available": true,
+    "evidence_classes": [
+      "confirmed_visual_fact",
+      "limited_target_state_inference",
+      "unknown"
+    ],
+    "component_attributes": [
+      "composition",
+      "confirmable_count",
+      "shape",
+      "relative_size",
+      "color_scope",
+      "visible_material",
+      "location",
+      "endpoints",
+      "adjacent_boundaries",
+      "connections",
+      "coverage"
+    ],
+    "fastener_inspection": "conditional_on_actual_product",
+    "movable_component_positions_follow_target_wearing_state": true,
+    "closed_and_separated_sections_checked_independently": true,
+    "output_checks": [
+      "image_to_text_coverage",
+      "text_to_image_evidence",
+      "attribute_to_component_boundary",
+      "target_state_consistency"
+    ],
+    "fixed_component_quota": false,
+    "case_specific_product_attributes_hardcoded": false,
+    "attribute_ownership_record": [
+      "parent_assembly",
+      "specific_component",
+      "own_supported_attributes",
+      "attribute_region_and_endpoint",
+      "adjacent_component_appearance",
+      "boundary",
+      "evidence_status",
+      "target_visibility",
+      "final_wording"
+    ],
+    "adjacent_attributes_independently_verified": true,
+    "automatic_cross_component_or_surface_inheritance": false,
+    "same_color_components_allowed_when_independently_supported": true,
+    "exposure_does_not_substitute_for_intrinsic_attribute_check": true,
+    "unknown_color_is_not_confirmed_difference": true,
+    "gap_tone_is_not_hidden_component_color_evidence": true,
+    "missing_high_risk_neighbor_policy": "Reinspect current images and rewrite supported component-specific wording before output; do not replace the check with generic fidelity demands."
+  },
+  "iteration_record": {
+    "reason": "依据 RUN-20260916-004 与用户反馈，1.1.0 的实际提示词已写局部拉链小件颜色及显露关系，但相邻链齿/链带自身外观与颜色边界没有完整传递，成片连续链条发生串色。本轮强化通用检查方法，不固化该案例颜色或款式。",
+    "solved_issues": [
+      "规则层建立逐部件属性归属记录，将自身外观、作用范围、终止边界、相邻外观、证据状态和最终文字对应起来。",
+      "规则层增加显眼小件的相邻区域回查，禁止总成/子部件、邻接部件及内外表面默认继承颜色与材质；独立证据支持同色时允许合并描述。",
+      "明确开合状态、显露程度与固有颜色是独立检查项；对实际存在的拉链分别核对滑块、拉片、链齿、链带和门襟。",
+      "限定未知属性的保守延续范围，不以暗缝代替真实部件色，不以邻近强调色填空，不把未知误写为已确认异色。",
+      "增加最终属性修饰范围检查，纠正总成名称、并列、代词和省略引发的属性扩张；高风险邻接区域漏写时回查并重写。",
+      "同步中英文规则并保持三图职责、单段中文输出及自然遮挡；以上为已实施的文本修改，未宣称串色已实测解决。"
+    ],
+    "remaining_issues": [
+      "1.1.1 尚无思考模型实际输出或新成片，不能确认链条串色或其他细节已有实测改善。",
+      "产品照片被遮挡或分辨率不足的部件仍可能无法确认；规则不能补出不可见事实。",
+      "需要同案例、不同产品以及相邻部件确实同色的测试，检验泛化和过度约束风险；尚无重复或等价样本，稳定性未评估。",
+      "RUN-20260916-004 导入模型字段与此前确认的 Banana 2 工作流有差异，已在评估记录中保留说明；本轮结论不依赖特定模型归因。"
+    ],
+    "compatibility": "父版本 1.1.0 与历史证据保持不变。普通非资源草稿，不增加动作/版型资源；三图内容可变化，中英文均只输出一段中文。未发布、未推荐。",
+    "evidence_type": "user_confirmed_qualitative_feedback_and_reviewed_run_images_and_prompt",
+    "evidence_run_ids": [
+      "RUN-20260916-004"
+    ],
+    "completion_status": "text_and_repository_validated"
+  }
+}
