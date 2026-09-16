@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-REFSWAP-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "created_at": "2026-09-16",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "以参考图换装换人",
+    "en-US": "Reference-Guided Clothing and Person Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity and hairstyle reference.",
+    "image_2": "The sole authority for target garment construction, color placement, and design details; multiple views describe the same product.",
+    "image_3": "Base image for editing: pose, camera angle, composition, setting, wearing state, garment looseness and volume, environmental lighting, and content outside the replacement scope.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "followup_for_unconfirmed_product_areas": false
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_product_authority": true,
+    "image_3_worn_looseness_and_volume_preserved_within_product_construction": true,
+    "local_outline_adjustment_allowed_for_correct_product_construction": true,
+    "wearing_state_from_image_3_when_supported_by_product": true,
+    "topology_and_relative_component_positions_preserved_under_pose_and_perspective": true,
+    "old_garment_construction_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue conservatively from known form, material, and color without questions; do not invent or borrow product construction.",
+    "occlusion_policy": "Preserve natural hair, hand, accessory, and garment occlusion; require fidelity in visible portions without forcing all details into view.",
+    "lighting_policy": "Keep base lighting characteristics; rebuild folds, highlights, and shadows for the target construction and pose.",
+    "pose_exception": "Only the minimum adjustment needed when the original action depends on a structure absent from the target product."
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Initial standalone bilingual draft based on the confirmed Chinese meta prompt; three variable input images produce one Chinese editing-prompt paragraph. No parent version or resource-card dependency.",
+  "iteration_record": {
+    "reason": "用户反馈原始换装换人指令的生成结果保留了素材图服装结构、丢失目标产品结构，并要求将本次逐问澄清后形成的元提示词创建为名为‘以参考图换装换人’的新家族首版。",
+    "solved_issues": [
+      "规则层明确三图职责：图1提供人物身份与发型，图2独占产品结构与设计依据，图3提供编辑底图与穿着效果。",
+      "规则层拆分产品结构与穿着宽松感、体积感，结构冲突时允许局部轮廓变化；穿法跟随图3但必须受图2真实结构支持。",
+      "加入按次观察、结构差异识别、连接关系和位置描述，以及旧结构残留和局部配色扩散的检查要求，不固化示例图片细节。",
+      "落实已确认的未知部位保守延续与自然遮挡策略，限定‘其他不变’范围，并按新服装结构重新形成局部光影。",
+      "保存已确认中文正文并完成英文语义同步，统一为三图输入、单段中文编辑提示词输出。以上为文本规则完成情况，不代表生成效果已验证。"
+    ],
+    "remaining_issues": [
+      "本版尚无思考模型实际输出或 Banana 2 生成测试，不能确认已消除产品结构丢失、旧结构残留或装饰增生。",
+      "未展示和被遮挡的产品部位不能由现有图像可靠验证；保守延续不等于真实结构已确认。",
+      "跨产品、跨素材图的适用性及重复运行稳定性尚未评估。"
+    ],
+    "compatibility": "全新家族，parent_version 为空；普通元提示词，不依赖动作卡、动作集或版型卡。按相同顺序向思考模型和图像模型提供三图；英文同步版仍要求输出中文，保持已确认中文母版的输出契约。草稿未发布、未推荐。",
+    "evidence_type": "user_confirmed_requirements_and_conversation_prompt",
+    "evidence_run_ids": []
+  },
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:841f74cba88ad3f64e7cd128c51ede12b9bdcd8ccf51888070869e5244928dc0",
+    "prompt.en-US.md": "sha256:b3421a5d40ca8639d5d4e4a2597649c70cccd6d04b976ef9ff18d23029933ea8"
+  }
+}
