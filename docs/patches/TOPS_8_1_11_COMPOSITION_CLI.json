@@ -1,0 +1,14 @@
+{
+  "source_file": "apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs",
+  "scope": "Thin headless access to existing check_composition/build_composition for explicit resource reselection; no compiler rule changes",
+  "before_sha256": "43b0562e28fa4653f7e671bceb868953441d9c01d3ff239591fdb07f7a41bb54",
+  "after_sha256": "39b4f57d7943060161d78028fa7a3077cb92e8868d01dd9f5aac0825a705a135",
+  "patch_file": "docs/patches/TOPS_8_1_11_COMPOSITION_CLI.patch",
+  "patch_sha256": "1f8402ff380d87fb7ea757df31cd63fd5d9463482d56448f4223315addec4836",
+  "tests": {
+    "cli_passed": 3,
+    "composition_passed": 17
+  },
+  "release_build": "passed",
+  "worktree_source_preexisting_untracked": true
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-16",
+  "updated_at": "2026-09-17",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.10",
+      "latest_draft": "8.1.11",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -336,6 +336,14 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.10",
           "status": "draft",
           "version": "8.1.10"
+        },
+        {
+          "composition_id": "CMP-1789634631801-811",
+          "created_at": "2026-09-17",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.11/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.11",
+          "status": "draft",
+          "version": "8.1.11"
         }
       ]
     },
@@ -954,6 +962,12 @@
       "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.10",
       "path": "compositions/CMP-1789533242946044600-14744-0.json",
       "updated_at": "2026-09-16T04:34:03.3502721Z"
+    },
+    {
+      "id": "CMP-1789634631801-811",
+      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿",
+      "path": "compositions/CMP-1789634631801-811.json",
+      "updated_at": "2026-09-17T08:46:08.9719728Z"
     }
   ]
 }

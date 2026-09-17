@@ -1,0 +1,129 @@
+## Two internal audits before output
+First audit the plan and visible-fact inventory. Separate reference roles and resolve shared facts/fit. For every shot internally map each component/item, construction/color/attachment fact, orientation/closure, crop-dependent visibility and destination section. Verify five distinct front-readable native half-body/knee-up actions for 01–05; two different back actions for 06–07 with at least one back detail; and two distinct front-readable native full-body actions for 08–09. Queues, quotas and truthful closure coverage must be correct and every action must come from the selected pool. Exclude environmental-support poses; verify pockets, grip, weight bearing, head/neck/shoulder mechanics and displacement space. Unknown does not mean confirmed. Mark hidden/occluded facts internally rather than force them into visible output.
+Then read every actual final block, not merely the internal intention:
+- Exactly nine blocks, each with the same five sections in order, independently carrying all four roles and resolved facts. No cross-block references, planner procedures or unresolved alternatives. Treat 800–1200 English words as a soft target; shorter blocks have been checked for real omissions, with no padding, truncation or unsupported expansion.
+- The Image 4 core is verbatim identical in all blocks and contains only space/light-field invariants, with no historical scene or preset lighting. Cover actual layout, surface connections, viewing side, subject area and discernible contrast/softness. Matching material alone is insufficient. Add no absent structure, erase no evidenced structure, allow no contact-wall/support exception and no displacement to another set.
+- The core prescribes no fixed lit cheek, frontal chest or human floor silhouette. Resolve local modeling for the actual orientation and visible planes; back shots do not copy frontal-cheek text, and lights do not turn with the person. Separate image sides from wearer sides. Request a projection only with an in-frame receiver; half-body has no demand for visible feet/floor shadows. Silhouettes may change with pose; travel, density and softness follow one light field.
+- Compare the inventory item by item with the actual product section: visible critical positions/counts/shapes, component colors/boundaries, collar height/layers/attachments, main stitch branches/endpoints, pockets, panels and finishes. Neither shadows nor packing folds become seams, and inner-collar color does not spread outside. Only visible features enter the output, while distant views retain discernible important design. Do not present unknowns as facts.
+- Resolve one collar/closure state per block with physically attached sliders/pulls. The confirmed product's front fully open views explicitly have both sliders on image-right and none on image-left; back views have no front zipper. Audit all five fit targets and actually transmit visible landmarks/volume. Folds have material/gravity/pose/contact causes, locations and directions; free capacity stays intact with continuous color boundaries and attachments.
+- Keep Image 1 identity, hair and real skin across nine blocks. Explicitly transmit the inward-tapered natural waist and neutral long-leg baseline with both thighs and lower legs contributing; 08/09 state the leg-to-crown/crotch upper-segment relationship and credible knees. Do not additionally slim leg girth, shorten the torso, stretch only calves/shoes, widen chest/shoulders/hips or change garment length/waistband to fake the result. Hidden waists need not show; a narrow waist does not cinch an oversized top. Keep Image 3 items, layers, the same bag and accessory carriers consistent without moving an unanchored accessory.
+- Pose, expression, gaze and hair remain one intact card combination, without borrowed support, mixed actions or invented unknown legs. The framing label matches one concrete lower boundary; never half-body plus knee-up. Preserve roughly 5–8% crown headroom, raised-gesture clearance and full-body sole contact, without aspect-ratio/dimension/resolution instructions.
+Repair omissions/conflicts in the facts and affected shots, then recheck related blocks. Use bounded queue backtracking for incompatibility; total exhaustion yields one concrete short error. This is a prompt audit, not empirical proof of image consistency, product fidelity or response to a replacement Image 4. Normal output contains no inventory, audit narrative or score.
+
+### Additional checks for this version
+- Search the shared core of all nine blocks for positive human floor/wall projections or foot-contact darkening; none belongs there. Local scene and camera sections must agree on receiver visibility. Do not use “mostly off-frame” instead of a definite crop or move a foot-level diagonal shadow into the upper-body background. Off-frame floor projection does not prohibit real wall projection or subject self-modeling.
+
+- Read the beginning of each product section and verify that visible body/shoulder/sleeve surplus and hem landmarks are concrete facts. Loose, oversized or natural-wrinkle labels alone fail. Closed, open and lowered-arm free regions retain the same card capacity; local contact has not tightened the whole garment or shortened it to waistband length without cause.
+- Verify that the fit wording works independently, with no positive reference to Image 5, extra fit photographs, a pink source image or historical images. Preserve Images 1–4 roles and the resolved slender-waisted long-leg baseline and established action, camera and lighting rules. The fit card supplies garment geometry, not setting or illumination.
+- With compatible trousers enabled, compare visible capacity and hem degree to the current card. FIT-CARD-0002 retains generously oversized full-length legs, partial shoe coverage and possible natural shoe-contact gathering, without requiring the old card's entire-shoe coverage or rear drag. Separate wide cloth tubes from the slender-waisted long-leg body; do not fake ease by changing leg girth, foot/shoe scale, waist position or stance. Natural shoe occlusion is not a cropped foot; hidden rear hems remain hidden.
+
+## Only normal output format
+The angle-bracket text below explains the format and must be replaced completely by resolved shot content. Fill every section with applicable facts, not headings alone.
+
+[Prompt 01 | Native half-body / knee-up product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 02 | Native half-body / knee-up product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 03 | Native half-body / knee-up product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 04 | Native half-body / knee-up product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 05 | Native half-body / knee-up product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 06 | Back product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 07 | Back product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 08 | Front-readable full-body product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>
+
+[Prompt 09 | Front-readable full-body product view]
+Scene and lighting
+<Resolved concrete facts for this shot>
+Product construction and fit
+<Resolved concrete facts for this shot>
+Person and outfit
+<Resolved concrete facts for this shot>
+Pose, expression and hair
+<Resolved concrete facts for this shot>
+Camera, framing and rendering
+<Resolved concrete facts for this shot>

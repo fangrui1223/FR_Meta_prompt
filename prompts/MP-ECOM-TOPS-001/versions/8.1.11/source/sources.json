@@ -1,0 +1,247 @@
+{
+  "base_hashes": {
+    "iteration_rules/en-US/35-batch-facts.md": "sha256:33e38a88fe5210a6aedb5b0fe918ddbf6e0b1e5b0cf32f2c0126e8da7630a696",
+    "iteration_rules/en-US/38-fit-resolution.md": "sha256:ffa5b41c54f7c9a9bed4924f38ea9533a53c3fd72a9988c3f4d7e98fffb4e507",
+    "iteration_rules/en-US/70-camera-and-realism.md": "sha256:357233ad5224bfb8239a14981393f2ed7d50e0998b77190934850d95b86cbaf2",
+    "iteration_rules/en-US/80-output-contract.md": "sha256:e5bb2a9d34ff3366c67291f4349476f680d80bf6b99a94e50ef470c1f42f7ab7",
+    "iteration_rules/en-US/90-self-check.md": "sha256:27a8add0c579268a7dd3627f4d89eddc45227ca3940b496acf4ece790bb58d4a",
+    "iteration_rules/zh-CN/35-batch-facts.md": "sha256:4a31496783486faa3ae88487cebb51b3fb0b1eb7139569cef51609d2e1764ebc",
+    "iteration_rules/zh-CN/38-fit-resolution.md": "sha256:d8e42e56a9ff9650a292aafee8c3fa0dd086d99008b4b428bba7e5deb55aff68",
+    "iteration_rules/zh-CN/70-camera-and-realism.md": "sha256:4f470c1c4d80eb91dd40880f96a19c08acc168e51ebc256225cf37a440e336b0",
+    "iteration_rules/zh-CN/80-output-contract.md": "sha256:28b0b7f4553ecd3370370952f2f419474c34ef439937c364a2eeedd90a6f97a9",
+    "iteration_rules/zh-CN/90-self-check.md": "sha256:6a9ff3e9991336454e09e82acbfe10692e51b7b738524c33302f510b46d819c4",
+    "manifest.json": "sha256:c564a537697b4d42d85f878f6b1f59e6d390290998df710e88cd734d8a8331bd",
+    "source/modules/en-US/40-shot-and-rotation.md": "sha256:5ef0a91bd6daccf0f4711ba8b6afff7f07ed8f90519dee4398ce0059869c535e",
+    "source/modules/en-US/60-action-cards.md": "sha256:c6e441ad47f3fc4334aa37e74f0feb4ca1120150f02437659f2dc2d86c995269",
+    "source/modules/zh-CN/40-shot-and-rotation.md": "sha256:42ec02ab8d6fd07d67b6fd91b054810c687db9a9ee8b51b54fbc416895a6cee0",
+    "source/modules/zh-CN/60-action-cards.md": "sha256:4543d891d10c4a2df7d5360080d2603990831f6a8cb209edc3c2df8436a436dd",
+    "source/rules/en-US/10-task-and-input.md": "sha256:65a7feb804628cfaa31cad5396d31ea28c3e5dc559607b86f1888d939f90d7d6",
+    "source/rules/en-US/20-decision-workflow.md": "sha256:90945ce675c019b67d31fc78fdbcfa0d33bfb67d784fa3d02e931deb80bd59ad",
+    "source/rules/en-US/30-product-structure.md": "sha256:75f6d50d214a23be1c3c063a76dec1392f4432087994566d1890ec44be5f5179",
+    "source/rules/en-US/35-batch-facts.md": "sha256:1f1562453b326d8c6da9da01ae016a7912e7f42bd69c9b050d9886130fe8d773",
+    "source/rules/en-US/38-fit-resolution.md": "sha256:b109f0f630029dab5668d8731121873491c3905ffea5c15fcd3e37cc6ed071d0",
+    "source/rules/en-US/50-action-compatibility.md": "sha256:fff1c0e8e9eca354c14e871a9bc0977ba569aded262dcb4ec2d18e7b8b78f632",
+    "source/rules/en-US/70-camera-and-realism.md": "sha256:fc6f572d56633d1be3b296c16286776cf06a055f75076f79373e12a9ae2704db",
+    "source/rules/en-US/80-output-contract.md": "sha256:e3aef40b5c4c4d3ad09a7c548950f659e6feee993931b37b58dad3bc547c4b24",
+    "source/rules/en-US/90-self-check.md": "sha256:d350148e394701861f2d3441321385150bf278dcaecd7a6925254f118b510874",
+    "source/rules/zh-CN/10-task-and-input.md": "sha256:bff1de4d987c8bb0c6f77ad244b654321a56017bf650a886d2350f4060142e38",
+    "source/rules/zh-CN/20-decision-workflow.md": "sha256:b6b1212cae146d05b07a879da470ce4f3b6fb427bae1ccb900cd99ebe2d3eb34",
+    "source/rules/zh-CN/30-product-structure.md": "sha256:83019e8e58386761a1547e61d4acfb29016cfe8d08fb6df852e802989a074c94",
+    "source/rules/zh-CN/35-batch-facts.md": "sha256:d31711e0b11cb01133f3b07141967fb34f326cd391d2b1fcedbce0736cfba60f",
+    "source/rules/zh-CN/38-fit-resolution.md": "sha256:4394a08ef7a067222cb1f6008cd50ae22113b17dc6dbd6be67519c070ad99efc",
+    "source/rules/zh-CN/50-action-compatibility.md": "sha256:23acd37420018d1ed8b9f76b6f45aff808d9ae28915c50f40d8163d0bf53287b",
+    "source/rules/zh-CN/70-camera-and-realism.md": "sha256:bed4957e2bb234be16022435e7943825a75d8141a2f6929086fc79a949dfe802",
+    "source/rules/zh-CN/80-output-contract.md": "sha256:719f0a03e74d4aff6b18fd016df12b7dc67efb5dec7be744219c1183f86ae655",
+    "source/rules/zh-CN/90-self-check.md": "sha256:db4313490dceb35d983fdb1ecc148492645e1ce4f0686378a3ce6e145af96f89"
+  },
+  "base_reference": "MP-ECOM-TOPS-001@8.1.10#zh-CN",
+  "base_references": [
+    "MP-ECOM-TOPS-001@8.1.10#zh-CN",
+    "MP-ECOM-TOPS-001@8.1.10#en-US"
+  ],
+  "dependencies": [
+    {
+      "content_hash": "sha256:bfbf0de28e40056e43a2eb19a89a7917befeeb46de2875c8096fe58ca238a483",
+      "id": "ACT-POSE-0001",
+      "origin_reference": "ACT-POSE-0001@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:b7739348cd1c5977e7a3f0162520865c49b35266b37a17e5622bda17001503ae",
+      "id": "ACT-POSE-0002",
+      "origin_reference": "ACT-POSE-0002@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:8b68e59f0fb585b0303c030a27defd8871a11273bca2b9c17b2461ea2b061f28",
+      "id": "ACT-POSE-0003",
+      "origin_reference": "ACT-POSE-0003@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:cbf8b2a9224976fca2fbfee822ec73693eac2b6ed2fe7900535d68f29b2a572d",
+      "id": "ACT-POSE-0005",
+      "origin_reference": "ACT-POSE-0005@1.0.0",
+      "resource_type": "action_card",
+      "revision": 2,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:3f42e8d5c549245f326216792e40d8cbb3075ae019cd979ef8f6974b7fe528c0",
+      "id": "ACT-POSE-0007",
+      "origin_reference": "ACT-POSE-0007@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:c2cb536b64685bf95ff9968a13cbf9a432bbc08cdc221c12da13f10e09c5ee9e",
+      "id": "ACT-POSE-0017",
+      "origin_reference": "ACT-POSE-0017@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:2418b7dbcb0036720295489836d181e17e788abfee1a13c1a0f9a944511e4a6c",
+      "id": "ACT-POSE-0030",
+      "origin_reference": "ACT-POSE-0030@1.0.0",
+      "resource_type": "action_card",
+      "revision": 2,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:0a228c6a5b54a87c4a4094c7bcdb6d366d616b4a3754a5c11ed20364515b1b44",
+      "id": "ACT-POSE-0034",
+      "origin_reference": "ACT-POSE-0034@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:8434c3b4fd9cf6d0b4e838457e5a2049e25eb53c8e24ed798ea1fa20352adc76",
+      "id": "ACT-POSE-0035",
+      "origin_reference": "ACT-POSE-0035@1.0.0",
+      "resource_type": "action_card",
+      "revision": 1,
+      "schema_version": 2
+    },
+    {
+      "content_hash": "sha256:40b6317e15e2097c6777073ff44529e225f1a9e4d90310bb62e380ee2b0ade09",
+      "id": "FIT-CARD-0002",
+      "origin_reference": null,
+      "resource_type": "fit_card",
+      "revision": 2,
+      "schema_version": 2
+    }
+  ],
+  "fit_source": {
+    "content_hash": "sha256:40b6317e15e2097c6777073ff44529e225f1a9e4d90310bb62e380ee2b0ade09",
+    "id": "FIT-CARD-0002",
+    "origin_reference": null,
+    "revision": 2,
+    "source_asset_references": [
+      "SRC-FIT-0002"
+    ]
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "resources": [
+    {
+      "content_hash": "sha256:bfbf0de28e40056e43a2eb19a89a7917befeeb46de2875c8096fe58ca238a483",
+      "id": "ACT-POSE-0001",
+      "origin_reference": "ACT-POSE-0001@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0001"
+      ]
+    },
+    {
+      "content_hash": "sha256:b7739348cd1c5977e7a3f0162520865c49b35266b37a17e5622bda17001503ae",
+      "id": "ACT-POSE-0002",
+      "origin_reference": "ACT-POSE-0002@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0002"
+      ]
+    },
+    {
+      "content_hash": "sha256:8b68e59f0fb585b0303c030a27defd8871a11273bca2b9c17b2461ea2b061f28",
+      "id": "ACT-POSE-0003",
+      "origin_reference": "ACT-POSE-0003@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0003"
+      ]
+    },
+    {
+      "content_hash": "sha256:cbf8b2a9224976fca2fbfee822ec73693eac2b6ed2fe7900535d68f29b2a572d",
+      "id": "ACT-POSE-0005",
+      "origin_reference": "ACT-POSE-0005@1.0.0",
+      "revision": 2,
+      "source_asset_references": [
+        "SRC-POSE-0005"
+      ]
+    },
+    {
+      "content_hash": "sha256:3f42e8d5c549245f326216792e40d8cbb3075ae019cd979ef8f6974b7fe528c0",
+      "id": "ACT-POSE-0007",
+      "origin_reference": "ACT-POSE-0007@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0007"
+      ]
+    },
+    {
+      "content_hash": "sha256:c2cb536b64685bf95ff9968a13cbf9a432bbc08cdc221c12da13f10e09c5ee9e",
+      "id": "ACT-POSE-0017",
+      "origin_reference": "ACT-POSE-0017@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0017"
+      ]
+    },
+    {
+      "content_hash": "sha256:2418b7dbcb0036720295489836d181e17e788abfee1a13c1a0f9a944511e4a6c",
+      "id": "ACT-POSE-0030",
+      "origin_reference": "ACT-POSE-0030@1.0.0",
+      "revision": 2,
+      "source_asset_references": [
+        "SRC-POSE-0030"
+      ]
+    },
+    {
+      "content_hash": "sha256:0a228c6a5b54a87c4a4094c7bcdb6d366d616b4a3754a5c11ed20364515b1b44",
+      "id": "ACT-POSE-0034",
+      "origin_reference": "ACT-POSE-0034@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0034"
+      ]
+    },
+    {
+      "content_hash": "sha256:8434c3b4fd9cf6d0b4e838457e5a2049e25eb53c8e24ed798ea1fa20352adc76",
+      "id": "ACT-POSE-0035",
+      "origin_reference": "ACT-POSE-0035@1.0.0",
+      "revision": 1,
+      "source_asset_references": [
+        "SRC-POSE-0035"
+      ]
+    }
+  ],
+  "selection_sources": {
+    "ACT-POSE-0001": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0002": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0003": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0005": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0007": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0017": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0030": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0034": [
+      "direct_selection"
+    ],
+    "ACT-POSE-0035": [
+      "direct_selection"
+    ]
+  },
+  "version": "8.1.11"
+}

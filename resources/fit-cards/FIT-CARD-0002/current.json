@@ -1,0 +1,92 @@
+{
+  "creation_input": "袖子自然垂下时袖口可以覆盖手掌，当袖口在手腕处时袖子会因为太长行程自然堆积感的褶皱。",
+  "fit": {
+    "applicability": {
+      "en-US": "Applies to long-sleeved sweatshirt-type tops whose construction accommodates a generously oversized silhouette, including zip-front, pullover, or hooded versions. Applicability is not restricted to the reference garment's opening type, hood configuration, or sleeve seams.",
+      "zh-CN": "适用于构造兼容超宽松轮廓的长袖卫衣类上衣，可涵盖拉链、套头或连帽款；不以参考图的开合方式、是否连帽或袖型接缝限定适用范围。"
+    },
+    "applicable_categories": [
+      "tops"
+    ],
+    "companion_trousers": {
+      "applicability": {
+        "en-US": "Applies to existing trousers in the selected outfit whose construction accommodates generously oversized legs and a full-length hem. Adjust only the leg ease and hem length of those trousers; do not add trousers or convert skirts or shorts into trousers.",
+        "zh-CN": "适用于已选穿搭中构造兼容超宽松裤管及全长落点的长裤，仅调整已有长裤的裤管松量与裤脚长度；不新增长裤，不把裙装或短裤改成长裤。"
+      },
+      "evidence_scope": {
+        "en-US": "The existing card title explicitly includes an oversized trouser target, and the attached image provides near-frontal evidence of the legs and hems. Crossed legs, knee bending, and overlapping trouser legs affect local width and the relative hem heights; do not fix the pose-specific overlap shapes. Rear views and exact ground clearance in a natural upright stance are not shown.",
+        "zh-CN": "现有卡名明确包含超宽松裤子目标，附图提供近正面裤管及裤脚证据。交叉腿、屈膝和裤管相互遮挡影响局部宽度与两侧裤脚高低，不能固定复制该姿态的叠压形状；背侧及自然直立时的精确离地关系未展示。"
+      },
+      "hem_landmark": {
+        "en-US": "The hems extend below the ankles onto and partly over the shoes, creating a full-length silhouette close to the ground. Fabric may gather naturally where it meets the shoes, with the exact endpoint and folds varying with knee bending, weight bearing, and the actual shoe height.",
+        "zh-CN": "裤脚越过脚踝，落至并覆盖部分鞋面，形成接近地面的全长轮廓；触及鞋面处可自然堆积，具体落点与堆褶随屈膝、承重及实际鞋面高度变化。"
+      },
+      "leg_volume": {
+        "en-US": "The trouser legs are generously oversized, with substantial ease from the thighs through the knees and calves, forming a broad silhouette that does not cling to the legs. Maintain ample width through the hems, while local overlap and folds change with leg position.",
+        "zh-CN": "裤管整体超宽松，从大腿经膝部至小腿均保留显著余量，形成宽大、不贴腿的轮廓，宽阔容量延续至裤脚；局部叠压及褶皱随腿部姿态变化。"
+      },
+      "structural_constraints": {
+        "en-US": "The outfit source continues to determine trouser color, material, design details, and footwear, with the input number assigned by the using interface. This extension adjusts only leg ease and length in existing compatible trousers, without changing other design details or footwear. If incompatible, omit the trouser extension while retaining the top fit targets.",
+        "zh-CN": "穿搭来源继续决定裤装颜色、材质、款式细节及鞋款，具体输入编号由使用接口决定。本项仅调整已有兼容长裤的裤管松量与长度，不改变其他设计或鞋款；不兼容时不应用裤装附加目标，上衣版型目标继续有效。"
+      }
+    },
+    "evidence_scope": {
+      "en-US": "The attached image provides a near-frontal full-body view, showing the front of the top and both sleeves. Hair obscures part of the shoulder area, hands obscure some cuff relationships, and elbow bending and hand contact near the body affect local bulging and folds. The back is not shown. Palm coverage and excess sleeve length gathering when the cuffs sit at the wrists are explicit user targets; the image does not verify the complete cuff-to-hand relationship.",
+      "zh-CN": "附图提供近正面全身视角，上衣前侧及两侧袖管可见；头发遮挡部分肩部，手部遮挡局部袖口关系，屈肘及手部贴近衣身会影响局部鼓起和堆褶。背部未展示。袖口遮掌及停留在腕部时的余长堆积依据用户明确文字目标，不能声称已由图像核实完整遮手关系。"
+    },
+    "features": {
+      "body_ease": {
+        "en-US": "The overall fit is distinctly and generously oversized, with substantial clearance through the chest, waist, and sides, creating a broad torso silhouette without close waist shaping. Maintain this degree of volume with lowered arms, different poses, and open or closed wear where the garment permits, while local contact and drape respond naturally to the actual state. Do not shrink the body to simulate oversized fit.",
+        "zh-CN": "整体为明确的超宽松、宽大版型，胸部、腰部及衣身两侧均保留显著离体松量，躯干轮廓宽阔而不收腰贴身。自然垂臂、变换动作及商品允许的敞开或闭合穿着均保持这一宽大量级，局部接触与垂坠随实际状态变化，不通过缩小人体制造宽大效果。"
+      },
+      "hem_landmark": {
+        "en-US": "The front extends below the waist, with the hem falling at hip level, producing a broad, hip-length body silhouette.",
+        "zh-CN": "前侧衣长越过腰线，下摆落在髋部，形成落于髋部的宽大衣身轮廓。"
+      },
+      "shoulder_placement": {
+        "en-US": "The outer shoulder contour is rounded and extends beyond the natural shoulder width, flowing into the roomy upper-arm silhouette. Preserve substantial outward shoulder volume without prescribing raglan or dropped-shoulder seams from that contour.",
+        "zh-CN": "肩部外轮廓圆顺，向自然肩宽以外展开，并与宽松的上臂轮廓连贯衔接；肩部保留明显外扩容量，不据此外轮廓指定插肩或落肩接缝。"
+      },
+      "sleeve_endpoint": {
+        "en-US": "Retain substantial excess sleeve length according to the user's explicit target: with the arms naturally lowered, the cuffs can extend over the palms. When the cuffs sit at the wrists, the excess length gathers naturally above them, with individual folds changing with movement.",
+        "zh-CN": "按用户明确的袖长目标保留明显余长：自然垂臂时袖口可延伸覆盖手掌；袖口停留在手腕处时，多余袖长在袖口上方自然堆积，具体褶皱随动作变化。"
+      },
+      "sleeve_volume": {
+        "en-US": "The sleeves are generously oversized, with substantial clearance around the upper arms and forearms, narrowing near the cuffs. Preserve ample sleeve capacity while allowing local bulging and folds to change with arm position.",
+        "zh-CN": "袖管整体宽大，上臂至前臂均有显著离体余量，接近袖口处收拢；保留充足袖管容量，局部鼓起与堆褶随手臂姿态变化。"
+      }
+    },
+    "kind": "reference_fit",
+    "structural_constraints": {
+      "en-US": "The actual product source takes precedence for design and construction; its input number is determined by the prompt interface using this card. Preserve the product's existing neckline, placket or zipper, pockets, sleeve construction and seams, ribbing, and other actual design elements. Apply the five fit targets only where compatible, without imposing absent design features. If the construction cannot accommodate the targets, select a compatible fit card or state the specific conflict rather than silently reducing the confirmed oversized volume.",
+      "zh-CN": "实际商品来源的设计结构优先，具体输入编号由使用本卡的提示词接口决定。保留商品原有领口、门襟或拉链、口袋、袖型与接缝、罗纹等实际设计，仅在兼容范围内应用五项版型目标，不强加商品没有的设计。真实构造无法兼容时，须换用兼容版型卡或说明具体冲突，不能静默弱化已确认的超宽松量级。"
+    }
+  },
+  "id": "FIT-CARD-0002",
+  "maintenance_basis": {
+    "content_hash": "sha256:6edda9a9618720a400c2fcfbad7d579d8a52ec575471f5fbc46dde8e7f927292",
+    "resource_format": 2,
+    "revision": 2,
+    "schema_hash": "sha256:1470c25d783e360f423700d80580dd79eb1d940905705d81df7067e27e4e4b01",
+    "specification_hash": "sha256:2e3fe1b91ea529bde7506563f6863804eea90bb061b26c6b2129197db0d652e7",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_reference": null,
+  "readiness": "ready",
+  "resource_type": "fit_card",
+  "revision": 2,
+  "schema_version": 2,
+  "source_asset_references": [
+    "SRC-FIT-0002"
+  ],
+  "title": {
+    "en-US": "Generously oversized sweatshirt and trouser fit",
+    "zh-CN": "超宽松卫衣与超宽松裤子版型"
+  },
+  "unknowns": [
+    "参考图未展示上衣背部，背长与后摆形状未知，不由前侧衣长推定。",
+    "参考图未完整显示袖口与手掌边界，无法核实精确遮手范围；自然垂臂时可覆盖手掌依据用户明确的袖长目标。",
+    "裤装受交叉腿和屈膝影响，自然直立时两侧裤脚的精确离地关系及后侧落点未得到展示。"
+  ],
+  "update_summary": "依据附图和用户明确要求整理双语上衣五项几何，保留超宽松量级与遮掌袖长目标；依据现有卡名保留并结构化伴随长裤几何，明确姿态影响及商品结构优先边界。"
+}

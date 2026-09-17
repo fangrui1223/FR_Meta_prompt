@@ -1,0 +1,49 @@
+diff --git a/apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs b/apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs
+index 76dff4a..ba5ebee 100644
+--- a/apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs
++++ b/apps/yuancipu-desktop/src-tauri/src/resource_iteration_cli.rs
+@@ -48,6 +48,17 @@ fn dispatch(request: Request) -> Result<Value, String> {
+             candidate["maintenance_basis"] = crate::resource_specification::maintenance_basis(&rules);
+             crate::resource_current::save(Path::new(&root), candidate, revision, &hash)
+         },
++        "check-composition" | "build-composition" => {
++            let candidate = request.candidate.ok_or("组合操作缺少 candidate。")?;
++            if candidate.get("base_prompt_id").and_then(Value::as_str) != Some(id.as_str()) {
++                return Err("组合 base_prompt_id 必须与请求 prompt_id 一致。".into());
++            }
++            if request.operation == "check-composition" {
++                composition::check_composition(root, candidate)
++            } else {
++                composition::build_composition(root, candidate)
++            }
++        },
+         "preflight" => composition::preflight_iteration(
+             root,
+             id,
+@@ -71,7 +82,7 @@ fn dispatch(request: Request) -> Result<Value, String> {
+         .map_err(|e| e.to_string()),
+         "verify" => composition::verify_iteration(root, id, required(request.version, "version")?)
+             .map_err(|e| e.to_string()),
+-        _ => Err("未知资源迭代操作；允许 preflight、create、finalize、verify、read-resource、save-resource。".into()),
++        _ => Err("未知资源迭代操作；允许 preflight、create、finalize、verify、read-resource、save-resource、check-composition、build-composition。".into()),
+     }
+ }
+ 
+@@ -133,6 +144,17 @@ mod tests {
+         assert!(serde_json::from_value::<Request>(json!({"protocol_version":1,"operation":"verify","repository_path":"missing","prompt_id":"P","shell":"anything"})).is_err());
+     }
+     #[test]
++    fn composition_requires_candidate_and_matching_prompt() {
++        for operation in ["check-composition", "build-composition"] {
++            let base = json!({"protocol_version":1,"operation":operation,"repository_path":"missing","prompt_id":"MP-ECOM-TOPS-001"});
++            let absent: Request = serde_json::from_value(base.clone()).unwrap();
++            assert!(dispatch(absent).unwrap_err().contains("candidate"));
++            let mut wrong = base;
++            wrong["candidate"] = json!({"base_prompt_id":"MP-OTHER-001"});
++            assert!(dispatch(serde_json::from_value(wrong).unwrap()).unwrap_err().contains("base_prompt_id"));
++        }
++    }
++    #[test]
+     fn structured_failure_and_existing_response_are_safe() {
+         let root = std::env::temp_dir().join(format!("resource-cli-{}", std::process::id()));
+         fs::create_dir_all(&root).unwrap();

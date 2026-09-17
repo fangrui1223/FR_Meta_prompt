@@ -1,3 +1,4 @@
 # Preserve exact mixed-EOL patch bytes and intentional patch context whitespace.
 TOPS_8_1_8_RESOURCE_EXTENSION.patch -text whitespace=-blank-at-eol,-blank-at-eof
 TOPS_8_1_9_COMPILER_REFERENCE_WORDING.patch -text whitespace=-blank-at-eol,-blank-at-eof
+TOPS_8_1_11_COMPOSITION_CLI.patch -text whitespace=-blank-at-eol,-blank-at-eof
