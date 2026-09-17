@@ -1,0 +1,173 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260917-002",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-09-17",
+  "prompt_reference": "MP-ECOM-TOPS-001@8.1.11#en-US",
+  "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "banana 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "coverage": {
+      "generated_count": 9,
+      "contract_total": 9,
+      "ratio": 1
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.jpg",
+      "prompt": "reasoning-output/individual-prompts/01.md",
+      "sha256": "34e7991017e081b7bf43035f1119214bf372459954f59676c0731559a6ae86e0",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2339957,
+      "notes": ""
+    },
+    "02": {
+      "status": "generated",
+      "image": "generated-images/02.jpg",
+      "prompt": "reasoning-output/individual-prompts/02.md",
+      "sha256": "a5f0302d0edcb3db30a92cff2fddd2ac9d27f75364cfe842818e4b97e18a857a",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2479632,
+      "notes": ""
+    },
+    "03": {
+      "status": "generated",
+      "image": "generated-images/03.jpg",
+      "prompt": "reasoning-output/individual-prompts/03.md",
+      "sha256": "61361befec8b42d013a14182077efad0cc09b67898f4c4166f88231d0a72c91b",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2621387,
+      "notes": ""
+    },
+    "04": {
+      "status": "generated",
+      "image": "generated-images/04.jpg",
+      "prompt": "reasoning-output/individual-prompts/04.md",
+      "sha256": "710ba54fe6f48f0790fcbddbd48c2c56c8df7f956e0cefdc5342e826a06c8b61",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2309247,
+      "notes": ""
+    },
+    "05": {
+      "status": "generated",
+      "image": "generated-images/05.jpg",
+      "prompt": "reasoning-output/individual-prompts/05.md",
+      "sha256": "3ae61c2beddd960f86f439d612172563e27326789dddc28abf270ba2535b9465",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2378078,
+      "notes": ""
+    },
+    "06": {
+      "status": "generated",
+      "image": "generated-images/06.png",
+      "prompt": "reasoning-output/individual-prompts/06.md",
+      "sha256": "07d4bb05f94e602899f8e4301c384da52b5339b6586aebbdff83b22b3c276f27",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3777633,
+      "notes": ""
+    },
+    "07": {
+      "status": "generated",
+      "image": "generated-images/07.jpg",
+      "prompt": "reasoning-output/individual-prompts/07.md",
+      "sha256": "3c0d2c0100b01aaf5463354ec90dfaeb69dc86f46fb5796d24cbb5f132ecdfa5",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 2369475,
+      "notes": ""
+    },
+    "08": {
+      "status": "generated",
+      "image": "generated-images/08.jpg",
+      "prompt": "reasoning-output/individual-prompts/08.md",
+      "sha256": "7b4e2cd4a7336e27989188bddef22721d3bd44045fcc62f4d6048fcbaea8c5be",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 1998313,
+      "notes": ""
+    },
+    "09": {
+      "status": "generated",
+      "image": "generated-images/09.jpg",
+      "prompt": "reasoning-output/individual-prompts/09.md",
+      "sha256": "710cf01ce0df939ec44ea5a867a05156550d4a2394328ec92b789b257a1565f7",
+      "width": 1792,
+      "height": 2400,
+      "bytes": 1898774,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null,
+    "reviewed_at": "2026-09-17T10:01:39.387Z",
+    "review": "evaluation/review.md",
+    "assessment_mode": "qualitative",
+    "recommendation": "revise_prompt",
+    "summary": "背景/色彩专项核查：九段共享文字错加右侧竖边，并用黑白描述场景光场而遗漏独立全彩说明；06显著去色。修复证据确认与输出传递，重编当前FIT-CARD-0002 revision 4。数字评分留空。"
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260917-18d612e9a0a4d25c",
+  "notes": "Run名称：测试批次 2026-09-17；批次变体码：V01；是否重试：否"
+}

@@ -129,7 +129,7 @@
       "latest_release": null,
       "recommended_version": null,
       "latest_draft": "8.1.11",
-      "current_evaluation_evidence_status": "untested",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "target_models": [
         "multimodal reasoning models",
         "reference-image-capable image-generation models"
@@ -896,6 +896,33 @@
       "coverage": 1,
       "contact_sheet": "evaluations/runs/RUN-20260916-008/contact-sheet.jpg",
       "path": "evaluations/runs/RUN-20260916-008"
+    },
+    {
+      "run_id": "RUN-20260917-002",
+      "created_at": "2026-09-17",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.11#en-US",
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260917-002/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260917-002",
+      "evaluation_recommendation": "revise_prompt",
+      "evaluation_review": "evaluations/runs/RUN-20260917-002/evaluation/review.md",
+      "evaluation_assessment_mode": "qualitative"
     }
   ],
   "comparisons": [],

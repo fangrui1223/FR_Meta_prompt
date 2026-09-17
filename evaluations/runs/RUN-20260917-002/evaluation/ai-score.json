@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260917-002",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": "2026-09-17T10:01:39.387Z",
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_count": 9,
+    "contract_total": 9,
+    "ratio": 1
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false,
+    "scene_geometry_preservation_failed": true,
+    "color_preservation_failed": true
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": "本轮只核查背景/色彩；该维度不补填完整评分。"
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": "本轮只核查背景/色彩；该维度不补填完整评分。"
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": "本轮只核查背景/色彩；该维度不补填完整评分。"
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "02—08出现右侧线/边，06整体去色；实际九段有共同错误描述。"
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": "本轮只核查背景/色彩；该维度不补填完整评分。"
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": "06肤发色与牛仔色显著丢失，色彩执行约束遗漏。"
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [
+    "unsupported_scene_boundary",
+    "monochrome_transfer",
+    "color_guard_omitted",
+    "unresolved_scene_condition",
+    "output_token_leak"
+  ],
+  "per_shot_notes": {
+    "01": "背景较干净，文字仍含竖边/黑白风险。",
+    "02": "右侧竖向分界。",
+    "03": "右侧细竖线。",
+    "04": "右侧实体边缘及底部转折，文字含墙地交界条件句。",
+    "05": "右侧明显板边/墙边。",
+    "06": "明显整体去色及背景交界；文件尺寸/格式与其余不同，执行链差异未证实。",
+    "07": "右侧细竖线。",
+    "08": "右侧实体边缘，文字残留floor_RECORD。",
+    "09": "背景较干净且有彩色，文字仍含共享风险。"
+  },
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single run"
+  },
+  "recommendation": "revise_prompt",
+  "summary": "背景/色彩专项核查：九段共享文字错加右侧竖边，并用黑白描述场景光场而遗漏独立全彩说明；06显著去色。修复证据确认与输出传递，重编当前FIT-CARD-0002 revision 4。数字评分留空。",
+  "assessment_mode": "qualitative",
+  "assessment_focus": [
+    "scene_geometry_evidence",
+    "color_preservation",
+    "reasoning_output_contract"
+  ]
+}
