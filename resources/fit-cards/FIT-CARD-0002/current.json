@@ -14,16 +14,16 @@
         "zh-CN": "适用于已选穿搭中构造兼容超宽松裤管及全长落点的长裤，仅调整已有长裤的裤管松量与裤脚长度；不新增长裤，不把裙装或短裤改成长裤。"
       },
       "evidence_scope": {
-        "en-US": "The existing card title explicitly includes an oversized trouser target, and the attached image provides near-frontal evidence of the legs and hems. Crossed legs, knee bending, and overlapping trouser legs affect local width and the relative hem heights; do not fix the pose-specific overlap shapes. Rear views and exact ground clearance in a natural upright stance are not shown.",
-        "zh-CN": "现有卡名明确包含超宽松裤子目标，附图提供近正面裤管及裤脚证据。交叉腿、屈膝和裤管相互遮挡影响局部宽度与两侧裤脚高低，不能固定复制该姿态的叠压形状；背侧及自然直立时的精确离地关系未展示。"
+        "en-US": "The current card already selects a generously oversized companion-trouser target, and the attached image provides near-frontal evidence of the legs and hems. Crossed legs, knee bending, and overlapping trouser legs affect local width and relative hem heights; do not fix the pose-specific overlap shapes. Shoe coverage leaving only the toe tips exposed and light ground contact by the hems at the heels are written targets recorded in the current card's Chinese master. The image does not fully verify these relationships, particularly the rear view and exact ground clearance in a natural upright stance.",
+        "zh-CN": "当前卡已选择伴随超宽松长裤目标，附图提供近正面裤管及裤脚证据。交叉腿、屈膝和裤管相互遮挡影响局部宽度与两侧裤脚高低，不能固定复制该姿态的叠压形状。覆盖鞋面仅露鞋尖及后跟处裤脚轻微触地是当前卡中文母版记载的文字目标；参考图未完整核实这些关系，尤其未展示背侧及自然直立时的精确离地关系。"
       },
       "hem_landmark": {
-        "en-US": "The hems extend below the ankles onto and partly over the shoes, creating a full-length silhouette close to the ground. Fabric may gather naturally where it meets the shoes, with the exact endpoint and folds varying with knee bending, weight bearing, and the actual shoe height.",
-        "zh-CN": "裤脚越过脚踝，落至并覆盖部分鞋面，形成接近地面的全长轮廓；触及鞋面处可自然堆积，具体落点与堆褶随屈膝、承重及实际鞋面高度变化。"
+        "en-US": "Retain the existing written target: the hems extend below the ankles and cover the shoes, leaving only the toe tips exposed. Excess length gathers naturally into folds where it meets the shoes, with the hems at the heels intended to lightly touch the ground. Exact endpoints and folds vary naturally with leg position, weight bearing, and the actual height of the existing footwear; do not fix the difference in hem heights seen in the reference pose.",
+        "zh-CN": "保留既有文字目标：裤脚越过脚踝，覆盖鞋面，仅露出鞋尖；触及鞋面处的余长自然堆积形成褶皱，后跟处的裤脚以轻微接触地面为目标。具体落点和褶皱随腿部姿态、承重及既有鞋款的实际高度自然变化，不固定复制参考姿态中的两侧高低差。"
       },
       "leg_volume": {
-        "en-US": "The trouser legs are generously oversized, with substantial ease from the thighs through the knees and calves, forming a broad silhouette that does not cling to the legs. Maintain ample width through the hems, while local overlap and folds change with leg position.",
-        "zh-CN": "裤管整体超宽松，从大腿经膝部至小腿均保留显著余量，形成宽大、不贴腿的轮廓，宽阔容量延续至裤脚；局部叠压及褶皱随腿部姿态变化。"
+        "en-US": "The trouser legs are generously oversized, with substantial ease from the thighs through the knees and calves, forming a broad, naturally draping silhouette that does not cling to the legs. Maintain ample width through the hems, while local overlap and folds change with leg position.",
+        "zh-CN": "裤管整体超宽松，从大腿经膝部至小腿均保留显著余量，形成宽大、不贴肉的自然垂感轮廓，宽阔容量延续至裤脚；局部叠压及褶皱随腿部姿态变化。"
       },
       "structural_constraints": {
         "en-US": "The outfit source continues to determine trouser color, material, design details, and footwear, with the input number assigned by the using interface. This extension adjusts only leg ease and length in existing compatible trousers, without changing other design details or footwear. If incompatible, omit the trouser extension while retaining the top fit targets.",
@@ -74,7 +74,7 @@
   "origin_reference": null,
   "readiness": "ready",
   "resource_type": "fit_card",
-  "revision": 2,
+  "revision": 4,
   "schema_version": 2,
   "source_asset_references": [
     "SRC-FIT-0002"
@@ -86,7 +86,7 @@
   "unknowns": [
     "参考图未展示上衣背部，背长与后摆形状未知，不由前侧衣长推定。",
     "参考图未完整显示袖口与手掌边界，无法核实精确遮手范围；自然垂臂时可覆盖手掌依据用户明确的袖长目标。",
-    "裤装受交叉腿和屈膝影响，自然直立时两侧裤脚的精确离地关系及后侧落点未得到展示。"
+    "裤装受交叉腿和屈膝影响，自然直立时两侧裤脚的精确离地关系及后侧实际落点未由参考图证实；覆盖鞋面仅露鞋尖及后跟处裤脚轻微触地保留为既有文字目标，不作为已核实的图像事实。"
   ],
-  "update_summary": "依据附图和用户明确要求整理双语上衣五项几何，保留超宽松量级与遮掌袖长目标；依据现有卡名保留并结构化伴随长裤几何，明确姿态影响及商品结构优先边界。"
+  "update_summary": "同步伴随长裤裤脚目标的中英文，保留覆盖鞋面仅露鞋尖及后跟处裤脚轻微触地的既有文字目标，并明确图像核实范围；保留上衣五项几何、遮掌袖长和整体超宽松量级。"
 }

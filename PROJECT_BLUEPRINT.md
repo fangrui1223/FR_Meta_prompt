@@ -324,3 +324,8 @@ FR_Meta_prompt/
 ## 2026-09-17：RUN-20260917-002背景与色彩专项核查
 
 核查MP-ECOM-TOPS-001@8.1.11#en-US的9/9结果与实际提示词：九段共同写入无充分证据的右侧竖边和黑白场景语义，遗漏独立全彩说明；02—08存在不同程度背景线/边，06显著整体去色。保留光照设计，修正结构证据与文字传递，并重编FIT-CARD-0002 revision 4。定性评估，数字评分留空，人工文件不改，稳定性not_assessed。详见[评估记录](evaluations/runs/RUN-20260917-002/evaluation/review.md)。
+
+
+## 2026-09-17：8.1.12修正场景证据与彩色传递
+
+基于MP-ECOM-TOPS-001@8.1.11创建MP-ECOM-TOPS-001@8.1.12#zh-CN及#en-US，依据RUN-20260917-002修正误读背景竖边被九段复用及黑白处理泄漏问题。保留既定照明、体型、相机、动作，增加实体边界证据检查和逐段自然彩色要求。采用FIT-CARD-0002 revision 4并去掉旧裤脚硬编码。draft/untested，详见[实施记录](docs/TOPS_8_1_12_IMPLEMENTATION_RECORD.md)。

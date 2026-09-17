@@ -128,8 +128,8 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.11",
-      "current_evaluation_evidence_status": "full-visual-tested",
+      "latest_draft": "8.1.12",
+      "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
         "reference-image-capable image-generation models"
@@ -344,6 +344,14 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.11",
           "status": "draft",
           "version": "8.1.11"
+        },
+        {
+          "composition_id": "CMP-1789639367268301900-10200-0",
+          "created_at": "2026-09-17",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.12/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.12",
+          "status": "draft",
+          "version": "8.1.12"
         }
       ]
     },
@@ -995,6 +1003,12 @@
       "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿",
       "path": "compositions/CMP-1789634631801-811.json",
       "updated_at": "2026-09-17T08:46:08.9719728Z"
+    },
+    {
+      "id": "CMP-1789639367268301900-10200-0",
+      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12",
+      "path": "compositions/CMP-1789639367268301900-10200-0.json",
+      "updated_at": "2026-09-17T10:02:47.9777281Z"
     }
   ]
 }
