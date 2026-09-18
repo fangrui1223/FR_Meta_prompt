@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.3.0 — 2026-09-18 — draft
+
+依据父版1.2.0七图正确排序、同一B提示词两次生图复测和用户明确的通用性要求创建。两图重复出现商品结构偏差，且相关形状信息已在GPT分析/提示词中丢失；不把责任全部归于生图后端。
+
+- 逐张观察实际产品整体/细节图，建立product_observations，交叉核对形状、连接、层次和表面。重要基础结构也须保留，简单款不虚构特殊设计。
+- 写完prompt后回看原图，输出source_image_recheck和逐特征feature_checks，防止只在自己的文字之间闭环核对。
+- 分析证据池与生图参考分开；精简附件不丢必要事实。同批前序事实变更记录证据，新批次重建，通用母版不写入本次商品答案或品类禁词。
+- 固定batch_lock字段路径和实际附件连续编号；每个image_task只有一个候选，默认同词重复，计划变化单独说明；下一步列清实际图片顺序。
+- 同步双语、任务说明和独立复测包，保留原有两次人工批准；上限与尺寸限制不恢复。冻结原始复测证据，不创建虚构评分或Run。
+
+兼容性：parent_version=1.2.0，普通非资源型双语草稿。输入任务表不增加必填项；输出新增观察、复核、事实变化和候选模式字段。依赖旧candidate_count批量循环或嵌套product_signature的接入方需按新契约调整。本版尚未实际模型测试，规则修改不等于视觉问题已解决。
+
+English: Adds image-grounded observations, original-image rechecks, feature carry-through, same-batch fact-change records and explicit separation of analysis evidence from generation references. One task now represents one candidate, with identical-prompt repetition by default and explicit planned variations. No product-specific answers or category blacklist are prefilled. Original approval gates and the absence of manual image-count/dimension limits remain. Draft only; no visual improvement is claimed.
+
 ## 1.2.0 — 2026-09-18 — draft
 
 依据用户提供的1.0.0完整推理输出与两张主样片候选创建；父版1.1.0已取消参考图上限。用户确认8张实际生图参考顺序正确。领口可见结构被泛化描述，成片领口错误，另有穿法与衣身连续性问题；不能据此认定唯一原因。
