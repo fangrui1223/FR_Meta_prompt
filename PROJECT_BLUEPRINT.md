@@ -329,3 +329,7 @@ FR_Meta_prompt/
 ## 2026-09-17：8.1.12修正场景证据与彩色传递
 
 基于MP-ECOM-TOPS-001@8.1.11创建MP-ECOM-TOPS-001@8.1.12#zh-CN及#en-US，依据RUN-20260917-002修正误读背景竖边被九段复用及黑白处理泄漏问题。保留既定照明、体型、相机、动作，增加实体边界证据检查和逐段自然彩色要求。采用FIT-CARD-0002 revision 4并去掉旧裤脚硬编码。draft/untested，详见[实施记录](docs/TOPS_8_1_12_IMPLEMENTATION_RECORD.md)。
+
+## 2026-09-18：TOPS 8.1.13 仅统一半身取景
+
+根据用户对MP-ECOM-TOPS-001@8.1.12#zh-CN九张结果的确认反馈，创建MP-ECOM-TOPS-001@8.1.13#zh-CN与MP-ECOM-TOPS-001@8.1.13#en-US。01—05统一完整发顶至膝盖稍上方，头顶背景为整画高度10%—15%，同类人物大小/取景一致并预留动作空间，低角度仰拍不改范围。动作卡继续控制姿态，基础规则控制取景；06—07细节及08—09全身原取景保持。采用原9张当前动作卡、FIT-CARD-0002 revision 4与V01，其余规则不变。双语规则经当前资源编译路径生成；draft/untested，未创建新Run或评分。详见[实施记录](docs/TOPS_8_1_13_IMPLEMENTATION_RECORD.md)。

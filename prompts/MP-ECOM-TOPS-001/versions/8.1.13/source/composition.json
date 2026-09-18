@@ -1,0 +1,26 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0001",
+    "ACT-POSE-0002",
+    "ACT-POSE-0003",
+    "ACT-POSE-0005",
+    "ACT-POSE-0007",
+    "ACT-POSE-0017",
+    "ACT-POSE-0030",
+    "ACT-POSE-0034",
+    "ACT-POSE-0035"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.12",
+  "fit_card_id": "FIT-CARD-0002",
+  "id": "CMP-1789699746662456000-25752-0",
+  "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12 · 8.1.13",
+  "notes": "用户明确将FIT-CARD-0001替换为FIT-CARD-0002；保留所选9动作顺序和V01。体型按本版规则确定细腰长腿，光影规则保持8.1.10。",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "variation_code": "V01"
+}
