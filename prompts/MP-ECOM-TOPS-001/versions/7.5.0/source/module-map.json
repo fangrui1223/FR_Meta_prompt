@@ -1,0 +1,278 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "known_blockers": [],
+  "modules": [
+    {
+      "name": "10-task-and-input.md",
+      "block_id": "M10",
+      "start_line": 1,
+      "end_line": 24,
+      "zh-CN": {
+        "byte_length": 4829,
+        "sha256": "sha256:fc87eb5ac5440f0e8d43ea4aed5e2cb91769e3ad30c0b2cdd85b92b4432f8649",
+        "start_line": 1,
+        "end_line": 24
+      },
+      "en-US": {
+        "byte_length": 5643,
+        "sha256": "sha256:4ba9a89be999a7e0b7cf782c6643ebcd2a74bf59e11cd42b3ffcec32c3c3bf38",
+        "start_line": 1,
+        "end_line": 24
+      }
+    },
+    {
+      "name": "20-priority.md",
+      "block_id": "M20",
+      "start_line": 25,
+      "end_line": 42,
+      "zh-CN": {
+        "byte_length": 1360,
+        "sha256": "sha256:710e1db2a7298149d16d862b620037bf0f4ef17b87622f739cbf979e416909b3",
+        "start_line": 25,
+        "end_line": 42
+      },
+      "en-US": {
+        "byte_length": 1454,
+        "sha256": "sha256:5ae028f9c798b24d168eb293dc3323cba895aa65395bf93f7287764118896824",
+        "start_line": 25,
+        "end_line": 42
+      }
+    },
+    {
+      "name": "25-lock-contract.md",
+      "block_id": "M25",
+      "start_line": 43,
+      "end_line": 49,
+      "zh-CN": {
+        "byte_length": 570,
+        "sha256": "sha256:1f8f931469c832e4fa949870d8b3a2cfce763922a5b883cc7c69539623e4065f",
+        "start_line": 43,
+        "end_line": 49
+      },
+      "en-US": {
+        "byte_length": 611,
+        "sha256": "sha256:3ff1a33c08258f114334a7524f004b8dabf8804b3710665331eef6c719cdace4",
+        "start_line": 43,
+        "end_line": 49
+      }
+    },
+    {
+      "name": "30-product-structure.md",
+      "block_id": "M30",
+      "start_line": 50,
+      "end_line": 55,
+      "zh-CN": {
+        "byte_length": 2452,
+        "sha256": "sha256:cf16b7b09e20afe7cb728fd01867d24a663b5a59f081155e70786152954ddf66",
+        "start_line": 50,
+        "end_line": 55
+      },
+      "en-US": {
+        "byte_length": 2757,
+        "sha256": "sha256:e832a6f6f0bc09a354b7e2a97a97ad78d16d4f3ef681bb31eda8f3b0e7efcbae",
+        "start_line": 50,
+        "end_line": 56
+      }
+    },
+    {
+      "name": "38-fit-resolution.md",
+      "block_id": "M38",
+      "start_line": 56,
+      "end_line": 64,
+      "zh-CN": {
+        "byte_length": 2074,
+        "sha256": "sha256:cbdd4fe0b24d43dfc7d4404a116b5690ee019107c443135ad966c02f62f51d8f",
+        "start_line": 56,
+        "end_line": 64
+      },
+      "en-US": {
+        "byte_length": 2282,
+        "sha256": "sha256:5858c25dd287bf69f14a8a2754aee4cfdcd1448397774f5e70d78b39328028de",
+        "start_line": 57,
+        "end_line": 65
+      }
+    },
+    {
+      "name": "35-person-and-skin.md",
+      "block_id": "M35",
+      "start_line": 65,
+      "end_line": 83,
+      "zh-CN": {
+        "byte_length": 2380,
+        "sha256": "sha256:edb037591612a7ec005526c44641011a1cf9e27299fabc1277faea3c2c0411f1",
+        "start_line": 65,
+        "end_line": 83
+      },
+      "en-US": {
+        "byte_length": 2853,
+        "sha256": "sha256:cf38f995a832d95bb8c16b049565bd15db7951e2212457dee125d4e96b9bf895",
+        "start_line": 66,
+        "end_line": 84
+      }
+    },
+    {
+      "name": "36-outfit-and-accessories.md",
+      "block_id": "M36",
+      "start_line": 84,
+      "end_line": 90,
+      "zh-CN": {
+        "byte_length": 1657,
+        "sha256": "sha256:b4aea4eff735e664c758bb74f5a676514364d46c49be5d6e0b7fbcfaa3790cfa",
+        "start_line": 84,
+        "end_line": 90
+      },
+      "en-US": {
+        "byte_length": 1740,
+        "sha256": "sha256:ed54156d9168b6d5b90e2a0863fc26e3b7142961896eef9bdaabd922db38e541",
+        "start_line": 85,
+        "end_line": 91
+      }
+    },
+    {
+      "name": "37-scene-and-light.md",
+      "block_id": "M37",
+      "start_line": 91,
+      "end_line": 97,
+      "zh-CN": {
+        "byte_length": 752,
+        "sha256": "sha256:efef41acefe8f2031309128140762dff262f60c2741d398c9bc9956eaf3894b1",
+        "start_line": 91,
+        "end_line": 97
+      },
+      "en-US": {
+        "byte_length": 911,
+        "sha256": "sha256:2ea92668b9dcd42de0e8a00cbd8b3e62dcf29a8249da6f917b7534f907c36094",
+        "start_line": 92,
+        "end_line": 98
+      }
+    },
+    {
+      "name": "40-rotation-and-shot-duties.md",
+      "block_id": "M40",
+      "start_line": 98,
+      "end_line": 128,
+      "zh-CN": {
+        "byte_length": 4272,
+        "sha256": "sha256:a62229ae2cf0abc99c70e14004bb547e3d3696088627b6be66895a08194ab6b0",
+        "start_line": 98,
+        "end_line": 128
+      },
+      "en-US": {
+        "byte_length": 5120,
+        "sha256": "sha256:59df65c831a91f9d30137eff08b5b5a42ed9c3a1396b390f2a867bd63f7915bd",
+        "start_line": 99,
+        "end_line": 129
+      }
+    },
+    {
+      "name": "50-action-selection-and-compatibility.md",
+      "block_id": "M50",
+      "start_line": 129,
+      "end_line": 162,
+      "zh-CN": {
+        "byte_length": 5609,
+        "sha256": "sha256:3c8d8b4c4d1aac35b3452e824124ff8b1a21eeb4261677ae04c5e4927268136a",
+        "start_line": 129,
+        "end_line": 162
+      },
+      "en-US": {
+        "byte_length": 7003,
+        "sha256": "sha256:06364473c66dfb57c72c3edbd35d2edfbb6151b29376da57ef80b2ac59a4743b",
+        "start_line": 130,
+        "end_line": 163
+      }
+    },
+    {
+      "name": "60-action-cards.md",
+      "block_id": "M60",
+      "start_line": 163,
+      "end_line": 334,
+      "zh-CN": {
+        "byte_length": 18065,
+        "sha256": "sha256:d1ccf672264aea9cbddde7d71a89d1c8e5bb27a8dbff49ee6d0468656ca89442",
+        "start_line": 163,
+        "end_line": 334
+      },
+      "en-US": {
+        "byte_length": 23894,
+        "sha256": "sha256:1e5a2e81b47005f38cf31b8f12da031a48ab913a47f0b2ea0863caeb9a1ee446",
+        "start_line": 164,
+        "end_line": 335
+      }
+    },
+    {
+      "name": "70-shot-camera-and-realism.md",
+      "block_id": "M70",
+      "start_line": 335,
+      "end_line": 377,
+      "zh-CN": {
+        "byte_length": 5425,
+        "sha256": "sha256:efc5ecaf08b70006c83650d11799bf4e622acce35f2b692a4306629620469ad0",
+        "start_line": 335,
+        "end_line": 377
+      },
+      "en-US": {
+        "byte_length": 6691,
+        "sha256": "sha256:4ee3f18abb6a97a13bd51dafab57803027a86f54857c0af4521832dd04643402",
+        "start_line": 336,
+        "end_line": 378
+      }
+    },
+    {
+      "name": "80-output-contract.md",
+      "block_id": "M80",
+      "start_line": 378,
+      "end_line": 408,
+      "zh-CN": {
+        "byte_length": 5646,
+        "sha256": "sha256:6a9f6ca528a63f40bb3da801817adc2753bf0be4e89a4c90713484c05e0bc701",
+        "start_line": 378,
+        "end_line": 408
+      },
+      "en-US": {
+        "byte_length": 6545,
+        "sha256": "sha256:a584d36cb128e203f463596d8beb2b3bf427e4339edb13d04910f9a5d5d74d81",
+        "start_line": 379,
+        "end_line": 409
+      }
+    },
+    {
+      "name": "90-self-check.md",
+      "block_id": "M90",
+      "start_line": 409,
+      "end_line": 432,
+      "zh-CN": {
+        "byte_length": 3461,
+        "sha256": "sha256:a08dcaca1380e4f2707047f191898b4ef8a0d8f033b9b332733f54256d8fa789",
+        "start_line": 409,
+        "end_line": 432
+      },
+      "en-US": {
+        "byte_length": 4112,
+        "sha256": "sha256:1ead5cbbe5156d6ce0a246ff92650dc337293faf98dc2855613a465e0f3fb1e4",
+        "start_line": 410,
+        "end_line": 433
+      }
+    },
+    {
+      "name": "95-output-template.md",
+      "block_id": "M95",
+      "start_line": 433,
+      "end_line": 579,
+      "zh-CN": {
+        "byte_length": 4099,
+        "sha256": "sha256:1ba17428c9b9835994e553f48901198f3ddcd4e3fb412bbf3b4fd5c94bc27cb4",
+        "start_line": 433,
+        "end_line": 579
+      },
+      "en-US": {
+        "byte_length": 4780,
+        "sha256": "sha256:88c042005e33afc1d0a0c864f116e6c5f95d9e9f3a49d095d1db03b2a1751d29",
+        "start_line": 434,
+        "end_line": 580
+      }
+    }
+  ]
+}

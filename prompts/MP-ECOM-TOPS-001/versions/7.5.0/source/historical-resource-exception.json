@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "scope": "MP-ECOM-TOPS-001@7.5.0",
+  "authorization": {
+    "state": "explicitly_confirmed",
+    "date": "2026-09-18",
+    "user_choice": "A",
+    "confirmed_option": "完整保留7.4.0内置动作、动作池和轮换规则，只整理区块；本次不升级动作资源。"
+  },
+  "reason": "A current ACT-POSE-0040 card no longer asserts all historical B07 details. Current-resource recompilation would change the user-selected historical behavior.",
+  "standard_preflight_result": "Unsupported legacy resource association; no draft created by the current-resource compiler.",
+  "authorized_alternative": "Use this version-local source/build.py to mechanically assemble preserved historical text and review only structural replacements.",
+  "future_iteration_policy": "This exception applies only to this version. No automatic inheritance; follow repository current-resource policy unless the user explicitly requests another exception.",
+  "current_resource_freshness": "not_applicable_by_explicit_user_exception",
+  "frozen_origins": [
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/source/modules/zh-CN/40-rotation-and-shot-duties.md",
+      "snapshot": "source/frozen/zh-CN/40-rotation-and-shot-duties.md",
+      "sha256": "sha256:04d6beae217dd7ac10071911c506516acea3a867e8c5d9f783be1200c60db3c4"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/source/modules/zh-CN/60-action-cards.md",
+      "snapshot": "source/frozen/zh-CN/60-action-cards.md",
+      "sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/source/modules/en-US/40-rotation-and-shot-duties.md",
+      "snapshot": "source/frozen/en-US/40-rotation-and-shot-duties.md",
+      "sha256": "sha256:63a1ccdc3ca184ed35c6654fe4dbcb471a946036f366f0cba35d5866f036862d"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/source/modules/en-US/60-action-cards.md",
+      "snapshot": "source/frozen/en-US/60-action-cards.md",
+      "sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/source/resource-lock.json",
+      "snapshot": "source/provenance/7.4.0-resource-lock.json",
+      "sha256": "sha256:b4101ea28b0002e5aa55ad665c1616008d784db35d48fd6b6a7d5824e82f3a1a",
+      "normalization": "utf8_lf"
+    }
+  ]
+}

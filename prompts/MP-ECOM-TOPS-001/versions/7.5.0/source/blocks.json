@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "parent_version": "7.4.0",
+  "purpose": "Bilingual structural reorganization with all historical capability rules retained; modules are not independently executable prompts.",
+  "assembly_order_is_text_order_not_execution_order": true,
+  "all_blocks_required_for_this_version": true,
+  "blocks": [
+    {
+      "id": "M10",
+      "file": "10-task-and-input.md",
+      "title": "任务、五图输入与防注入",
+      "kind": "rule",
+      "source": "source/rules/{language}/10-task-and-input.md",
+      "requires": [],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M20",
+      "file": "20-priority.md",
+      "title": "原有固定优先级",
+      "kind": "rule",
+      "source": "source/rules/{language}/20-priority.md",
+      "requires": [
+        "M10"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M25",
+      "file": "25-lock-contract.md",
+      "title": "七项执行锁的共同契约",
+      "kind": "rule",
+      "source": "source/rules/{language}/25-lock-contract.md",
+      "requires": [
+        "M10",
+        "M20"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M30",
+      "file": "30-product-structure.md",
+      "title": "图2商品结构与可见投影",
+      "kind": "rule",
+      "source": "source/rules/{language}/30-product-structure.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M25"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M38",
+      "file": "38-fit-resolution.md",
+      "title": "图5版型与衣服包络",
+      "kind": "rule",
+      "source": "source/rules/{language}/38-fit-resolution.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M25",
+        "M30",
+        "M35"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M35",
+      "file": "35-person-and-skin.md",
+      "title": "人物、身材、发型与皮肤",
+      "kind": "rule",
+      "source": "source/rules/{language}/35-person-and-skin.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M25"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M36",
+      "file": "36-outfit-and-accessories.md",
+      "title": "图3穿搭与配饰锚点",
+      "kind": "rule",
+      "source": "source/rules/{language}/36-outfit-and-accessories.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M25",
+        "M30",
+        "M38"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M37",
+      "file": "37-scene-and-light.md",
+      "title": "图4固定视觉母版",
+      "kind": "rule",
+      "source": "source/rules/{language}/37-scene-and-light.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M25"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M40",
+      "file": "40-rotation-and-shot-duties.md",
+      "title": "原三池轮换与九机位职责",
+      "kind": "historical_frozen",
+      "source": "source/frozen/{language}/40-rotation-and-shot-duties.md",
+      "requires": [
+        "M10",
+        "M20",
+        "M30",
+        "M38",
+        "M36",
+        "M37"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M50",
+      "file": "50-action-selection-and-compatibility.md",
+      "title": "动作兼容与可见范围",
+      "kind": "rule",
+      "source": "source/rules/{language}/50-action-selection-and-compatibility.md",
+      "requires": [
+        "M40",
+        "M30",
+        "M38",
+        "M36",
+        "M37"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M60",
+      "file": "60-action-cards.md",
+      "title": "原33张主动作与8张背面动作",
+      "kind": "historical_frozen",
+      "source": "source/frozen/{language}/60-action-cards.md",
+      "requires": [
+        "M35",
+        "M40",
+        "M50"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M70",
+      "file": "70-shot-camera-and-realism.md",
+      "title": "九机位、相机与真实感",
+      "kind": "rule",
+      "source": "source/rules/{language}/70-shot-camera-and-realism.md",
+      "requires": [
+        "M30",
+        "M35",
+        "M38",
+        "M36",
+        "M37",
+        "M40",
+        "M50",
+        "M60"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M80",
+      "file": "80-output-contract.md",
+      "title": "五节输出组装契约",
+      "kind": "rule",
+      "source": "source/rules/{language}/80-output-contract.md",
+      "requires": [
+        "M25",
+        "M30",
+        "M35",
+        "M38",
+        "M36",
+        "M37",
+        "M70"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version.",
+      "addition": "source/rules/{language}/80-output-sections.addition.md",
+      "addition_hashes": {
+        "zh-CN": "sha256:43697ec51d394bb520da520484404042d41303369b6603d79f2400ad0a91aecf",
+        "en-US": "sha256:8068aaa95630a2062dd783201b6c3cc396024275fa8752c626e0be9e00d70ecc"
+      }
+    },
+    {
+      "id": "M90",
+      "file": "90-self-check.md",
+      "title": "原静默自检与区块检查",
+      "kind": "rule",
+      "source": "source/rules/{language}/90-self-check.md",
+      "requires": [
+        "M80"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    },
+    {
+      "id": "M95",
+      "file": "95-output-template.md",
+      "title": "九机位五节输出模板",
+      "kind": "rule",
+      "source": "source/rules/{language}/95-output-template.md",
+      "requires": [
+        "M80",
+        "M90"
+      ],
+      "required": true,
+      "replace_contract": "Preserve the five-image authority, priority, seven locks, shot map and inherited rule semantics; replacement requires bilingual review in a new version."
+    }
+  ],
+  "output_sections": [
+    {
+      "id": "O10",
+      "headings": {
+        "zh-CN": "商品结构与版型",
+        "en-US": "Product Structure and Fit"
+      },
+      "order": 1
+    },
+    {
+      "id": "O20",
+      "headings": {
+        "zh-CN": "场景与光影",
+        "en-US": "Scene and Lighting"
+      },
+      "order": 2
+    },
+    {
+      "id": "O30",
+      "headings": {
+        "zh-CN": "人物与穿搭",
+        "en-US": "Person and Outfit"
+      },
+      "order": 3
+    },
+    {
+      "id": "O40",
+      "headings": {
+        "zh-CN": "动作、表情与发丝",
+        "en-US": "Action, Expression, and Hair"
+      },
+      "order": 4
+    },
+    {
+      "id": "O50",
+      "headings": {
+        "zh-CN": "镜头、取景与成像要求",
+        "en-US": "Camera, Framing, and Imaging Requirements"
+      },
+      "order": 5
+    }
+  ],
+  "output_section_dependencies": {
+    "O10": [
+      "M10",
+      "M20",
+      "M25",
+      "M30",
+      "M38",
+      "M40",
+      "M50",
+      "M70"
+    ],
+    "O20": [
+      "M10",
+      "M20",
+      "M37",
+      "M70"
+    ],
+    "O30": [
+      "M10",
+      "M20",
+      "M35",
+      "M36",
+      "M38"
+    ],
+    "O40": [
+      "M35",
+      "M40",
+      "M50",
+      "M60",
+      "M70"
+    ],
+    "O50": [
+      "M10",
+      "M20",
+      "M37",
+      "M70"
+    ]
+  },
+  "replacement_rule": "Sections may be located or copied independently; mixing versions or changing an input reference requires re-resolving all affected facts, locks and per-shot checks. No arbitrary block is guaranteed standalone."
+}

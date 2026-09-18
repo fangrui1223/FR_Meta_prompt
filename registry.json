@@ -128,7 +128,7 @@
       ],
       "latest_release": null,
       "recommended_version": null,
-      "latest_draft": "8.1.13",
+      "latest_draft": "7.5.0",
       "current_evaluation_evidence_status": "untested",
       "target_models": [
         "multimodal reasoning models",
@@ -360,6 +360,13 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.13",
           "status": "draft",
           "version": "8.1.13"
+        },
+        {
+          "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.5.0/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/7.5.0",
+          "status": "draft",
+          "version": "7.5.0"
         }
       ]
     },

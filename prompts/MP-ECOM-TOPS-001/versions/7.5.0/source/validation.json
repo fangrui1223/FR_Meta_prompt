@@ -1,0 +1,48 @@
+{
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "repository_validation": {
+    "checks": 3576,
+    "warnings": 0,
+    "errors": 0
+  },
+  "json_files_parsed": 11,
+  "positive_roundtrip": "passed",
+  "negative_integrity_cases": [
+    {
+      "case": "source/rules/zh-CN/30-product-structure.md",
+      "state": "rejected_as_expected",
+      "reason": "Unreviewed rule change in source/rules/zh-CN/30-product-structure.md; this refactor requires an updated preservation map"
+    },
+    {
+      "case": "source/frozen/en-US/60-action-cards.md",
+      "state": "rejected_as_expected",
+      "reason": "Historical snapshot changed: source/frozen/en-US/60-action-cards.md"
+    },
+    {
+      "case": "source/blocks.json",
+      "state": "rejected_as_expected",
+      "reason": "Expected 15 unique blocks"
+    },
+    {
+      "case": "manifest.json",
+      "state": "rejected_as_expected",
+      "reason": "Inherited behavior contract changed: consistency_contract"
+    },
+    {
+      "case": "prompt.zh-CN.md",
+      "state": "rejected_as_expected",
+      "reason": "Generated file mismatch: prompt.zh-CN.md"
+    },
+    {
+      "case": "source/rules/en-US/95-output-template.md",
+      "state": "rejected_as_expected",
+      "reason": "Unreviewed rule change in source/rules/en-US/95-output-template.md; this refactor requires an updated preservation map"
+    }
+  ],
+  "parent_unchanged": true,
+  "visual_run": "not_performed",
+  "stability": "not_assessed",
+  "current_resource_freshness": "not_applicable_by_explicit_user_exception",
+  "git_index_roundtrip": "passed_using_only_staged_new_files_and_committed_parent"
+}

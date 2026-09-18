@@ -1,0 +1,375 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "parent_version": "7.4.0",
+  "method": "Every character of the original normalized prompt belongs to exactly one source segment. Only the explicitly recorded structural replacements and output-format additions are permitted.",
+  "languages": {
+    "zh-CN": {
+      "parent_path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/prompt.zh-CN.md",
+      "parent_sha256": "sha256:974162a88f53f9614cfcaf4d3f338d4474d92c02a3e6dfc19f29383b84a5ce96",
+      "segments": [
+        {
+          "start": 0,
+          "end": 1807,
+          "block_id": "M10",
+          "order": 0,
+          "original_sha256": "sha256:bec1821189fb6fe6f98ce7edfe4d10efa34c6bba3be6a543e9891dfd2441ed4d",
+          "replacements": [
+            {
+              "before": "# 女装上衣五图商品结构与配饰锚点增强九机位电商元提示词 7.4.0（中文）",
+              "after": "# MP-ECOM-TOPS-001@7.5.0#zh-CN\n\n五图原能力保留与双层区块化元提示词",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 1807,
+          "end": 2390,
+          "block_id": "M20",
+          "order": 0,
+          "original_sha256": "sha256:8a2bfb56c70de0e3c4edbaa3f42d8466714997e0dbcecb717f72a6d2943f8fe0",
+          "replacements": []
+        },
+        {
+          "start": 2390,
+          "end": 2575,
+          "block_id": "M25",
+          "order": 0,
+          "original_sha256": "sha256:d9d8ee0de90b912559b0c2befe1c30fec4d4c172f815d5b1d400db97753b7a32",
+          "replacements": []
+        },
+        {
+          "start": 2575,
+          "end": 2752,
+          "block_id": "M35",
+          "order": 0,
+          "original_sha256": "sha256:3e46901887ea258c47013d1fc4354fbe0a66bb03fe739fd6cfd907e06e3dd0db",
+          "replacements": []
+        },
+        {
+          "start": 2752,
+          "end": 2956,
+          "block_id": "M35",
+          "order": 1,
+          "original_sha256": "sha256:c9e849d4d363b0d72f49846b4b4e3635e568fe158a3811d0d206c9cb7794bdb4",
+          "replacements": []
+        },
+        {
+          "start": 2956,
+          "end": 3096,
+          "block_id": "M35",
+          "order": 2,
+          "original_sha256": "sha256:87c88a45091058b27b8e94ec484e18445beb9b74eb9721070d77e6b8c1a721a4",
+          "replacements": []
+        },
+        {
+          "start": 3096,
+          "end": 3973,
+          "block_id": "M30",
+          "order": 0,
+          "original_sha256": "sha256:af5525ae32f6bda1d29c9de96ea1815550020f5e7922a42a5eb97faf0f0bd4f0",
+          "replacements": []
+        },
+        {
+          "start": 3973,
+          "end": 4688,
+          "block_id": "M38",
+          "order": 0,
+          "original_sha256": "sha256:9fb9efd04ab915f28d0faef88d30ae5e1a0eae2ecd1bcc84f6e869a78f15e48e",
+          "replacements": [
+            {
+              "before": "随后只从图5",
+              "after": "\n\n#### D2. 图5穿着版型与连续包络\n\n随后只从图5",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 4688,
+          "end": 5266,
+          "block_id": "M36",
+          "order": 0,
+          "original_sha256": "sha256:0de8d055735432d83a9ea37d79c84d267cb211cfd4ca1c7ae9e9cf483c098f7c",
+          "replacements": []
+        },
+        {
+          "start": 5266,
+          "end": 5513,
+          "block_id": "M37",
+          "order": 0,
+          "original_sha256": "sha256:9e4569787812033a9fd01c1f7a8b5cd22ab812ebecc7c416aad161b7a9349303",
+          "replacements": []
+        },
+        {
+          "start": 5513,
+          "end": 5845,
+          "block_id": "M35",
+          "order": 3,
+          "original_sha256": "sha256:292c1cf75d282564b6dcc0c90a467264a1b38db5051968b081229b3201dad12c",
+          "replacements": []
+        },
+        {
+          "start": 5845,
+          "end": 7586,
+          "block_id": "M40",
+          "order": 0,
+          "original_sha256": "sha256:04d6beae217dd7ac10071911c506516acea3a867e8c5d9f783be1200c60db3c4",
+          "replacements": []
+        },
+        {
+          "start": 7586,
+          "end": 9683,
+          "block_id": "M50",
+          "order": 0,
+          "original_sha256": "sha256:2bf0e49c8cee1dfa69bc27e961b9a406bf3c93dd364e49e75e39bbf1dfac03f1",
+          "replacements": []
+        },
+        {
+          "start": 9683,
+          "end": 16047,
+          "block_id": "M60",
+          "order": 0,
+          "original_sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+          "replacements": []
+        },
+        {
+          "start": 16047,
+          "end": 18047,
+          "block_id": "M70",
+          "order": 0,
+          "original_sha256": "sha256:637ffa9836351057545088446bec6613939b1039d45a4652cc7751ff50582ae0",
+          "replacements": []
+        },
+        {
+          "start": 18047,
+          "end": 19105,
+          "block_id": "M80",
+          "order": 0,
+          "original_sha256": "sha256:71dc0e19e6af6f49106378fde3cc7e667ee095b8f9ec4d9aae1062982933fb1a",
+          "replacements": [
+            {
+              "before": "每一段必须是一段连续、具体、可直接执行的中文提示词，并同时包含：",
+              "after": "每个编号区块必须是一条具体、可直接执行的中文生图提示词，按本节规定分成五个固定小节，并同时包含：",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 19105,
+          "end": 20371,
+          "block_id": "M90",
+          "order": 0,
+          "original_sha256": "sha256:713973d1f959fd72d1a33ceb8764d642fd56aa16036dd055f505a5406d16514f",
+          "replacements": [
+            {
+              "before": "任一项不通过，先在内部修正再输出。",
+              "after": "13. 是否每个编号区块都按“商品结构与版型、场景与光影、人物与穿搭、动作、表情与发丝、镜头、取景与成像要求”的固定标题顺序恰好包含五节，七锁齐全、五图职责不变，且分节没有删除原有规则或让小节互相矛盾？\n\n任一项不通过，先在内部修正再输出。",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 20371,
+          "end": 20651,
+          "block_id": "M95",
+          "order": 0,
+          "original_sha256": "sha256:e86cb4dfbb77b6d99907eb8682292bb6a3cdbe1cd8b3fba31c015081fe08c282",
+          "replacements": [
+            {
+              "before": "<一段完整中文生图提示词>",
+              "after": "### 商品结构与版型\n<五图职责、D紧凑锁、本机位商品可见结构与图5版型事实>\n\n### 场景与光影\n<F紧凑锁与本机位场景光影事实>\n\n### 人物与穿搭\n<A/B/C/G/E紧凑锁与人物穿搭事实>\n\n### 动作、表情与发丝\n<本机位完整动作、表情、视线与发丝事实>\n\n### 镜头、取景与成像要求\n<本机位竖版3:4、相机、裁切与真实成像要求>",
+              "count": 9
+            }
+          ]
+        }
+      ]
+    },
+    "en-US": {
+      "parent_path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/prompt.en-US.md",
+      "parent_sha256": "sha256:c80d61ea25b1bd66167915e539fc9a4927f238808c2b388db00a61114fa8a8de",
+      "segments": [
+        {
+          "start": 0,
+          "end": 5609,
+          "block_id": "M10",
+          "order": 0,
+          "original_sha256": "sha256:303e5ece956a25123b85f91c22dc85b83f6e5bb4d7f778e0187087c541aae8b6",
+          "replacements": [
+            {
+              "before": "# Five-Reference Product-Structure and Accessory-Anchor Enhanced Women's Top E-commerce Meta Prompt 7.4.0 (English)",
+              "after": "# MP-ECOM-TOPS-001@7.5.0#en-US\n\nFive-Reference Meta Prompt with Preserved Rules and Modular Blocks",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 5609,
+          "end": 7026,
+          "block_id": "M20",
+          "order": 0,
+          "original_sha256": "sha256:0a39da5912f6af34dcb77b539cdb73d74689117cfafc681f52243b69253f0aec",
+          "replacements": []
+        },
+        {
+          "start": 7026,
+          "end": 7600,
+          "block_id": "M25",
+          "order": 0,
+          "original_sha256": "sha256:c2b174d4d60edb1df5b2aaf93c889c7f7d1adadb29a88af1090f9a7085c16412",
+          "replacements": []
+        },
+        {
+          "start": 7600,
+          "end": 8171,
+          "block_id": "M35",
+          "order": 0,
+          "original_sha256": "sha256:8be400c662667cba265c3dc17c83f200df922ad805277e3a0c721169f197aee9",
+          "replacements": []
+        },
+        {
+          "start": 8171,
+          "end": 8838,
+          "block_id": "M35",
+          "order": 1,
+          "original_sha256": "sha256:2163d6cd77444e6c42ea5804b4d31afc8426b8a13e25999c99748569e0a2455f",
+          "replacements": []
+        },
+        {
+          "start": 8838,
+          "end": 9284,
+          "block_id": "M35",
+          "order": 2,
+          "original_sha256": "sha256:4a395c22fc8028e5b441b1bb1b939d4f44be947f1bc707c69e75df3fda61fc40",
+          "replacements": []
+        },
+        {
+          "start": 9284,
+          "end": 12003,
+          "block_id": "M30",
+          "order": 0,
+          "original_sha256": "sha256:acf2ede37d2114dbedb782663f5416b6ca96e871be9592c9f2b47d0ff754469c",
+          "replacements": [
+            {
+              "before": "from its parent or neighboring boundary. ",
+              "after": "from its parent or neighboring boundary.\n\n",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 12003,
+          "end": 14195,
+          "block_id": "M38",
+          "order": 0,
+          "original_sha256": "sha256:5d52f9687b9aefc739c853e41c9bdd4daa96141ccde02c73e1a2fd034f712ce4",
+          "replacements": [
+            {
+              "before": "Then use Image 5",
+              "after": "\n\n#### D2. Image 5 Worn Fit and Continuous Envelope\n\nThen use Image 5",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 14195,
+          "end": 15898,
+          "block_id": "M36",
+          "order": 0,
+          "original_sha256": "sha256:d6a3a5253fb903c1340cbbaed37a74c1b0f0a5f2e7794a9bb22aff1d2071d084",
+          "replacements": []
+        },
+        {
+          "start": 15898,
+          "end": 16772,
+          "block_id": "M37",
+          "order": 0,
+          "original_sha256": "sha256:4510d62c02d1f78af6683b77d5a0ad3d86b46c28492a56e7276a9246a36a46c8",
+          "replacements": []
+        },
+        {
+          "start": 16772,
+          "end": 17902,
+          "block_id": "M35",
+          "order": 3,
+          "original_sha256": "sha256:8afceff324b0f84d3aa936e04f68817bdc3a86d0717d6f955c215cf6441a8343",
+          "replacements": []
+        },
+        {
+          "start": 17902,
+          "end": 22954,
+          "block_id": "M40",
+          "order": 0,
+          "original_sha256": "sha256:63a1ccdc3ca184ed35c6654fe4dbcb471a946036f366f0cba35d5866f036862d",
+          "replacements": []
+        },
+        {
+          "start": 22954,
+          "end": 29888,
+          "block_id": "M50",
+          "order": 0,
+          "original_sha256": "sha256:a825304d0b2010f91313c918abeb8b800ea1b8130e7cec5a15bf176f47959031",
+          "replacements": []
+        },
+        {
+          "start": 29888,
+          "end": 53729,
+          "block_id": "M60",
+          "order": 0,
+          "original_sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+          "replacements": []
+        },
+        {
+          "start": 53729,
+          "end": 60355,
+          "block_id": "M70",
+          "order": 0,
+          "original_sha256": "sha256:c6b71b3c0b759f20e1a9d7bd4eb7a721341437d53e0e1db9a8209b62fa9e6a01",
+          "replacements": []
+        },
+        {
+          "start": 60355,
+          "end": 63491,
+          "block_id": "M80",
+          "order": 0,
+          "original_sha256": "sha256:dd9192fa211e5eb0ee108e45b1910814f7157ba7388ce8fbdc1f5e56f17c7a47",
+          "replacements": [
+            {
+              "before": "Every block must be one continuous, specific, directly executable English image prompt containing all of the following:",
+              "after": "Every numbered block must be one specific, directly executable English image prompt arranged into the five fixed sections below and containing all of the following:",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 63491,
+          "end": 67219,
+          "block_id": "M90",
+          "order": 0,
+          "original_sha256": "sha256:3e6bfebeacb0a0b88697ccb2993aec027cf969b6cf3277d16ec74fa5d58aab0b",
+          "replacements": [
+            {
+              "before": "If any check fails, correct it internally before output.",
+              "after": "13. Does every numbered block contain exactly the five fixed headings in order—Product Structure and Fit; Scene and Lighting; Person and Outfit; Action, Expression, and Hair; Camera, Framing, and Imaging Requirements—with all seven locks, unchanged five-image roles, no removed inherited rule, and no cross-section contradiction?\n\nIf any check fails, correct it internally before output.",
+              "count": 1
+            }
+          ]
+        },
+        {
+          "start": 67219,
+          "end": 68003,
+          "block_id": "M95",
+          "order": 0,
+          "original_sha256": "sha256:234410c0808182e8a77a48bc2d7e571ae534afdd6a04131014becb696663d140",
+          "replacements": [
+            {
+              "before": "<one complete English image-generation prompt>",
+              "after": "### Product Structure and Fit\n<five image roles, compact Lock D, shot-visible product structure and Image 5 fit facts>\n\n### Scene and Lighting\n<compact Lock F and shot-specific scene/lighting facts>\n\n### Person and Outfit\n<compact Locks A/B/C/G/E and person/outfit facts>\n\n### Action, Expression, and Hair\n<complete shot action, expression, gaze and hair facts>\n\n### Camera, Framing, and Imaging Requirements\n<shot-specific vertical 3:4, camera, crop and realistic imaging requirements>",
+              "count": 9
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

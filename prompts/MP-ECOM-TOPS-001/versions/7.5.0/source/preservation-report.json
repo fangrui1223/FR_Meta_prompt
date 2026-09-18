@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.5.0",
+  "build_id": "BUILD-20260918-750",
+  "builder_version": "1.0.0",
+  "generated_at": "2026-09-18T08:16:09.777052+00:00",
+  "validation_state": "passed",
+  "direct_edit_detected": false,
+  "baseline_comparison": {
+    "mode": "byte_equal",
+    "state": "exact",
+    "scope": "new_modules_to_new_full_prompts"
+  },
+  "input_hashes": {
+    "source/rules/zh-CN/10-task-and-input.md": "sha256:4db3c83168404d233b51b52278e0529e595f18e9cb17a4ede9d6b7213910f27f",
+    "source/rules/zh-CN/20-priority.md": "sha256:8a2bfb56c70de0e3c4edbaa3f42d8466714997e0dbcecb717f72a6d2943f8fe0",
+    "source/rules/zh-CN/25-lock-contract.md": "sha256:d9d8ee0de90b912559b0c2befe1c30fec4d4c172f815d5b1d400db97753b7a32",
+    "source/rules/zh-CN/30-product-structure.md": "sha256:af5525ae32f6bda1d29c9de96ea1815550020f5e7922a42a5eb97faf0f0bd4f0",
+    "source/rules/zh-CN/38-fit-resolution.md": "sha256:d14fd1282c0906e629ba250d6fa055a27141402f96d374212466017a4172fd6c",
+    "source/rules/zh-CN/35-person-and-skin.md": "sha256:08586bd271c160a9a408fcb787ceddcff1cde0519856b759ee7b870de9e3f065",
+    "source/rules/zh-CN/36-outfit-and-accessories.md": "sha256:0de8d055735432d83a9ea37d79c84d267cb211cfd4ca1c7ae9e9cf483c098f7c",
+    "source/rules/zh-CN/37-scene-and-light.md": "sha256:9e4569787812033a9fd01c1f7a8b5cd22ab812ebecc7c416aad161b7a9349303",
+    "source/frozen/zh-CN/40-rotation-and-shot-duties.md": "sha256:04d6beae217dd7ac10071911c506516acea3a867e8c5d9f783be1200c60db3c4",
+    "source/rules/zh-CN/50-action-selection-and-compatibility.md": "sha256:2bf0e49c8cee1dfa69bc27e961b9a406bf3c93dd364e49e75e39bbf1dfac03f1",
+    "source/frozen/zh-CN/60-action-cards.md": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+    "source/rules/zh-CN/70-shot-camera-and-realism.md": "sha256:637ffa9836351057545088446bec6613939b1039d45a4652cc7751ff50582ae0",
+    "source/rules/zh-CN/80-output-contract.md": "sha256:34820d1b4775bc54fe42e475f3e35719670b5f99c1e747597093cba3b6501106",
+    "source/rules/zh-CN/80-output-sections.addition.md": "sha256:43697ec51d394bb520da520484404042d41303369b6603d79f2400ad0a91aecf",
+    "source/rules/zh-CN/90-self-check.md": "sha256:759db5fd9d25bd2b9f73e4ba44cf5f8dd0515b135eaa2dce548d9498baee2e9f",
+    "source/rules/zh-CN/95-output-template.md": "sha256:658466d0c11d237300de2f9e24ed49befec48d727e3c6908520a339d64d4bcc3",
+    "source/rules/en-US/10-task-and-input.md": "sha256:c9c723483688999b91b92dab9d3e6361589410d124de098bd92e225c0c10307d",
+    "source/rules/en-US/20-priority.md": "sha256:0a39da5912f6af34dcb77b539cdb73d74689117cfafc681f52243b69253f0aec",
+    "source/rules/en-US/25-lock-contract.md": "sha256:c2b174d4d60edb1df5b2aaf93c889c7f7d1adadb29a88af1090f9a7085c16412",
+    "source/rules/en-US/30-product-structure.md": "sha256:fdf59de656efd5d7cc65c0d101634235be8e7ff769bd30791eecd5f5bb69bb59",
+    "source/rules/en-US/38-fit-resolution.md": "sha256:2a51bde1ab4c14b73374ace10cf2fe612b2b58b3796bad635955c4ef196682b0",
+    "source/rules/en-US/35-person-and-skin.md": "sha256:5476e9f32cd286def2c0f0871e568ab382fc644239cced02a293b491ca9e61a6",
+    "source/rules/en-US/36-outfit-and-accessories.md": "sha256:d6a3a5253fb903c1340cbbaed37a74c1b0f0a5f2e7794a9bb22aff1d2071d084",
+    "source/rules/en-US/37-scene-and-light.md": "sha256:4510d62c02d1f78af6683b77d5a0ad3d86b46c28492a56e7276a9246a36a46c8",
+    "source/frozen/en-US/40-rotation-and-shot-duties.md": "sha256:63a1ccdc3ca184ed35c6654fe4dbcb471a946036f366f0cba35d5866f036862d",
+    "source/rules/en-US/50-action-selection-and-compatibility.md": "sha256:a825304d0b2010f91313c918abeb8b800ea1b8130e7cec5a15bf176f47959031",
+    "source/frozen/en-US/60-action-cards.md": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+    "source/rules/en-US/70-shot-camera-and-realism.md": "sha256:c6b71b3c0b759f20e1a9d7bd4eb7a721341437d53e0e1db9a8209b62fa9e6a01",
+    "source/rules/en-US/80-output-contract.md": "sha256:3b33261bf82ebbef7dff67973dac1b4b390d9755d69c350142b0a13a96781d0e",
+    "source/rules/en-US/80-output-sections.addition.md": "sha256:8068aaa95630a2062dd783201b6c3cc396024275fa8752c626e0be9e00d70ecc",
+    "source/rules/en-US/90-self-check.md": "sha256:9498df4f623e1dcb2138be26b5a422ab22ef84f3685005f28ea96047dc69ac8f",
+    "source/rules/en-US/95-output-template.md": "sha256:d67ce58322b0a6e619f404c3cfc35e7820923a0fb647fd5bea49b2d51859cdf2",
+    "source/blocks.json": "sha256:5fa4ee74ca3ca396e071dcafcd36da3075e562d32a8578db8f9f491c312ae8f0",
+    "source/preservation-map.json": "sha256:a60f9f709cd83da59221d7d34166ad214d80092ab09859eacad69d8433742866",
+    "source/historical-resource-exception.json": "sha256:3243f56fa931957c6fd77ba6bc23a402d7f9871a635d173df841fe7fb78fd337",
+    "source/resource-lock.json": "sha256:8b43a0504077c889aa6ca7767b223d82165a4ffae011f2f8edf7f7b711c3e219",
+    "source/build.py": "sha256:e9ee18b49095ad3b10d705374281a15c5bd558e7f1f8aa7dce6bf9bca2c55c3b",
+    ".gitattributes": "sha256:08248b4a126270eb0a772bed57572e328c98af5c4be31492972181a457207686"
+  },
+  "artifacts": {
+    "zh-CN": {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.5.0/prompt.zh-CN.md",
+      "sha256": "sha256:fe83c5faf37e32df4b5a1c0a0da2637c407eec05432b261e026b6598d49c4919"
+    },
+    "en-US": {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.5.0/prompt.en-US.md",
+      "sha256": "sha256:06c0820968ae9cb51ffedb278160ee251c2e9fdef914269a1c3ad40d56f466a6"
+    }
+  },
+  "preservation": {
+    "zh-CN": {
+      "original_characters_accounted_for": 20651,
+      "original_coverage": 1.0,
+      "segments": 18,
+      "action_cards": 41,
+      "action_and_rotation_bytes_equal_parent": true,
+      "prompt_sha256": "sha256:fe83c5faf37e32df4b5a1c0a0da2637c407eec05432b261e026b6598d49c4919"
+    },
+    "en-US": {
+      "original_characters_accounted_for": 68003,
+      "original_coverage": 1.0,
+      "segments": 18,
+      "action_cards": 41,
+      "action_and_rotation_bytes_equal_parent": true,
+      "prompt_sha256": "sha256:06c0820968ae9cb51ffedb278160ee251c2e9fdef914269a1c3ad40d56f466a6"
+    }
+  },
+  "resource_policy": "explicit_historical_snapshot_exception",
+  "current_resource_freshness": "not_applicable_by_user_exception",
+  "blockers": [],
+  "warnings": [
+    "Visual equivalence and stability have not been assessed.",
+    "This exception does not authorize future iterations to freeze current resources."
+  ]
+}
