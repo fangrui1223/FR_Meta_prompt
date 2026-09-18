@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "1.4.0",
+  "status": "draft",
+  "created_at": "2026-09-18",
+  "parent_version": "1.3.0",
+  "title": {
+    "zh-CN": "固定七图男装成组拍摄与样片扩展",
+    "en-US": "Fixed Seven-Reference Menswear Shoots with Approved-Sample Expansion"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front_back_composite",
+      "styling",
+      "scene_light",
+      "product_collar",
+      "product_hem",
+      "product_fabric",
+      "approved_anchor_for_expansion",
+      "validation_and_candidates_for_analysis_only"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "Exactly seven fixed original references shared by reasoning and generation; expansion appends approved A01 as image eight. No GPT selection, deletion or reordering.",
+    "batch_identity": [
+      "BATCH_ID",
+      "REVISION"
+    ],
+    "stages": [
+      "PLAN",
+      "EXPAND",
+      "REVIEW"
+    ],
+    "expansion_modes": [
+      "VERIFY",
+      "BATCH"
+    ],
+    "human_approval_gates": [
+      "primary_sample",
+      "expansion_validation"
+    ],
+    "product_truth_source": "original_product_images",
+    "fit_source": "human_approved_primary_sample",
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "product_geometry_extracted_from_current_images": true,
+    "actual_attachment_inventory_required": true,
+    "same_ordered_base_images_shared_with_reasoning_and_image_models": true,
+    "fixed_reference_interface": "fixed-reference-interface.json",
+    "fixed_base_reference_count": 7,
+    "approved_anchor_generation_index": 8,
+    "allow_base_reordering": false,
+    "allow_base_omission": false,
+    "validation_and_candidates_are_analysis_only": true
+  },
+  "output_contract": {
+    "format": "single_json_object",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 2,
+    "primary_candidate_range": [
+      2,
+      3
+    ],
+    "primary_and_validation_may_count_as_deliverables": true,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "product_signature_required": true,
+    "per_shot_must_preserve_feature_ids_required": true,
+    "required_image_parameters": [
+      "backend",
+      "outputs_per_call"
+    ],
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false,
+    "product_observations_required": true,
+    "product_fact_changes_required": true,
+    "original_image_recheck_required": true,
+    "per_task_feature_checks_required": true,
+    "candidates_per_task": 1,
+    "default_candidate_mode": "repeat",
+    "candidate_modes": [
+      "repeat",
+      "planned_variation"
+    ],
+    "fixed_product_field_paths": [
+      "batch_lock.product_observations",
+      "batch_lock.product_signature",
+      "batch_lock.product_fact_changes"
+    ],
+    "attach_all_fixed_detail_images": true,
+    "primary_generation_input_count": 7,
+    "expansion_generation_input_count": 8,
+    "allowed_executable_operations": [
+      "generate"
+    ],
+    "local_edit_is_recommendation_only": true
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "batch-template.json",
+    "continuation-template.json",
+    "validation-approval-template.json",
+    "review-template.json",
+    "templates.zh-CN.md",
+    "templates.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "runninghub-guide.en-US.md",
+    "iteration-evidence.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json",
+    "test-protocol.zh-CN.md",
+    "test-protocol.en-US.md",
+    "evidence/1.2.0-seven-refs-repeat/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/review-index.json",
+    "evidence/1.2.0-seven-refs-repeat/检查报告.md",
+    "fixed-reference-interface.json",
+    "evidence/1.3.0-order-and-observation/checksums.json",
+    "evidence/1.3.0-order-and-observation/review-index.json"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Replaces dynamic reference selection with a fixed seven-image base interface shared by reasoning and generation; appends approved A01 only at index eight for expansion. D02 is hem and D03 fabric. Executable corrections use regeneration without extra edit inputs. Draft, visually untested.",
+  "content_hashes": {
+    "zh-CN": "sha256:8ed38e462d0c17809220070c65ae52cfaa10f047ec8e54d2666ea7aeffae39dc",
+    "en-US": "sha256:3a1458a50fad9db2cb54b42b22d067eac5f65ee29a6604441cc8f0b289d9b88a"
+  },
+  "iteration_record": {
+    "reason": "用户要求固定7张原始参考并禁止GPT重排，明确扩展仅在末尾追加确认样片为第8张；父版测试已出现GPT新顺序与实际固定接线不一致。",
+    "solved_issues": [
+      "规则层统一分析与生图的原始7图顺序、文件名和角色，清除按镜头选择、删减、重排和重新编号指令。",
+      "固定D02为下摆、D03为面料；模板与复测包另存正确的7张实际图片，哈希核对源图，保留旧8图。",
+      "扩展只追加批准A01为图8，验证与待审资料仅用于GPT分析；可执行修正使用同接口重生，避免引入额外生图底图。"
+    ],
+    "remaining_issues": [
+      "1.4.0尚未实际调用GPT或生图模型，接口服从度与视觉结果待复测。",
+      "父版结构过度解读和自检误判仍需后续验证，本版没有宣称修复。",
+      "固定参考数量与接口同时变化，不能把后续画面差异只归因于顺序。"
+    ]
+  }
+}

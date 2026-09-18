@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.4.0#zh-CN",
+  "interface_id": "MENSHOOT-FIXED-7",
+  "base_input_images": [
+    {
+      "index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light"
+      ]
+    },
+    {
+      "index": 5,
+      "filename": "05_D01_领口.jpg",
+      "asset_ids": [
+        "D01"
+      ],
+      "roles": [
+        "product_collar"
+      ]
+    },
+    {
+      "index": 6,
+      "filename": "06_D02_下摆.jpg",
+      "asset_ids": [
+        "D02"
+      ],
+      "roles": [
+        "product_hem"
+      ]
+    },
+    {
+      "index": 7,
+      "filename": "07_D03_面料.jpg",
+      "asset_ids": [
+        "D03"
+      ],
+      "roles": [
+        "product_fabric"
+      ]
+    }
+  ],
+  "all_base_slots_required": true,
+  "allow_base_reordering": false,
+  "allow_base_omission": false,
+  "allow_base_replacement_by_other_roles": false,
+  "allow_composite_split": false,
+  "generation_profiles": [
+    {
+      "name": "primary",
+      "stages": [
+        "PLAN",
+        "REVIEW:primary_regenerate"
+      ],
+      "operation": "generate",
+      "image_count": 7,
+      "append": []
+    },
+    {
+      "name": "expansion",
+      "stages": [
+        "EXPAND:VERIFY",
+        "EXPAND:BATCH",
+        "REVIEW:expansion_regenerate"
+      ],
+      "operation": "generate",
+      "image_count": 8,
+      "append": [
+        {
+          "index": 8,
+          "filename_source": "actual approved A01 filename",
+          "asset_ids": [
+            "A01"
+          ],
+          "roles": [
+            "approved_anchor"
+          ],
+          "requires_human_approval": true
+        }
+      ]
+    }
+  ],
+  "analysis_only_nonbase_assets": [
+    "V01",
+    "review_candidates",
+    "other_analysis_material"
+  ],
+  "local_edit_policy": "recommendation_only; no executable edit task because edit-target inputs are outside this fixed generation interface",
+  "backend_capacity_claimed": false,
+  "output_dimensions_required": false
+}

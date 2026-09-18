@@ -1,5 +1,19 @@
 # Changelog
 
+## 1.4.0 — 2026-09-18 — draft
+
+用户要求固定七图接口，禁止GPT为生图重排；并确认扩展时只追加批准主样片为图8。父版1.3.0实际测试存在两套图片顺序不一致，以及商品结构误识别；本次集中修改接口。
+
+- 原始图1—7固定为模特、产品正背、搭配、场景、领口、下摆、面料；文件名与D编号按用户本次指定，正背合图只占一项。
+- 取消按镜头挑选、删减和重新编号；所有主样片任务恰好7图，扩展恰好8图且A01始终在最后。
+- V01和待审图只用于GPT分析；local_edit保留建议，可执行修正沿用固定接口重生，不引入第9张底图。
+- 增加fixed-reference-interface.json，同步双语正文、任务模板与独立七图复测包。原始8图、旧版本和旧测试证据保留。
+- 缺图或错放时恢复固定接口，不能让GPT通过临时重排修正。维持无平台数量上限填写、无输出尺寸阻断和已有人工批准。
+
+兼容性：parent_version=1.3.0，普通非资源型草稿。固定7图替代动态附件选择，D02/D03重新绑定为下摆/面料，旧批次附件表不可直接复用。实际图片内容按新批次更新，母版不预填商品答案。本版未实测，不声称解决结构误判。
+
+English: Freezes seven original references in the user-specified order, shared by reasoning and generation, with approved A01 appended only as Image8 for expansion. Removes dynamic selection and renumbering, keeps V01/review candidates analysis-only and limits executable correction to regeneration through the same interface. Bilingual templates and a separate seven-image retest package are synchronized. Parent1.3.0 is preserved; visual recognition remains unverified.
+
 ## 1.3.0 — 2026-09-18 — draft
 
 依据父版1.2.0七图正确排序、同一B提示词两次生图复测和用户明确的通用性要求创建。两图重复出现商品结构偏差，且相关形状信息已在GPT分析/提示词中丢失；不把责任全部归于生图后端。
