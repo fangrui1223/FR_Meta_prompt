@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.5.0 — 2026-09-18 — draft
+
+用户确认固定前四张、细节按需自由添加及声明用途；先出候选，局部不清不强制补图；补细节后重新生成；确认样片始终追加末尾。
+
+- 原始参考从固定7图改为N=4+D，D可以为0；可选细节的部位、数量、名称和顺序由用户决定。GPT保留完整清单，不选择或重排。
+- 细节说明支持JSON字符串或独立多行区域，不预填当前商品答案。asset_register使用generation_reference_index，替换旧fixed_reference_index语义。
+- 区分真实输入/批准阻断与视觉未知；后者记录uncertain并继续可执行词。观察先描述可见几何，不无据确定部件、左右、尺度或成分。
+- A01在N+1，V01/待审图仍只用于分析；原始清单变化提升REVISION并回PLAN，修正统一重新生成。
+- 双语正文、接口、任务表、操作说明及四图默认复测包同步；保留原有两次批准、单候选任务与同词重复，不恢复上限/尺寸填写。
+
+兼容性：parent_version=1.4.0，普通非资源型双语草稿。输入增加可空DETAIL_REFERENCE_NOTES；A01图号动态，不能复用固定七图接线假设。evidence_status增加limited语义，uncertain允许ready；local_edit移除可执行/推荐分支，使用regenerate。本版尚未模型实测，规则变更不等于领口或其他结构问题已修复。
+
+English: Four fixed main references plus zero or more user-declared details; all originals retain their order and A01 is appended at N+1. Visual uncertainty remains explicit without blocking candidates, while input/approval errors retain gates. Supplemented references raise revision and restart primary generation. Bilingual draft only; no proven visual improvement.
+
+
 ## 1.4.0 — 2026-09-18 — draft
 
 用户要求固定七图接口，禁止GPT为生图重排；并确认扩展时只追加批准主样片为图8。父版1.3.0实际测试存在两套图片顺序不一致，以及商品结构误识别；本次集中修改接口。

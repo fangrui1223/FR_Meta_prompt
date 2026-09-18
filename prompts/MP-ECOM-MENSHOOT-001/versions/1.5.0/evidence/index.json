@@ -1,0 +1,71 @@
+{
+  "evidence_type": "user_supplied_partial_test_for_prompt_iteration",
+  "registered_case_reference": null,
+  "registered_run_id": null,
+  "tested_prompt_reference": "MP-ECOM-MENSHOOT-001@1.0.0#zh-CN",
+  "iteration_parent_reference": "MP-ECOM-MENSHOOT-001@1.1.0#zh-CN",
+  "new_prompt_reference": "MP-ECOM-MENSHOOT-001@1.2.0#zh-CN",
+  "source_directory": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\02_GPT输出",
+  "batch_id": "SHOOT-20260918-001",
+  "revision": 1,
+  "stage": "PLAN",
+  "reasoning_output": "reasoning-output.txt",
+  "reasoning_model_user_reported": "GPT-5.5",
+  "image_backend_from_reasoning_output": "NanoBanana 2",
+  "actual_backend_independently_verified": false,
+  "planned_shots": 8,
+  "generated_shots": 1,
+  "generated_candidates": 2,
+  "coverage": 0.125,
+  "coverage_basis": "Unique generated shot IDs / planned shot IDs; candidates are not distinct shots.",
+  "not_generated_shot_ids": [
+    "02",
+    "03",
+    "04",
+    "05",
+    "06",
+    "07",
+    "08"
+  ],
+  "source_order_basis": "User-specified filename sequence, not modification timestamps.",
+  "candidates": [
+    {
+      "file": "candidates/01.jpg",
+      "shot_id": "01",
+      "candidate_id": "SHOOT-20260918-001-R1-01-C01",
+      "generation_status": "generated",
+      "user_qualitative_feedback": "领口不正确",
+      "human_numeric_score": null,
+      "human_anchor_approval": null,
+      "ai_recommendation": "regenerate"
+    },
+    {
+      "file": "candidates/02.jpg",
+      "shot_id": "01",
+      "candidate_id": "SHOOT-20260918-001-R1-01-C02",
+      "generation_status": "generated",
+      "user_qualitative_feedback": "领口不正确",
+      "human_numeric_score": null,
+      "human_anchor_approval": null,
+      "ai_recommendation": "regenerate"
+    }
+  ],
+  "actual_image_node_references": {
+    "confirmed_by": "user reply in current conversation",
+    "count": 8,
+    "ordered_roles": [
+      "model_identity",
+      "product_front_and_back",
+      "styling",
+      "scene_light",
+      "product_collar",
+      "product_cuff",
+      "product_hem",
+      "product_fabric"
+    ],
+    "filename_mismatches_in_reasoning_output_do_not_establish_actual_miswiring": true
+  },
+  "stability": "not_assessed",
+  "new_version_visual_test_status": "untested",
+  "numeric_scores_created": false
+}

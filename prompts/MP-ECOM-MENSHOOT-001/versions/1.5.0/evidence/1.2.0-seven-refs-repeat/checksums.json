@@ -1,0 +1,22 @@
+[
+  {
+    "filename": "01.jpg",
+    "bytes": 2914993,
+    "sha256": "415cf4950b57900f04df6dae73482e776c351e934c588330060a06dd04ca2c26"
+  },
+  {
+    "filename": "01样板生成提示词.txt",
+    "bytes": 2630,
+    "sha256": "5e9d7c486725b388ed19eee2f39f06943cb2297b57924381fffd3a4bd8ca5c32"
+  },
+  {
+    "filename": "02.jpg",
+    "bytes": 2723810,
+    "sha256": "ac0dffc4e618883a909ca4d575efaeae83fb137e6a21a6d68a343cee6556028f"
+  },
+  {
+    "filename": "GPT5.5输出的提示词.txt",
+    "bytes": 29332,
+    "sha256": "da4dfba83ad8512edf2a8a896abe94fc6956b1cb0bebbe2c27f459f40f040835"
+  }
+]

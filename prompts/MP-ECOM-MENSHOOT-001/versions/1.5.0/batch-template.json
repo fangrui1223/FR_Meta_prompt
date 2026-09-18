@@ -1,0 +1,44 @@
+{
+  "BATCH_ID": "",
+  "REVISION": 1,
+  "STAGE": "PLAN",
+  "MODE": null,
+  "OUTPUT_LANGUAGE": "zh-CN",
+  "TARGET_COUNT": 8,
+  "IMAGE_BACKEND": "unknown",
+  "ASSETS": [
+    {
+      "asset_id": "M01",
+      "filename": "01_M01_模特.jpg",
+      "role": "model_identity"
+    },
+    {
+      "asset_id": "PF",
+      "filename": "02_PF-PB_产品正背.jpg",
+      "role": "product_front"
+    },
+    {
+      "asset_id": "PB",
+      "filename": "02_PF-PB_产品正背.jpg",
+      "role": "product_back"
+    },
+    {
+      "asset_id": "O01",
+      "filename": "03_O01_搭配.png",
+      "role": "styling"
+    },
+    {
+      "asset_id": "S01",
+      "filename": "04_S01_场景.jpg",
+      "role": "scene_light"
+    }
+  ],
+  "APPROVALS": {
+    "anchor": null,
+    "validation": null
+  },
+  "accepted_shot_ids": [],
+  "USER_REQUIREMENTS": "商品严格一致；上身版型以人工确认主样片为准；允许计划内穿法变化；同一场景氛围，不要求背景几何逐像素相同。",
+  "PREVIOUS_STAGE_OUTPUT": null,
+  "DETAIL_REFERENCE_NOTES": ""
+}

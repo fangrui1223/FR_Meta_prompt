@@ -491,7 +491,7 @@
         "zh-CN",
         "en-US"
       ],
-      "latest_draft": "1.4.0",
+      "latest_draft": "1.5.0",
       "latest_release": null,
       "path": "prompts/MP-ECOM-MENSHOOT-001",
       "prompt_id": "MP-ECOM-MENSHOOT-001",
@@ -512,8 +512,8 @@
         "GPT Image 2.5"
       ],
       "title": {
-        "zh-CN": "四图男装成组拍摄与样片扩展",
-        "en-US": "Four-Reference Menswear Shoots with Approved-Sample Expansion"
+        "en-US": "Four-Reference Menswear Shoots with Approved-Sample Expansion",
+        "zh-CN": "四图男装成组拍摄与样片扩展"
       },
       "versions": [
         {
@@ -531,25 +531,32 @@
           "version": "1.1.0"
         },
         {
-          "version": "1.2.0",
-          "status": "draft",
           "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.2.0/manifest.json",
           "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.2.0",
-          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.2.0/manifest.json"
+          "status": "draft",
+          "version": "1.2.0"
         },
         {
-          "version": "1.3.0",
-          "status": "draft",
           "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.3.0/manifest.json",
           "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.3.0",
-          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.3.0/manifest.json"
+          "status": "draft",
+          "version": "1.3.0"
         },
         {
-          "version": "1.4.0",
+          "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.4.0/manifest.json",
+          "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.4.0",
+          "status": "draft",
+          "version": "1.4.0"
+        },
+        {
+          "version": "1.5.0",
           "status": "draft",
           "created_at": "2026-09-18",
-          "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.4.0",
-          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.4.0/manifest.json"
+          "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.5.0",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.5.0/manifest.json"
         }
       ]
     }

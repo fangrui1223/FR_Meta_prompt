@@ -1,0 +1,178 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "1.5.0",
+  "status": "draft",
+  "created_at": "2026-09-18",
+  "parent_version": "1.4.0",
+  "title": {
+    "zh-CN": "四张主参考与可选细节的男装成组拍摄",
+    "en-US": "Menswear Shoots with Four Main References and Optional Details"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front_back_composite",
+      "styling",
+      "scene_light",
+      "user_declared_product_detail",
+      "approved_anchor_for_expansion",
+      "validation_and_candidates_for_analysis_only"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "N=4+D actual user-declared originals; expansion appends approved A01 at N+1; no GPT selection, omission or reordering.",
+    "batch_identity": [
+      "BATCH_ID",
+      "REVISION"
+    ],
+    "stages": [
+      "PLAN",
+      "EXPAND",
+      "REVIEW"
+    ],
+    "expansion_modes": [
+      "VERIFY",
+      "BATCH"
+    ],
+    "human_approval_gates": [
+      "primary_sample",
+      "expansion_validation"
+    ],
+    "product_truth_source": "original_product_images",
+    "fit_source": "human_approved_primary_sample",
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "product_geometry_extracted_from_current_images": true,
+    "actual_attachment_inventory_required": true,
+    "same_ordered_original_images_shared_with_reasoning_and_image_models": true,
+    "fixed_reference_interface": "fixed-reference-interface.json",
+    "fixed_main_reference_count": 4,
+    "optional_detail_default_count": 0,
+    "optional_detail_regions": "user_declared",
+    "optional_detail_declaration": "DETAIL_REFERENCE_NOTES",
+    "optional_detail_filenames": "actual_uploaded_names",
+    "approved_anchor_generation_index": "N+1",
+    "allow_gpt_original_reordering": false,
+    "allow_gpt_original_omission": false,
+    "validation_and_candidates_are_analysis_only": true,
+    "reference_inventory_change_requires_new_revision": true
+  },
+  "output_contract": {
+    "format": "single_json_object",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 2,
+    "primary_candidate_range": [
+      2,
+      3
+    ],
+    "primary_and_validation_may_count_as_deliverables": true,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "product_signature_required": true,
+    "per_shot_must_preserve_feature_ids_required": true,
+    "required_image_parameters": [
+      "backend",
+      "outputs_per_call"
+    ],
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false,
+    "product_observations_required": true,
+    "product_fact_changes_required": true,
+    "original_image_recheck_required": true,
+    "per_task_feature_checks_required": true,
+    "candidates_per_task": 1,
+    "default_candidate_mode": "repeat",
+    "candidate_modes": [
+      "repeat",
+      "planned_variation"
+    ],
+    "fixed_product_field_paths": [
+      "batch_lock.product_observations",
+      "batch_lock.product_signature",
+      "batch_lock.product_fact_changes"
+    ],
+    "allowed_executable_operations": [
+      "generate"
+    ],
+    "attach_all_user_declared_originals": true,
+    "primary_generation_input_count": "N",
+    "expansion_generation_input_count": "N+1",
+    "visual_uncertainty_blocks_generation": false,
+    "attachment_mapping_errors_block_generation": true,
+    "source_image_recheck_uncertain_allows_ready": true,
+    "shot_evidence_states": [
+      "sufficient",
+      "limited"
+    ],
+    "correction_mode": "regenerate",
+    "asset_generation_index_field": "generation_reference_index"
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "batch-template.json",
+    "continuation-template.json",
+    "validation-approval-template.json",
+    "review-template.json",
+    "templates.zh-CN.md",
+    "templates.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "runninghub-guide.en-US.md",
+    "iteration-evidence.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json",
+    "test-protocol.zh-CN.md",
+    "test-protocol.en-US.md",
+    "evidence/1.2.0-seven-refs-repeat/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/review-index.json",
+    "evidence/1.2.0-seven-refs-repeat/检查报告.md",
+    "fixed-reference-interface.json",
+    "evidence/1.3.0-order-and-observation/checksums.json",
+    "evidence/1.3.0-order-and-observation/review-index.json",
+    "evidence/1.4.0-four-outputs/checksums.json",
+    "evidence/1.4.0-four-outputs/review-index.json"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Four fixed main references plus optional user-declared details; append A01 at N+1. Separate visual uncertainty from input/approval blockers and regenerate after supplementation. Draft, not visually tested.",
+  "content_hashes": {
+    "zh-CN": "sha256:d339416e32ba7954e1526ea8640179ab03883f3565bb3aed917e9c46f194b366",
+    "en-US": "sha256:3011aaa93b79f1b16862702ac780e76d235beca5d28c76217be2fcc8d63c4efe"
+  },
+  "iteration_record": {
+    "reason": "用户确认将固定七图改为固定前四张加任意可选细节；无细节或局部看不清仍先出候选词，补图后重新生成，确认样片始终末尾追加。父版对比暴露出局部泛化、过度解释及自检误判。",
+    "solved_issues": [
+      "规则与双语模板取消固定三类细节及固定A01图8，统一N=4+D、扩展N+1，禁止GPT自行删选重排。",
+      "新增可留空的本次细节声明区域，按实际图号与用途核对；不要求用户先写商品答案或重复手填素材登记。",
+      "区分附件/批准缺失与视觉不确定：后者保留unknown/uncertain并继续候选提示词，不虚报pass；前者仍保留必要阻断。",
+      "将补细节修正落实为更新修订后返回PLAN重新生成；保留原有两次批准，不引入局部编辑调用。",
+      "强化可见几何与结构推测的区别，禁止无据精确尺寸/方向/材质判断；提供默认四图及补细节复测入口。"
+    ],
+    "remaining_issues": [
+      "本版尚未调用思考或生图模型，真实识图准确性与成片一致性待实测。",
+      "四图与可选细节的实际效果没有同条件对照，不能声称减少图片一定更好。",
+      "允许视觉不确定时继续生成是用户选择的探索流程，不表示商品未知部位已经正确还原。",
+      "4份父版输出未完整记录各自模型身份，不能据此建立模型稳定能力排名。"
+    ]
+  }
+}
