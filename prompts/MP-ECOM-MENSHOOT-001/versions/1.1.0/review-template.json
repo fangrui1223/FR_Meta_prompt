@@ -1,0 +1,28 @@
+{
+  "BATCH_ID": "",
+  "REVISION": 1,
+  "STAGE": "REVIEW",
+  "MODE": null,
+  "OUTPUT_LANGUAGE": "zh-CN",
+  "TARGET_COUNT": 8,
+  "IMAGE_BACKEND": "unknown",
+  "ASPECT_RATIO": "2:3",
+  "RESOLUTION": "2K",
+  "ASSETS": [],
+  "APPROVALS": {
+    "anchor": null,
+    "validation": null
+  },
+  "accepted_shot_ids": [],
+  "CANDIDATES": [
+    {
+      "shot_id": "",
+      "candidate_id": "",
+      "filename": "",
+      "generation_status": "not_generated",
+      "human_decision": "pending",
+      "human_note": ""
+    }
+  ],
+  "PREVIOUS_STAGE_OUTPUT": null
+}

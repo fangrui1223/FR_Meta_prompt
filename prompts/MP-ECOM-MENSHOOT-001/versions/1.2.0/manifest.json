@@ -1,0 +1,133 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "1.2.0",
+  "status": "draft",
+  "created_at": "2026-09-18",
+  "parent_version": "1.1.0",
+  "title": {
+    "zh-CN": "四图男装成组拍摄与样片扩展",
+    "en-US": "Four-Reference Menswear Shoots with Approved-Sample Expansion"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front",
+      "product_back_when_needed",
+      "product_details_when_needed",
+      "styling",
+      "scene_light",
+      "approved_anchor_for_expansion",
+      "approved_validation_for_batch"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "Four main reference roles; add the fixed approved sample for expansion and only shot-relevant detail evidence. No user-entered maximum or unknown-limit readiness gate.",
+    "batch_identity": [
+      "BATCH_ID",
+      "REVISION"
+    ],
+    "stages": [
+      "PLAN",
+      "EXPAND",
+      "REVIEW"
+    ],
+    "expansion_modes": [
+      "VERIFY",
+      "BATCH"
+    ],
+    "human_approval_gates": [
+      "primary_sample",
+      "expansion_validation"
+    ],
+    "product_truth_source": "original_product_images",
+    "fit_source": "human_approved_primary_sample",
+    "same_ordered_images_shared_with_reasoning_and_image_models": false,
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "product_geometry_extracted_from_current_images": true,
+    "actual_attachment_inventory_required": true
+  },
+  "output_contract": {
+    "format": "single_json_object",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 2,
+    "primary_candidate_range": [
+      2,
+      3
+    ],
+    "primary_and_validation_may_count_as_deliverables": true,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "attach_all_product_details_by_default": false,
+    "product_signature_required": true,
+    "per_shot_must_preserve_feature_ids_required": true,
+    "required_image_parameters": [
+      "backend",
+      "outputs_per_call"
+    ],
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "batch-template.json",
+    "continuation-template.json",
+    "validation-approval-template.json",
+    "review-template.json",
+    "templates.zh-CN.md",
+    "templates.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "runninghub-guide.en-US.md",
+    "iteration-evidence.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Retains removal of manual reference-count limits; removes required aspect ratio, pixel dimensions and resolution defaults/gates. Adds image-derived product signatures, per-shot structural carry-through, actual attachment reconciliation and clothing-continuity checks.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:35fa3f142945e7002e7cc80b2afb9ea76b10886f69b076bc7e5d166ba53cda2b",
+    "prompt.en-US.md": "sha256:fe8a1cfe85cad69e849802907f99b87f1e96ce7db5818fd640d5f0cb5e266956"
+  },
+  "iteration_record": {
+    "reason": "用户提供标注为1.0.0的GPT完整输出和同一主样片镜头的两张候选，指出两张领口均不正确，并确认生图节点已按正确顺序连接原来的8张参考；同时要求下一版取消参考图上限、画幅尺寸和分辨率限制。以已取消数量上限的1.1.0为父版迭代。",
+    "solved_issues": [
+      "延续不填参考图上限；从双语输入、阶段模板和任务参数中移除画幅与分辨率必填项、默认值及未知时阻断，平台节点自行设置。",
+      "在现有PLAN内增加由GPT从本批实际图片提取product_signature并传入逐镜头prompt的规则，避免只保留泛化品类词；同镜头候选使用一致的商品结构描述。",
+      "实际附件与素材清单先核对，逐调用编号、文件和图示部位相互一致；不把未收到或unknown的细节描述为已确认依据。",
+      "补充符合穿法的衣物连续性与遮挡检查，不为展示裤腰或配饰而破坏衣身；验收对照关键形状关系。",
+      "保留原始测试证据及用户确认、明确两个文件均为shot01候选；上述完成项是规则与文档修订，不代表领口生图问题已修复。"
+    ],
+    "remaining_issues": [
+      "1.2.0尚未实际调用GPT-5.5或生图模型，识图和生成改善需要新样本验证。",
+      "两张结果不能划定推理和生图执行的唯一责任，实际后台日志及模型节点未独立核验。",
+      "本次仅一个镜头、两个不同候选提示词；整组扩展未测试，稳定性not_assessed。",
+      "生成结果仍需人工验收，提示词无法保证所有候选都符合产品结构。"
+    ],
+    "compatibility": "普通非资源型双语draft，parent_version=1.1.0；1.0.0和1.1.0保持原样。原两次批准、实际模型名称和独立扩展契约保留；删除尺寸参数字段，增加由GPT输出的product_signature和must_preserve_feature_ids，未新增人工阶段。",
+    "evidence_type": "user_supplied_1.0.0_partial_test_and_confirmed_image_node_inputs",
+    "evidence_run_ids": [],
+    "evidence_file": "iteration-evidence.md"
+  }
+}

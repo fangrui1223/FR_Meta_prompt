@@ -21,3 +21,10 @@
 # Preserve the frozen mixed-EOL byte layout of the 6.0.0 shadow baseline.
 prompts/MP-ECOM-TOPS-001/versions/6.0.0/source/modules/** -text -eol
 prompts/MP-ECOM-TOPS-001/versions/*/source/modules/** whitespace=-blank-at-eol,-blank-at-eof
+
+# Preserve supplied reasoning output bytes for this test.
+prompts/MP-ECOM-MENSHOOT-001/versions/1.2.0/evidence/reasoning-output.txt -text -eol whitespace=cr-at-eol
+
+# Retain intentional Markdown hard breaks in the preserved earlier drafts.
+prompts/MP-ECOM-MENSHOOT-001/versions/1.0.0/prompt.*.md whitespace=-blank-at-eol
+prompts/MP-ECOM-MENSHOOT-001/versions/1.1.0/prompt.*.md whitespace=-blank-at-eol

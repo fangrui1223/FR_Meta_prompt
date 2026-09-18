@@ -1,0 +1,117 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "1.1.0",
+  "status": "draft",
+  "created_at": "2026-09-18",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "四图男装成组拍摄与样片扩展",
+    "en-US": "Four-Reference Menswear Shoots with Approved-Sample Expansion"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front",
+      "product_back_when_needed",
+      "product_details_when_needed",
+      "styling",
+      "scene_light",
+      "approved_anchor_for_expansion",
+      "approved_validation_for_batch"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "Four main reference roles; add the fixed approved sample for expansion and only shot-relevant detail evidence. No user-entered maximum or unknown-limit readiness gate.",
+    "batch_identity": [
+      "BATCH_ID",
+      "REVISION"
+    ],
+    "stages": [
+      "PLAN",
+      "EXPAND",
+      "REVIEW"
+    ],
+    "expansion_modes": [
+      "VERIFY",
+      "BATCH"
+    ],
+    "human_approval_gates": [
+      "primary_sample",
+      "expansion_validation"
+    ],
+    "product_truth_source": "original_product_images",
+    "fit_source": "human_approved_primary_sample",
+    "same_ordered_images_shared_with_reasoning_and_image_models": false,
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false
+  },
+  "output_contract": {
+    "format": "single_json_object",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 2,
+    "primary_candidate_range": [
+      2,
+      3
+    ],
+    "primary_and_validation_may_count_as_deliverables": true,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "attach_all_product_details_by_default": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "batch-template.json",
+    "continuation-template.json",
+    "validation-approval-template.json",
+    "review-template.json",
+    "templates.zh-CN.md",
+    "templates.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "runninghub-guide.en-US.md",
+    "iteration-evidence.md",
+    "validation.md"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Removes the manually entered maximum reference-image count and its readiness gate; selects only necessary per-shot reference images. Existing backend parameters and sample approvals are retained.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:757da355b9222cef37ed79463521602861a74d139c42a4fc7d3f6b42d155fbeb",
+    "prompt.en-US.md": "sha256:e5bddcf9d002adbbeca6f8865fec5ab4122f629cd48ea9fc70016ae0a9fb40ae"
+  },
+  "iteration_record": {
+    "reason": "用户在1.0.0的实际PLAN操作中明确要求移除MAX_REFERENCE_IMAGES，不再填写上限，并减少不必要的参考图。",
+    "solved_issues": [
+      "从双语正文输入字段和阶段模板中移除手填参考图上限。",
+      "删除因附件上限未知而阻断任务或要求用户先查询上限的规则。",
+      "参考包改为四类主参考、扩展用固定样片及按镜头必需的细节，避免默认传入全部细节和验证图。",
+      "同步操作说明与当前测试输入；以上仅为文本和配置变更，不代表生图效果已经验证。"
+    ],
+    "remaining_issues": [
+      "1.1.0尚未实际调用GPT-5.5或生图后端验证。",
+      "实际平台仍有自身限制；只有真实附件数量错误发生时再调整输入，不预先要求用户填上限。",
+      "商品与人物一致性仍需真实成片验收，稳定性not_assessed。"
+    ],
+    "compatibility": "普通非资源型双语草稿，parent_version=1.0.0；1.0.0保留不变。取消原手填字段与对应阻断，其他阶段确认和图像映射契约继续适用。",
+    "evidence_type": "explicit_user_change_request_and_reported_PLAN_screenshot",
+    "evidence_run_ids": [],
+    "evidence_file": "iteration-evidence.md"
+  }
+}
