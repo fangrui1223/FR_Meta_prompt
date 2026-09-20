@@ -1,0 +1,4 @@
+Create primary shot01 first. Actual image backend: Nano Banana 2.
+Eight total deliverables including the primary; start with one attempt and one image per shot, use it if satisfactory and retry only as needed.
+Image1 is the model, Image2 the product front/back composite, Image3 styling and Image4 the scene.
+Inspect the product and return a separate complete product JSON block and the primary shot01 image prompt.

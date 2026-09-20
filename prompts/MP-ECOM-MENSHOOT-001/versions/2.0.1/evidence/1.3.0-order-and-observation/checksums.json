@@ -1,0 +1,32 @@
+[
+  {
+    "path": "source/01.jpg",
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.3.0复测包\\02_GPT输出\\01.jpg",
+    "sha256": "75d4942359e7a6fa140cdf85d8e8f802873de1fdf57520cc5f4cb7ba34e8ed2f",
+    "bytes": 3011559
+  },
+  {
+    "path": "source/02.jpg",
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.3.0复测包\\02_GPT输出\\02.jpg",
+    "sha256": "2047b83852957d7da3b4613a7b1745db81a3a8b719e6b6a93a34e247d67b5552",
+    "bytes": 2977199
+  },
+  {
+    "path": "source/GPT5.5输出提示词.txt",
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.3.0复测包\\02_GPT输出\\GPT5.5输出提示词.txt",
+    "sha256": "1ec0cd2c75863dc443b81c4c41f6f7834c8d5af41eacf58deedb492802e7899f",
+    "bytes": 39101
+  },
+  {
+    "path": "references/02_PF-PB_产品正背.jpg",
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\01_上传参考图\\02_PF-PB_产品正背.jpg",
+    "sha256": "340bee3f24c6b82d972d7ae178bd26677c7ac8a72f9d1931f041e45de79a44ff",
+    "bytes": 11356618
+  },
+  {
+    "path": "references/05_D01_领口.jpg",
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\01_上传参考图\\05_D01_领口.jpg",
+    "sha256": "ccd8b3dd231a202a39c2667f293a256db6aa5940e5a55f83254027f2889c4132",
+    "bytes": 3752129
+  }
+]

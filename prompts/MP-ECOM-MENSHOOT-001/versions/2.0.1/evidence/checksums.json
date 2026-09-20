@@ -1,0 +1,57 @@
+[
+  {
+    "path": "reasoning-output.txt",
+    "sha256": "c63bb973b392b47e51f6c86b300f7a4900c2daf98304eae4df19e5468a9c1e1c",
+    "bytes": 24998
+  },
+  {
+    "path": "candidates/01.jpg",
+    "sha256": "545c956ce941a6773664139c7449970eb35e9b7bbe7cac15e9a350fede75e45b",
+    "bytes": 2906654
+  },
+  {
+    "path": "candidates/02.jpg",
+    "sha256": "6c7e36a8779da91b13949963e77ced3cba19e92ac3c931a8b8deee92ab6e37c9",
+    "bytes": 2829106
+  },
+  {
+    "path": "references/01_M01_模特.jpg",
+    "sha256": "06255bfe9a6acec366abd09e256222c91cbc2e38bec127266c44ae7b6c8fedf1",
+    "bytes": 4292250
+  },
+  {
+    "path": "references/02_PF-PB_产品正背.jpg",
+    "sha256": "340bee3f24c6b82d972d7ae178bd26677c7ac8a72f9d1931f041e45de79a44ff",
+    "bytes": 11356618
+  },
+  {
+    "path": "references/03_O01_搭配.png",
+    "sha256": "c7977953f4a36397d6fc5029fc4f84ee0a080100584e2111757ac3c2f87ffe4d",
+    "bytes": 1270722
+  },
+  {
+    "path": "references/04_S01_场景.jpg",
+    "sha256": "8274f758849faae11aa8e3ffdf4f6d94673278a99ed3c1cc50bb31337e87599a",
+    "bytes": 658602
+  },
+  {
+    "path": "references/05_D01_领口.jpg",
+    "sha256": "ccd8b3dd231a202a39c2667f293a256db6aa5940e5a55f83254027f2889c4132",
+    "bytes": 3752129
+  },
+  {
+    "path": "references/06_D02_袖口.jpg",
+    "sha256": "fed48f4ccc1e9f910cfbab511ff6a56d4e68097782862ec6da2375b4210f25b6",
+    "bytes": 3578102
+  },
+  {
+    "path": "references/07_D03_下摆.jpg",
+    "sha256": "e2a66bba0d661afe9be1cc4475e501f0173a0aa0bb96f6d3c744dc61baecb487",
+    "bytes": 3294027
+  },
+  {
+    "path": "references/08_D04_面料.jpg",
+    "sha256": "946a371289636efd8fa7289a7b11f6922af6053b55b14373d4870429e743069f",
+    "bytes": 3853869
+  }
+]

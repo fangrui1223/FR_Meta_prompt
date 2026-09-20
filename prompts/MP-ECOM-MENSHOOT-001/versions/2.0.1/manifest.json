@@ -1,0 +1,184 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "2.0.1",
+  "status": "draft",
+  "created_at": "2026-09-20",
+  "parent_version": "2.0.0",
+  "title": {
+    "zh-CN": "四图男装拍摄：单张起步与一次样片确认",
+    "en-US": "Four-Reference Menswear Shoots: One Image First and One Sample Approval"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front_back_composite",
+      "styling",
+      "scene_light",
+      "user_declared_product_detail",
+      "approved_anchor_for_expansion",
+      "review_candidates_for_analysis_only"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "N=4+D actual declared originals; expansion appends approved A01 at N+1; no omission or reordering.",
+    "operations": [
+      "primary",
+      "direct_expansion",
+      "optional_review"
+    ],
+    "manual_operation_enum_required": false,
+    "human_approval_gates": [
+      "primary_sample"
+    ],
+    "product_truth_source": "original_product_images",
+    "product_archive_authority": "supporting_original_image_observations_only",
+    "fit_source": "human_approved_primary_sample",
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "actual_attachment_inventory_required": true,
+    "same_ordered_original_images_shared_with_reasoning_and_image_models": true,
+    "fixed_reference_interface": "fixed-reference-interface.json",
+    "fixed_main_reference_count": 4,
+    "optional_detail_default_count": 0,
+    "optional_detail_regions": "user_declared",
+    "optional_detail_declaration": "natural_language_image_index_and_region",
+    "approved_anchor_generation_index": "N+1",
+    "allow_gpt_original_reordering": false,
+    "allow_gpt_original_omission": false,
+    "simple_entry_default": true,
+    "entry": "complete_master + actual_images + natural_language_request + reusable_product_json_when_available",
+    "explicit_natural_language_approval_supported": true,
+    "implicit_approval_allowed": false,
+    "manual_batch_revision_candidate_approval_fields_required": false,
+    "legacy_structured_input_supported": false,
+    "legacy_product_facts_may_be_reverified_and_migrated": true,
+    "product_archive_does_not_replace_actual_attachments": true,
+    "missing_archive_with_complete_originals": "rebuild_in_same_call_disclose_lost_id_continuity",
+    "reference_inventory_change_policy": "reconcile_updated_originals_and_restart_primary_with_one_approval",
+    "backend_change_requires_expansion_validation": false,
+    "compatible_product_archive_input_versions": [
+      "2.0.0",
+      "2.0.1"
+    ],
+    "parent_archive_candidate_default_migration": "Set old archive count to1 unless the current user explicitly requests multiple candidates; retain supported product facts and their revision."
+  },
+  "output_contract": {
+    "format": "markdown_with_one_independent_product_json_block_and_individual_plain_text_shot_blocks",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 1,
+    "candidate_range": [
+      1,
+      3
+    ],
+    "primary_counts_as_deliverable_by_default": true,
+    "default_remaining_shots_after_primary_approval": 7,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "product_archive_schema": "product-archive.schema.json",
+    "product_archive_fields": [
+      "schema_version",
+      "prompt_reference",
+      "product_revision",
+      "generation_settings",
+      "source_images",
+      "product_observations",
+      "product_signature",
+      "must_preserve_feature_ids",
+      "wearing_constraints",
+      "product_fact_changes"
+    ],
+    "product_archive_copy_boundary": "one_complete_standalone_json_object",
+    "preserve_supported_product_facts_and_feature_ids": true,
+    "product_fact_changes_require_original_evidence": true,
+    "product_signature_required": true,
+    "per_shot_concrete_feature_carry_through_required": true,
+    "product_observations_required": true,
+    "product_fact_changes_required": true,
+    "original_image_recheck_required": true,
+    "per_shot_feature_checks_required": true,
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false,
+    "candidate_mode": "single_first_retry_on_demand_optional_explicit_multiple_candidates",
+    "allowed_executable_operations": [
+      "generate"
+    ],
+    "attach_all_user_declared_originals": true,
+    "primary_generation_input_count": "N",
+    "expansion_generation_input_count": "N+1",
+    "visual_uncertainty_blocks_generation": false,
+    "attachment_mapping_errors_block_generation": true,
+    "correction_mode": "regenerate",
+    "same_call_approval_and_direct_expansion": true,
+    "separate_expansion_validation_required": false,
+    "global_deduplication_guaranteed": false,
+    "automatic_platform_execution": false,
+    "automatic_external_persistence": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    ".gitattributes",
+    "fixed-reference-interface.json",
+    "iteration-evidence.md",
+    "next-turn.en-US.txt",
+    "next-turn.zh-CN.txt",
+    "product-archive.schema.json",
+    "quick-start.en-US.txt",
+    "quick-start.zh-CN.txt",
+    "runninghub-guide.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "templates.en-US.md",
+    "templates.zh-CN.md",
+    "test-protocol.en-US.md",
+    "test-protocol.zh-CN.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/review-index.json",
+    "evidence/1.2.0-seven-refs-repeat/检查报告.md",
+    "evidence/1.3.0-order-and-observation/checksums.json",
+    "evidence/1.3.0-order-and-observation/review-index.json",
+    "evidence/1.4.0-four-outputs/checksums.json",
+    "evidence/1.4.0-four-outputs/review-index.json"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Compatible patch: one image per shot by default; retry only as needed or request multiple candidates explicitly. Reuse2.0.0 product archives with automatic default-count migration. Draft, untested.",
+  "content_hashes": {
+    "zh-CN": "sha256:d75369a0707b106caf23d6af7ff2121b2732e4e09aba0278bc75c3a6f5e31866",
+    "en-US": "sha256:1ae0d2d39b7133ce56fd4e5db23d5bfbe608d4966072647a30e70031c4313262"
+  },
+  "iteration_record": {
+    "reason": "用户确认取消默认同词生成两次，改为先生成1张，满意直接确认，不满意再按需重试；本次是操作默认值调整，没有新增模型或视觉测试证据。",
+    "solved_issues": [
+      "中英文正文及元数据将每镜头默认候选数由2改为1，首次和续接模板、复制卡及RunningHub说明同步。",
+      "明确满意即可确认或收片；偶发画面问题可同词重试，商品结构误判先依据原图修正产品JSON和提示词，重试不新增目标镜头或重复档案。",
+      "旧2.0.0产品JSON迁入时自动更新引用并将旧默认候选数归一为1；保留有效商品事实、特征ID与未知项，不把设置迁移记作商品事实修订。",
+      "仅用户明确要求时保留2—3个候选；一次样片确认、直接扩展与产品JSON复用继续沿用。"
+    ],
+    "remaining_issues": [
+      "本版尚未执行真实GPT推理、RunningHub生图或稳定性测试；规则与文档检查不能证明视觉效果。",
+      "独立调用仍需带入完整母版、真实图片与产品JSON；已有商品误识别仍须根据原图纠正。"
+    ]
+  }
+}

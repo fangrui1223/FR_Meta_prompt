@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.0.1 — 2026-09-20 — draft
+
+用户确认将“默认同词生成两次”改为“先生成1张，满意即用，不满意再重试”。父版本2.0.0；没有新增模型或视觉测试证据。
+
+- 每镜头默认候选数改为1，主样片满意即可确认；扩展镜头同样单张起步。只有用户明确要求多候选时才使用2—3次独立生成。
+- 偶发画面问题可同词重试；原图支持的商品结构误判先修正产品JSON与相关提示词。重试不增加目标镜头数，不要求另建产品档案。
+- 支持沿用2.0.0产品JSON，核对原图后自动更新引用，并在无本轮多候选要求时将旧默认2归一为1。商品事实、有效特征ID与未知项保留；仅设置迁移不增加product_revision或商品事实变化记录。
+- 双语母版、首次/续接指令、复制卡、RunningHub说明、Schema默认值与复测清单同步；仍只确认一次主样片，直接扩展其余镜头。
+
+兼容性：parent_version=2.0.0；普通非资源型补丁草稿。产品档案字段、图片顺序和输出分块结构保持兼容；新输出引用更新为2.0.1。已有明确批准且参考设置未变的A01无需仅因升级而重做。2.0.0与历史证据保持原样；仍untested，不声称实际生图稳定性提高。
+
+English: Defaults to one image per shot, accepting satisfactory results immediately and retrying only as needed. Multiple candidates remain explicitly optional. Reuses2.0.0 archives after checking originals, updating references and resetting the old default count without changing supported product facts or their revision. Bilingual prompts and instructions are synchronized. Compatible patch draft; no model/platform or visual improvement claim.
+
 ## 2.0.0 — 2026-09-20 — draft
 
 用户实际操作中仍不清楚首次输入、完整JSON复制范围及候选取词位置，要求移除第二步验证，并确认保留第一次成功样片对应的产品JSON。父版本1.6.0；本次没有新增视觉测试证据。
