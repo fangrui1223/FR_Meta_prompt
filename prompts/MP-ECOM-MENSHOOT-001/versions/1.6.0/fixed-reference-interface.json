@@ -1,0 +1,92 @@
+{
+  "schema_version": 2,
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.6.0#zh-CN",
+  "interface_id": "MENSHOOT-FIXED-4-OPTIONAL-DETAILS",
+  "fixed_main_input_images": [
+    {
+      "index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light"
+      ]
+    }
+  ],
+  "optional_details": {
+    "start_index": 5,
+    "default_count": 0,
+    "roles": [
+      "product_detail"
+    ],
+    "declaration_field": "DETAIL_REFERENCE_NOTES",
+    "regions": "user_declared",
+    "filenames": "actual_uploaded_names",
+    "preserve_user_order": true,
+    "user_writes_product_structure_answers": false,
+    "manual_count_required": false
+  },
+  "original_count_formula": "N = 4 + actual declared detail count",
+  "allow_original_reordering": false,
+  "allow_gpt_original_omission": false,
+  "allow_composite_split": false,
+  "generation_profiles": [
+    {
+      "name": "primary",
+      "operation": "generate",
+      "input_count": "N",
+      "anchor_index": null
+    },
+    {
+      "name": "expansion",
+      "operation": "generate",
+      "input_count": "N+1",
+      "anchor_index": "N+1",
+      "anchor_role": "approved_anchor",
+      "requires_human_approval": true
+    }
+  ],
+  "analysis_only_nonoriginal_assets": [
+    "V01",
+    "review_candidates"
+  ],
+  "visual_uncertainty_blocks_generation": false,
+  "attachment_mapping_errors_block_generation": true,
+  "reference_inventory_change_policy": "Raise REVISION, reset both approvals, return to PLAN; preserve original evidence and previous results.",
+  "correction_policy": "regenerate; no executable edit or additional edit base",
+  "manual_reference_limit_required": false,
+  "manual_output_dimensions_required": false
+}

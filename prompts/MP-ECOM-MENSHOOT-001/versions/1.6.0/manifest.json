@@ -1,0 +1,212 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "1.6.0",
+  "status": "draft",
+  "created_at": "2026-09-20",
+  "parent_version": "1.5.0",
+  "title": {
+    "zh-CN": "四图男装拍摄：简短操作与独立调用续接",
+    "en-US": "Four-Reference Menswear Shoots with Short Operations and Stateless Resume"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front_back_composite",
+      "styling",
+      "scene_light",
+      "user_declared_product_detail",
+      "approved_anchor_for_expansion",
+      "validation_and_candidates_for_analysis_only"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "N=4+D actual user-declared originals; expansion appends approved A01 at N+1; no GPT selection, omission or reordering.",
+    "batch_identity": [
+      "BATCH_ID",
+      "REVISION"
+    ],
+    "stages": [
+      "PLAN",
+      "EXPAND",
+      "REVIEW"
+    ],
+    "expansion_modes": [
+      "VERIFY",
+      "BATCH"
+    ],
+    "human_approval_gates": [
+      "primary_sample",
+      "expansion_validation"
+    ],
+    "product_truth_source": "original_product_images",
+    "fit_source": "human_approved_primary_sample",
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "product_geometry_extracted_from_current_images": true,
+    "actual_attachment_inventory_required": true,
+    "same_ordered_original_images_shared_with_reasoning_and_image_models": true,
+    "fixed_reference_interface": "fixed-reference-interface.json",
+    "fixed_main_reference_count": 4,
+    "optional_detail_default_count": 0,
+    "optional_detail_regions": "user_declared",
+    "optional_detail_declaration": "DETAIL_REFERENCE_NOTES",
+    "optional_detail_filenames": "actual_uploaded_names",
+    "approved_anchor_generation_index": "N+1",
+    "allow_gpt_original_reordering": false,
+    "allow_gpt_original_omission": false,
+    "validation_and_candidates_are_analysis_only": true,
+    "reference_inventory_change_requires_new_revision": true,
+    "simple_entry_fields": [
+      "OPERATION",
+      "RESUME_PACKET"
+    ],
+    "simple_entry_default": true,
+    "legacy_structured_input_supported": true,
+    "legacy_previous_output_versions": [
+      "1.5.0"
+    ],
+    "explicit_natural_language_approval_supported": true,
+    "automatic_batch_revision_and_stage": true,
+    "implicit_approval_allowed": false,
+    "resume_protocol": "MENSHOOT-RESUME/1",
+    "resume_packet_does_not_replace_actual_attachments": true
+  },
+  "output_contract": {
+    "format": "single_json_object",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 2,
+    "primary_candidate_range": [
+      2,
+      3
+    ],
+    "primary_and_validation_may_count_as_deliverables": true,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "product_signature_required": true,
+    "per_shot_must_preserve_feature_ids_required": true,
+    "required_image_parameters": [
+      "backend",
+      "outputs_per_call"
+    ],
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false,
+    "product_observations_required": true,
+    "product_fact_changes_required": true,
+    "original_image_recheck_required": true,
+    "per_task_feature_checks_required": true,
+    "candidates_per_task": 1,
+    "default_candidate_mode": "repeat",
+    "candidate_modes": [
+      "repeat",
+      "planned_variation"
+    ],
+    "fixed_product_field_paths": [
+      "batch_lock.product_observations",
+      "batch_lock.product_signature",
+      "batch_lock.product_fact_changes"
+    ],
+    "allowed_executable_operations": [
+      "generate"
+    ],
+    "attach_all_user_declared_originals": true,
+    "primary_generation_input_count": "N",
+    "expansion_generation_input_count": "N+1",
+    "visual_uncertainty_blocks_generation": false,
+    "attachment_mapping_errors_block_generation": true,
+    "source_image_recheck_uncertain_allows_ready": true,
+    "shot_evidence_states": [
+      "sufficient",
+      "limited"
+    ],
+    "correction_mode": "regenerate",
+    "asset_generation_index_field": "generation_reference_index",
+    "additional_top_level_fields": [
+      "operator_summary",
+      "resume_packet"
+    ],
+    "resume_packet_schema": "resume-packet.schema.json",
+    "resume_packet_recursive": false,
+    "same_call_approval_and_continuation": true,
+    "pending_task_reuse_on_duplicate_approval": true,
+    "global_deduplication_guaranteed": false,
+    "automatic_platform_execution": false,
+    "automatic_external_persistence": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "batch-template.json",
+    "continuation-template.json",
+    "validation-approval-template.json",
+    "review-template.json",
+    "templates.zh-CN.md",
+    "templates.en-US.md",
+    "runninghub-guide.zh-CN.md",
+    "runninghub-guide.en-US.md",
+    "iteration-evidence.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json",
+    "test-protocol.zh-CN.md",
+    "test-protocol.en-US.md",
+    "evidence/1.2.0-seven-refs-repeat/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/review-index.json",
+    "evidence/1.2.0-seven-refs-repeat/检查报告.md",
+    "fixed-reference-interface.json",
+    "evidence/1.3.0-order-and-observation/checksums.json",
+    "evidence/1.3.0-order-and-observation/review-index.json",
+    "evidence/1.4.0-four-outputs/checksums.json",
+    "evidence/1.4.0-four-outputs/review-index.json",
+    "quick-start.zh-CN.txt",
+    "quick-start.en-US.txt",
+    "next-turn.zh-CN.txt",
+    "next-turn.en-US.txt",
+    "quick-start-template.json",
+    "resume-turn-template.json",
+    "resume-packet.schema.json",
+    ".gitattributes"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Compatible short-operation/resume inputs; explicit human approvals advance within one call. Complete nonrecursive state, operator summary and automatic revision/acceptance bookkeeping. Legacy fields and image gates retained. Draft, untested.",
+  "content_hashes": {
+    "zh-CN": "sha256:e6edb0c61abe47b88ecff30297178564104b2393f0640ba3864bb537db6bcd98",
+    "en-US": "sha256:8bdaf696ff0dbbe6d3e2d6d28278313dea1fbb2085c428a3d0ad08f40cf1b815"
+  },
+  "iteration_record": {
+    "reason": "用户明确每阶段在RunningHub新调用、手工粘贴前序输出，随后确认执行1.5.0结构分析中的减负方案；本次依据已确认工作方式与模板结构，不涉及新增视觉评估。",
+    "solved_issues": [
+      "双语规则新增OPERATION/RESUME_PACKET入口，明确由流程维护批次、修订、阶段和批准，用户无需重复编辑元数据。",
+      "明确人工批准并继续时同轮输出下一阶段任务；只批准、含糊表态、空输入分别处理，保留原有两道批准。",
+      "新增非递归完整续接包、操作摘要、候选映射与去重任务模板，补齐独立调用的状态传递契约。",
+      "规定补图一次修订、换A01或后端验证失效、重复批准复用任务及已收镜头自动派生，防止空表重置决定。",
+      "提供双语首次与续接模板、RunningHub说明、结构Schema和复测矩阵；原结构化输入与关键输出路径继续保留。"
+    ],
+    "remaining_issues": [
+      "尚未执行真实推理、生图或RunningHub工作流测试；自然语言路由、续接稳定性和视觉质量待验证。",
+      "未接入自动工作流时，续接包复制、真实图片连接、生图执行和结果保存仍需人工操作。",
+      "模型不能仅凭文件名恢复候选映射或确认实际后端；缺少真实对应或配置变更信息时仍需用户补充。",
+      "过期续接包不能反映外部进度，纯提示词不保证全局去重、ID全局唯一或平台执行回执。",
+      "新增输出键属于兼容扩展，但拒绝未知键的严格消费者需要同步允许operator_summary和resume_packet。"
+    ]
+  }
+}

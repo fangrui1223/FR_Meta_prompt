@@ -1,5 +1,20 @@
 # Changelog
 
+## 1.6.0 — 2026-09-20 — draft
+
+用户确认在RunningHub每阶段重新调用并手工粘贴前序输出，批准执行结构分析中的减负方案。父版本为1.5.0，本次未新增视觉测试证据。
+
+- 兼容新增OPERATION/RESUME_PACKET入口，用户只表达本轮选择与要求，流程维护批次、修订、阶段和批准字段。
+- 明确人工“批准并继续”在同一次调用记录并转换阶段；只批准、含糊表态、空输入分开处理，保留两道批准门槛。
+- 新增完整非递归续接包、候选台账、去重任务模板和操作摘要；实际附件仍逐轮核对，旧文件名不冒充图片。
+- 补图一次原子修订；换A01/后端使旧验证失效；收片按当前有效人工决定派生；重复批准复用待执行任务。
+- 新增双语首次/续接文本模板与JSON入口、续接包结构定义，更新RunningHub说明和复测矩阵；保留原四个结构化模板供旧接入方使用。
+
+兼容性：parent_version=1.5.0，普通非资源型草稿。旧输入及batch_lock.product_*等输出路径保留，新增顶层operator_summary和resume_packet，采用minor版本；严格拒绝额外输出键的接入方需要允许新增字段。新续接包协议MENSHOOT-RESUME/1；旧版前序输出可经兼容入口导入，不能把未知来源包静默迁移。提示词不提供平台自动执行、自动保存或全局去重能力；本版仍untested，不声称商品视觉问题已修复。
+
+English: Adds compatible short-operation/resume inputs for independent RunningHub calls, explicit human-approval conversion and same-call continuation, complete snapshots and operator summaries. Retains original fields, approval gates and image ordering. New output keys require allowance in strict consumers. Draft only; no model, platform or visual performance claim.
+
+
 ## 1.5.0 — 2026-09-18 — draft
 
 用户确认固定前四张、细节按需自由添加及声明用途；先出候选，局部不清不强制补图；补细节后重新生成；确认样片始终追加末尾。

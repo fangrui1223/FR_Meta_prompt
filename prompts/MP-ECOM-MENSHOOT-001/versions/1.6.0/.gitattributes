@@ -1,0 +1,2 @@
+# Preserve the exact bytes of inherited historical evidence.
+evidence/** -text whitespace=cr-at-eol

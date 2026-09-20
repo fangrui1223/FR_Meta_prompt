@@ -1,0 +1,7 @@
+RESUME_PACKET:
+[Paste the previous complete resume_packet JSON object, not the whole response]
+
+OPERATION:
+[Enter the current operation, e.g. Approve primary candidate 2 as A01 and continue to validation]
+
+[Connect actual images separately. Explicitly report added details or a model change. Replace these bracketed instructions.]

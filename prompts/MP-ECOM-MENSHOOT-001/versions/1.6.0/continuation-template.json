@@ -1,0 +1,53 @@
+{
+  "BATCH_ID": "",
+  "REVISION": 1,
+  "STAGE": "EXPAND",
+  "MODE": "VERIFY",
+  "OUTPUT_LANGUAGE": "zh-CN",
+  "TARGET_COUNT": 8,
+  "IMAGE_BACKEND": "unknown",
+  "ASSETS": [
+    {
+      "asset_id": "M01",
+      "filename": "01_M01_模特.jpg",
+      "role": "model_identity"
+    },
+    {
+      "asset_id": "PF",
+      "filename": "02_PF-PB_产品正背.jpg",
+      "role": "product_front"
+    },
+    {
+      "asset_id": "PB",
+      "filename": "02_PF-PB_产品正背.jpg",
+      "role": "product_back"
+    },
+    {
+      "asset_id": "O01",
+      "filename": "03_O01_搭配.png",
+      "role": "styling"
+    },
+    {
+      "asset_id": "S01",
+      "filename": "04_S01_场景.jpg",
+      "role": "scene_light"
+    }
+  ],
+  "APPROVALS": {
+    "anchor": {
+      "decision": "pending",
+      "batch_id": "",
+      "revision": 1,
+      "candidate_id": "",
+      "asset_id": "A01",
+      "shot_id": "01",
+      "deliverable": true,
+      "human_note": "",
+      "backend": "unknown"
+    },
+    "validation": null
+  },
+  "accepted_shot_ids": [],
+  "PREVIOUS_STAGE_OUTPUT": null,
+  "DETAIL_REFERENCE_NOTES": ""
+}

@@ -1,0 +1,680 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:fr-meta-prompt:menshoot:1.6.0:resume-packet",
+  "title": "MENSHOOT 1.6.0 generated resume packet",
+  "description": "Shape only; not proof of actual attachments, human authorization, correct transitions or platform execution. Not a user-fillable template.",
+  "type": "object",
+  "properties": {
+    "protocol": {
+      "const": "MENSHOOT-RESUME/1"
+    },
+    "prompt_reference": {
+      "type": "string",
+      "pattern": "^MP-ECOM-MENSHOOT-001@1\\.6\\.0#(zh-CN|en-US)$"
+    },
+    "batch_id": {
+      "type": "string",
+      "minLength": 1
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "state_seq": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "config": {
+      "type": "object",
+      "properties": {
+        "output_language": {
+          "type": "string"
+        },
+        "target_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "image_backend": {
+          "type": "string"
+        },
+        "backend_basis": {
+          "enum": [
+            "user_confirmed_config",
+            "actual_run_metadata",
+            "unknown"
+          ]
+        },
+        "user_requirements": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "output_language",
+        "target_count",
+        "image_backend",
+        "backend_basis",
+        "user_requirements"
+      ],
+      "additionalProperties": false
+    },
+    "reference_inventory": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "index": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "filename": {
+            "type": "string"
+          },
+          "asset_ids": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "roles": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          }
+        },
+        "required": [
+          "index",
+          "filename",
+          "asset_ids",
+          "roles"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "detail_reference_notes": {
+      "type": "string"
+    },
+    "batch_lock": {
+      "type": "object",
+      "properties": {
+        "product_observations": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "product_signature": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        },
+        "product_fact_changes": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      },
+      "required": [
+        "product_observations",
+        "product_signature",
+        "product_fact_changes"
+      ],
+      "additionalProperties": true
+    },
+    "shot_plan": {
+      "type": "array",
+      "items": {
+        "type": "object"
+      }
+    },
+    "approvals": {
+      "type": "object",
+      "properties": {
+        "anchor": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "const": "approved"
+                },
+                "batch_id": {
+                  "type": "string"
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "asset_id": {
+                  "type": "string"
+                },
+                "shot_id": {
+                  "type": "string"
+                },
+                "deliverable": {
+                  "type": "boolean"
+                },
+                "human_note": {
+                  "type": "string"
+                },
+                "backend": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "object",
+                  "properties": {
+                    "user_text": {
+                      "type": "string"
+                    },
+                    "candidate_binding": {
+                      "type": "string"
+                    },
+                    "backend_basis": {
+                      "enum": [
+                        "user_confirmed_config",
+                        "actual_run_metadata"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "user_text",
+                    "candidate_binding",
+                    "backend_basis"
+                  ],
+                  "additionalProperties": false
+                }
+              },
+              "required": [
+                "decision",
+                "batch_id",
+                "revision",
+                "candidate_id",
+                "asset_id",
+                "shot_id",
+                "deliverable",
+                "human_note",
+                "backend",
+                "evidence"
+              ],
+              "additionalProperties": true
+            }
+          ]
+        },
+        "validation": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "decision": {
+                  "const": "approved"
+                },
+                "batch_id": {
+                  "type": "string"
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "candidate_id": {
+                  "type": "string"
+                },
+                "asset_id": {
+                  "type": "string"
+                },
+                "shot_id": {
+                  "type": "string"
+                },
+                "deliverable": {
+                  "type": "boolean"
+                },
+                "human_note": {
+                  "type": "string"
+                },
+                "backend": {
+                  "type": "string"
+                },
+                "evidence": {
+                  "type": "object",
+                  "properties": {
+                    "user_text": {
+                      "type": "string"
+                    },
+                    "candidate_binding": {
+                      "type": "string"
+                    },
+                    "backend_basis": {
+                      "enum": [
+                        "user_confirmed_config",
+                        "actual_run_metadata"
+                      ]
+                    }
+                  },
+                  "required": [
+                    "user_text",
+                    "candidate_binding",
+                    "backend_basis"
+                  ],
+                  "additionalProperties": false
+                },
+                "validated_anchor_candidate_id": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "decision",
+                "batch_id",
+                "revision",
+                "candidate_id",
+                "asset_id",
+                "shot_id",
+                "deliverable",
+                "human_note",
+                "backend",
+                "evidence",
+                "validated_anchor_candidate_id"
+              ],
+              "additionalProperties": true
+            }
+          ]
+        }
+      },
+      "required": [
+        "anchor",
+        "validation"
+      ],
+      "additionalProperties": false
+    },
+    "approval_history": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "approval": {
+            "type": "object"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "approval",
+          "reason"
+        ],
+        "additionalProperties": true
+      }
+    },
+    "sample_bindings": {
+      "type": "object",
+      "properties": {
+        "A01": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "candidate_id": {
+                  "type": "string"
+                },
+                "filename": {
+                  "type": "string"
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "backend": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "candidate_id",
+                "filename",
+                "revision",
+                "backend"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        },
+        "V01": {
+          "anyOf": [
+            {
+              "type": "null"
+            },
+            {
+              "type": "object",
+              "properties": {
+                "candidate_id": {
+                  "type": "string"
+                },
+                "filename": {
+                  "type": "string"
+                },
+                "revision": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "backend": {
+                  "type": "string"
+                }
+              },
+              "required": [
+                "candidate_id",
+                "filename",
+                "revision",
+                "backend"
+              ],
+              "additionalProperties": false
+            }
+          ]
+        }
+      },
+      "required": [
+        "A01",
+        "V01"
+      ],
+      "additionalProperties": false
+    },
+    "candidate_ledger": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "candidate_id": {
+            "type": "string"
+          },
+          "display_id": {
+            "type": "string"
+          },
+          "task_id": {
+            "type": "string"
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "revision": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "template_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "repeat_of_task_id": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "result_filename": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "generation_status": {
+            "enum": [
+              "not_generated",
+              "generated",
+              "generation_failed"
+            ]
+          },
+          "human_decision": {
+            "enum": [
+              "pending",
+              "accepted",
+              "rejected_output"
+            ]
+          },
+          "deliverable": {
+            "type": "boolean"
+          },
+          "needs_recheck": {
+            "type": "boolean"
+          },
+          "backend": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "candidate_id",
+          "display_id",
+          "task_id",
+          "shot_id",
+          "revision",
+          "template_id",
+          "repeat_of_task_id",
+          "result_filename",
+          "generation_status",
+          "human_decision",
+          "deliverable",
+          "needs_recheck",
+          "backend"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "accepted_shot_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "generation_templates": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "template_id": {
+            "type": "string"
+          },
+          "prompt": {
+            "type": "string"
+          },
+          "input_images": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "index": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "filename": {
+                  "type": "string"
+                },
+                "asset_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "roles": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                }
+              },
+              "required": [
+                "index",
+                "filename",
+                "asset_ids",
+                "roles"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "backend": {
+                "type": "string"
+              },
+              "outputs_per_call": {
+                "const": 1
+              }
+            },
+            "required": [
+              "backend",
+              "outputs_per_call"
+            ],
+            "additionalProperties": true
+          },
+          "shot_id": {
+            "type": "string"
+          },
+          "candidate_mode": {
+            "enum": [
+              "repeat",
+              "planned_variation"
+            ]
+          },
+          "variation_note": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "source_image_recheck": {
+            "type": "object"
+          },
+          "feature_checks": {
+            "type": "array",
+            "items": {
+              "type": "object"
+            }
+          }
+        },
+        "required": [
+          "template_id",
+          "prompt",
+          "input_images",
+          "parameters",
+          "shot_id",
+          "candidate_mode",
+          "variation_note",
+          "source_image_recheck",
+          "feature_checks"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pending_task_ids": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      }
+    },
+    "workflow": {
+      "type": "object",
+      "properties": {
+        "stage": {
+          "enum": [
+            "PLAN",
+            "EXPAND",
+            "REVIEW"
+          ]
+        },
+        "mode": {
+          "enum": [
+            null,
+            "VERIFY",
+            "BATCH"
+          ]
+        },
+        "phase_status": {
+          "enum": [
+            "awaiting_assets",
+            "awaiting_anchor_approval",
+            "awaiting_validation_approval",
+            "ready_for_batch",
+            "review_complete"
+          ]
+        },
+        "operation_log": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "input_state_seq": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 1
+              },
+              "operation_text": {
+                "type": "string"
+              },
+              "action": {
+                "type": "string"
+              },
+              "affected_candidate_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                }
+              },
+              "result_state_seq": {
+                "type": "integer",
+                "minimum": 1
+              }
+            },
+            "required": [
+              "input_state_seq",
+              "operation_text",
+              "action",
+              "affected_candidate_ids",
+              "result_state_seq"
+            ],
+            "additionalProperties": false
+          }
+        }
+      },
+      "required": [
+        "stage",
+        "mode",
+        "phase_status",
+        "operation_log"
+      ],
+      "additionalProperties": false
+    }
+  },
+  "required": [
+    "protocol",
+    "prompt_reference",
+    "batch_id",
+    "revision",
+    "state_seq",
+    "config",
+    "reference_inventory",
+    "detail_reference_notes",
+    "batch_lock",
+    "shot_plan",
+    "approvals",
+    "approval_history",
+    "sample_bindings",
+    "candidate_ledger",
+    "accepted_shot_ids",
+    "generation_templates",
+    "pending_task_ids",
+    "workflow"
+  ],
+  "additionalProperties": false
+}

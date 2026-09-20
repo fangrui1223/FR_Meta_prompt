@@ -1,0 +1,5 @@
+OPERATION: Start a new batch
+IMAGE_BACKEND: [Enter the actual image-node model]
+USER_REQUIREMENTS: [Optional; defaults are eight images and zh-CN output]
+DETAIL_REFERENCE_NOTES:
+[Optional; use actual positions, e.g. Image5: neckline detail]

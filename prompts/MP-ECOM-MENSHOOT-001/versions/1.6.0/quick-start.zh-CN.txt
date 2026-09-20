@@ -1,0 +1,5 @@
+OPERATION: 开始新批次
+IMAGE_BACKEND: [填写生图节点实际模型名称]
+USER_REQUIREMENTS: [可留空；默认8张、中文]
+DETAIL_REFERENCE_NOTES:
+[无细节可留空；有则按实际图号填写，例如：图5：领口细节]
