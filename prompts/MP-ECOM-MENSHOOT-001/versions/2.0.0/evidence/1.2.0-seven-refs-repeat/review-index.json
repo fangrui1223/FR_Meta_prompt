@@ -1,0 +1,44 @@
+{
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.2.0#zh-CN",
+  "batch_id": "SHOOT-20260918-001",
+  "revision": 2,
+  "stage": "PLAN",
+  "shot_id": "01",
+  "actual_prompt_task_id": "SHOOT-20260918-001-R2-01-B",
+  "actual_prompt_match": "Matches saved text after decoding literal newline escapes",
+  "image_reference_order_confirmed_by": "user",
+  "image_reference_roles": [
+    "model",
+    "product_front_and_back",
+    "styling",
+    "scene",
+    "collar",
+    "hem",
+    "fabric"
+  ],
+  "files": [
+    {
+      "file": "source/01.jpg",
+      "repeat_index": 1,
+      "prompt_source_task": "SHOOT-20260918-001-R2-01-B",
+      "generation_status": "generated",
+      "ai_product_finding": "visible collar structure does not match original",
+      "ai_recommendation": "do_not_approve_anchor",
+      "human_approval": null
+    },
+    {
+      "file": "source/02.jpg",
+      "repeat_index": 2,
+      "prompt_source_task": "SHOOT-20260918-001-R2-01-B",
+      "generation_status": "generated",
+      "ai_product_finding": "visible collar structure does not match original",
+      "ai_recommendation": "do_not_approve_anchor",
+      "human_approval": null
+    }
+  ],
+  "distinct_shots_generated": 1,
+  "images_reviewed": 2,
+  "stability_conclusion": "The same collar failure recurred in both observed results; no population success rate or full-set stability claim.",
+  "formal_run_reference": null,
+  "meta_prompt_modified": false
+}

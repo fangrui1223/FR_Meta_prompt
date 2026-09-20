@@ -1,5 +1,19 @@
 # Changelog
 
+## 2.0.0 — 2026-09-20 — draft
+
+用户实际操作中仍不清楚首次输入、完整JSON复制范围及候选取词位置，要求移除第二步验证，并确认保留第一次成功样片对应的产品JSON。父版本1.6.0；本次没有新增视觉测试证据。
+
+- 只保留一次主样片人工确认；选定A01并要求继续后，同一次调用直接输出剩余镜头。默认8张含主样片，因此新增02—08共7张，02是普通交付镜头。
+- 移除扩展验证阶段、第二样片批准、日常批次/修订/候选ID/批准表/续接台账；自然语言说明当前动作与实际选图即可。
+- 产品档案作为独立完整JSON块输出，保留原图支持的观察、特征、未知项、来源与少量设置；后续保持有效事实，只有证据支持才纠错并记录变更。
+- 每镜头输出自包含text块，相关商品几何必须写入生图词；默认同块词独立运行2次，每次1张，用户不再查找R1-01-1/R1-01-2。
+- 同步双语母版、首次/续接指令、逐步复制卡、RunningHub说明、档案Schema与复测清单；完整原图顺序、末尾A01和原图优先规则保留。
+
+兼容性：parent_version=1.6.0，普通非资源型双语草稿。不再输出single_json_object、batch_lock嵌套产品路径或MENSHOOT-RESUME/1续接包，旧结构化输入/自动解析接入需迁移，因此采用major版本2.0.0。旧输出只能作为可由实际原图核对的迁移资料，不能直接继承旧批准。换后端不插入第二验证；参考设置改变需要重做主样片。原版本和历史证据保持不变；新版本untested，不声称提高了商品视觉稳定性。
+
+English: Breaking change from1.6.0. One primary-sample approval leads directly to the remaining shots; no separate expansion validation or second approval. Replaces nested full-response JSON and resume ledgers with a compact, independently copyable product archive and self-contained per-shot text blocks. Preserves original-image authority, supported facts/IDs, evidence-based corrections, all-original ordering and A01 last. Legacy consumers must migrate. Bilingual draft only; no model/platform or visual consistency improvement has been demonstrated.
+
 ## 1.6.0 — 2026-09-20 — draft
 
 用户确认在RunningHub每阶段重新调用并手工粘贴前序输出，批准执行结构分析中的减负方案。父版本为1.5.0，本次未新增视觉测试证据。

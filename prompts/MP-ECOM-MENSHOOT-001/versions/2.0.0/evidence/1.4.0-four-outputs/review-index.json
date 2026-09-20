@@ -1,0 +1,30 @@
+{
+  "evidence_type": "user_supplied_outputs_for_prompt_iteration",
+  "tested_prompt_reference": "MP-ECOM-MENSHOOT-001@1.4.0#zh-CN",
+  "new_prompt_reference": "MP-ECOM-MENSHOOT-001@1.5.0#zh-CN",
+  "registered_case_reference": null,
+  "registered_run_id": null,
+  "raw_outputs": [
+    "source/1.txt",
+    "source/2.txt",
+    "source/3.txt",
+    "source/4.txt"
+  ],
+  "existing_images": [
+    "source/01.jpg",
+    "source/02.jpg"
+  ],
+  "reasoning_models_for_all_four": "not_fully_recorded",
+  "four_way_image_comparison_available": false,
+  "user_qualitative_feedback": "本轮领口仍有问题",
+  "observed_issues": [
+    "local geometry generalized into ordinary category wording",
+    "unsupported component and construction interpretations",
+    "unsupported precise measurements or directional claims",
+    "self-check pass does not establish visual correctness"
+  ],
+  "human_numeric_scores": null,
+  "stability": "not_assessed",
+  "new_version_model_test_status": "untested",
+  "scope": "User-confirmed four-main-plus-optional-detail interface, uncertainty-aware generation and append-last anchor. No prefilled current-product answers."
+}
