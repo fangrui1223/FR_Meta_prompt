@@ -1,0 +1,7 @@
+The last generation reference is the primary sample I selected and approved. Use it as A01.
+Reuse the product JSON pasted below. Current actual product originals remain authoritative; correct product facts only with clear supporting evidence.
+Keep this sample's identity rendering, clearly visible top fit, baseline wearing state and narrative character. Product regions hidden, defocused or motion-blurred in A01 continue to defer to Image2 and actual detail originals. Reconfirm Image4's narrative master and use one narrative world plus a weak narrative rhythm. Apply the expansion-only body-proportion rules. Decide whether A01 is already narratively clear and dynamically ensure at least two such frames across the eight-shot set without turning them into catalog images. Directly return independent prompts for shots02–08, seven shots.
+Use every original reference for each shot and append A01 last. Do not add an expansion-validation image or another validation approval.
+Start with one image per shot, without preset repeat generation; retry only if needed.
+Return the complete product JSON again so I can retain it.
+Keep every image prompt limited to visual content; include no model or platform name.

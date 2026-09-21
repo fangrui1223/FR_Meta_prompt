@@ -1,0 +1,67 @@
+[
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\01.jpg",
+    "path": "source/01.jpg",
+    "sha256": "8318749308c3037b15ae73c5ca23f9af8a0a23c6b7b2251ee06261662d647266"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\02.jpg",
+    "path": "source/02.jpg",
+    "sha256": "7af7d5a1c6ddc6eb9596aa19a9d7225391a8e170a75a667154eadee0e25bb949"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\1.txt",
+    "path": "source/1.txt",
+    "sha256": "78a0363dfd366ce633b4b965561b1512a45bf09a89286456ca4ec1030d1bed5f"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\2.txt",
+    "path": "source/2.txt",
+    "sha256": "210edfbc9658820754bbc8a48fc0c0dd902c79242d654d6d318a87ed20e0d7e0"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\3.txt",
+    "path": "source/3.txt",
+    "sha256": "ec32bf851e528342bd0606bdeb23bc013acfd8680998747130dae5cb3babc588"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\02_GPT输出\\4.txt",
+    "path": "source/4.txt",
+    "sha256": "db0c08440880bb69fddc903f15d493c94bd5aaa77ce0da0581c522930e6d958c"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\01_M01_模特.jpg",
+    "path": "references/01_M01_模特.jpg",
+    "sha256": "06255bfe9a6acec366abd09e256222c91cbc2e38bec127266c44ae7b6c8fedf1"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\02_PF-PB_产品正背.jpg",
+    "path": "references/02_PF-PB_产品正背.jpg",
+    "sha256": "340bee3f24c6b82d972d7ae178bd26677c7ac8a72f9d1931f041e45de79a44ff"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\03_O01_搭配.png",
+    "path": "references/03_O01_搭配.png",
+    "sha256": "c7977953f4a36397d6fc5029fc4f84ee0a080100584e2111757ac3c2f87ffe4d"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\04_S01_场景.jpg",
+    "path": "references/04_S01_场景.jpg",
+    "sha256": "8274f758849faae11aa8e3ffdf4f6d94673278a99ed3c1cc50bb31337e87599a"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\05_D01_领口.jpg",
+    "path": "references/05_D01_领口.jpg",
+    "sha256": "ccd8b3dd231a202a39c2667f293a256db6aa5940e5a55f83254027f2889c4132"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\06_D02_下摆.jpg",
+    "path": "references/06_D02_下摆.jpg",
+    "sha256": "e2a66bba0d661afe9be1cc4475e501f0173a0aa0bb96f6d3c744dc61baecb487"
+  },
+  {
+    "source": "C:\\Users\\fangr\\Pictures\\AI-测试区\\09.18测试\\_流程测试包_SHOOT-20260918-001\\_1.4.0固定七图复测包\\01_上传参考图\\07_D03_面料.jpg",
+    "path": "references/07_D03_面料.jpg",
+    "sha256": "946a371289636efd8fa7289a7b11f6922af6053b55b14373d4870429e743069f"
+  }
+]
