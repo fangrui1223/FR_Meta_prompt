@@ -1,0 +1,165 @@
+{
+  "schema_version": 5,
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@5.0.0#zh-CN",
+  "interface_id": "MENSHOOT-FIXED-5-BATCH-ARCHIVE",
+  "fixed_main_input_images": [
+    {
+      "index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light",
+        "primary_shot_blueprint",
+        "narrative_master",
+        "scene_continuity_source"
+      ]
+    }
+  ],
+  "filename_policy": "examples_only_record_actual_uploaded_names_no_renaming",
+  "optional_details": {
+    "start_index": 5,
+    "default_count": 0,
+    "roles": [
+      "product_detail"
+    ],
+    "declaration": "natural_language_actual_index_region_with_explicit_inspection_focus_or_asserted_product_fact_labels",
+    "regions": "user_declared",
+    "filenames": "actual_uploaded_names",
+    "preserve_user_order": true,
+    "user_writes_product_structure_answers": true,
+    "manual_count_required": false,
+    "authority_labels": {
+      "inspection_focus": [
+        "检查重点",
+        "Inspection focus"
+      ],
+      "asserted_product_fact": [
+        "人工商品事实",
+        "Asserted product fact"
+      ]
+    },
+    "unlabeled_detail_text_defaults_to": "inspection_focus",
+    "reasoning_model_may_infer_authority_from_tone": false
+  },
+  "original_count_formula": "N = 4 + actual declared detail count",
+  "allow_original_reordering": false,
+  "allow_reasoning_model_original_omission": false,
+  "allow_composite_split": false,
+  "generation_profiles": [
+    {
+      "name": "primary",
+      "operation": "generate",
+      "input_count": "N",
+      "anchor_index": null,
+      "shot_blueprint_source": 4,
+      "body_proportion_policy": "shared_8.3_to_8.6_head_physique_applies_to_shot01_while_image4_camera_pose_crop_and_overall_occupancy_remain",
+      "canvas_policy": "orientation_aspect_ratio_and_dimensions_are_user_controlled_externally",
+      "full_body_headroom_policy": "image4_for_primary_no_15_to_20_percent_override"
+    },
+    {
+      "name": "direct_expansion",
+      "operation": "generate",
+      "input_count": "N+1",
+      "anchor_index": "N+1",
+      "anchor_role": "approved_anchor",
+      "requires_human_approval": true,
+      "narrative_master_source": 4,
+      "narrative_continuity": "same_world_with_weak_rhythm_not_strict_storyboard",
+      "minimum_narratively_clear_frames_in_default_set": 2,
+      "approved_primary_counts_when_clear": true,
+      "canonical_product_core_verbatim_required": true,
+      "scene_continuity_policy": "repeat_scene_identity_core_then_add_shot_specific_variation_with_adjacent_space_and_small_temporal_light_progression",
+      "coverage_table_required": true
+    }
+  ],
+  "human_approval_gates": [
+    "primary_sample"
+  ],
+  "analysis_only_nonoriginal_assets": [
+    "review_candidates"
+  ],
+  "visual_uncertainty_blocks_generation": false,
+  "attachment_mapping_errors_block_generation": true,
+  "reference_inventory_change_policy": "Reconcile every change. Replacing model/product/styling/scene baselines restarts primary. Adding detail images, inspection focuses or asserted product facts does not automatically redo A01: continue when the affected area is hidden, unreadable or consistent; pause affected shots on a clear visible conflict.",
+  "correction_policy": "regenerate; no executable edit or additional edit base",
+  "manual_reference_limit_required": false,
+  "manual_output_dimensions_required": false,
+  "primary_replication": {
+    "hard_constraints": [
+      "camera_viewpoint_and_perspective",
+      "normalized_subject_center_and_overall_occupancy",
+      "body_joints_and_pose",
+      "crop_and_occlusion",
+      "setting_structure_and_object_relationships",
+      "light_and_shadow_placement"
+    ],
+    "replacement_roles": [
+      "model_identity_from_image1",
+      "product_from_image2_and_details",
+      "styling_from_image3"
+    ],
+    "excluded_overlays": [
+      "text",
+      "branding",
+      "watermarks",
+      "graphic_layout"
+    ],
+    "allow_true_garment_silhouette_difference": true,
+    "pixel_identity_guaranteed": false,
+    "body_proportion_override": "shared_batch_physique_overrides_image4_original_person_body_type"
+  },
+  "expansion_narrative": {
+    "derive_from_observable_image4_evidence": true,
+    "allow_supported_motion_blur_defocus_occlusion_and_unconventional_composition": true,
+    "fixed_relaxed_menswear_style": false,
+    "adjacent_space_only": false,
+    "strict_chronological_storyboard": false,
+    "scene_identity_core_required": true,
+    "allowed_scene_extension": "adjacent_or_extended_regions_consistent_with_image4_architecture_materials_vegetation_scale_and_light_logic",
+    "slight_temporal_light_progression_allowed": true,
+    "abrupt_day_night_weather_or_location_jump_allowed": false
+  },
+  "batch_archive_contract": {
+    "schema_version": 3,
+    "single_json_block": true,
+    "canonical_product_core_verbatim_per_shot": true,
+    "canonical_styling_core": false,
+    "targeted_negative_guards_only": true,
+    "human_provenance_language_in_image_prompts": false,
+    "pagination_at_complete_shot_boundaries_when_needed": true
+  }
+}

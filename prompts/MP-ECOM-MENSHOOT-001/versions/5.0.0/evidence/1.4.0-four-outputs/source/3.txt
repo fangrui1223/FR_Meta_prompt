@@ -1,0 +1,670 @@
+{
+"prompt_reference": "MP-ECOM-MENSHOOT-001@1.4.0#zh-CN",
+"batch_id": "SHOOT-20260918-001",
+"revision": 4,
+"stage": "PLAN",
+"mode": null,
+"phase_status": "awaiting_anchor_approval",
+"missing_inputs": [],
+"asset_register": [
+{
+"reasoning_attachment_index": 1,
+"fixed_reference_index": 1,
+"filename": "01_M01_模特.jpg",
+"asset_ids": [
+"M01"
+],
+"roles": [
+"model_identity"
+],
+"visible_content": "白底三视图，展示同一年轻男性模特的正面与双侧偏角面部、深棕色偏分微卷短发、面部轮廓与五官特征。",
+"limitations": "仅提供胸颈以上头部视图，未提供全身身高、体态及下肢比例。"
+},
+{
+"reasoning_attachment_index": 2,
+"fixed_reference_index": 2,
+"filename": "02_PF-PB_产品正背.jpg",
+"asset_ids": [
+"PF",
+"PB"
+],
+"roles": [
+"product_front",
+"product_back"
+],
+"visible_content": "灰色针织套头衫平铺正反合图。正面显示不对称叠片高领（右侧覆于左侧上部形成斜搭斜裁下缘片）、插肩袖/落肩平整拼接、下摆与袖口罗纹收边；背面显示高领正后方中缝垂直拼缝线及后身平整下摆。",
+"limitations": "平铺静态图，未展示人体动态穿着拉伸效果及领口展开状态。"
+},
+{
+"reasoning_attachment_index": 3,
+"fixed_reference_index": 3,
+"filename": "03_O01_搭配.png",
+"asset_ids": [
+"O01"
+],
+"roles": [
+"styling"
+],
+"visible_content": "黑色双褶直筒西装长裤（配裤袢与扣开襟）、细银色链条配水滴形金属吊坠、棕色鞋床搭配黑色人字带夹脚拖鞋。",
+"limitations": "无模特实穿示范，裤长及垂坠度需依基准版型适配。"
+},
+{
+"reasoning_attachment_index": 4,
+"fixed_reference_index": 4,
+"filename": "04_S01_场景.jpg",
+"asset_ids": [
+"S01"
+],
+"roles": [
+"scene_light"
+],
+"visible_content": "户外庭院自然光场景。粗糙树干（银杏叶枝叶掩映）、绿草坪、浅米色石砌矮墙与现代建筑灰白色墙面、深色窗框台阶。阳光直射带有斑驳树影与柔和漫射。",
+"limitations": "画面含前次拍摄人物与英文字印，仅提取环境材质、色调及直射树影光影，不继承其中人物及服饰。"
+},
+{
+"reasoning_attachment_index": 5,
+"fixed_reference_index": 5,
+"filename": "05_D01_领口.jpg",
+"asset_ids": [
+"D01"
+],
+"roles": [
+"product_collar"
+],
+"visible_content": "领部特写：罗纹编织翻折叠门襟高领，穿着者右侧片呈平直矩形折片盖向左前侧，形成重叠层叠效果，领座与衣身接缝平整密实。",
+"limitations": "特写仅展示右搭左的正面闭合叠片结构，未展示展开状态。"
+},
+{
+"reasoning_attachment_index": 6,
+"fixed_reference_index": 6,
+"filename": "06_D02_下摆.jpg",
+"asset_ids": [
+"D02"
+],
+"roles": [
+"product_hem"
+],
+"visible_content": "下摆局部特写：大身平针针织与底边紧密 1x1 细罗纹平整衔接，底边平直无开衩，转角包边工整。",
+"limitations": "仅展示局部转角与罗纹密度，未包含全件下摆宽度比例。"
+},
+{
+"reasoning_attachment_index": 7,
+"fixed_reference_index": 7,
+"filename": "07_D03_面料.jpg",
+"asset_ids": [
+"D03"
+],
+"roles": [
+"product_fabric"
+],
+"visible_content": "面料微距斜折特写：中灰花灰（Heather Grey）平针细密针织肌理，纱线带有细腻花灰混色颗粒感与微绒质感。",
+"limitations": "极近特写，无法反映衣身远观整体垂坠硬挺度。"
+}
+],
+"batch_lock": {
+"product_observations": [
+{
+"observation_id": "OBS_01_COLLAR",
+"source_asset_ids": [
+"PF",
+"D01"
+],
+"location": "领口",
+"shape_and_edges": "翻折罗纹高领/半高叠领，前片呈现不对称重叠构造，穿着者右侧裁片向左前方延伸覆盖，形成平直斜矩形叠搭片，罗纹纹理垂直走向。",
+"layering_and_connections": "领座与前后大身连接缝线平整，领片翻折后右侧压叠于左侧之上，形成双层罗纹厚度感。",
+"surface_appearance": "细腻细坑条针织罗纹，中灰色调与大身一致。",
+"visibility": "clear",
+"cross_view_check": "与图2正面平铺领口不对称叠搭结构完全吻合，特写图5清晰证明该结构为固定裁剪设计而非临时折叠。"
+},
+{
+"observation_id": "OBS_02_BODY_HEM",
+"source_asset_ids": [
+"PF",
+"PB",
+"D02"
+],
+"location": "衣身与下摆",
+"shape_and_edges": "合体微宽松直筒剪裁，下摆收口为约5-6cm宽的同色紧密罗纹带，边缘平整无开衩。",
+"layering_and_connections": "前后身两侧侧缝平整缝合，底边罗纹自然收紧大身针织面料。",
+"surface_appearance": "大身为平针细腻中灰针织，下摆为弹力垂直细罗纹收口。",
+"visibility": "clear",
+"cross_view_check": "图2正反图下摆比例与图6特写中的罗纹收边工艺及边缘缝线完全一致。"
+},
+{
+"observation_id": "OBS_03_BACK_SEAM",
+"source_asset_ids": [
+"PB"
+],
+"location": "后领与后身",
+"shape_and_edges": "后领中线有一道清晰的纵向缝合拼接线，垂直贯穿翻折领身；后身大身平整无多余省道与装饰。",
+"layering_and_connections": "后领中缝连接左右两侧领片，下接后身平针后背裁片。",
+"surface_appearance": "拼缝整齐平服，无多余外露标签或挂袢。",
+"visibility": "clear",
+"cross_view_check": "图2 PB独有可见特征，图5领口正面未见中缝，证实中缝仅位于领部后中。"
+},
+{
+"observation_id": "OBS_04_CUFF_SLEEVE",
+"source_asset_ids": [
+"PF",
+"PB"
+],
+"location": "袖口与袖身",
+"shape_and_edges": "长袖直筒微收，袖口为同材质平整紧密罗纹收边，无纽扣、无开衩。",
+"layering_and_connections": "落肩平服接缝，袖身与袖口罗纹平整衔接。",
+"surface_appearance": "中灰花灰针织平针大身，袖口为弹性细罗纹。",
+"visibility": "clear",
+"cross_view_check": "依图2正背面全件观察明确可见，无独立D图附件，袖口形态与下摆罗纹工艺呼应一致。"
+},
+{
+"observation_id": "OBS_05_FABRIC_TEXTURE",
+"source_asset_ids": [
+"PF",
+"PB",
+"D03"
+],
+"location": "整体面料",
+"shape_and_edges": "柔软贴体且具自然垂坠感的精细针织针脚面料。",
+"layering_and_connections": "全件单一主面料，领口、下摆及袖口采用相同纱线织造的罗纹组织。",
+"surface_appearance": "花灰色混色中灰针织纹理，表面微毛羽、细腻哑光柔和质感。",
+"visibility": "clear",
+"cross_view_check": "图7微距面料肌理证实为花灰色平针精细针织，与图2整体呈现的柔和灰色调完全统一。"
+}
+],
+"product_signature": [
+{
+"feature_id": "FEAT_ASYM_COLLAR",
+"location": "前领口",
+"visible_geometry": "前领呈右片叠于左片上方的非对称罗纹高领叠片结构，右侧覆片有明显的水平延伸平切下沿角。",
+"observation_ids": [
+"OBS_01_COLLAR"
+],
+"source_asset_ids": [
+"PF",
+"D01"
+],
+"evidence_status": "confirmed"
+},
+{
+"feature_id": "FEAT_BACK_COLLAR_SEAM",
+"location": "后领中线",
+"visible_geometry": "后领正中有一道竖向拼缝分片线，贯穿整个后翻领高。",
+"observation_ids": [
+"OBS_03_BACK_SEAM"
+],
+"source_asset_ids": [
+"PB"
+],
+"evidence_status": "confirmed"
+},
+{
+"feature_id": "FEAT_RIB_HEM_CUFFS",
+"location": "底边下摆与双袖口",
+"visible_geometry": "平整密实的同色垂直细罗纹收边，下摆平整无侧缝开衩，袖口无扣收口。",
+"observation_ids": [
+"OBS_02_BODY_HEM",
+"OBS_04_CUFF_SLEEVE"
+],
+"source_asset_ids": [
+"PF",
+"PB",
+"D02"
+],
+"evidence_status": "confirmed"
+},
+{
+"feature_id": "FEAT_HEATHER_GREY_KNIT",
+"location": "全件大身面料",
+"visible_geometry": "花灰浅中灰色细腻平针织物肌理，哑光质感，微细绒感混色纱线。",
+"observation_ids": [
+"OBS_05_FABRIC_TEXTURE"
+],
+"source_asset_ids": [
+"PF",
+"PB",
+"D03"
+],
+"evidence_status": "confirmed"
+}
+],
+"product_fact_changes": [],
+"model_lock": {
+"identity_source": "M01 (01_M01_模特.jpg)",
+"facial_features": "深棕色微蓬松自然偏分短发，轮廓分明的下颌线与高挺鼻梁，清瘦冷峻青年男性面孔，白皙自然肤色。",
+"stature_baseline": "建议设定为 185cm 左右修长清瘦男模体态，肩部平展挺拔，修长颈部，等待 A01 正式固化。"
+},
+"styling_lock": {
+"bottom": "深黑色微阔腿垂坠双褶西装长裤 (O01)",
+"shoes": "深棕色皮质鞋床配黑色织物人字带拖鞋 (O01)",
+"accessories": "颈间佩戴极细银色链条，下坠小巧水滴形亮银色金属吊坠，自然隐于衣领处或微露 (O01)",
+"styling_rules": "下装与鞋款严格锁定，不随意增添帽子、皮带外露或更换其他鞋款。"
+},
+"fit_and_silhouette": {
+"proposed_fit": "合体微松（relaxed regular fit）针织套头衫，肩线自然微落，衣身平整顺垂，罗纹下摆自然搭于裤腰髋骨附近，不产生过度紧绷包臀褶皱。",
+"baseline_status": "proposed_pending_anchor"
+},
+"scene_and_lighting": {
+"environment_family": "日光下的极简现代庭院/花园，含粗壮银杏树干、自然绿草坪、浅米色粗糙石砌矮矮墙与浅灰白建筑外墙构架。",
+"light_language": "自然日光、斜射柔亮阳光穿透树枝，在地面、墙面与模特身上投下柔和透气的斑驳树影与自然明暗交界，背景色调温暖自然，无人工强闪光感。",
+"color_palette": "中性冷暖平衡：花灰色针织衫与黑裤为主体，背景辅以草绿、浅木皮色与米白暖石色。"
+},
+"allowed_wear_variations": [
+"经典自然垂落：针织衫衣摆自然垂放于长裤外，下摆罗纹自然覆在腰髋处",
+"前片不对称半扎（需后续证据谨慎规划，默认全放）：暂锁定全放穿法，确保不对称前领与平整下摆完整展现"
+]
+},
+"approvals": {
+"anchor": null,
+"validation": null
+},
+"shot_plan": [
+{
+"shot_id": "SHOT-01",
+"purpose": "主样片（Anchor）：明确建立人物五官、不对称高领针织衫正面关键结构与庭院树影环境基准。",
+"framing": "大腿中部至头顶的七分身构图（Three-quarter shot），完整展示头部、领口、完整袖身及下摆收口。",
+"subject_orientation": "模特身体正面微侧偏向镜头左侧，头部自然转朝正前方直视镜头，表情松弛平静。",
+"camera_setup": "胸腹平视机位，等效 50mm 焦段，画面景深适中，前景模特清晰，背景建筑微柔化。",
+"pose": "自然站姿，双手自然下垂或微触身侧，肩颈放松展开，上衣正面结构平展不受遮挡。",
+"wear_style": "针织衫自然垂落于黑色西裤外，叠片高领右覆左平服闭合，领口吊坠细链若隐若现。",
+"scene_location": "立于庭院银杏大树旁草坪，身后侧为米色石砌矮墙与浅色建筑，光斑柔和落在肩侧与地面。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_RIB_HEM_CUFFS",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "严禁将不对称叠领生成为普通对称圆高领或高翻领；下摆不可塞进裤腰。"
+},
+{
+"shot_id": "SHOT-02",
+"purpose": "扩展验证（Validation）：全身远景验证搭配全貌（黑阔腿裤、人字拖）、体态比例与全身环境真实感。",
+"framing": "包含鞋履至头顶的完整全身立姿（Full-body shot），留有适量头顶与地面空间。",
+"subject_orientation": "侧身站姿，身体朝向画面右侧，脸部轻微回转向镜头，呈现侧面身材线条与衣物侧垂感。",
+"camera_setup": "腰平机位，等效 35mm 广角自然透视，无夸张俯仰拉伸。",
+"pose": "重心置于后腿，步态停顿站立，单手插于黑裤口袋，手臂自然拉动上衣露出侧身轮廓。",
+"wear_style": "针织衫下摆自然覆盖裤腰，下身黑色阔腿裤垂顺拖覆至拖鞋脚面，露出棕底黑带人字拖与脚踝。",
+"scene_location": "漫步在建筑台阶与草地交界边缘，银杏树干位于中景侧方，石墙延伸构筑空间感。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_RIB_HEM_CUFFS",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "避免鞋子被替换为皮鞋或运动鞋；保持宽松西裤双褶垂坠质感。"
+},
+{
+"shot_id": "SHOT-03",
+"purpose": "全身镜头：展示后背中缝拼接细节与背部挺阔廓形，丰富穿搭视点。",
+"framing": "全身至脚踝大景别（Full length shot），突出人物与庭院建筑的空间构成。",
+"subject_orientation": "模特背对或大侧背对镜头（四分之三背面），头部侧转露出侧脸下颌线。",
+"camera_setup": "平视胸腹水平，等效 45mm 焦段，自然日光从侧逆角打入勾勒轮廓发丝。",
+"pose": "背身自然倚立或稍作迈步状，双臂自然垂落于身侧，后背衣物平整展开。",
+"wear_style": "衣身自然全放，清晰呈现后领垂直拼接中缝与后背平整下摆。",
+"scene_location": "面向庭院石砌墙面，光影在后背形成明亮与阴影分界，透出针织面料细腻质地。",
+"must_preserve_feature_ids": [
+"FEAT_BACK_COLLAR_SEAM",
+"FEAT_RIB_HEM_CUFFS",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "必须保持后领中缝线的存在，不得平滑忽略；保持面料花灰颗粒度。"
+},
+{
+"shot_id": "SHOT-04",
+"purpose": "半身中景：聚焦上半身衣物剪裁与面部神态，展现休闲高级男装质感。",
+"framing": "腰部以上中近景（Medium close-up），清晰展示高领叠搭与胸前平针纹理。",
+"subject_orientation": "身躯正向，肩部放松下沉，头部微侧抬，眼神望向光线射来的斜上方。",
+"camera_setup": "胸平机位，等效 65mm 人像经典焦段，背景庭院产生优雅柔焦光斑。",
+"pose": "一手轻抬触碰下巴或整理衣袖，另一手放松，不对称叠片领口形态完整入画。",
+"wear_style": "标准穿着，领口右覆左轮廓分明，细银链小吊坠从领口微斜露出。",
+"scene_location": "倚近树干侧方，树叶稀疏光斑打在肩颈与灰色针织表面。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "手部动作不可抓拽或遮盖领口不对称矩形叠边。"
+},
+{
+"shot_id": "SHOT-05",
+"purpose": "三分之二身动作片：捕捉动态步态中的针织面料飘动与阔腿裤流动感。",
+"framing": "膝盖上方至头顶的美国中景（Cowboy shot/Medium full），兼顾姿态活力与商品细节。",
+"subject_orientation": "向镜头斜前方缓步走来，身体形成自然微转轴线。",
+"camera_setup": "微低机位（腹部高度），等效 50mm 镜头，展现从容松弛气场。",
+"pose": "行进抓拍抓取单脚迈出瞬间，衣身随动作产生自然的横向流动褶皱，双臂随摆动自然微曲。",
+"wear_style": "上衣随微风自然摆动，下摆罗纹微浮动，但保持整体版型不散。",
+"scene_location": "庭院草坪通往石板路径的开阔区域，阳光通透充足。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_RIB_HEM_CUFFS",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "动作不可过大导致衣身扭曲走形，避免剧烈拉扯领口。"
+},
+{
+"shot_id": "SHOT-06",
+"purpose": "特写/局部细节镜头：极致展现不对称叠片高领与花灰针织的精湛工艺。",
+"framing": "胸口中段至下巴微收的特写镜头（Close-up detail shot），重点突出领部结构与锁骨处衣身连接。",
+"subject_orientation": "微侧微仰视角，下颌线线条利落，视线掠过镜头上方。",
+"camera_setup": "水平略仰机位，等效 85mm 微距/人像焦段，光圈适度虚化肩后背景。",
+"pose": "身体静立，肩部微微耸起放松，领口罗纹与大身平针织物形成鲜明肌理对比。",
+"wear_style": "领口右压左叠片结构平顺工整，吊坠细链悬垂贴于左前叠缝边缘。",
+"scene_location": "浅灰米色建筑墙面前，侧逆日光勾勒领口细腻绒毛光边。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "不得模糊罗纹针脚，明确展示右侧片盖向左侧的叠层断差与边缘厚度。"
+},
+{
+"shot_id": "SHOT-07",
+"purpose": "环境互动镜头：展现闲适慵懒的假日生活方式，检验坐姿状态下的衣物垂感。",
+"framing": "全身包含坐姿周围环境的中远景（Full environmental shot）。",
+"subject_orientation": "侧坐于庭院低矮石台或户外木椅上，身体斜倚，长腿向前舒展。",
+"camera_setup": "俯角适度平视，等效 35mm 广角环境视角，纳入树木与光影构图。",
+"pose": "单肘轻支于膝头或石台，神态惬意放松，脚踩人字拖，脚跟轻搭地面。",
+"wear_style": "坐姿下针织衫腹部自然堆叠少量松弛褶皱，下摆罗纹平覆于裤腰上方，阔腿裤管顺垂至脚踝。",
+"scene_location": "庭院石砌阶梯与树影交叠处，阳光透过银杏树叶洒落在腿部与上衣上。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_RIB_HEM_CUFFS",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "腹部褶皱须自然，不能破坏罗纹下摆完整性；防止上衣被过度卷起露出腰腹。"
+},
+{
+"shot_id": "SHOT-08",
+"purpose": "自适应补拍/情绪构图：半身逆光剪影氛围片，深化画册故事感与品牌格调。",
+"framing": "胸部至头部的大半身构图（Medium shot），结合前景树叶微遮挡构图。",
+"subject_orientation": "四分之三侧面，侧脸迎向树隙透进来的暖阳金光，眼睑微合或垂视。",
+"camera_setup": "等效 50mm 镜头，利用前景银杏绿叶虚化作氛围框架，焦点紧锁在针织衫领口与模特鼻梁。",
+"pose": "单手自然轻拢衣袖，姿态沉静，呈现针织衫在逆光下的微绒质感与花灰色层次。",
+"wear_style": "标准穿着，高领自然服帖颈项，领口不对称斜片在逆光侧面轮廓清晰。",
+"scene_location": "银杏树下，低角度柔暖自然阳光穿透叶片，产生金色轮廓光与清透氛围。",
+"must_preserve_feature_ids": [
+"FEAT_ASYM_COLLAR",
+"FEAT_HEATHER_GREY_KNIT"
+],
+"evidence_status": "sufficient",
+"risk_notes": "光晕氛围不可过曝冲淡面料原色，中灰色度与针脚质感必须清晰保留。"
+}
+],
+"image_tasks": [
+{
+"task_id": "TASK-SHOT-01-C01",
+"shot_id": "SHOT-01",
+"operation": "generate",
+"readiness": "ready",
+"blocked_reasons": [],
+"candidate_count": 1,
+"candidate_ids": [
+"CAND-SHOT-01-01"
+],
+"candidate_mode": "repeat",
+"repeat_of_task_id": null,
+"variation_note": null,
+"input_images": [
+{
+"index": 1,
+"filename": "01_M01_模特.jpg",
+"asset_ids": [
+"M01"
+],
+"roles": [
+"model_identity"
+]
+},
+{
+"index": 2,
+"filename": "02_PF-PB_产品正背.jpg",
+"asset_ids": [
+"PF",
+"PB"
+],
+"roles": [
+"product_front",
+"product_back"
+]
+},
+{
+"index": 3,
+"filename": "03_O01_搭配.png",
+"asset_ids": [
+"O01"
+],
+"roles": [
+"styling"
+]
+},
+{
+"index": 4,
+"filename": "04_S01_场景.jpg",
+"asset_ids": [
+"S01"
+],
+"roles": [
+"scene_light"
+]
+},
+{
+"index": 5,
+"filename": "05_D01_领口.jpg",
+"asset_ids": [
+"D01"
+],
+"roles": [
+"product_collar"
+]
+},
+{
+"index": 6,
+"filename": "06_D02_下摆.jpg",
+"asset_ids": [
+"D02"
+],
+"roles": [
+"product_hem"
+]
+},
+{
+"index": 7,
+"filename": "07_D03_面料.jpg",
+"asset_ids": [
+"D03"
+],
+"roles": [
+"product_fabric"
+]
+}
+],
+"parameters": {
+"backend": "NanoBanana 2",
+"outputs_per_call": 1
+},
+"source_image_recheck": {
+"status": "pass",
+"checked_asset_ids": [
+"M01",
+"PF",
+"PB",
+"O01",
+"S01",
+"D01",
+"D02",
+"D03"
+],
+"findings": "核对确认图1提供模特面部特征，图2及图5明确证实本件商品核心特征为右片覆于左片上的不对称叠片高领，图6证实平整罗纹下摆，图7证实花灰色平针针织肌理。图3为黑长裤配夹脚拖鞋与银链，图4为带有斑驳树影的草坪石墙庭院环境。事实与附件完全吻合。"
+},
+"feature_checks": [
+{
+"feature_id": "FEAT_ASYM_COLLAR",
+"reference_indices": [
+2,
+5
+],
+"prompt_excerpt": "领口必须严格还原图2与图5所示的不对称叠片高领（右侧覆片向左前叠盖形成平直斜矩形外层），罗纹纹理清晰立体，严禁生成普通对称翻领或平圆领",
+"status": "pass"
+},
+{
+"feature_id": "FEAT_RIB_HEM_CUFFS",
+"reference_indices": [
+2,
+6
+],
+"prompt_excerpt": "衣身下摆及袖口均采用图2与图6所示的同色密实平整细罗纹收口，下摆平整垂放，无开衩设计",
+"status": "pass"
+},
+{
+"feature_id": "FEAT_HEATHER_GREY_KNIT",
+"reference_indices": [
+2,
+7
+],
+"prompt_excerpt": "大身面料必须严格依照图2与图7呈现的中灰花灰（Heather Grey）平针细密针织肌理，表面微毛羽哑光质感，色彩纯正均匀",
+"status": "pass"
+}
+],
+"prompt": "电商男装画册主样片拍摄（单幅照片）。请严格按照输入参考图分工执行权威：图1决定人物面部、五官与发型；图2、图5、图6、图7决定产品款式、结构与面料事实；图3决定下装与配饰搭配；图4决定场景材质与光影语言。\n\n【人物与主体】画面中央为图1所示的年轻男模，保持其相同的深棕色微卷偏分短发、利落清瘦的下颌线条与冷峻松弛神情。身材比例修长匀称（约185cm男模体态）。\n\n【商品核心事实】模特身穿图2所示的中灰色长袖针织套头衫。大身面料必须严格依照图2与图7呈现的中灰花灰（Heather Grey）平针细密针织肌理，表面微毛羽哑光质感，色彩纯正均匀。领口必须严格还原图2与图5所示的不对称叠片高领（右侧覆片向左前叠盖形成平直斜矩形外层），罗纹纹理清晰立体，严禁生成普通对称翻领或平圆领。衣身下摆及袖口均采用图2与图6所示的同色密实平整细罗纹收口，下摆平整垂放，无开衩设计。落肩平整拼接。\n\n【搭配与穿法】上身灰色针织衫采用自然全垂落穿法，下摆平服地搭在裤腰外，不塞腰、无卷边。下半身依图3穿着深黑色双褶直筒微阔西装长裤。颈部依图3佩戴一条小巧水滴形亮银吊坠细银项链，自然微隐于高领下侧。\n\n【构图与姿势】七分身中景构图（镜头覆盖从头顶至大腿中部），平视胸腹视角（等效50mm自然透视镜头）。模特身体朝向微偏左，面部正面转向镜头，双肩平展放松，双手自然垂立于身体两侧，保持毛衣正面不对称高领、平整大身与罗纹下摆完整展现，无遮挡拉扯。\n\n【场景与光照】依图4置身于阳光充足的极简庭院，侧旁有粗糙银杏树干与嫩绿叶片，背景为浅米色粗糙石砌矮墙与浅白现代建筑外墙。真实户外直射自然日光，阳光穿透树叶在模特肩颈、衣服大身及地面投下柔和透气的斑驳树影，冷暖光影自然，光晕柔和。\n\n【质量要求】商业高级时装摄影质感，对焦精准锐利，针织面料纤维细节与罗纹结构清晰可辨，单张照片，真实摄影无拼接畸变。"
+},
+{
+"task_id": "TASK-SHOT-01-C02",
+"shot_id": "SHOT-01",
+"operation": "generate",
+"readiness": "ready",
+"blocked_reasons": [],
+"candidate_count": 1,
+"candidate_ids": [
+"CAND-SHOT-01-02"
+],
+"candidate_mode": "repeat",
+"repeat_of_task_id": "TASK-SHOT-01-C01",
+"variation_note": null,
+"input_images": [
+{
+"index": 1,
+"filename": "01_M01_模特.jpg",
+"asset_ids": [
+"M01"
+],
+"roles": [
+"model_identity"
+]
+},
+{
+"index": 2,
+"filename": "02_PF-PB_产品正背.jpg",
+"asset_ids": [
+"PF",
+"PB"
+],
+"roles": [
+"product_front",
+"product_back"
+]
+},
+{
+"index": 3,
+"filename": "03_O01_搭配.png",
+"asset_ids": [
+"O01"
+],
+"roles": [
+"styling"
+]
+},
+{
+"index": 4,
+"filename": "04_S01_场景.jpg",
+"asset_ids": [
+"S01"
+],
+"roles": [
+"scene_light"
+]
+},
+{
+"index": 5,
+"filename": "05_D01_领口.jpg",
+"asset_ids": [
+"D01"
+],
+"roles": [
+"product_collar"
+]
+},
+{
+"index": 6,
+"filename": "06_D02_下摆.jpg",
+"asset_ids": [
+"D02"
+],
+"roles": [
+"product_hem"
+]
+},
+{
+"index": 7,
+"filename": "07_D03_面料.jpg",
+"asset_ids": [
+"D03"
+],
+"roles": [
+"product_fabric"
+]
+}
+],
+"parameters": {
+"backend": "NanoBanana 2",
+"outputs_per_call": 1
+},
+"source_image_recheck": {
+"status": "pass",
+"checked_asset_ids": [
+"M01",
+"PF",
+"PB",
+"O01",
+"S01",
+"D01",
+"D02",
+"D03"
+],
+"findings": "核对确认图1提供模特面部特征，图2及图5明确证实本件商品核心特征为右片覆于左片上的不对称叠片高领，图6证实平整罗纹下摆，图7证实花灰色平针针织肌理。图3为黑长裤配夹脚拖鞋与银链，图4为带有斑驳树影的草坪石墙庭院环境。事实与附件完全吻合。"
+},
+"feature_checks": [
+{
+"feature_id": "FEAT_ASYM_COLLAR",
+"reference_indices": [
+2,
+5
+],
+"prompt_excerpt": "领口必须严格还原图2与图5所示的不对称叠片高领（右侧覆片向左前叠盖形成平直斜矩形外层），罗纹纹理清晰立体，严禁生成普通对称翻领或平圆领",
+"status": "pass"
+},
+{
+"feature_id": "FEAT_RIB_HEM_CUFFS",
+"reference_indices": [
+2,
+6
+],
+"prompt_excerpt": "衣身下摆及袖口均采用图2与图6所示的同色密实平整细罗纹收口，下摆平整垂放，无开衩设计",
+"status": "pass"
+},
+{
+"feature_id": "FEAT_HEATHER_GREY_KNIT",
+"reference_indices": [
+2,
+7
+],
+"prompt_excerpt": "大身面料必须严格依照图2与图7呈现的中灰花灰（Heather Grey）平针细密针织肌理，表面微毛羽哑光质感，色彩纯正均匀",
+"status": "pass"
+}
+],
+"prompt": "电商男装画册主样片拍摄（单幅照片）。请严格按照输入参考图分工执行权威：图1决定人物面部、五官与发型；图2、图5、图6、图7决定产品款式、结构与面料事实；图3决定下装与配饰搭配；图4决定场景材质与光影语言。\n\n【人物与主体】画面中央为图1所示的年轻男模，保持其相同的深棕色微卷偏分短发、利落清瘦的下颌线条与冷峻松弛神情。身材比例修长匀称（约185cm男模体态）。\n\n【商品核心事实】模特身穿图2所示的中灰色长袖针织套头衫。大身面料必须严格依照图2与图7呈现的中灰花灰（Heather Grey）平针细密针织肌理，表面微毛羽哑光质感，色彩纯正均匀。领口必须严格还原图2与图5所示的不对称叠片高领（右侧覆片向左前叠盖形成平直斜矩形外层），罗纹纹理清晰立体，严禁生成普通对称翻领或平圆领。衣身下摆及袖口均采用图2与图6所示的同色密实平整细罗纹收口，下摆平整垂放，无开衩设计。落肩平整拼接。\n\n【搭配与穿法】上身灰色针织衫采用自然全垂落穿法，下摆平服地搭在裤腰外，不塞腰、无卷边。下半身依图3穿着深黑色双褶直筒微阔西装长裤。颈部依图3佩戴一条小巧水滴形亮银吊坠细银项链，自然微隐于高领下侧。\n\n【构图与姿势】七分身中景构图（镜头覆盖从头顶至大腿中部），平视胸腹视角（等效50mm自然透视镜头）。模特身体朝向微偏左，面部正面转向镜头，双肩平展放松，双手自然垂立于身体两侧，保持毛衣正面不对称高领、平整大身与罗纹下摆完整展现，无遮挡拉扯。\n\n【场景与光照】依图4置身于阳光充足的极简庭院，侧旁有粗糙银杏树干与嫩绿叶片，背景为浅米色粗糙石砌矮墙与浅白现代建筑外墙。真实户外直射自然日光，阳光穿透树叶在模特肩颈、衣服大身及地面投下柔和透气的斑驳树影，冷暖光影自然，光晕柔和。\n\n【质量要求】商业高级时装摄影质感，对焦精准锐利，针织面料纤维细节与罗纹结构清晰可辨，单张照片，真实摄影无拼接畸变。"
+}
+],
+"review_results": [],
+"next_action": "当前 STAGE=PLAN，已完成素材核对与 8 镜头规划，已生成主样片 SHOT-01 的 2 个独立调用候选任务（TASK-SHOT-01-C01 与 TASK-SHOT-01-C02，模式为 repeat，同词重复以观察生成稳定性）。原始7张顺序固定，无需重排：图1为 01_M01_模特.jpg（模特身份）；图2为 02_PF-PB_产品正背.jpg（产品正背款式）；图3为 03_O01_搭配.png（下装与配饰）；图4为 04_S01_场景.jpg（环境与光影）；图5为 05_D01_领口.jpg（领口叠片特写）；图6为 06_D02_下摆.jpg（下摆罗纹特写）；图7为 07_D03_面料.jpg（面料肌理特写）。主样片节点固定接入这7张参考图，画幅与分辨率在生图节点配置。请调用生图节点生成主样片候选 CAND-SHOT-01-01 与 CAND-SHOT-01-02，由人工选定最佳样片并提供明确批准记录（APPROVALS.anchor.decision=approved）及实际 A01 图像后，再进入 STAGE=EXPAND, MODE=VERIFY 阶段。"
+}

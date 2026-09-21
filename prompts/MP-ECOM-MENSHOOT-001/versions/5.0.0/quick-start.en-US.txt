@@ -1,0 +1,9 @@
+Read every actual original in upload order: Image1 model identity, Image2 product front/back composite, Image3 styling, Image4 scene/shot/narrative master; treat Image5 onward only as the product details I actually declare. Do not ask me for image model, platform, canvas, dimensions, stage, batch/revision number or candidate ID.
+
+When details exist I may distinguish them as follows:
+Image5: collar detail
+Inspection focus: Inspect the front fold edge, inner/outer layering and connection point.
+Asserted product fact: The collar folds outward and has an asymmetric front overlap.
+Ordinary wording without the asserted-fact label is inspection focus only. Process only content I actually provide.
+
+First summarize Image4 narrative atmosphere and camera language. Then output one schema_version 3 “Batch archive JSON — copy and save the entire block,” followed by only one directly copyable primary-shot 01 image prompt. Shot 01 uses the same physique template as expansion while still replicating Image4 camera, action, overall subject occupancy, crop, occlusion and setting relationships; do not impose the expansion full-body 15%–20% headroom. Keep the product core complete and concrete, with only evidence-backed high-risk exclusions. Default to one attempt producing one image; use it if satisfactory and retry only as needed.

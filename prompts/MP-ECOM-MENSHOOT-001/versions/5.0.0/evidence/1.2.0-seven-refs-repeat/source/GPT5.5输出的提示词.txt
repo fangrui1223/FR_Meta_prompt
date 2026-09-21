@@ -1,0 +1,668 @@
+{
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.2.0#zh-CN",
+  "batch_id": "SHOOT-20260918-001",
+  "revision": 2,
+  "stage": "PLAN",
+  "mode": null,
+  "phase_status": "awaiting_anchor_approval",
+  "missing_inputs": [
+    {
+      "item": "D02 袖口细节图未实际收到",
+      "impact": "袖口罗纹宽度、袖口端部细节只能依据 PF/PB 正背图远距离观察；依赖袖口近景或强调袖口的镜头需谨慎。",
+      "affected_shot_id": [
+        "06",
+        "08"
+      ]
+    },
+    {
+      "item": "模特无全身身份图",
+      "impact": "脸、发型、颈肩可确定；精确身高、腿部比例和全身体态 unknown。主样片确认后将作为后续体态与版型基准。",
+      "affected_shot_id": [
+        "01",
+        "02",
+        "03",
+        "07",
+        "08"
+      ]
+    }
+  ],
+  "asset_register": [
+    {
+      "reasoning_attachment_index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ],
+      "visible_content": "同一男模多角度头肩参考：浅肤色，蓝灰色眼睛，深棕色中长蓬松侧分发型，眉骨清晰，鼻梁直，唇形较饱满，干净无胡须；可见颈部和部分肩线。",
+      "limitations": "不是全身身份图；身高、腿长、完整体态 unknown。图中穿着灰色圆领 T 恤不是本批商品，不作为商品依据。"
+    },
+    {
+      "reasoning_attachment_index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ],
+      "visible_content": "同一张正背合图。灰色针织高领/翻领毛衫，正面左侧标注“正面”、右侧标注“背面”。正面可见宽松直身衣身、落肩袖、无门襟、无口袋、下摆宽罗纹、袖口罗纹、领部为高筒罗纹领并向外翻折形成环状翻领。背面可见同样高领背部、落肩线、直身后片、下摆和袖口罗纹。",
+      "limitations": "正背图有中文标注文字，仅用于识别正背，不应出现在成片；袖口和针织组织细节较远。"
+    },
+    {
+      "reasoning_attachment_index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ],
+      "visible_content": "搭配包含黑色宽松长裤，前腰一粒黑色纽扣、腰袢、前中门襟、两侧斜插袋、裤腿宽直并有明显前褶/中线；银色细链水滴形吊坠项链；棕色鞋底黑色 V 字带人字拖。",
+      "limitations": "未展示穿戴在人体上的实际垂坠；裤装背面 unknown；项链长度和穿在高领外的落点需采用简单合理安排。"
+    },
+    {
+      "reasoning_attachment_index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light"
+      ],
+      "visible_content": "户外庭院场景：草地、大树树干和绿叶、浅色建筑墙面、石墙、台阶/低矮混凝土边沿、木框玻璃门窗。阳光较强，树叶形成斑驳光影，整体偏夏日自然光生活方式拍摄氛围。",
+      "limitations": "场景图中的人物、衣物、鞋、文字水印均不作为本批人物、商品或文字内容依据；背景几何不要求逐像素复刻。"
+    },
+    {
+      "reasoning_attachment_index": 5,
+      "filename": "05_D01_领口.jpg",
+      "asset_ids": [
+        "D01"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "领口近景：灰色罗纹高筒领向外翻折，翻折边形成厚实圆弧，上层罗纹竖向纹理明显；内侧仍为竖向罗纹；领根外侧有一圈罗纹/接缝过渡，连接到平针衣身。",
+      "limitations": "仅展示领口局部，不提供完整衣身版型。"
+    },
+    {
+      "reasoning_attachment_index": 6,
+      "filename": "06_D02_袖口.jpg",
+      "asset_ids": [
+        "D02"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "未实际收到对应袖口细节图。",
+      "limitations": "不能据此确认袖口局部细节；袖口仅能参考 PF/PB 中远距离罗纹袖口。"
+    },
+    {
+      "reasoning_attachment_index": 7,
+      "filename": "07_D03_下摆.jpg",
+      "asset_ids": [
+        "D03"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "下摆近景：灰色衣身平针组织向下连接较宽的竖向罗纹下摆，罗纹带底部有厚实折边/边缘，整体横向连续，边缘略有自然厚度。",
+      "limitations": "局部角度拍摄，不能据此推断精确衣长或侧缝结构。"
+    },
+    {
+      "reasoning_attachment_index": 8,
+      "filename": "08_D04_面料.jpg",
+      "asset_ids": [
+        "D04"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "面料近景：灰色针织平针组织，细密线圈，黑白灰混纺杂色纱感，可见柔软褶皱和轻微绒毛。",
+      "limitations": "局部面料不能单独决定整件廓形；颜色需结合产品图与场景光照判断。"
+    }
+  ],
+  "batch_lock": {
+    "product": {
+      "status": "determined_from_product_assets",
+      "summary": "本批商品为浅中灰色针织高领翻领毛衫。结构为无门襟、无纽扣、无可见口袋的套头款；宽松直身衣身，落肩长袖，袖口和下摆为竖向罗纹收边；领部为高筒罗纹领向外翻折成厚实环状翻领。面料为灰色混纺感细密针织，衣身平针，领口/下摆/袖口罗纹。",
+      "product_signature": [
+        {
+          "feature_id": "P01",
+          "location": "领口",
+          "visible_geometry": "高筒竖向罗纹领向外翻折，形成厚实环状翻领；翻折上沿呈柔和圆弧，内外侧均为竖向罗纹，领根有罗纹/接缝过渡后连接平针衣身。",
+          "source_asset_ids": [
+            "PF",
+            "PB",
+            "D01"
+          ],
+          "evidence_status": "confirmed"
+        },
+        {
+          "feature_id": "P02",
+          "location": "衣身正面",
+          "visible_geometry": "正面为连续灰色平针针织大身，无门襟、无纽扣、无拉链、无口袋、无图案标识；肩部为落肩，袖身从肩外侧自然下垂。",
+          "source_asset_ids": [
+            "PF",
+            "D04"
+          ],
+          "evidence_status": "confirmed"
+        },
+        {
+          "feature_id": "P03",
+          "location": "下摆",
+          "visible_geometry": "衣身平针向下连接一圈较宽竖向罗纹下摆，底边有厚实折边感，横向连续，不是开衩或拼接布条。",
+          "source_asset_ids": [
+            "PF",
+            "PB",
+            "D03"
+          ],
+          "evidence_status": "confirmed"
+        },
+        {
+          "feature_id": "P04",
+          "location": "袖口",
+          "visible_geometry": "袖口为灰色竖向罗纹收口，与袖身针织面料连接；具体近距离纹理和边缘厚度未收到袖口细节图。",
+          "source_asset_ids": [
+            "PF",
+            "PB"
+          ],
+          "evidence_status": "confirmed"
+        },
+        {
+          "feature_id": "P05",
+          "location": "背面",
+          "visible_geometry": "背面为连续灰色平针后片，无后背图案、无文字、无可见口袋；后领同样为翻折罗纹高领，后肩为落肩线，后下摆为连续罗纹。",
+          "source_asset_ids": [
+            "PB"
+          ],
+          "evidence_status": "confirmed"
+        },
+        {
+          "feature_id": "P06",
+          "location": "面料与颜色",
+          "visible_geometry": "整体为浅中灰混纺针织色，细密平针线圈，带黑白灰杂色纱感和轻微绒毛；罗纹部位纹理更竖直、更凸显。",
+          "source_asset_ids": [
+            "PF",
+            "PB",
+            "D01",
+            "D03",
+            "D04"
+          ],
+          "evidence_status": "confirmed"
+        }
+      ]
+    },
+    "model": {
+      "status": "partially_determined",
+      "source_asset_ids": [
+        "M01"
+      ],
+      "summary": "锁定为 M01 中同一年轻男模：深棕色蓬松中长发、浅肤色、蓝灰眼睛、干净无胡须、五官轮廓清晰。完整身高和下半身体态 unknown，待主样片确认。"
+    },
+    "styling": {
+      "status": "determined_from_O01",
+      "source_asset_ids": [
+        "O01"
+      ],
+      "summary": "搭配黑色宽松长裤、银色细链水滴吊坠项链、棕色鞋底黑色带人字拖。项链作为搭配保留，穿在高领外侧，吊坠自然落在胸前；若被高领或构图遮挡，不强行露出。"
+    },
+    "fit_baseline": {
+      "status": "suggested_pending_anchor_approval",
+      "summary": "建议上身版型为松弛自然的宽松直身，不贴身；肩线略落在肩外侧，长袖自然到腕部，衣身下摆约落在裤腰以下至髋部上方，主样片须完整展示上衣至下摆。该版型需人工确认主样片后锁定。"
+    },
+    "scene_light": {
+      "status": "determined_from_S01",
+      "source_asset_ids": [
+        "S01"
+      ],
+      "summary": "同一户外庭院家族：草地、大树、绿叶、浅色建筑墙面、石墙或低矮混凝土边沿、木框玻璃门窗。自然日光，树叶斑驳阴影，温暖但不过曝，商品关键部位不能被重阴影遮没。不复制参考图文字或人物。"
+    },
+    "allowed_wearing_variations": [
+      {
+        "variation": "默认穿法",
+        "description": "毛衫套头穿着，高领自然翻折，衣身自然垂落，不塞入裤腰，袖子放下。"
+      },
+      {
+        "variation": "轻微整理下摆",
+        "description": "手部可轻触下摆或裤袋附近，但不把毛衫塞进裤腰，不打断下摆连续罗纹。"
+      }
+    ],
+    "disallowed_changes": [
+      "不得改成圆领、V 领、开衫、衬衫或有门襟的款式。",
+      "不得增加胸袋、纽扣、拉链、图案、品牌字样或不在产品图中的标识。",
+      "不得缩短袖长或把长袖变短袖。",
+      "不得把罗纹下摆断开成独立布条或不连续衣摆。",
+      "不得使用场景参考图中的文字水印。"
+    ]
+  },
+  "approvals": {
+    "anchor": null,
+    "validation": null
+  },
+  "shot_plan": [
+    {
+      "shot_id": "01",
+      "purpose": "主样片，确认人物、商品上身版型、场景光影基准；头部至大腿附近，完整展示高领、正面衣身、袖口部分和下摆罗纹。",
+      "composition_boundary": "头部完整到大腿中上部或接近膝上，毛衫下摆完整可见，裤腰可部分被上衣遮住。",
+      "model_orientation": "正面为主，身体可轻微 5–15 度转向，脸看镜头或略偏离。",
+      "camera": "相机约胸口至眼平高度，正面略微平视，自然男装店铺视角，半身/三分之二身。",
+      "action": "自然站立，肩颈放松，一手自然垂放或轻放裤袋附近，另一手放松；不做大幅动作。",
+      "wearing": "默认穿法：高领自然翻折，衣身自然垂落，不塞衣角，袖子放下。",
+      "scene_position": "庭院树旁或浅色建筑墙与草地附近，利用斑驳树影但避免遮住领口和下摆。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "required_evidence": [
+        "M01",
+        "PF",
+        "D01",
+        "D03",
+        "D04",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "模型可能把高领生成成圆领或普通堆领。",
+        "可能增加不存在的门襟、纽扣或口袋。",
+        "斑驳光影可能遮挡灰色针织结构。",
+        "无全身身份图，体态需通过主样片人工确认。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "02",
+      "purpose": "扩展验证全身，确认全身搭配比例、毛衫宽松直身版型与户外光影延续。",
+      "composition_boundary": "全身，头顶到脚部完整，人字拖可见，毛衫下摆连续。",
+      "model_orientation": "正面或轻微三分之二正面。",
+      "camera": "相机约胸腹高度，35–50mm 自然透视语言。",
+      "action": "自然站立，双脚轻微分开，一手插裤袋或手臂自然下垂。",
+      "wearing": "默认穿法，高领翻折，毛衫不塞入裤腰。",
+      "scene_position": "草地与树影区域，背景包含浅色建筑或石墙。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "全身生成可能改变模特体态或拉长衣身。",
+        "黑裤与拖鞋需要遵循 O01，不能换成场景图人物的白裤或布鞋。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "03",
+      "purpose": "另一全身镜头，提供与 02 不同的环境关系和人物朝向。",
+      "composition_boundary": "全身，保留头脚完整和上衣下摆。",
+      "model_orientation": "身体轻微侧向 20–30 度，脸可回看镜头。",
+      "camera": "相机约胸腹高度，自然透视。",
+      "action": "轻微移重心站姿，手臂自然放松，不奔跑不跳跃。",
+      "wearing": "默认穿法。",
+      "scene_position": "靠近低矮混凝土边沿或树干旁，仍属于同一庭院。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "侧向角度可能让下摆或领口被手臂遮挡。",
+        "不可把毛衫改成开衫或叠穿外套。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "04",
+      "purpose": "三分之二身正面，强化领口、肩部落肩和衣身垂坠。",
+      "composition_boundary": "头部至大腿上部，领口和下摆完整。",
+      "model_orientation": "正面略偏侧。",
+      "camera": "约眼平或略低于眼平，50mm 左右自然店铺摄影语言。",
+      "action": "一手轻触裤袋边缘，另一手自然垂落。",
+      "wearing": "默认穿法。",
+      "scene_position": "浅色建筑墙或木框玻璃门附近，有柔和树影。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "D01",
+        "D03",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "手部可能遮挡下摆罗纹。",
+        "项链可能与高领关系生成不自然，需简单落在高领外。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "05",
+      "purpose": "半身偏近镜头，突出模特脸、翻折高领、肩部和胸前针织质感。",
+      "composition_boundary": "头部至腰部或髋上，下摆可不完整；重点领口和上胸。",
+      "model_orientation": "三分之二正面，脸略向镜头或侧看。",
+      "camera": "约眼平，50–85mm 半身肖像感。",
+      "action": "自然站姿，肩膀放松，手可不入画。",
+      "wearing": "默认穿法。",
+      "scene_position": "树影与浅色墙面背景，背景虚化适度。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "D01",
+        "D04",
+        "S01"
+      ],
+      "risks": [
+        "近景可能把高领变形为围巾或堆叠领。",
+        "下摆不在画面内时不强求展示。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "06",
+      "purpose": "上半身近景，清晰展示翻折罗纹高领、针织面料和部分落肩袖。",
+      "composition_boundary": "头部可完整或从鼻下到胸部的商品近景，但不做纯微距；重点为领口和肩胸。",
+      "model_orientation": "正面或轻微侧向。",
+      "camera": "约眼平，50–85mm，自然近景。",
+      "action": "模特保持静止，手不遮挡领口。",
+      "wearing": "默认穿法。",
+      "scene_position": "户外柔和斑驳光，不让强阴影覆盖领口。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "D01",
+        "D04",
+        "S01"
+      ],
+      "risks": [
+        "D02 袖口缺失，因此不安排袖口近景。",
+        "光影过强会降低罗纹可读性。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "07",
+      "purpose": "环境互动镜头，体现庭院生活方式，同时保持商品结构准确。",
+      "composition_boundary": "三分之二身或全身，允许树干、低墙或台阶进入画面。",
+      "model_orientation": "身体可倚近树干或站在低墙旁，正面为主。",
+      "camera": "约胸腹至眼平高度，自然透视。",
+      "action": "轻靠树干或站在树旁，手自然放裤袋，动作小幅、松弛。",
+      "wearing": "默认穿法，不塞下摆。",
+      "scene_position": "树干、草地、浅色墙体和斑驳阳光共同出现。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "倚靠动作可能压皱衣身，允许自然褶皱但不能改变结构。",
+        "树影不能遮住领口和下摆关键部位。"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "08",
+      "purpose": "自适应补充，可作为轻侧身三分之二身或下摆/裤装关系补充，避免重复前几张。",
+      "composition_boundary": "头部至膝上或全身，视前序成片缺口决定；默认展示下摆与黑裤腰部关系。",
+      "model_orientation": "轻微侧身 20 度以内，仍可读正面结构。",
+      "camera": "自然平视，35–50mm 或 50mm。",
+      "action": "一手轻整理毛衫下摆边缘或自然插袋；动作必须不打断下摆罗纹连续。",
+      "wearing": "默认穿法，可轻触下摆但不塞入裤腰。",
+      "scene_position": "庭院低墙、草地或木框玻璃门附近。",
+      "must_preserve_feature_ids": [
+        "P01",
+        "P02",
+        "P03",
+        "P04",
+        "P06"
+      ],
+      "required_evidence": [
+        "已批准 A01",
+        "M01",
+        "PF",
+        "D03",
+        "O01",
+        "S01"
+      ],
+      "risks": [
+        "手部整理下摆容易生成断裂或多余布片，需要重点保护下摆连续。",
+        "若改为袖口强调镜头，因 D02 缺失应标记证据不足。"
+      ],
+      "evidence_status": "sufficient"
+    }
+  ],
+  "image_tasks": [
+    {
+      "task_id": "SHOOT-20260918-001-R2-01-A",
+      "shot_id": "01",
+      "operation": "generate",
+      "readiness": "ready",
+      "blocked_reasons": [],
+      "candidate_count": 1,
+      "candidate_ids": [
+        "SHOOT-20260918-001-R2-01-candA"
+      ],
+      "input_images": [
+        {
+          "index": 1,
+          "filename": "01_M01_模特.jpg",
+          "asset_ids": [
+            "M01"
+          ],
+          "roles": [
+            "model_identity"
+          ]
+        },
+        {
+          "index": 2,
+          "filename": "02_PF-PB_产品正背.jpg",
+          "asset_ids": [
+            "PF",
+            "PB"
+          ],
+          "roles": [
+            "product_front",
+            "product_back"
+          ]
+        },
+        {
+          "index": 3,
+          "filename": "03_O01_搭配.png",
+          "asset_ids": [
+            "O01"
+          ],
+          "roles": [
+            "styling"
+          ]
+        },
+        {
+          "index": 4,
+          "filename": "04_S01_场景.jpg",
+          "asset_ids": [
+            "S01"
+          ],
+          "roles": [
+            "scene_light"
+          ]
+        },
+        {
+          "index": 5,
+          "filename": "05_D01_领口.jpg",
+          "asset_ids": [
+            "D01"
+          ],
+          "roles": [
+            "product_detail_neck"
+          ]
+        },
+        {
+          "index": 6,
+          "filename": "07_D03_下摆.jpg",
+          "asset_ids": [
+            "D03"
+          ],
+          "roles": [
+            "product_detail_hem"
+          ]
+        },
+        {
+          "index": 7,
+          "filename": "08_D04_面料.jpg",
+          "asset_ids": [
+            "D04"
+          ],
+          "roles": [
+            "product_detail_fabric"
+          ]
+        }
+      ],
+      "parameters": {
+        "backend": "NanoBanana 2",
+        "outputs_per_call": 1
+      },
+      "prompt": "图1用于锁定同一男模身份：深棕色蓬松中长发、浅肤色、蓝灰色眼睛、干净无胡须、五官轮廓清晰；不要沿用图1里灰色圆领 T 恤的款式。图2是商品正背权威：本次要穿的是浅中灰色针织套头毛衫，不是开衫；正面连续无门襟、无纽扣、无拉链、无口袋、无图案，落肩长袖，衣身宽松直身，下摆和袖口为竖向罗纹。图3是搭配权威：黑色宽松长裤、银色细链水滴吊坠项链、棕色鞋底黑色带人字拖；本镜头主要显示上半身到大腿，鞋可不入画。图4是场景和光影参考：户外庭院、草地、大树、浅色建筑墙、石墙或低矮混凝土边沿，阳光透过树叶形成自然斑驳光影；不要生成图4中的人物、衣服和任何文字。图5用于锁定领口细节：高筒竖向罗纹领向外翻折成厚实环状翻领，翻折上沿柔和圆弧，领根有罗纹过渡后连接平针衣身。图6用于锁定下摆：平针衣身下方连接一圈较宽竖向罗纹下摆，底边厚实且横向连续。图7用于锁定面料：浅中灰混纺感细密针织，黑白灰杂色纱感，衣身平针，轻微绒毛和自然柔软褶皱。\n\n生成一张单独的男装电商生活方式主样片：图1中的同一男模站在图4同类户外庭院中，穿图2的浅中灰色针织高领翻领毛衫，搭配图3的黑色宽松长裤，并佩戴银色细链水滴吊坠项链，项链简单自然地落在高领外侧胸前；鞋不必出现在画面中。构图为头部完整到大腿中上部的三分之二身，完整展示毛衫的翻折高领、连续无装饰正面衣身、落肩长袖的一部分、以及完整连续的罗纹下摆。身体基本正面，轻微 5–10 度转向，脸自然看向镜头，表情冷静放松；一只手自然垂放，另一只手轻放裤袋附近但不要遮挡毛衫下摆。相机约胸口到眼平高度，50mm 左右自然透视，松弛、干净的男装店铺拍摄语言。\n\n商品必须保持：高筒罗纹领外翻成环状翻领，不要变成圆领、V 领、围巾或普通堆领；正面衣身必须是连续浅中灰平针针织，不要添加门襟、纽扣、拉链、胸袋、品牌字样或图案；下摆罗纹要横向连续并自然覆盖裤腰上方，不要塞进裤子，不要断裂成独立布条；袖子为长袖，袖口为罗纹收口。自然褶皱、轻微牵拉和真实树影可以存在，但领口、正面衣身和下摆要清楚可读。只生成一张真实摄影风格成片，不要拼贴、分屏、九宫格、水印或文字。"
+    },
+    {
+      "task_id": "SHOOT-20260918-001-R2-01-B",
+      "shot_id": "01",
+      "operation": "generate",
+      "readiness": "ready",
+      "blocked_reasons": [],
+      "candidate_count": 1,
+      "candidate_ids": [
+        "SHOOT-20260918-001-R2-01-candB"
+      ],
+      "input_images": [
+        {
+          "index": 1,
+          "filename": "01_M01_模特.jpg",
+          "asset_ids": [
+            "M01"
+          ],
+          "roles": [
+            "model_identity"
+          ]
+        },
+        {
+          "index": 2,
+          "filename": "02_PF-PB_产品正背.jpg",
+          "asset_ids": [
+            "PF",
+            "PB"
+          ],
+          "roles": [
+            "product_front",
+            "product_back"
+          ]
+        },
+        {
+          "index": 3,
+          "filename": "03_O01_搭配.png",
+          "asset_ids": [
+            "O01"
+          ],
+          "roles": [
+            "styling"
+          ]
+        },
+        {
+          "index": 4,
+          "filename": "04_S01_场景.jpg",
+          "asset_ids": [
+            "S01"
+          ],
+          "roles": [
+            "scene_light"
+          ]
+        },
+        {
+          "index": 5,
+          "filename": "05_D01_领口.jpg",
+          "asset_ids": [
+            "D01"
+          ],
+          "roles": [
+            "product_detail_neck"
+          ]
+        },
+        {
+          "index": 6,
+          "filename": "07_D03_下摆.jpg",
+          "asset_ids": [
+            "D03"
+          ],
+          "roles": [
+            "product_detail_hem"
+          ]
+        },
+        {
+          "index": 7,
+          "filename": "08_D04_面料.jpg",
+          "asset_ids": [
+            "D04"
+          ],
+          "roles": [
+            "product_detail_fabric"
+          ]
+        }
+      ],
+      "parameters": {
+        "backend": "NanoBanana 2",
+        "outputs_per_call": 1
+      },
+      "prompt": "图1用于锁定同一男模身份：深棕色蓬松中长发、浅肤色、蓝灰色眼睛、干净无胡须、五官轮廓清晰；不要沿用图1里灰色圆领 T 恤的款式。图2是商品正背权威：本次要穿的是浅中灰色针织套头毛衫，不是开衫；正面连续无门襟、无纽扣、无拉链、无口袋、无图案，落肩长袖，衣身宽松直身，下摆和袖口为竖向罗纹。图3是搭配权威：黑色宽松长裤、银色细链水滴吊坠项链、棕色鞋底黑色带人字拖；本镜头主要显示上半身到大腿，鞋可不入画。图4是场景和光影参考：户外庭院、草地、大树、浅色建筑墙、石墙或低矮混凝土边沿，阳光透过树叶形成自然斑驳光影；不要生成图4中的人物、衣服和任何文字。图5用于锁定领口细节：高筒竖向罗纹领向外翻折成厚实环状翻领，翻折上沿柔和圆弧，领根有罗纹过渡后连接平针衣身。图6用于锁定下摆：平针衣身下方连接一圈较宽竖向罗纹下摆，底边厚实且横向连续。图7用于锁定面料：浅中灰混纺感细密针织，黑白灰杂色纱感，衣身平针，轻微绒毛和自然柔软褶皱。\n\n生成一张单独的男装电商生活方式主样片：图1中的同一男模站在图4同类户外庭院中，穿图2的浅中灰色针织高领翻领毛衫，搭配图3的黑色宽松长裤，并佩戴银色细链水滴吊坠项链，项链自然在高领外侧胸前形成简洁垂线。构图为头部完整到大腿附近，毛衫下摆必须完整入画。身体轻微三分之二正面，约 10–15 度转向，脸略偏向画面一侧但五官清楚，姿态松弛；双肩自然，一只手垂在身侧，另一只手靠近裤侧缝或裤袋位置，不抓起衣摆。相机约眼平，50mm 左右自然透视，背景可见树干、草地、浅色墙面或木框玻璃门，斑驳日光柔和落在人物和衣物上，避免强烈阴影压暗领口和下摆。\n\n商品必须保持：领口是高筒竖向罗纹外翻结构，翻折边厚实成环，不要变成圆领、拉链领、衬衫领、围巾或堆领；衣身正面为一整片连续浅中灰平针针织，无门襟、无纽扣、无拉链、无口袋、无图案标识；落肩长袖自然下垂，袖口为罗纹；下摆是一圈较宽竖向罗纹，连续覆盖在裤腰外侧，不塞衣角、不切断、不额外增加布片。保持灰色针织的混纺线圈质感和真实柔软褶皱，允许自然光照偏暖但不要把商品换色。只生成一张真实摄影风格成片，不要拼贴、分屏、九宫格、水印或文字。"
+    }
+  ],
+  "review_results": [],
+  "next_action": "请使用 image_tasks 中 01 的两个候选任务分别生成单张主样片；生成后上传候选图，并在 APPROVALS.anchor 中明确记录本批 BATCH_ID、REVISION、被批准的 candidate_id 和 decision=approved。未获得主样片人工批准前，不进入 EXPAND。"
+}

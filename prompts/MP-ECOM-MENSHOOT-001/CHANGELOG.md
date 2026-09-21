@@ -1,5 +1,23 @@
 # Changelog
 
+## 5.0.0 — 2026-09-21 — draft
+
+用户在4.0.0测试中确认：主样片01应与扩展使用统一人物比例；第一阶段提示词足够详细，但第二阶段即使带入产品JSON和三张细节图，逐镜头提示词仍明显过短并容易丢失商品细节与空间结构。经逐项确认，本版升级为可复用批次档案和逐镜头完整编译。用户截图仅记录提示词输出行为，不是正式Run或生图效果证据。
+
+- 01—08统一使用自然时装模特比例模板；01仍最大限度保持图4机位、透视、姿态关节点、主体中心/总体占位、裁切和空间关系。15%—20%头顶留白仍只适用于02—08实际全身镜头。
+- 细节输入明确分为`检查重点`与`人工商品事实`；未标记说明默认是检查重点。原文与规范化观察/事实分开保存，清晰图像冲突会阻断受影响提示词，执行提示词不写证据来源或复核状态。
+- 产品JSON升级为批次档案schema_version 3，增加`user_detail_inputs`、`canonical_product_core`、`targeted_negative_guards`、`scene_profile`、`narrative_camera_language`和`approved_anchor_profile`。2.0.0—4.0.0可核对后自动迁移，纯迁移不增加`product_revision`。
+- 每个01—08镜头逐字复制完整`canonical_product_core`，再追加本镜头可见细节与穿法；不可见商品部分仍是约束但不强迫露出。搭配只写本镜头必要内容，禁止项缩为少量有证据的高风险保护。
+- 每镜头完整带入`canonical_scene_identity_core`。场景不固定物件坐标，可改变角度和可见元素，可进入建筑、材质、植被、尺度与光影逻辑一致的相邻或延伸区域，并允许轻微时间/光线推进；无依据的昼夜、天气或地点跳变禁止。
+- 图4始终是场景真值；A01只贡献已接受的可见版型、穿着状态、人物表现与影像质感，A01场景漂移不传播。
+- 新增细节或事实不自动重做A01：不可见、不清或一致时更新档案继续；清晰可见且冲突时暂停受影响镜头，由用户决定是否重做。
+- 默认同一响应输出02—08；接近上限时只按完整镜头分页，不压缩核心、不新增批准、不重写已完成镜头。
+- 新增提示词外逐镜头传递覆盖检查表；失败先修正提示词再交付。覆盖表只证明文本包含关系，不证明生图模型服从。
+
+兼容性：`parent_version=4.0.0`；普通非资源型重大草稿。档案schema由2升至3，逐镜头输出契约与人物比例权限发生不兼容变化，因此采用major版本。旧档案需自动迁移；旧A01在原始参考角色未变且用户继续认可时可使用，但场景漂移不能成为后续基准。尚未执行5.0.0真实推理或生图复测，不声称实际视觉问题已解决。
+
+English: Breaking draft from 4.0.0. Adds batch archive schema v3, explicit inspection-focus versus asserted-fact handling, verbatim canonical product and scene cores in every shot, one shared physique across shots 01–08, flexible but evidence-bounded scene continuity, an external carry-through coverage table, and complete-shot pagination. User screenshots document prompt-output compression only; no 5.0.0 visual test has been completed.
+
 ## 4.0.0 — 2026-09-21 — draft
 
 用户要求从3.0.0创建新版本，第一阶段不再固定半身商品展示，而是“参考图4是什么样，主样片就出什么样”：只替换图1人物、图2产品和图3搭配。经逐项确认，图4对主样片拥有最高镜头结构权限；扩展镜头则继承其叙事主体氛围与镜头语法，但不复制同一动作或组成严格连续故事板。本轮示例图只用于需求说明，不是3.0.0运行结果或4.0.0成功证据。

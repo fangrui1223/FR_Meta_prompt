@@ -1,0 +1,428 @@
+{
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.4.0#zh-CN",
+  "batch_id": "SHOOT-20260918-001",
+  "revision": 4,
+  "stage": "PLAN",
+  "mode": null,
+  "phase_status": "awaiting_anchor_approval",
+  "missing_inputs": [],
+  "asset_register": [
+    {
+      "reasoning_attachment_index": 1,
+      "fixed_reference_index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": ["M01"],
+      "roles": ["model_identity"],
+      "visible_content": "年轻男性，深棕色略微卷曲的短发，五官立体，面部轮廓清晰的白种人特征。",
+      "limitations": "仅包含头部和颈部，无全身比例信息。"
+    },
+    {
+      "reasoning_attachment_index": 2,
+      "fixed_reference_index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": ["PF", "PB"],
+      "roles": ["product_front", "product_back"],
+      "visible_content": "浅灰色长袖针织毛衣，具有特殊的翻折高领，前领有交叠开口设计。衣身平滑，袖口和下摆有垂直罗纹收口。背面平整，无图案。",
+      "limitations": "平铺展示，无上身立体版型。"
+    },
+    {
+      "reasoning_attachment_index": 3,
+      "fixed_reference_index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": ["O01"],
+      "roles": ["styling"],
+      "visible_content": "黑色阔腿长裤（带中缝折痕），银色水滴形吊坠细项链，棕底黑色人字拖。",
+      "limitations": "平铺展示，未展示实际穿着时的裤长垂坠感和项链搭配位置。"
+    },
+    {
+      "reasoning_attachment_index": 4,
+      "fixed_reference_index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": ["S01"],
+      "roles": ["scene_light"],
+      "visible_content": "户外庭院，有粗糙石墙、树木（绿叶/银杏叶）、草坪和石板铺地。阳光明媚，树影斑驳，自然强光照明。",
+      "limitations": "未提供环境全景布局。"
+    },
+    {
+      "reasoning_attachment_index": 5,
+      "fixed_reference_index": 5,
+      "filename": "05_D01_领口.jpg",
+      "asset_ids": ["D01"],
+      "roles": ["product_collar"],
+      "visible_content": "高领翻折细节，罗纹领子向下翻折，前侧有一处断开/交叠设计，形成层次感。",
+      "limitations": "局部特写，无法判断与衣身整体的比例。"
+    },
+    {
+      "reasoning_attachment_index": 6,
+      "fixed_reference_index": 6,
+      "filename": "06_D02_下摆.jpg",
+      "asset_ids": ["D02"],
+      "roles": ["product_hem"],
+      "visible_content": "细密的垂直罗纹下摆收边，与上方平滑针织面料连接平整顺滑。",
+      "limitations": "未展示下摆两侧边缘。"
+    },
+    {
+      "reasoning_attachment_index": 7,
+      "fixed_reference_index": 7,
+      "filename": "07_D03_面料.jpg",
+      "asset_ids": ["D03"],
+      "roles": ["product_fabric"],
+      "visible_content": "浅灰色细针织面料，具有柔软的混纺质感和细微的绒毛感，呈现自然的布料褶皱。",
+      "limitations": "微距视角，无其他参考物对比。"
+    }
+  ],
+  "batch_lock": {
+    "product_observations": [
+      {
+        "observation_id": "obs_collar",
+        "source_asset_ids": ["PF", "D01"],
+        "location": "collar",
+        "shape_and_edges": "宽罗纹高领，向下翻折后前侧呈现交叠开口形状。",
+        "layering_and_connections": "领口罗纹与平滑衣身连接。",
+        "surface_appearance": "与衣身同色的罗纹质感。",
+        "visibility": "clear",
+        "cross_view_check": "图2与图5完全一致，证实了领口前侧的特殊交叠设计。"
+      },
+      {
+        "observation_id": "obs_body_cuffs_hem",
+        "source_asset_ids": ["PF", "PB", "D02", "D03"],
+        "location": "body, sleeves, hem",
+        "shape_and_edges": "常规长袖廓形，袖口和下摆有垂直罗纹收边。衣身正背面均无图案装饰。",
+        "layering_and_connections": "平铺下边缘整齐，罗纹与主面料无缝连接。",
+        "surface_appearance": "浅灰色细针织，表面带有微绒感。",
+        "visibility": "clear",
+        "cross_view_check": "整体图平滑无痕，细节图验证了罗纹和面料纹理。"
+      }
+    ],
+    "product_signature": [
+      {
+        "feature_id": "feat_overlapped_collar",
+        "location": "collar",
+        "visible_geometry": "高领向下翻折，前侧中部偏左/右具有开口交叠设计，形成两层视觉效果。",
+        "observation_ids": ["obs_collar"],
+        "source_asset_ids": ["PF", "D01"],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "feat_ribbed_edges",
+        "location": "cuffs and hem",
+        "visible_geometry": "袖口和下摆为宽度均匀的垂直罗纹收边。",
+        "observation_ids": ["obs_body_cuffs_hem"],
+        "source_asset_ids": ["PF", "D02"],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "feat_solid_color_fabric",
+        "location": "whole body",
+        "visible_geometry": "浅灰色纯色细针织，全身无图案拼接。",
+        "observation_ids": ["obs_body_cuffs_hem"],
+        "source_asset_ids": ["PF", "PB", "D03"],
+        "evidence_status": "confirmed"
+      }
+    ],
+    "product_fact_changes": [],
+    "model_identity": "年轻男性，深棕色略卷短发，白种人立体五官特征（基于图1 M01）。",
+    "styling": "黑色阔腿长裤带有中缝，棕底黑色人字拖，银色水滴吊坠项链戴在衣领外或内侧隐约露出（基于图3 O01）。",
+    "fit_and_silhouette": "建议：上衣呈现自然合身略带宽松的垂坠感，裤子为宽松直筒/阔腿版型。",
+    "scene_and_lighting": "阳光明媚的户外庭院，带有树叶斑驳的阴影，背景包含草地、树木或粗糙石墙，自然写实光影（基于图4 S01）。",
+    "allowed_styling_variations": [
+      "衣摆自然垂落，不扎入裤腰",
+      "项链可戴在毛衣高领外侧，也可被衣领半遮挡",
+      "袖子可自然下垂或微微推起"
+    ]
+  },
+  "approvals": {
+    "anchor": null,
+    "validation": null
+  },
+  "shot_plan": [
+    {
+      "shot_id": "01_anchor",
+      "purpose": "主样片确立基准版型与风格",
+      "composition": "大半身（头部至大腿中部）",
+      "model_orientation": "正面偏侧面15度，看向镜头",
+      "camera_angle": "胸部高度，平视，50mm透视",
+      "action": "自然站立，双手放松下垂或单手轻插口袋",
+      "styling_note": "衣摆自然垂落，项链戴在领外",
+      "scene_location": "庭院草地边缘，背景有斑驳树影",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_ribbed_edges", "feat_solid_color_fabric"],
+      "required_evidence": "PF, D01, D02",
+      "risk_factors": "领口交叠细节易被忽略或生成为普通高领",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "02_full_body_verify",
+      "purpose": "全身扩展验证，展示鞋裤搭配",
+      "composition": "全身，头顶至脚面留有余量",
+      "model_orientation": "正面，步伐停顿抓拍",
+      "camera_angle": "腰部高度，略微仰拍，35mm透视",
+      "action": "在草坪上自然行走的一瞬间",
+      "styling_note": "全身搭配完整展示",
+      "scene_location": "阳光充足的石板路与草地交界处",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_solid_color_fabric"],
+      "required_evidence": "PF, O01",
+      "risk_factors": "裤型和人字拖的合理性",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "03_full_body_alt",
+      "purpose": "不同姿态全身",
+      "composition": "全身包含环境",
+      "model_orientation": "侧身转头",
+      "camera_angle": "腹部高度，50mm透视",
+      "action": "背靠石墙站立，单腿微屈",
+      "styling_note": "衣摆垂落",
+      "scene_location": "背景粗糙石墙，强光侧逆光",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_solid_color_fabric"],
+      "required_evidence": "PF, S01",
+      "risk_factors": "强光下的面料质感保持",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "04_half_body",
+      "purpose": "半身重点展示",
+      "composition": "半身（头部至腰下）",
+      "model_orientation": "正对镜头",
+      "camera_angle": "眼平高度，85mm透视",
+      "action": "双手抱臂或整理袖口",
+      "styling_note": "展示袖口罗纹",
+      "scene_location": "树荫下，柔和环境光",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_ribbed_edges", "feat_solid_color_fabric"],
+      "required_evidence": "PF, D01",
+      "risk_factors": "领口细节遮挡",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "05_half_body_side",
+      "purpose": "侧面半身，展现肩线和背部轮廓",
+      "composition": "半身",
+      "model_orientation": "侧背身，回头看",
+      "camera_angle": "胸部高度",
+      "action": "自然回头",
+      "styling_note": "正常穿着",
+      "scene_location": "庭院中",
+      "must_preserve_feature_ids": ["feat_solid_color_fabric"],
+      "required_evidence": "PB",
+      "risk_factors": "无图案背部的光影塑造",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "06_close_up",
+      "purpose": "领口特写",
+      "composition": "近景特写（胸部至下巴）",
+      "model_orientation": "微侧",
+      "camera_angle": "略俯拍，突出领口",
+      "action": "无大幅动作",
+      "styling_note": "项链点缀",
+      "scene_location": "背景虚化",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_solid_color_fabric"],
+      "required_evidence": "D01, D03",
+      "risk_factors": "交叠结构的准确度",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "07_environment",
+      "purpose": "环境互动与氛围",
+      "composition": "较远距离全身/三分之二身",
+      "model_orientation": "不直视镜头",
+      "camera_angle": "平视",
+      "action": "坐在木制结构或石板上",
+      "styling_note": "坐姿造成的自然衣物堆叠",
+      "scene_location": "建筑走廊或台阶",
+      "must_preserve_feature_ids": ["feat_solid_color_fabric"],
+      "required_evidence": "PF, S01",
+      "risk_factors": "衣物褶皱不合理",
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "08_adaptive",
+      "purpose": "自适应动作补充",
+      "composition": "大半身",
+      "model_orientation": "正面",
+      "camera_angle": "胸部高度",
+      "action": "双手插兜，迎光站立",
+      "styling_note": "正常垂落",
+      "scene_location": "树下斑驳光影",
+      "must_preserve_feature_ids": ["feat_overlapped_collar", "feat_ribbed_edges"],
+      "required_evidence": "PF, D01",
+      "risk_factors": "光斑破坏衣物颜色认知",
+      "evidence_status": "sufficient"
+    }
+  ],
+  "image_tasks": [
+    {
+      "task_id": "task_anchor_01",
+      "shot_id": "01_anchor",
+      "operation": "generate",
+      "readiness": "ready",
+      "blocked_reasons": [],
+      "candidate_count": 1,
+      "candidate_ids": ["cand_anchor_01_a"],
+      "candidate_mode": "planned_variation",
+      "repeat_of_task_id": null,
+      "variation_note": "首个主样片候选。",
+      "input_images": [
+        {
+          "index": 1,
+          "filename": "01_M01_模特.jpg",
+          "asset_ids": ["M01"],
+          "roles": ["model_identity"]
+        },
+        {
+          "index": 2,
+          "filename": "02_PF-PB_产品正背.jpg",
+          "asset_ids": ["PF", "PB"],
+          "roles": ["product_front", "product_back"]
+        },
+        {
+          "index": 3,
+          "filename": "03_O01_搭配.png",
+          "asset_ids": ["O01"],
+          "roles": ["styling"]
+        },
+        {
+          "index": 4,
+          "filename": "04_S01_场景.jpg",
+          "asset_ids": ["S01"],
+          "roles": ["scene_light"]
+        },
+        {
+          "index": 5,
+          "filename": "05_D01_领口.jpg",
+          "asset_ids": ["D01"],
+          "roles": ["product_collar"]
+        },
+        {
+          "index": 6,
+          "filename": "06_D02_下摆.jpg",
+          "asset_ids": ["D02"],
+          "roles": ["product_hem"]
+        },
+        {
+          "index": 7,
+          "filename": "07_D03_面料.jpg",
+          "asset_ids": ["D03"],
+          "roles": ["product_fabric"]
+        }
+      ],
+      "parameters": {
+        "backend": "NanoBanana 2",
+        "outputs_per_call": 1
+      },
+      "source_image_recheck": {
+        "status": "pass",
+        "checked_asset_ids": ["PF", "D01", "D02", "D03"],
+        "findings": "图2与图5确实展示了前侧有开口交叠的翻折高领，衣身没有其他图案，确认完毕。"
+      },
+      "feature_checks": [
+        {
+          "feature_id": "feat_overlapped_collar",
+          "reference_indices": [2, 5],
+          "prompt_excerpt": "显著特征是向下翻折的宽罗纹高领，且前侧领口处带有交叠开口设计",
+          "status": "pass"
+        },
+        {
+          "feature_id": "feat_ribbed_edges",
+          "reference_indices": [2, 6],
+          "prompt_excerpt": "袖口和下摆带有垂直罗纹收边",
+          "status": "pass"
+        },
+        {
+          "feature_id": "feat_solid_color_fabric",
+          "reference_indices": [2, 7],
+          "prompt_excerpt": "浅灰色细针织纯色面料",
+          "status": "pass"
+        }
+      ],
+      "prompt": "这张照片由7张参考图指导生成：图1决定模特的年轻男性外貌、深棕短发与面部特征；图2决定他所穿的浅灰色长袖针织毛衣整体款型；图3决定搭配的带中缝黑色阔腿长裤和银色水滴项链；图4决定明媚的阳光庭院场景、斑驳树影与自然氛围；图5强调毛衣领口向下翻折且前侧有交叠开口的具体结构；图6强调袖口和下摆的罗纹收边细节；图7确认浅灰色细针织面料的微绒质感。\n\n摄影构图：大半身景别，从头部截取至大腿中部。使用50mm焦距镜头，胸部高度平视拍摄，采用松弛自然的男装大片风格。场景位于户外庭院，背景有模糊的树叶与石墙，阳光透过树叶在人物和衣服上投射出真实细腻的光斑。\n人物姿态与穿法：模特身体微侧15度，脸庞正对镜头，神态自然放松。自然站立，单手随意垂落，另一只手轻搭在口袋边缘。穿着宽松垂坠的黑色阔腿长裤。毛衣整体呈现自然合身的微宽松版型，下摆不扎入裤腰，自然垂落在臀部位置。银色水滴项链戴在毛衣外侧，落在胸前。\n商品关键保护：必须严格保留浅灰色细针织纯色面料；显著特征是向下翻折的宽罗纹高领，且前侧领口处带有交叠开口设计（不是普通高领），袖口和下摆带有垂直罗纹收边。衣物表面应有真实的光影过渡和因站立产生的自然褶皱，无任何多余图案或拼接印花。"
+    },
+    {
+      "task_id": "task_anchor_01_cand2",
+      "shot_id": "01_anchor",
+      "operation": "generate",
+      "readiness": "ready",
+      "blocked_reasons": [],
+      "candidate_count": 1,
+      "candidate_ids": ["cand_anchor_01_b"],
+      "candidate_mode": "repeat",
+      "repeat_of_task_id": "task_anchor_01",
+      "variation_note": null,
+      "input_images": [
+        {
+          "index": 1,
+          "filename": "01_M01_模特.jpg",
+          "asset_ids": ["M01"],
+          "roles": ["model_identity"]
+        },
+        {
+          "index": 2,
+          "filename": "02_PF-PB_产品正背.jpg",
+          "asset_ids": ["PF", "PB"],
+          "roles": ["product_front", "product_back"]
+        },
+        {
+          "index": 3,
+          "filename": "03_O01_搭配.png",
+          "asset_ids": ["O01"],
+          "roles": ["styling"]
+        },
+        {
+          "index": 4,
+          "filename": "04_S01_场景.jpg",
+          "asset_ids": ["S01"],
+          "roles": ["scene_light"]
+        },
+        {
+          "index": 5,
+          "filename": "05_D01_领口.jpg",
+          "asset_ids": ["D01"],
+          "roles": ["product_collar"]
+        },
+        {
+          "index": 6,
+          "filename": "06_D02_下摆.jpg",
+          "asset_ids": ["D02"],
+          "roles": ["product_hem"]
+        },
+        {
+          "index": 7,
+          "filename": "07_D03_面料.jpg",
+          "asset_ids": ["D03"],
+          "roles": ["product_fabric"]
+        }
+      ],
+      "parameters": {
+        "backend": "NanoBanana 2",
+        "outputs_per_call": 1
+      },
+      "source_image_recheck": {
+        "status": "pass",
+        "checked_asset_ids": ["PF", "D01", "D02", "D03"],
+        "findings": "图2与图5确实展示了前侧有开口交叠的翻折高领，衣身没有其他图案，确认完毕。"
+      },
+      "feature_checks": [
+        {
+          "feature_id": "feat_overlapped_collar",
+          "reference_indices": [2, 5],
+          "prompt_excerpt": "显著特征是向下翻折的宽罗纹高领，且前侧领口处带有交叠开口设计",
+          "status": "pass"
+        },
+        {
+          "feature_id": "feat_ribbed_edges",
+          "reference_indices": [2, 6],
+          "prompt_excerpt": "袖口和下摆带有垂直罗纹收边",
+          "status": "pass"
+        },
+        {
+          "feature_id": "feat_solid_color_fabric",
+          "reference_indices": [2, 7],
+          "prompt_excerpt": "浅灰色细针织纯色面料",
+          "status": "pass"
+        }
+      ],
+      "prompt": "这张照片由7张参考图指导生成：图1决定模特的年轻男性外貌、深棕短发与面部特征；图2决定他所穿的浅灰色长袖针织毛衣整体款型；图3决定搭配的带中缝黑色阔腿长裤和银色水滴项链；图4决定明媚的阳光庭院场景、斑驳树影与自然氛围；图5强调毛衣领口向下翻折且前侧有交叠开口的具体结构；图6强调袖口和下摆的罗纹收边细节；图7确认浅灰色细针织面料的微绒质感。\n\n摄影构图：大半身景别，从头部截取至大腿中部。使用50mm焦距镜头，胸部高度平视拍摄，采用松弛自然的男装大片风格。场景位于户外庭院，背景有模糊的树叶与石墙，阳光透过树叶在人物和衣服上投射出真实细腻的光斑。\n人物姿态与穿法：模特身体微侧15度，脸庞正对镜头，神态自然放松。自然站立，单手随意垂落，另一只手轻搭在口袋边缘。穿着宽松垂坠的黑色阔腿长裤。毛衣整体呈现自然合身的微宽松版型，下摆不扎入裤腰，自然垂落在臀部位置。银色水滴项链戴在毛衣外侧，落在胸前。\n商品关键保护：必须严格保留浅灰色细针织纯色面料；显著特征是向下翻折的宽罗纹高领，且前侧领口处带有交叠开口设计（不是普通高领），袖口和下摆带有垂直罗纹收边。衣物表面应有真实的光影过渡和因站立产生的自然褶皱，无任何多余图案或拼接印花。"
+    }
+  ],
+  "review_results": [],
+  "next_action": "当前 STAGE=PLAN，原始7张图片顺序固定，无需重排。用途如下：图1 (01_M01_模特.jpg) 模特身份；图2 (02_PF-PB_产品正背.jpg) 产品正背；图3 (03_O01_搭配.png) 搭配；图4 (04_S01_场景.jpg) 场景光影；图5 (05_D01_领口.jpg) 领口；图6 (06_D02_下摆.jpg) 下摆；图7 (07_D03_面料.jpg) 面料。已规划 8 个镜头，并输出主样片的 2 个候选任务（只接入这固定的 7 张参考图）。请执行这 2 个主样片生成任务，完成后挑选确认最佳 A01 样片，并将决议反馈给 APPROVALS.anchor.decision，以进入 EXPAND 扩展验证阶段。"
+}

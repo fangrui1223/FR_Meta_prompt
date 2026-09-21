@@ -1,0 +1,15 @@
+{
+  "algorithm": "SHA-256",
+  "files": [
+    {
+      "path": "phase-1-primary-prompt.png",
+      "bytes": 452596,
+      "sha256": "9fab8eb0f2d6565a91de625984e96fb9a5f0283a762931004c756b4834b92adc"
+    },
+    {
+      "path": "phase-2-expansion-prompts.png",
+      "bytes": 411914,
+      "sha256": "af9cceca9e2bf1597a6e927ed9e6f1fc6de40f3c33095116d7f65cf219a1dc68"
+    }
+  ]
+}

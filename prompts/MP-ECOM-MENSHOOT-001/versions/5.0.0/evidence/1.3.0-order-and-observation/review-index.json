@@ -1,0 +1,40 @@
+{
+  "tested_prompt_reference": "MP-ECOM-MENSHOOT-001@1.3.0#zh-CN",
+  "new_prompt_reference": "MP-ECOM-MENSHOOT-001@1.4.0#zh-CN",
+  "registered_run_id": null,
+  "batch_id": "SHOOT-20260918-001",
+  "revision": 3,
+  "actual_generation_reference_order_confirmed_by_user": [
+    "model",
+    "product_front_back",
+    "styling",
+    "scene",
+    "collar",
+    "cuff",
+    "hem",
+    "fabric"
+  ],
+  "generation_reference_order_requested_by_gpt": [
+    "model",
+    "product_front_back",
+    "collar",
+    "cuff",
+    "hem",
+    "fabric",
+    "styling",
+    "scene"
+  ],
+  "findings": [
+    "Two incompatible image orders arose from the workflow's dynamic reordering design.",
+    "GPT described unsupported large shoulder/chest overlays and marked them as confirmed and passed.",
+    "Both supplied generated images show added chest construction; causal contributions of mapping conflict and wrong text cannot be separated from this test."
+  ],
+  "candidate_files": [
+    "source/01.jpg",
+    "source/02.jpg"
+  ],
+  "candidate_ids_independently_verified": false,
+  "human_numeric_scores": null,
+  "new_version_visual_status": "untested",
+  "current_iteration_scope": "fixed original seven-image interface and approved anchor append only; product-observation rules otherwise inherited"
+}

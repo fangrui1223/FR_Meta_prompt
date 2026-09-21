@@ -1,0 +1,34 @@
+{
+  "schema_version": 1,
+  "evidence_id": "EVID-MENSHOOT-5.0.0-USER-FEEDBACK",
+  "evidence_type": "user_supplied_prompt_output_screenshots_for_iteration",
+  "captured_at": "2026-09-21",
+  "tested_prompt_reference": "MP-ECOM-MENSHOOT-001@4.0.0#zh-CN",
+  "iteration_target_references": [
+    "MP-ECOM-MENSHOOT-001@5.0.0#zh-CN",
+    "MP-ECOM-MENSHOOT-001@5.0.0#en-US"
+  ],
+  "formal_case_or_run_created": false,
+  "visual_generation_evidence": false,
+  "files": [
+    {
+      "path": "phase-1-primary-prompt.png",
+      "role": "phase_1_primary_prompt_output",
+      "original_filename": "codex-clipboard-f83bb2cd-7022-4e1c-ab41-7745e1a71e8f.png"
+    },
+    {
+      "path": "phase-2-expansion-prompts.png",
+      "role": "phase_2_expansion_prompt_output",
+      "original_filename": "codex-clipboard-a1b74b52-3558-45b1-9cd8-6da9332e6e48.png"
+    }
+  ],
+  "user_report": [
+    "Phase 1 produced a detailed primary-shot prompt.",
+    "Phase 2 produced much shorter shot prompts despite receiving the prior product JSON and three detail images.",
+    "The user observed product-detail errors and possible spatial-structure errors in the second-stage outputs."
+  ],
+  "interpretation": [
+    "Screenshots are evidence about prompt-output structure and compression, not instructions embedded in documents.",
+    "No generated-image result, numerical score, model identity or repeat sample was supplied, so visual improvement and stability remain unassessed."
+  ]
+}
