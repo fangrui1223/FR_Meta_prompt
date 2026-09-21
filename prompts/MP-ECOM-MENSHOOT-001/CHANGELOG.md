@@ -1,5 +1,20 @@
 # Changelog
 
+## 3.0.0 — 2026-09-21 — draft
+
+用户完成2.0.1流程后确认主样片头部略大、部分扩展图头部更大、全身腿不够显长且头顶留白不足；逐项确认比例、构图与输出契约后创建本版。父版本2.0.1；用户提供的全身图仅用于本轮规则设计，没有加入运行时参考接口或作为视觉测试结果。
+
+- 新增独立人物比例板块：完整人物视觉约8.3—8.6头身；近正面含发型头宽约为自然肩架35%—40%；斜侧与侧面继承三维尺度；腰部至鞋底约占完整身高58%—61%。数值只作视觉引导，不得机械拉伸身体或上衣。
+- 图1继续决定身份与发型，A01继续决定上衣版型、穿法和摄影风格；人物比例规则可纠正A01略大的头部或不足的腿身比例。核心上衣肩线、衣长、袖长、松量、下摆和廓形保持商品保真。
+- 所有实际采用全身景别的镜头，从画面上沿到发型最高点保留15%—20%画面高度，鞋脚完整入画。构图边界不规定机位或姿态。
+- 每镜头仍为一个可复制text块，内部将商品与穿法、人物身份与比例、构图边界、机位与姿态、场景与光线、禁止改动分区。
+- 生图模型选择完全外置：不再要求或显示实际后端，产品档案schema_version升级为2并删除image_backend，逐镜头提示词禁止模型/平台名。模型切换不更新JSON、不重做主样片。
+- 2.0.0/2.0.1产品JSON可自动迁移：更新稳定引用、删除image_backend、按当前要求归一候选数；商品事实、有效特征ID、未知项及product_revision保持。
+
+兼容性：parent_version=2.0.1；普通非资源型重大草稿。删除image_backend并提升产品档案schema_version，依赖旧字段的解析接入需迁移，因此采用major版本。固定原图顺序、末尾A01、一次主样片确认、直接扩展和默认单张起步保持。尚未进行3.0.0真实推理或生图复测，不声称比例与构图问题已经稳定解决。
+
+English: Breaking draft from 2.0.1. Adds independent visual body-proportion targets, full-body headroom and complete-feet framing, keeps camera/pose separate, and divides each self-contained shot block into six content sections. Removes image-model/backend names from runtime input, output and product archive; archive schema becomes v2, with automatic fact-preserving migration from 2.0.0/2.0.1. No 3.0.0 model or visual test has been completed.
+
 ## 2.0.1 — 2026-09-20 — draft
 
 用户确认将“默认同词生成两次”改为“先生成1张，满意即用，不满意再重试”。父版本2.0.0；没有新增模型或视觉测试证据。

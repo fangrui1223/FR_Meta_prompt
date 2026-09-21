@@ -1,0 +1,213 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-MENSHOOT-001",
+  "version": "3.0.0",
+  "status": "draft",
+  "created_at": "2026-09-21",
+  "parent_version": "2.0.1",
+  "title": {
+    "zh-CN": "四图男装拍摄：稳定人物比例与模型无关提示词",
+    "en-US": "Four-Reference Menswear Shoots: Stable Body Proportions and Backend-Neutral Prompts"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "image generation models"
+  ],
+  "input_contract": {
+    "reference_roles": [
+      "model_identity",
+      "product_front_back_composite",
+      "styling",
+      "scene_light",
+      "user_declared_product_detail",
+      "approved_anchor_for_expansion",
+      "review_candidates_for_analysis_only"
+    ],
+    "reference_content_variable_per_batch": true,
+    "reference_count": "N=4+D actual declared originals; expansion appends approved A01 at N+1; no omission or reordering.",
+    "operations": [
+      "primary",
+      "direct_expansion",
+      "optional_review"
+    ],
+    "manual_operation_enum_required": false,
+    "human_approval_gates": [
+      "primary_sample"
+    ],
+    "product_truth_source": "original_product_images",
+    "product_archive_authority": "supporting_original_image_observations_only",
+    "fit_source": "human_approved_primary_sample",
+    "per_call_explicit_image_mapping_required": true,
+    "action_or_fit_resource_binding_required": false,
+    "manual_reference_limit_required": false,
+    "manual_output_dimensions_required": false,
+    "actual_attachment_inventory_required": true,
+    "same_ordered_original_images_shared_with_reasoning_and_image_models": true,
+    "fixed_reference_interface": "fixed-reference-interface.json",
+    "fixed_main_reference_count": 4,
+    "optional_detail_default_count": 0,
+    "optional_detail_regions": "user_declared",
+    "optional_detail_declaration": "natural_language_image_index_and_region",
+    "approved_anchor_generation_index": "N+1",
+    "allow_reasoning_model_original_reordering": false,
+    "allow_reasoning_model_original_omission": false,
+    "simple_entry_default": true,
+    "entry": "complete_master + actual_images + natural_language_request + reusable_product_json_when_available",
+    "explicit_natural_language_approval_supported": true,
+    "implicit_approval_allowed": false,
+    "manual_batch_revision_candidate_approval_fields_required": false,
+    "legacy_structured_input_supported": false,
+    "legacy_product_facts_may_be_reverified_and_migrated": true,
+    "product_archive_does_not_replace_actual_attachments": true,
+    "missing_archive_with_complete_originals": "rebuild_in_same_call_disclose_lost_id_continuity",
+    "reference_inventory_change_policy": "reconcile_updated_originals_and_restart_primary_with_one_approval",
+    "compatible_product_archive_input_versions": [
+      "2.0.0",
+      "2.0.1",
+      "3.0.0"
+    ],
+    "parent_archive_candidate_default_migration": "For 2.0.0/2.0.1 archives, remove image_backend, update the prompt reference, and set old count to 1 unless the user explicitly requests multiple candidates; retain supported product facts and their revision.",
+    "image_model_selection_external": true,
+    "image_model_name_required": false,
+    "image_model_change_updates_archive": false,
+    "body_proportion_authority": "Independent prompt rules override Image1/A01 only for relative head and body scale; Image1 retains identity and A01 retains top fit, wearing state and photographic style."
+  },
+  "output_contract": {
+    "format": "markdown_with_one_independent_product_json_block_and_individual_plain_text_shot_blocks",
+    "language": "configurable; default zh-CN",
+    "language_matches_prompt_file": false,
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 1,
+    "candidate_range": [
+      1,
+      3
+    ],
+    "primary_counts_as_deliverable_by_default": true,
+    "default_remaining_shots_after_primary_approval": 7,
+    "outputs_per_call": 1,
+    "independent_expansion_from_originals_and_fixed_anchor": true,
+    "chained_generation_as_sole_evidence_allowed": false,
+    "unsupported_tasks_are_blocked": true,
+    "final_acceptance_authority": "human",
+    "product_archive_schema": "product-archive.schema.json",
+    "product_archive_fields": [
+      "schema_version",
+      "prompt_reference",
+      "product_revision",
+      "generation_settings",
+      "source_images",
+      "product_observations",
+      "product_signature",
+      "must_preserve_feature_ids",
+      "wearing_constraints",
+      "product_fact_changes"
+    ],
+    "product_archive_copy_boundary": "one_complete_standalone_json_object",
+    "preserve_supported_product_facts_and_feature_ids": true,
+    "product_fact_changes_require_original_evidence": true,
+    "product_signature_required": true,
+    "per_shot_concrete_feature_carry_through_required": true,
+    "product_observations_required": true,
+    "product_fact_changes_required": true,
+    "original_image_recheck_required": true,
+    "per_shot_feature_checks_required": true,
+    "output_dimension_defaults": false,
+    "unknown_output_dimensions_block_readiness": false,
+    "candidate_mode": "single_first_retry_on_demand_optional_explicit_multiple_candidates",
+    "allowed_executable_operations": [
+      "generate"
+    ],
+    "attach_all_user_declared_originals": true,
+    "primary_generation_input_count": "N",
+    "expansion_generation_input_count": "N+1",
+    "visual_uncertainty_blocks_generation": false,
+    "attachment_mapping_errors_block_generation": true,
+    "correction_mode": "regenerate",
+    "same_call_approval_and_direct_expansion": true,
+    "separate_expansion_validation_required": false,
+    "global_deduplication_guaranteed": false,
+    "automatic_platform_execution": false,
+    "automatic_external_persistence": false,
+    "product_archive_schema_version": 2,
+    "image_model_or_platform_names_in_shot_prompts": false,
+    "model_switch_workflow_effect": "none",
+    "per_shot_sections": [
+      "product_and_wearing",
+      "person_identity_and_proportions",
+      "framing_boundary",
+      "camera_and_pose",
+      "setting_and_light",
+      "prohibited_changes"
+    ],
+    "body_proportion_visual_targets": {
+      "full_figure_head_count": "approximately 8.3-8.6, visual guidance only",
+      "near_frontal_head_width_to_natural_shoulder_frame": "35%-40%, including hair silhouette",
+      "waist_to_soles_share_of_complete_height": "58%-61%, visual guidance only",
+      "oblique_side_policy": "inherit the same three-dimensional scale; do not recalculate from visible two-dimensional shoulder width",
+      "crop_policy": "inherit complete-figure proportions; do not force a full head count inside a crop"
+    },
+    "full_body_framing": {
+      "applies_to": "every actual full-body shot regardless of shot number",
+      "headroom_from_top_edge_to_highest_hair": "15%-20% of canvas height",
+      "shoes_and_feet_fully_visible": true,
+      "prescribes_camera_or_pose": false
+    }
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    ".gitattributes",
+    "fixed-reference-interface.json",
+    "iteration-evidence.md",
+    "next-turn.en-US.txt",
+    "next-turn.zh-CN.txt",
+    "product-archive.schema.json",
+    "quick-start.en-US.txt",
+    "quick-start.zh-CN.txt",
+    "operator-guide.en-US.md",
+    "operator-guide.zh-CN.md",
+    "templates.en-US.md",
+    "templates.zh-CN.md",
+    "test-protocol.en-US.md",
+    "test-protocol.zh-CN.md",
+    "validation.md",
+    "evidence/README.md",
+    "evidence/index.json",
+    "evidence/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/checksums.json",
+    "evidence/1.2.0-seven-refs-repeat/review-index.json",
+    "evidence/1.2.0-seven-refs-repeat/检查报告.md",
+    "evidence/1.3.0-order-and-observation/checksums.json",
+    "evidence/1.3.0-order-and-observation/review-index.json",
+    "evidence/1.4.0-four-outputs/checksums.json",
+    "evidence/1.4.0-four-outputs/review-index.json"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Breaking draft: adds independent fashion-model body-proportion and full-body framing rules, separates per-shot content sections, and removes image-model/backend names from the runtime contract and product archive.",
+  "content_hashes": {
+    "zh-CN": "sha256:8bc5abb986b5326b4f8f9800dde4ce6f753cacf40d043db981d65de38e274f51",
+    "en-US": "sha256:4a2622a3f5abc896a90c7c5dd15c5033ea159155ccbe5b83efe481627420cecc"
+  },
+  "iteration_record": {
+    "reason": "用户完成2.0.1流程后确认主样片头部略大、部分扩展图头部更大、全身腿不够显长且头顶留白不足；经逐项讨论确认独立人物比例与全身构图边界，并要求生图模型选择完全外置。",
+    "solved_issues": [
+      "新增与机位和姿态独立的人物比例规则：视觉约8.3—8.6头身、近正面含发型头宽约为自然肩架35%—40%、腰部至鞋底约占完整身高58%—61%，并设置自然真人与上衣保真边界。",
+      "明确斜侧/侧面继承三维尺度，裁切景别不强算完整头身；图1保留身份权限，A01保留上衣版型、穿法与摄影风格，比例规则可纠正A01偏大头部或不足腿身比例。",
+      "任何实际全身镜头使用15%—20%画面高度的头顶留白并完整纳入鞋脚；构图边界不规定机位或姿态。",
+      "逐镜头单一复制块按商品与穿法、人物身份与比例、构图边界、机位与姿态、场景与光线、禁止改动分区。",
+      "移除实际生图模型必填、阻断、块内外模型名及image_backend；切换模型不更新档案、不重做主样片。旧2.0.0/2.0.1档案自动迁移且不改变商品修订。"
+    ],
+    "remaining_issues": [
+      "本版尚未执行真实推理输出或生图复测；数值是视觉目标，不能证明任一生图模型会精确执行。",
+      "全身图增加头顶留白会降低主体在画面中的占比，上衣细节仍主要依靠主样片和较近景别展示。",
+      "人物比例、身份稳定、上衣版型保真及跨镜头一致性仍需用同一批真实输入复测。"
+    ]
+  }
+}

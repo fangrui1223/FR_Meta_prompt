@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-20",
+  "updated_at": "2026-09-21",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -491,7 +491,7 @@
         "zh-CN",
         "en-US"
       ],
-      "latest_draft": "2.0.1",
+      "latest_draft": "3.0.0",
       "latest_release": null,
       "path": "prompts/MP-ECOM-MENSHOOT-001",
       "prompt_id": "MP-ECOM-MENSHOOT-001",
@@ -507,9 +507,8 @@
         "independent-expansion"
       ],
       "target_models": [
-        "GPT-5.5",
-        "Nano Banana 2",
-        "GPT Image 2.5"
+        "multimodal reasoning models",
+        "image generation models"
       ],
       "title": {
         "en-US": "Four-Reference Menswear Shoots with Approved-Sample Expansion",
@@ -578,6 +577,13 @@
           "created_at": "2026-09-20",
           "path": "prompts/MP-ECOM-MENSHOOT-001/versions/2.0.1",
           "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/2.0.1/manifest.json"
+        },
+        {
+          "version": "3.0.0",
+          "status": "draft",
+          "created_at": "2026-09-21",
+          "path": "prompts/MP-ECOM-MENSHOOT-001/versions/3.0.0",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/3.0.0/manifest.json"
         }
       ]
     }

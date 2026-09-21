@@ -1,0 +1,496 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "MENSHOOT product archive v2",
+  "description": "Product facts and reusable model-neutral generation settings. Runtime image identity, contiguous role mapping and cross-references must also be checked.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "prompt_reference",
+    "product_revision",
+    "generation_settings",
+    "source_images",
+    "product_observations",
+    "product_signature",
+    "must_preserve_feature_ids",
+    "wearing_constraints",
+    "product_fact_changes"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": 2
+    },
+    "prompt_reference": {
+      "enum": [
+        "MP-ECOM-MENSHOOT-001@3.0.0#zh-CN",
+        "MP-ECOM-MENSHOOT-001@3.0.0#en-US"
+      ]
+    },
+    "product_revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "generation_settings": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "output_language",
+        "target_count",
+        "anchor_counts_as_deliverable",
+        "candidates_per_shot"
+      ],
+      "properties": {
+        "output_language": {
+          "type": "string",
+          "minLength": 1
+        },
+        "target_count": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "anchor_counts_as_deliverable": {
+          "type": "boolean"
+        },
+        "candidates_per_shot": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 3,
+          "default": 1
+        }
+      }
+    },
+    "source_images": {
+      "type": "array",
+      "minItems": 4,
+      "items": {
+        "allOf": [
+          {
+            "$ref": "#/$defs/source"
+          },
+          {
+            "properties": {
+              "role": {
+                "const": "product_detail"
+              }
+            }
+          }
+        ]
+      },
+      "prefixItems": [
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/source"
+            },
+            {
+              "properties": {
+                "index": {
+                  "const": 1
+                },
+                "role": {
+                  "const": "model_identity"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/source"
+            },
+            {
+              "properties": {
+                "index": {
+                  "const": 2
+                },
+                "role": {
+                  "const": "product_front_back"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/source"
+            },
+            {
+              "properties": {
+                "index": {
+                  "const": 3
+                },
+                "role": {
+                  "const": "styling"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "allOf": [
+            {
+              "$ref": "#/$defs/source"
+            },
+            {
+              "properties": {
+                "index": {
+                  "const": 4
+                },
+                "role": {
+                  "const": "scene_light"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "product_observations": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "observation_id",
+          "source_indices",
+          "location",
+          "visible_geometry",
+          "surface_appearance",
+          "visibility",
+          "cross_view_check"
+        ],
+        "properties": {
+          "observation_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_indices": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 2,
+              "not": {
+                "enum": [
+                  3,
+                  4
+                ]
+              }
+            }
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visible_geometry": {
+            "type": "string",
+            "minLength": 1
+          },
+          "surface_appearance": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visibility": {
+            "enum": [
+              "clear",
+              "partial",
+              "unclear"
+            ]
+          },
+          "cross_view_check": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "product_signature": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "feature_id",
+          "location",
+          "visible_geometry",
+          "observation_ids",
+          "source_indices",
+          "evidence_status"
+        ],
+        "properties": {
+          "feature_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "location": {
+            "type": "string",
+            "minLength": 1
+          },
+          "visible_geometry": {
+            "type": "string",
+            "minLength": 1
+          },
+          "observation_ids": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "string",
+              "minLength": 1
+            }
+          },
+          "source_indices": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 2,
+              "not": {
+                "enum": [
+                  3,
+                  4
+                ]
+              }
+            }
+          },
+          "evidence_status": {
+            "enum": [
+              "confirmed",
+              "unknown"
+            ]
+          }
+        }
+      }
+    },
+    "must_preserve_feature_ids": {
+      "type": "array",
+      "uniqueItems": true,
+      "items": {
+        "type": "string",
+        "minLength": 1
+      }
+    },
+    "wearing_constraints": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "description",
+          "source_indices"
+        ],
+        "properties": {
+          "description": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_indices": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 2,
+              "not": {
+                "enum": [
+                  3,
+                  4
+                ]
+              }
+            }
+          }
+        }
+      }
+    },
+    "product_fact_changes": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "feature_id",
+          "change",
+          "reason",
+          "source_indices"
+        ],
+        "properties": {
+          "feature_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "change": {
+            "enum": [
+              "added",
+              "changed",
+              "removed"
+            ]
+          },
+          "reason": {
+            "type": "string",
+            "minLength": 1
+          },
+          "source_indices": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {
+              "type": "integer",
+              "minimum": 2,
+              "not": {
+                "enum": [
+                  3,
+                  4
+                ]
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "source": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "index",
+        "filename",
+        "role",
+        "detail_region"
+      ],
+      "properties": {
+        "index": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "filename": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "role": {
+          "enum": [
+            "model_identity",
+            "product_front_back",
+            "styling",
+            "scene_light",
+            "product_detail"
+          ]
+        },
+        "detail_region": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "model_identity"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "index": {
+                "const": 1
+              },
+              "detail_region": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "product_front_back"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "index": {
+                "const": 2
+              },
+              "detail_region": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "styling"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "index": {
+                "const": 3
+              },
+              "detail_region": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "scene_light"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "index": {
+                "const": 4
+              },
+              "detail_region": {
+                "type": "null"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "role": {
+                "const": "product_detail"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "index": {
+                "minimum": 5
+              },
+              "detail_region": {
+                "type": "string",
+                "minLength": 1
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}
