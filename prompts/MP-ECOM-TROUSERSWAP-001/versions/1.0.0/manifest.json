@@ -1,0 +1,233 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TROUSERSWAP-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "created_at": "2026-09-22",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "三图换人换裤",
+    "en-US": "Three-Image Person and Trouser Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2",
+    "GPT Image 2.5"
+  ],
+  "model_configuration": {
+    "default_image_model": "Banana 2",
+    "alternate_image_models": [
+      "GPT Image 2.5"
+    ],
+    "switch_operation": "Change only the Target image model line near the top of the meta prompt.",
+    "model_change_may_alter_input_roles_or_product_facts": false,
+    "final_editing_prompt_is_model_neutral": true
+  },
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity, facial features, face shape, hairstyle, hair color, and confirmable skin characteristics; not a body-shape source.",
+    "image_2": "The sole authority for one women's full-length trouser product in one colorway, including cut, construction, color placement, visible material behavior, wash, and design details; may contain front, back, and detail views of that same product.",
+    "image_3": "The sole editing base for body proportions and silhouette, pose, leg relationship, weight distribution, wearing position, camera, perspective, composition, styling, accessories, setting, environmental light field, and natural occlusion.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "image_2_single_product_single_colorway_required": true,
+    "image_2_multi_view_same_product_allowed": true,
+    "layout_text_or_watermark_transfer_allowed": false,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false,
+    "separately_supplied_original_images": true
+  },
+  "scope_contract": {
+    "included": [
+      "women_full_length_jeans",
+      "women_full_length_tailored_trousers",
+      "women_full_length_casual_trousers",
+      "women_full_length_cargo_trousers"
+    ],
+    "excluded": [
+      "shorts",
+      "jumpsuits",
+      "leggings",
+      "skirts",
+      "multiple_candidate_products_or_colorways"
+    ]
+  },
+  "priority_order": [
+    "image_2_trouser_construction_and_color_accuracy",
+    "image_1_identity_and_hairstyle_consistency",
+    "image_3_pose_body_and_wearing_relationship",
+    "image_3_styling_composition_background_and_light_field_preservation"
+  ],
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_model_name_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "hard_character_limit": null,
+    "density_policy": "Complete internal analysis with a dense, non-repetitive final paragraph containing current-view high-risk product facts and only necessary preservation clauses.",
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "unusable_reference_exception": "One short Chinese sentence only when a required image is entirely missing or cannot fulfill its fixed role, or Image 2 has no unique product and colorway.",
+    "followup_for_local_unknown_product_areas": false
+  },
+  "identity_contract": {
+    "image_1_controls": [
+      "recognizable_identity",
+      "facial_features",
+      "face_shape",
+      "hairstyle",
+      "hair_color",
+      "confirmable_skin_characteristics"
+    ],
+    "image_3_controls": [
+      "body_proportions",
+      "body_silhouette",
+      "limbs",
+      "pose",
+      "head_orientation_on_body",
+      "frame_placement"
+    ],
+    "body_inference_from_head_only_identity_reference_allowed": false,
+    "exposed_skin_harmonization_required": true,
+    "multi_view_identity_reference_combined_as_one_person": true
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_trouser_authority": true,
+    "image_2_overrides_original_trouser_silhouette_and_construction": true,
+    "image_3_original_trouser_may_complete_unknown_product_areas": false,
+    "relative_product_geometry_preserved_on_body": true,
+    "absolute_size_from_flat_lay_may_be_invented": false,
+    "front_back_left_right_topology_preserved": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "hidden_details_forced_visible": false,
+    "old_trouser_construction_color_texture_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue only supported appearance and geometry within the same confirmed component or panel; do not cross front/back, component, material, or inside/outside boundaries and do not invent conventional trouser details.",
+    "occlusion_policy": "Preserve natural occlusion from the top, hands, accessories, viewpoint, and pose; require correctness for visible regions without exposing every design detail.",
+    "product_structure_categories": [
+      "overall_silhouette_and_relative_proportions",
+      "waistband_belt_loops_and_closure",
+      "front_pockets_pleats_darts_panels_and_center_front",
+      "back_yoke_darts_center_back_pockets_and_labels",
+      "side_seams_inseams_leg_panels_knees_and_hems",
+      "material_color_wash_surface_treatment_and_topstitching",
+      "hardware_brand_marks_small_parts_and_attribute_boundaries"
+    ]
+  },
+  "pose_and_interaction_contract": {
+    "overall_image_3_pose_and_weight_distribution_preserved": true,
+    "local_adjustment_allowed": [
+      "fingers",
+      "hand",
+      "minimum_necessary_forearm_region",
+      "contact_and_occlusion_boundaries"
+    ],
+    "torso_pelvis_or_leg_repositioning_for_product_component_allowed": false,
+    "pocket_interaction_uses_real_target_pocket": true,
+    "missing_target_pocket_policy": "Do not invent a pocket or slit; move the hand minimally to a natural waist, hip, or thigh resting position while preserving the action intent.",
+    "top_may_be_lifted_shortened_tucked_or_removed_to_show_waistband": false,
+    "shoes_and_foot_positions_preserved": true
+  },
+  "framing_and_head_completion_contract": {
+    "final_aspect_ratio_control": "external_image_generation_setting",
+    "aspect_ratio_hard_coded_in_output_prompt": false,
+    "cropped_head_completion_required": true,
+    "first_use_additional_vertical_canvas_space": true,
+    "preserve_original_person_scale_and_horizontal_position_when_possible": true,
+    "fallback": "Minimum vertical translation or uniform scale reduction only when full hair, trouser hems, and shoes still cannot all fit.",
+    "lens_perspective_or_body_stretch_change_allowed": false,
+    "newly_visible_background_continuation_required": true
+  },
+  "lighting_and_fold_contract": {
+    "preserve_from_image_3": [
+      "light_direction",
+      "light_hardness_or_softness",
+      "exposure",
+      "white_balance_tendency",
+      "overall_tonal_hierarchy",
+      "person_and_ground_shadow_logic",
+      "contact_relationships",
+      "natural_force_impression"
+    ],
+    "preserve_original_trouser_specific_folds_or_shadows": false,
+    "rebuild_for_target_product": [
+      "tension_lines",
+      "compression_folds",
+      "stacking",
+      "hanging_folds",
+      "highlights",
+      "contact_shadows",
+      "edge_shadows"
+    ],
+    "target_intrinsic_color_wash_and_material_differences_preserved": true
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "product_observation_independent_of_base_trousers": true,
+    "multi_view_cross_check_when_available": true,
+    "evidence_classes": [
+      "confirmed_visual_fact",
+      "limited_worn_state_inference",
+      "unknown"
+    ],
+    "candidate_fact_to_wording_map_required": true,
+    "candidate_text_reconstruction_before_output": true,
+    "component_name_presence_is_insufficient": true,
+    "target_positive_geometry_precedes_exclusions": true,
+    "original_trouser_residual_map_required": true,
+    "current_view_relevance_controls_final_detail": true,
+    "rewrite_triggers": [
+      "missing_confirmed_high_risk_product_fact",
+      "front_back_or_left_right_misplacement",
+      "cross_component_attribute_spread",
+      "original_trouser_structure_or_fold_residue",
+      "physically_impossible_hand_interaction",
+      "unnecessary_composition_drift_during_head_completion",
+      "lighting_that_preserves_deleted_construction"
+    ]
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "New bilingual three-image family for person and women's full-length trouser replacement, with trouser-specific construction analysis, original-garment residue removal, target-pocket hand interaction, canvas-aware cropped-head completion, regenerated target folds under the preserved base light field, and a one-line image-model switch defaulting to Banana 2.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:638756d1ae5273f8e02ea7910ab60380b843bc963f7740d38e05cbb46d2f8813",
+    "prompt.en-US.md": "sha256:8c8d2fa82278bc520f583fa2f1d9940ecd3162db32bc04d3d34c951894b240c6"
+  },
+  "iteration_record": {
+    "reason": "用户需要可反复用于不同三图批次的换人换裤元提示词，并确认图片1固定为人物、图片2固定为同一配色的单条产品裤、图片3固定为模特基础图。用户同时确认产品裤版型优先、环境光场保留但褶皱按新裤重建、隐藏背面细节不强行展示、图1不改变身材、无对应口袋时只局部调整手部、外部画幅控制补头、默认 Banana 2 且可切换 GPT Image 2.5，以及新建独立裤装家族。",
+    "solved_issues": [
+      "将通用换装职责专门化为女式长裤结构分析，覆盖腰头、门襟、前后口袋、裆部与塑形、接缝、裤腿、裤脚、材质洗水、小件和前后左右映射。",
+      "明确图片2产品廓形与结构覆盖图片3原裤，建立旧裤结构、纹理、配色及结构专属褶皱的残留清除流程。",
+      "区分环境光场与旧裤具体褶皱，要求保留图片3光源和投影逻辑，同时按图片2面料、版型及当前姿态重建光影。",
+      "建立手与真实目标口袋的联动规则；目标结构不存在时不发明部件，只对手指、手掌和必要前臂作最小调整。",
+      "限定图1控制身份和发型、图3控制身材与姿态，并加入外部画幅优先的缺失头部补全策略。",
+      "建立默认 Banana 2、单行可切换 GPT Image 2.5 的配置，同时保持最终编辑提示词模型中立。",
+      "完成中文母版、英文语义同步版、家族文档、Manifest 和注册表登记。"
+    ],
+    "remaining_issues": [
+      "1.0.0尚未实际调用思考模型、Banana 2 或 GPT Image 2.5 测试。",
+      "需要验证不同长裤品类、正背侧角度、无口袋动作、上衣遮腰、深色低对比面料及裁头基础图。",
+      "平铺产品缺少绝对尺度时只能保持相对比例，不能从图像保证精确尺码或毫米级版型。",
+      "单次生成不能证明稳定性；生图模型仍可能在提示词正确时产生产品或身份执行偏差。"
+    ],
+    "compatibility": "全新普通提示词家族，不修改 MP-ECOM-REFSWAP-001、MP-ECOM-TROUSERS-001 或 MP-ECOM-TOPFIT-001。首版限定女式长裤和固定三图顺序；中英文元提示词均只输出一段中文编辑提示词。未发布、未推荐。",
+    "evidence_type": "user_confirmed_requirements",
+    "evidence_run_ids": [],
+    "completion_status": "text_and_repository_validated"
+  }
+}

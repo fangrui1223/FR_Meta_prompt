@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-21",
+  "updated_at": "2026-09-22",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -598,6 +598,56 @@
           "created_at": "2026-09-21",
           "path": "prompts/MP-ECOM-MENSHOOT-001/versions/5.0.0",
           "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/5.0.0/manifest.json"
+        }
+      ]
+    },
+    {
+      "current_evaluation_evidence_status": "full-visual-tested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "2.0.0",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-TROUSERSWAP-001",
+      "prompt_id": "MP-ECOM-TROUSERSWAP-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "women-trousers",
+        "reference-editing",
+        "person-replacement",
+        "trouser-replacement",
+        "product-fidelity",
+        "three-reference",
+        "cropped-head-completion"
+      ],
+      "target_models": [
+        "multimodal reasoning models",
+        "Banana 2",
+        "GPT Image 2.5"
+      ],
+      "title": {
+        "en-US": "Three-Image Person and Trouser Replacement",
+        "zh-CN": "三图换人换裤"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-22",
+          "manifest": "prompts/MP-ECOM-TROUSERSWAP-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-TROUSERSWAP-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
+        },
+        {
+          "version": "2.0.0",
+          "status": "draft",
+          "created_at": "2026-09-22",
+          "path": "prompts/MP-ECOM-TROUSERSWAP-001/versions/2.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERSWAP-001/versions/2.0.0/manifest.json"
         }
       ]
     }
