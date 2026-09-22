@@ -1,0 +1,467 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TROUSERSWAP-001",
+  "version": "2.2.0",
+  "status": "draft",
+  "created_at": "2026-09-22",
+  "parent_version": "2.1.0",
+  "title": {
+    "zh-CN": "三图换人换裤",
+    "en-US": "Three-Image Person and Trouser Replacement"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2",
+    "GPT Image 2.5"
+  ],
+  "model_configuration": {
+    "default_image_model": "Banana 2",
+    "alternate_image_models": [
+      "GPT Image 2.5"
+    ],
+    "switch_operation": "Change only the Target image model line near the top of the meta prompt.",
+    "model_change_may_alter_input_roles_or_product_facts": false,
+    "final_editing_prompt_is_model_neutral": true
+  },
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Person identity, facial features, face shape, hairstyle, hair color, and confirmable skin characteristics; not a body-shape source.",
+    "image_2": "The sole authority for one women's full-length trouser product's construction, color placement, visible material behavior, wash, and design details; its source cut is analyzed but does not override Image 3 primary worn geometry; may contain front, back, and detail views of that same product.",
+    "image_3": "The sole editing base and highest-priority template for subject scale and placement, full-body pose, pelvis and leg skeleton, feet, primary visible trouser outline, negative space, macro folds, hem landing and shoe occlusion, camera, perspective, composition, batch-specific top-wearing state, styling, accessories, setting, environmental and facial light field, person and ground shadows, and natural occlusion; its original trouser hem construction is not product evidence.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "image_2_single_product_single_colorway_required": true,
+    "image_2_multi_view_same_product_allowed": true,
+    "layout_text_or_watermark_transfer_allowed": false,
+    "failed_output_image_required": false,
+    "action_or_fit_resource_binding_required": false,
+    "separately_supplied_original_images": true
+  },
+  "scope_contract": {
+    "included": [
+      "women_full_length_jeans",
+      "women_full_length_tailored_trousers",
+      "women_full_length_casual_trousers",
+      "women_full_length_cargo_trousers"
+    ],
+    "excluded": [
+      "shorts",
+      "jumpsuits",
+      "leggings",
+      "skirts",
+      "multiple_candidate_products_or_colorways"
+    ]
+  },
+  "priority_order": [
+    "image_3_full_body_pose_trouser_primary_geometry_batch_styling_light_field_and_composition_lock",
+    "image_2_trouser_construction_material_color_and_design_transfer",
+    "image_1_identity_and_hairstyle_consistency",
+    "clarity_enhancement_without_geometry_drift"
+  ],
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_model_name_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "hard_character_limit": null,
+    "density_policy": "Complete internal analysis with a dense, non-repetitive final paragraph containing current-view high-risk product facts and only necessary preservation clauses.",
+    "input_labels": [
+      "图片1",
+      "图片2",
+      "图片3"
+    ],
+    "unusable_reference_exception": "One short Chinese sentence only when a required image is entirely missing or cannot fulfill its fixed role, or Image 2 has no unique product and colorway.",
+    "followup_for_local_unknown_product_areas": false
+  },
+  "identity_contract": {
+    "image_1_controls": [
+      "recognizable_identity",
+      "facial_features",
+      "face_shape",
+      "hairstyle",
+      "hair_color",
+      "confirmable_skin_characteristics"
+    ],
+    "image_3_controls": [
+      "body_proportions",
+      "body_silhouette",
+      "limbs",
+      "pose",
+      "head_orientation_on_body",
+      "frame_placement",
+      "gaze_and_expression_intensity",
+      "facial_illumination_and_shadow_pattern"
+    ],
+    "image_1_source_lighting_may_override_image_3_facial_lighting": false,
+    "identity_is_relit_under_image_3_light_field": true,
+    "body_inference_from_head_only_identity_reference_allowed": false,
+    "exposed_skin_harmonization_required": true,
+    "multi_view_identity_reference_combined_as_one_person": true
+  },
+  "product_fidelity_contract": {
+    "image_2_is_only_trouser_product_structure_and_surface_authority": true,
+    "image_2_overrides_original_trouser_silhouette_and_construction": false,
+    "image_2_controls_construction_material_color_wash_and_design_inside_locked_geometry": true,
+    "image_3_primary_visible_trouser_outline_is_authoritative": true,
+    "image_3_waist_crotch_leg_path_length_and_hem_landing_are_authoritative": true,
+    "image_2_hem_construction_is_authoritative_inside_locked_landing": true,
+    "image_3_original_hem_construction_may_be_preserved": false,
+    "image_2_cut_incompatibility_blocks_generation": false,
+    "cut_conflict_policy": "Continue generation and keep Image 3 primary geometry without exception; map only feasible Image 2 construction and surface facts into that geometry and leave suitability judgment to the user.",
+    "local_outline_exceptions_for_confirmed_3d_attachments": [
+      "protruding_cargo_pocket",
+      "external_belt_or_tab",
+      "side_hardware",
+      "exposed_drawcord",
+      "gathered_cuff"
+    ],
+    "local_attachment_exception_may_reshape_leg_or_move_body": false,
+    "image_3_original_trouser_may_complete_unknown_product_areas": false,
+    "relative_product_geometry_preserved_on_body": false,
+    "absolute_size_from_flat_lay_may_be_invented": false,
+    "front_back_left_right_topology_preserved": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "hidden_details_forced_visible": false,
+    "old_trouser_construction_color_texture_or_construction_shadows_preserved": false,
+    "unsupported_color_or_decoration_extension_allowed": false,
+    "unknown_areas_policy": "Continue only supported appearance and geometry within the same confirmed component or panel; do not cross front/back, component, material, or inside/outside boundaries and do not invent conventional trouser details.",
+    "occlusion_policy": "Preserve the batch-specific Image 3 top-wearing state and natural occlusion from the top, hands, accessories, viewpoint, and pose; require correctness for visible regions without exposing every design detail, lifting the top, or moving hidden details into view.",
+    "product_structure_categories": [
+      "overall_silhouette_and_relative_proportions",
+      "waistband_belt_loops_and_closure",
+      "front_pockets_pleats_darts_panels_and_center_front",
+      "back_yoke_darts_center_back_pockets_and_labels",
+      "side_seams_inseams_leg_panels_knees_and_hems",
+      "material_color_wash_surface_treatment_and_topstitching",
+      "hardware_brand_marks_small_parts_and_attribute_boundaries"
+    ]
+  },
+  "geometry_lock_contract": {
+    "authority": "image_3",
+    "target_tolerance": "near_pixel_level_for_visible_macro_geometry",
+    "locked_full_body_elements": [
+      "subject_scale_and_frame_position",
+      "head_and_neck_orientation",
+      "shoulder_line",
+      "torso_axis_and_lean",
+      "pelvis_center_height_and_rotation",
+      "hip_knee_ankle_vectors",
+      "knee_bends",
+      "foot_positions_and_angles",
+      "weight_distribution"
+    ],
+    "interaction_exception": "Only when Image 3 originally contains a hand-in-pocket action, the interacting arm below its fixed shoulder joint and the connected sleeve below the fixed shoulder seam may be remapped under pose_and_interaction_contract; all other geometry remains locked.",
+    "locked_trouser_elements": [
+      "waistline_and_crotch_position",
+      "primary_visible_outer_outline",
+      "leg_spacing_overlap_and_negative_space",
+      "dominant_fold_directions",
+      "large_knee_folds",
+      "hem_landing_overall_stack_ground_contact_and_shoe_coverage",
+      "shoe_exposure_and_occlusion_order"
+    ],
+    "forbidden_drift": [
+      "centering_or_symmetrizing_an_asymmetric_pose",
+      "straightening_a_bent_leg",
+      "moving_or_rotating_feet",
+      "changing_pelvis_height",
+      "expanding_or_contracting_leg_negative_space",
+      "narrowing_or_widening_primary_trouser_outline",
+      "changing_hem_landing_or_shoe_coverage",
+      "reposing_to_match_image_2_flat_lay"
+    ],
+    "final_prompt_requires_batch_specific_geometry_lock_before_product_cut_terms": true,
+    "hem_local_fold_exception": "Only smaller folds and local tonal transitions at the target hem may be reorganized to realize evidenced Image 2 hem construction; foot position, trouser length, primary outline, lowest landing, overall stacking relationship, ground contact, visible-shoe ratio, and occlusion order remain locked to Image 3."
+  },
+  "hem_transfer_contract": {
+    "per_side_delta_table_required": true,
+    "image_3_controls": [
+      "lowest_landing",
+      "trouser_length",
+      "overall_hem_outline",
+      "ground_contact_area",
+      "visible_shoe_ratio",
+      "shoe_occlusion_order"
+    ],
+    "image_2_controls": [
+      "hem_finish_type",
+      "upper_boundary",
+      "lower_edge",
+      "relative_band_height",
+      "thickness",
+      "fold_or_gather_direction",
+      "stitch_count_and_placement",
+      "construction_continuity"
+    ],
+    "local_reorganization_allowed": [
+      "smaller_folds_near_target_hem",
+      "local_tonal_transitions_near_target_hem"
+    ],
+    "old_hem_construction_and_specific_shadows_removed": true,
+    "mixed_image_2_body_with_image_3_hem_allowed": false,
+    "final_prompt_requires_independent_visible_hem_construction_and_shoe_relation_per_side": true
+  },
+  "pose_and_interaction_contract": {
+    "overall_image_3_pose_and_weight_distribution_preserved": true,
+    "local_adjustment_allowed": [
+      "same_side_upper_arm_rotation_around_fixed_shoulder_joint",
+      "substantial_same_side_elbow_relocation_when_required_for_true_insertion",
+      "forearm_angle_and_rotation",
+      "fingers",
+      "palm",
+      "wrist",
+      "interacting_sleeve_below_fixed_shoulder_seam",
+      "contact_and_occlusion_boundaries"
+    ],
+    "locked_during_pocket_adaptation": [
+      "shoulder_joint_screen_coordinates",
+      "shoulder_line",
+      "torso",
+      "garment_body_neckline_and_hem",
+      "pelvis",
+      "legs",
+      "feet",
+      "primary_trouser_outline",
+      "non_interacting_arm_and_sleeve"
+    ],
+    "torso_pelvis_or_leg_repositioning_for_product_component_allowed": false,
+    "pocket_interaction_uses_real_target_pocket": true,
+    "hand_in_pocket_logic_activates_only_when_image_3_originally_has_that_action": true,
+    "usable_target_pocket_policy": "A usable corresponding Image 2 pocket requires true insertion; arm-change minimization is a soft objective and cannot override insertion correctness.",
+    "missing_target_pocket_policy": "Only an absent or unusable target opening permits exit; do not invent a pocket or slit, and move that hand by the shortest plausible path to a nearby waist, hip, or thigh while retaining the fixed shoulder joint and action character.",
+    "left_and_right_sides_evaluated_independently": true,
+    "natural_occlusion_over_complete_pocket_detail_display": true,
+    "top_may_be_lifted_shortened_tucked_or_removed_to_show_waistband": false,
+    "shoes_and_foot_positions_preserved": true
+  },
+  "styling_preservation_contract": {
+    "authority": "image_3",
+    "batch_specific_state_record_required": true,
+    "recognized_top_wearing_states": [
+      "fully_tucked",
+      "half_tucked",
+      "front_tucked_back_out",
+      "fully_untucked",
+      "cropped",
+      "layered"
+    ],
+    "high_risk_facts_required_in_final_prompt": [
+      "actual_tuck_state",
+      "top_hem_shape_and_path",
+      "waistband_coverage",
+      "top_trouser_front_back_layer_order",
+      "cuffs",
+      "layering_relationships",
+      "principal_accessories"
+    ],
+    "lower_risk_styling_locked_as_group_to_image_3": true,
+    "natural_occlusion_over_product_display": true,
+    "top_may_be_lifted_straightened_shortened_tucked_untucked_or_removed_to_expose_product": false,
+    "occluded_product_details_may_be_moved_into_view": false,
+    "pocket_interaction_exception_preserved": "Only the interacting arm and connected sleeve below the fixed shoulder seam may be remapped under pose_and_interaction_contract; garment body, neckline, hem, and batch wearing state remain locked."
+  },
+  "pocket_arm_reasoning_contract": {
+    "target_pocket_is_immutable_product_anchor": true,
+    "target_opening_may_move_or_deform_to_meet_old_hand": false,
+    "side_naming_requires_screen_direction_and_anatomical_side": true,
+    "per_side_target_opening_features": [
+      "upper_endpoint",
+      "lower_endpoint",
+      "midpoint",
+      "curve_or_angle",
+      "opening_direction",
+      "supported_length",
+      "normalized_position_relative_to_waistband_side_seam_and_fly"
+    ],
+    "per_side_arm_delta_features": [
+      "original_and_target_entry_points",
+      "horizontal_and_vertical_displacement_direction",
+      "upper_arm_rotation",
+      "elbow_relocation",
+      "forearm_angle_and_rotation",
+      "wrist_flexion_and_deviation",
+      "palm_entry_direction",
+      "insertion_depth",
+      "expected_hand_fabric_occlusion",
+      "sleeve_rebuild_scope"
+    ],
+    "final_prompt_requires_one_independent_execution_sentence_per_side": true,
+    "merged_both_hands_instruction_allowed": false,
+    "insertion_depth_and_visible_hand_ratio_control": "target_pocket_construction_entry_direction_usable_depth_and_current_perspective",
+    "original_image_3_hand_exposure_ratio_is_locked": false,
+    "interacting_sleeve_rebuild_boundary": "below_fixed_shoulder_seam",
+    "occluded_product_details_may_be_forced_visible_or_painted_on_hand": false,
+    "physical_checks": [
+      "reachable_shoulder_elbow_wrist_palm_chain",
+      "natural_finger_count_and_joints",
+      "correct_hand_fabric_layer_order",
+      "no_broken_wrist_duplicate_palm_or_fabric_penetration",
+      "localized_pull_compression_and_shadow_without_pocket_anchor_drift"
+    ]
+  },
+  "framing_and_head_completion_contract": {
+    "final_aspect_ratio_control": "external_image_generation_setting",
+    "aspect_ratio_hard_coded_in_output_prompt": false,
+    "cropped_head_completion_required": true,
+    "first_use_additional_vertical_canvas_space": true,
+    "preserve_original_person_scale_and_horizontal_position_when_possible": true,
+    "preserve_original_person_scale_and_existing_body_coordinates_required": true,
+    "fallback": "Extend the canvas upward and continue Image 3 background; do not translate or rescale the existing subject to fit completed hair.",
+    "lens_perspective_or_body_stretch_change_allowed": false,
+    "newly_visible_background_continuation_required": true
+  },
+  "lighting_and_fold_contract": {
+    "preserve_from_image_3": [
+      "light_direction",
+      "light_hardness_or_softness",
+      "exposure",
+      "white_balance_tendency",
+      "overall_tonal_hierarchy",
+      "background_brightness_and_gradient",
+      "facial_highlight_and_shadow_partition",
+      "person_and_ground_shadow_logic",
+      "contact_relationships",
+      "natural_force_impression"
+    ],
+    "four_layer_light_field_record_required": [
+      "scene_key_light_exposure_contrast_white_balance_and_background",
+      "facial_forehead_cheek_nose_eye_socket_jaw_and_neck_tonal_pattern",
+      "unchanged_region_illumination_cast_and_contact_shadows",
+      "replacement_region_relighting_and_new_geometry_shadows"
+    ],
+    "final_prompt_may_use_only_generic_keep_lighting_wording": false,
+    "image_1_source_lighting_controls_target_face": false,
+    "new_face_hair_and_target_trousers_relit_under_image_3_field": true,
+    "preserve_image_3_macro_fold_topology": true,
+    "preserve_original_trouser_construction_specific_shadows": false,
+    "preserve_original_trouser_hem_specific_shadows": false,
+    "macro_geometry_locked_from_image_3": [
+      "dominant_fold_endpoints_directions_and_scale",
+      "large_knee_folds",
+      "inter_leg_tension_relationship",
+      "hem_overall_stack_relationship_except_allowed_local_target_hem_reorganization",
+      "large_form_tonal_divisions"
+    ],
+    "rebuild_for_target_material": [
+      "fine_wrinkles",
+      "fiber_and_surface_texture",
+      "micro_highlights",
+      "contact_shadows",
+      "edge_transitions"
+    ],
+    "target_intrinsic_color_wash_and_material_differences_preserved": true
+  },
+  "clarity_enhancement_contract": {
+    "external_resolution_and_aspect_ratio_control": true,
+    "common_external_target_not_hard_coded_in_output": "2K_3_to_4",
+    "full_frame_rerender_detail_recovery_and_natural_sharpening_allowed": true,
+    "full_frame_rerender_mode": "appearance_preserving_reconstruction",
+    "unreplaced_region_appearance_anchors": [
+      "shape",
+      "wearing_state",
+      "layer_order",
+      "tone",
+      "light_and_shadow_distribution"
+    ],
+    "low_resolution_noise_compression_blocks_blur_or_interpolation_artifacts_preserved": false,
+    "clarity_may_change_geometry_pose_outline_occlusion_or_composition": false,
+    "clarity_may_redesign_top_change_wearing_state_or_relight_scene": false,
+    "unknown_fine_detail_policy": "Use conservative continuity within the same confirmed component; do not add actions, garment parts, background objects, or strong textures."
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "product_observation_independent_of_base_trousers": true,
+    "multi_view_cross_check_when_available": true,
+    "evidence_classes": [
+      "confirmed_visual_fact",
+      "limited_worn_state_inference",
+      "unknown"
+    ],
+    "candidate_fact_to_wording_map_required": true,
+    "candidate_text_reconstruction_before_output": true,
+    "component_name_presence_is_insufficient": true,
+    "image_3_screen_coordinate_geometry_record_required": true,
+    "image_3_batch_styling_state_record_required": true,
+    "image_3_four_layer_light_field_record_required": true,
+    "per_side_hem_to_landing_delta_table_required": true,
+    "per_side_pocket_arm_delta_table_required_when_image_3_has_hand_in_pocket_action": true,
+    "pocket_mapping_uses_normalized_garment_anchors_not_flat_lay_pixels": true,
+    "batch_specific_geometry_lock_clause_required": true,
+    "geometry_lock_clause_precedes_image_2_cut_description": true,
+    "target_positive_geometry_precedes_exclusions": true,
+    "original_trouser_residual_map_required": true,
+    "current_view_relevance_controls_final_detail": true,
+    "rewrite_triggers": [
+      "missing_confirmed_high_risk_product_fact",
+      "front_back_or_left_right_misplacement",
+      "cross_component_attribute_spread",
+      "original_trouser_structure_or_construction_shadow_residue",
+      "old_hem_construction_or_shadow_residue",
+      "image_2_hem_construction_replaced_by_image_3_old_finish",
+      "target_hem_reconstruction_changes_landing_or_shoe_coverage",
+      "top_wearing_state_or_top_trouser_layer_order_drift",
+      "image_1_source_lighting_overrides_image_3_facial_lighting",
+      "generic_light_field_wording_without_batch_specific_facts",
+      "clarity_rerender_redesigns_styling_or_relights_scene",
+      "nonspecific_geometry_lock",
+      "pose_or_outline_overridden_by_product_cut_language",
+      "centering_symmetrizing_straightening_or_foot_drift",
+      "physically_impossible_hand_interaction",
+      "left_and_right_hands_merged_into_a_generic_instruction",
+      "target_pocket_anchor_moved_or_deformed_to_meet_old_hand",
+      "usable_pocket_without_true_hand_insertion",
+      "hand_on_trouser_surface_instead_of_inside_pocket",
+      "reversed_hand_fabric_occlusion",
+      "unreachable_shoulder_elbow_wrist_palm_chain",
+      "sleeve_direction_inconsistent_with_remapped_arm",
+      "shoulder_joint_torso_pelvis_or_leg_drift_during_hand_adaptation",
+      "composition_or_coordinate_drift_during_head_completion_or_clarity_enhancement",
+      "lighting_that_preserves_deleted_construction"
+    ]
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Adds per-side hem-construction transfer inside locked Image 3 landing and shoe occlusion, dynamic Image 3 top-wearing and natural-occlusion anchors, explicit four-layer scene and facial light-field transfer, and appearance-preserving clarity reconstruction without changing the v2.1 geometry, identity, or pocket-interaction core.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:2ac042c8448a30081e40cdea0f17c4f38f7b6914926896156ddf2f48597074e5",
+    "prompt.en-US.md": "sha256:9ecd90eba2ed8d6e36f67832adbbe0ccce64ac074dac966a5d37c71c99898c03"
+  },
+  "iteration_record": {
+    "reason": "RUN-20260922-003 used MP-ECOM-TROUSERSWAP-001@2.1.0#en-US with GPT-5.5 reasoning and Banana 2 generation. The user confirmed that most Image 2 trouser regions were restored acceptably, but the generated result retained the Image 3 hem finish instead of the Image 2 hem design. The result also changed the Image 3 top-wearing treatment and did not sufficiently preserve the scene and facial light-and-shadow pattern. The actual reasoning output already used generic clauses such as a wide straight hem, preserved lace hem, and preserved soft studio light, showing that stronger adjectives alone were insufficient. The user confirmed four boundaries: Image 3 keeps hem landing, overall outline, shoe occlusion, and ground relation while local hem folds may reorganize for Image 2 construction; the current batch's actual top-wearing state and natural occlusion always outrank displaying hidden waistband details; Image 1 supplies identity while Image 3 supplies head pose and facial illumination; and Image 3 environmental, cast, and contact shadows are preserved while obsolete trouser-structure shadows are rebuilt for the target product.",
+    "solved_issues": [
+      "At the rule level, separates Image 3 hem landing, trouser length, overall outline, ground contact, visible-shoe ratio, and occlusion from Image 2 hem band, binding, stitching, gathering, drawcord, raw edge, vent, and other manufacturing construction.",
+      "Requires independent screen-left and screen-right hem-to-landing delta records, removes old hem construction and its specific shadows, and permits only smaller local folds and tonal transitions near the hem to reorganize for evidenced target construction.",
+      "Adds a batch-specific styling-state record covering fully tucked, half-tucked, front-tucked, fully untucked, cropped, and layered tops, with explicit hem path, waistband coverage, garment layer order, cuffs, layering, and principal accessories in the final prompt.",
+      "Makes Image 3 natural occlusion authoritative over product display, so hidden waistband, buttons, loops, or other details remain hidden rather than changing the top-wearing state or moving product details into view.",
+      "Separates Image 1 identity and base skin evidence from target illumination, requiring the new face to retain Image 3 head pose, gaze, expression intensity, facial highlight placement, and eye-socket, nose-side, jaw, and neck shadows.",
+      "Expands Image 3 lighting into scene, facial, unchanged-region, and replacement-region records and requires batch-specific light facts rather than a generic preserve-lighting clause.",
+      "Constrains whole-frame rerendering to appearance-preserving reconstruction, allowing denoising and edge recovery without redesigning the top, changing the wearing state, relighting the scene, or erasing original cast shadows.",
+      "Preserves the v2.1 three-image roles, full-body and primary trouser geometry hierarchy, pocket-to-arm solver, identity/body boundary, cropped-head completion, product evidence limits, and one-paragraph Chinese output contract."
+    ],
+    "remaining_issues": [
+      "2.2.0 has not yet been run through an image-generation model; all fixes are rule-level and repository-level and do not yet prove a visual correction.",
+      "The same CASE-ECOM-TROUSERSWAP-002@1.0.0 sample must verify that both target hem construction and Image 3 landing, shoe coverage, top-wearing state, facial illumination, and ground shadow survive in one result.",
+      "Additional tucked, half-tucked, cropped, and layered Image 3 cases are required to confirm that the dynamic styling record generalizes instead of overfitting the current untucked sample.",
+      "Banana 2 may still prefer the old hem when base-image geometry and target construction strongly conflict; if detailed reasoning output is correct but repeated images still fail, a local second-pass hem edit or a model comparison is required rather than further global prompt expansion.",
+      "Single-run evidence cannot assess stability; repeated equivalent generations are still required."
+    ],
+    "compatibility": "Backward-compatible targeted minor version relative to 2.1.0. The three fixed input roles, Image 3 full-body and primary trouser geometry priority, Image 2 product authority inside that geometry, Image 1 identity role, per-side pocket-arm behavior, head completion, default Banana 2 and alternate GPT Image 2.5 configuration, and single Chinese editing-prompt output remain unchanged. New behavior is limited to target-hem construction inside fixed landing and shoe occlusion, dynamic preservation of the current Image 3 styling and natural occlusion, explicit Image 3 scene and facial illumination transfer, and appearance-preserving clarity reconstruction. The parent and RUN-20260922-003 remain unchanged; 2.2.0 is an unreleased, untested draft and is not automatically recommended.",
+    "evidence_type": "reviewed_run_and_user_confirmed_requirements",
+    "evidence_run_ids": [
+      "RUN-20260922-003"
+    ],
+    "completion_status": "text_and_repository_validated"
+  }
+}
