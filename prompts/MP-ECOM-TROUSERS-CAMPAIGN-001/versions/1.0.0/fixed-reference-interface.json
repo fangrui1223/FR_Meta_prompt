@@ -1,0 +1,67 @@
+{
+  "schema_version": 1,
+  "prompt_reference": "MP-ECOM-TROUSERS-CAMPAIGN-001@1.0.0",
+  "default_output_language": "zh-CN",
+  "default_deliverable_count": 8,
+  "default_candidates_per_shot": 1,
+  "fixed_originals": [
+    {
+      "index": 1,
+      "role": "person_identity",
+      "required": true
+    },
+    {
+      "index": 2,
+      "role": "trouser_front_back_composite",
+      "required": true,
+      "must_contain": [
+        "front_view",
+        "back_view"
+      ]
+    },
+    {
+      "index": 3,
+      "role": "styling_direction",
+      "required": true
+    },
+    {
+      "index": 4,
+      "role": "setting_light_and_photographic_language_board",
+      "required": true,
+      "primary_panel": "explicit_panel_1_else_left_to_right_top_to_bottom_first",
+      "later_panels": "non_conflicting_expansion_vocabulary"
+    }
+  ],
+  "optional_details": {
+    "start_index": 5,
+    "count": "zero_or_more",
+    "role": "trouser_product_detail",
+    "region_detection": "automatic",
+    "user_note": "optional_inspection_focus_not_unverified_fact"
+  },
+  "sample_stage": {
+    "generation_inputs": "all_originals_in_order",
+    "output_shots": [
+      "01"
+    ]
+  },
+  "expansion_stage": {
+    "generation_inputs": "all_originals_in_order_plus_single_approved_A01_last",
+    "approved_anchor_index": "N+1",
+    "output_shots": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ]
+  },
+  "external_controls": [
+    "canvas_orientation",
+    "aspect_ratio",
+    "pixel_dimensions",
+    "image_generation_backend"
+  ]
+}

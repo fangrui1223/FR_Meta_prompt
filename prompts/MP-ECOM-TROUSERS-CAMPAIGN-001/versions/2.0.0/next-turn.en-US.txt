@@ -1,0 +1,5 @@
+Run the expansion stage under MP-ECOM-TROUSERS-CAMPAIGN-001@2.0.0#en-US.
+
+I have reattached the same complete ordered originals used for the sample stage, including Image 5. The final attachment is the sample A01 that I explicitly approved. Preserve trouser product design from Image 2 and details from Image 6 onward, setting and light from the first panel of Image 4, waist position, ease, width, drape, length, and ground relationship from Image 5, and the accepted performance, action-specific fit manifestation, wearing state, and finished-image quality from A01. Drift in A01 must not override Image 5.
+
+First output a compact coverage table for shots 01–08. At least four frames must be clear within the campaign language and jointly cover the front/front-side, back/rear-side, both sides, and every key design feature. Then output seven independent copyable prompts for shots 02–08 in one response. Generate one image per shot by default and do not add a second sample-approval gate.

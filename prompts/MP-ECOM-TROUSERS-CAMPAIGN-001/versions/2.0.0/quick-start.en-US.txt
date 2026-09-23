@@ -1,0 +1,13 @@
+Run the first-sample stage under MP-ECOM-TROUSERS-CAMPAIGN-001@2.0.0#en-US.
+
+Attachment order:
+Image 1 = person identity;
+Image 2 = front-and-back trouser composite;
+Image 3 = styling direction;
+Image 4 = setting, lighting, and photographic-language reference, with its first panel as the shot-01 blueprint;
+Image 5 = mandatory on-body trouser fit reference, controlling only rise, crotch depth, ease, width, drape, length, and ground contact or clearance;
+Images 6 onward = optional trouser product details.
+
+First reconcile the attachments, show a compact Image-4 analysis, Image-5 fit analysis summary, and batch lock, then output only one copyable prompt for sample shot 01. Do not transfer Image 5's trouser design, person, pose, styling, shoes, setting, or lighting. Default runtime output is Chinese, the full set contains eight images, the sample counts toward that total, and this call generates one image only. I control canvas and dimensions externally.
+
+I may add inspection notes for details from Image 6 onward below. When no note is provided, identify the visible region automatically.

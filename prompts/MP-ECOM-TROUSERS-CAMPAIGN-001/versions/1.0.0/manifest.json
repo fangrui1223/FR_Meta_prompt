@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TROUSERS-CAMPAIGN-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "created_at": "2026-09-22",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "通用裤装品牌 Campaign 与样板扩展",
+    "en-US": "Universal Trouser Brand Campaign with Approved-Sample Expansion"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5 reasoning models",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "fixed_main_reference_count": 4,
+    "reference_roles": [
+      "person_identity",
+      "trouser_front_back_composite",
+      "styling_direction",
+      "setting_light_and_photographic_language_board",
+      "optional_trouser_product_detail",
+      "approved_sample_anchor"
+    ],
+    "image_1_authority": "person identity, face, base hairstyle, apparent age and skin tone",
+    "image_2_authority": "single physical attachment containing both front and back; highest trouser product truth",
+    "image_3_authority": "adaptable styling direction rather than exact-item product truth",
+    "image_4_primary_panel": "explicit panel 1, else the first panel in left-to-right then top-to-bottom reading order",
+    "image_4_primary_authority": "shot-01 camera, perspective, composition, action, crop, occlusion, setting, light and photographic language",
+    "image_4_later_panels": "non-conflicting composition, camera and action vocabulary for expansion; no one-to-one mapping",
+    "image_4_conflict_policy": "the primary panel wins for setting, time, light field and dominant style",
+    "primary_panel_framing_requirement": "full body or below-shoulder/chest crop through complete shoes; unsuitable panels block sample generation",
+    "optional_detail_default_count": 0,
+    "optional_detail_policy": "automatic region detection; user notes are inspection focuses, not unverified facts",
+    "original_reference_count": "N=4+D",
+    "sample_generation_inputs": "all ordered originals 1 through N",
+    "expansion_generation_inputs": "the same ordered originals followed by the sole explicitly approved A01 at N+1",
+    "all_images_reattached_each_call": true,
+    "product_json_required": false,
+    "manual_batch_ids_required": false,
+    "canvas_and_backend_control": "external to the prompt workflow"
+  },
+  "output_contract": {
+    "runtime_default_language": "zh-CN",
+    "format": "markdown analysis and planning plus individual plain-text shot blocks",
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 1,
+    "sample_counts_as_deliverable": true,
+    "sample_stage_output_shots": [
+      "01"
+    ],
+    "expansion_stage_output_shots": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "same_call_expansion_after_explicit_A01": true,
+    "second_sample_approval_required": false,
+    "coverage_table_required_for_expansion": true,
+    "minimum_clear_within_campaign_frames": 4,
+    "required_set_level_coverage": [
+      "front_or_front_side",
+      "back_or_rear_side",
+      "left_side",
+      "right_side",
+      "all_evidence_backed_key_design_features"
+    ],
+    "allowed_framing_families": [
+      "complete_full_body_with_complete_shoes",
+      "below_shoulders_or_chest_through_complete_shoes"
+    ],
+    "independent_generation_from_originals_and_fixed_A01": true,
+    "per_shot_prompt_density": "medium, self-contained and shot-specific; no verbatim heavyweight canonical-core repetition",
+    "image_model_or_platform_names_in_shot_prompts": false,
+    "final_acceptance_authority": "human"
+  },
+  "campaign_contract": {
+    "mode": "independent_brand_campaign_posters",
+    "chronological_story_required": false,
+    "same_person_product_setting_time_and_photographic_language": true,
+    "single_frame_occlusion_allowed": true,
+    "hidden_product_physical_continuity_required": true,
+    "catalogue_style_for_clear_frames": false,
+    "physique": "same identity with a naturally smaller-looking head, reasonably elevated waist impression and long-looking legs",
+    "low_camera_perspective_allowed": true,
+    "body_or_trouser_stretching_allowed": false
+  },
+  "scene_and_lighting_contract": {
+    "same_recognizable_setting_and_time": true,
+    "adjacent_space_only": true,
+    "location_or_structured_set": "one physically fixed light field; screen-side relationships may change with camera geometry",
+    "pure_white_cyclorama": "clean cornerless background with source side, cast-shadow travel, hardness and tonal ratio fixed in final-image screen coordinates",
+    "invented_cyc_corners_or_set_elements_allowed": false,
+    "A01_scene_or_light_drift_propagates": false
+  },
+  "approved_anchor_contract": {
+    "locks": [
+      "accepted_person_performance",
+      "accepted_fashion_adjusted_physique",
+      "clearly_visible_on_body_trouser_fit",
+      "wearing_state",
+      "finished_image_quality"
+    ],
+    "does_not_override": [
+      "original_trouser_product_truth",
+      "hidden_or_unclear_trouser_facts",
+      "image_4_primary_setting",
+      "image_4_primary_light_field"
+    ]
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "fixed-reference-interface.json",
+    "quick-start.zh-CN.txt",
+    "quick-start.en-US.txt",
+    "next-turn.zh-CN.txt",
+    "next-turn.en-US.txt",
+    "operator-guide.zh-CN.md",
+    "operator-guide.en-US.md",
+    "test-protocol.zh-CN.md",
+    "test-protocol.en-US.md",
+    "validation.md"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Initial independent draft for a gender-adaptive eight-image trouser brand campaign: one Image-4-led approved sample, seven independent expansion prompts, set-level product coverage, scene-type-specific lighting continuity, optional automatically read detail images, and lightweight rather than archival prompt serialization.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:fd80bb2e2ea420a59dd787773bc39d59a15e6f1dddc1d8e66f69797698e16d02",
+    "prompt.en-US.md": "sha256:3cc8f9bdd2fba4ff89f15de98bf3de6e4f348ff37d7636af71a87d50c236bf27",
+    "fixed-reference-interface.json": "sha256:0e28edfbd1f1219d93611e164049d8e34a7eb4e2f9ec9bd02e62ab8186e2da5f"
+  },
+  "iteration_record": {
+    "reason": "用户要求建立独立的通用裤装品牌 Campaign 家族：默认四张主参考，图4第一张同时决定样板01的镜头、背景与光影，确认一个样板后再输出另外七张；整组允许情绪性遮挡但必须合计覆盖真实裤装结构，并避免重型档案与过度重复使画面执行失衡。",
+    "solved_issues": [
+      "建立图1人物、图2裤子正背、图3可调搭配、图4主蓝本／扩展候选和图5起自动识别细节的分域权限。",
+      "建立一次样板确认后直接输出七张独立海报的两阶段流程，并规定每次重传完整原图与末尾A01，不需要产品JSON。",
+      "把商品验收从单张全展示改为整组覆盖：至少4张情绪内清晰镜头合计覆盖正面／前侧、背面／后侧、左右侧与关键设计。",
+      "建立自然小头、腰线合理偏高、腿部修长且允许低机位的定性人物比例，同时禁止通过拉伸人体或裤型实现。",
+      "区分实景物理光场与纯白无影墙画面坐标光场，并禁止无影墙扩展出参考中不存在的角落与布景。",
+      "采用可见解析摘要、轻量批次锁和中等长度镜头相关提示词，避免完整商品／场景核心和长篇禁止项在每镜头机械重复。"
+    ],
+    "remaining_issues": [
+      "本版尚未进行GPT-5.5推理、Nano Banana 2或GPT Image 2.5真实复测，不能声称样板复刻、整组覆盖或光场一致性已经稳定实现。",
+      "图4组合图的复杂排版、平台外部画幅与参考图细节清晰度仍可能影响解析，需要按复测协议保留真实输出与人工结论。",
+      "至少4张清晰覆盖与4张氛围优先只是默认下限；具体商品可能需要在真实Run后调整清晰镜头数量。"
+    ]
+  }
+}

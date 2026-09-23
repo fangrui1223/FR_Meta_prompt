@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TROUSERS-CAMPAIGN-001",
+  "version": "2.0.0",
+  "status": "draft",
+  "created_at": "2026-09-23",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "通用裤装品牌 Campaign：图5直传版型参考",
+    "en-US": "Universal Trouser Brand Campaign: Direct Image-5 Fit Reference"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "GPT-5.5 reasoning models",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "input_contract": {
+    "fixed_main_reference_count": 5,
+    "reference_roles": [
+      "person_identity",
+      "trouser_front_back_composite",
+      "styling_direction",
+      "setting_light_and_photographic_language_board",
+      "on_body_trouser_fit_reference",
+      "optional_trouser_product_detail",
+      "approved_sample_anchor"
+    ],
+    "image_1_authority": "person identity, face, base hairstyle, apparent age and skin tone",
+    "image_2_authority": "single physical attachment containing both front and back; highest trouser product-design truth",
+    "image_3_authority": "adaptable styling direction rather than exact-item product truth",
+    "image_4_primary_panel": "explicit panel 1, else the first panel in left-to-right then top-to-bottom reading order",
+    "image_4_primary_authority": "shot-01 camera, perspective, composition, action, crop, occlusion, setting, light and photographic language",
+    "image_4_later_panels": "non-conflicting composition, camera and action vocabulary for expansion; no one-to-one mapping",
+    "image_4_conflict_policy": "the primary panel wins for setting, time, light field and dominant style",
+    "primary_panel_framing_requirement": "full body or below-shoulder/chest crop through complete shoes; unsuitable panels block sample generation",
+    "image_5_authority": "highest on-body macro-fit truth for rise, crotch depth, hip ease, leg-width progression, outer silhouette, drape scale, length and hem-to-ground relationship",
+    "image_5_required_visibility": "single-view standing reference with waist through hems and shoe-to-floor relationship readable",
+    "image_5_domain_isolation": "do not transfer product design, person, body proportions, pose, styling, shoes, setting or lighting",
+    "optional_detail_default_count": 0,
+    "optional_detail_start_index": 6,
+    "optional_detail_policy": "automatic region detection; user notes are inspection focuses, not unverified facts",
+    "original_reference_count": "N=5+D",
+    "sample_generation_inputs": "all ordered originals 1 through N, including Image 5",
+    "expansion_generation_inputs": "the same ordered originals including Image 5, followed by the sole explicitly approved A01 at N+1",
+    "all_images_reattached_each_call": true,
+    "product_json_required": false,
+    "manual_batch_ids_required": false,
+    "canvas_and_backend_control": "external to the prompt workflow"
+  },
+  "output_contract": {
+    "runtime_default_language": "zh-CN",
+    "format": "markdown analysis and planning plus individual plain-text shot blocks",
+    "default_deliverable_count": 8,
+    "default_candidates_per_shot": 1,
+    "sample_counts_as_deliverable": true,
+    "sample_stage_output_shots": [
+      "01"
+    ],
+    "expansion_stage_output_shots": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ],
+    "same_call_expansion_after_explicit_A01": true,
+    "second_sample_approval_required": false,
+    "coverage_table_required_for_expansion": true,
+    "visible_image_5_fit_summary_required": true,
+    "minimum_clear_within_campaign_frames": 4,
+    "required_set_level_coverage": [
+      "front_or_front_side",
+      "back_or_rear_side",
+      "left_side",
+      "right_side",
+      "all_evidence_backed_key_design_features"
+    ],
+    "allowed_framing_families": [
+      "complete_full_body_with_complete_shoes",
+      "below_shoulders_or_chest_through_complete_shoes"
+    ],
+    "independent_generation_from_originals_and_fixed_A01": true,
+    "per_shot_prompt_density": "medium, self-contained and shot-specific; no verbatim heavyweight canonical-core repetition",
+    "image_model_or_platform_names_in_shot_prompts": false,
+    "final_acceptance_authority": "human"
+  },
+  "campaign_contract": {
+    "mode": "independent_brand_campaign_posters",
+    "chronological_story_required": false,
+    "same_person_product_setting_time_and_photographic_language": true,
+    "single_frame_occlusion_allowed": true,
+    "hidden_product_physical_continuity_required": true,
+    "catalogue_style_for_clear_frames": false,
+    "physique": "same identity with a naturally smaller-looking head and long-looking legs; worn waist position follows Image 5",
+    "low_camera_perspective_allowed": true,
+    "body_or_trouser_stretching_allowed": false
+  },
+  "scene_and_lighting_contract": {
+    "same_recognizable_setting_and_time": true,
+    "adjacent_space_only": true,
+    "location_or_structured_set": "one physically fixed light field; screen-side relationships may change with camera geometry",
+    "pure_white_cyclorama": "clean cornerless background with source side, cast-shadow travel, hardness and tonal ratio fixed in final-image screen coordinates",
+    "invented_cyc_corners_or_set_elements_allowed": false,
+    "A01_scene_or_light_drift_propagates": false
+  },
+  "approved_anchor_contract": {
+    "locks": [
+      "accepted_person_performance",
+      "accepted_fashion_adjusted_physique",
+      "accepted_action_specific_manifestation_of_image_5_fit",
+      "wearing_state",
+      "finished_image_quality"
+    ],
+    "does_not_override": [
+      "original_trouser_product_truth",
+      "image_5_macro_fit_truth",
+      "hidden_or_unclear_trouser_facts",
+      "image_4_primary_setting",
+      "image_4_primary_light_field"
+    ]
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "supporting_files": [
+    "fixed-reference-interface.json",
+    "quick-start.zh-CN.txt",
+    "quick-start.en-US.txt",
+    "next-turn.zh-CN.txt",
+    "next-turn.en-US.txt",
+    "operator-guide.zh-CN.md",
+    "operator-guide.en-US.md",
+    "test-protocol.zh-CN.md",
+    "test-protocol.en-US.md",
+    "validation.md"
+  ],
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Adds mandatory Image 5 as a directly attached on-body macro-fit reference; product design remains controlled by Image 2 and details from Image 6 onward.",
+  "iteration_record": {
+    "reason": "Flat-lay front/back product views did not reliably communicate worn ease, width, rise, drape, trouser length or ground relationship.",
+    "solved_issues": [
+      "Adds a mandatory single-view on-body fit reference as Image 5.",
+      "Separates Image-2 product-design truth from Image-5 macro-fit truth.",
+      "Adapts the standing fit target to shot-specific action, folds and occlusion without copying static wrinkles.",
+      "Keeps Image 5 directly attached to the image generator while preventing cross-domain leakage.",
+      "Moves optional product details to Image 6 onward and preserves A01 as the final expansion anchor."
+    ],
+    "remaining_issues": [
+      "No real GPT-5.5 plus Nano Banana 2 or GPT Image 2.5 visual retest has been completed.",
+      "Direct Image-5 attachment may still cause reference leakage and must be compared with sibling version 3.0.0."
+    ]
+  },
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:ffd63b9fff31caacd43103824fce96e67a112493c4f5d706fdc7d6337ec1ea59",
+    "prompt.en-US.md": "sha256:d64f73144ca5ad9644f22bd30f3ed0f458f7b626bc1eae4dcef55b79e1f3c45d",
+    "fixed-reference-interface.json": "sha256:1ef24d8d641bb5ef5cbd5a744ed55add3e7ce7a274bb6c05077e8a0ac05d1b1a"
+  }
+}

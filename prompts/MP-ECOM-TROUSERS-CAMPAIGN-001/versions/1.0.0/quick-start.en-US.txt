@@ -1,0 +1,12 @@
+Run the first-sample stage under MP-ECOM-TROUSERS-CAMPAIGN-001@1.0.0#en-US.
+
+Attachment order:
+Image 1 = person identity;
+Image 2 = front-and-back trouser composite;
+Image 3 = styling direction;
+Image 4 = setting, lighting, and photographic-language reference, with its first panel as the shot-01 blueprint;
+Images 5 onward = optional trouser details.
+
+First reconcile the attachments, show a compact Image-4 analysis and batch lock, then output only one copyable prompt for sample shot 01. Default runtime output is Chinese, the full set contains eight images, the sample counts toward that total, and this call generates one image only. I control canvas and dimensions externally.
+
+I may add detail-image inspection notes below. When no note is provided, identify the visible region automatically.

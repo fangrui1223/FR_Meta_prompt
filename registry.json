@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-22",
+  "updated_at": "2026-09-23",
   "defaults": {
     "source_language": "zh-CN",
     "synced_languages": [
@@ -110,6 +110,64 @@
           "created_at": "2026-08-25",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/10.0.0",
           "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/10.0.0/manifest.json"
+        }
+      ]
+    },
+    {
+      "current_evaluation_evidence_status": "untested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "3.0.0",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001",
+      "prompt_id": "MP-ECOM-TROUSERS-CAMPAIGN-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "trousers",
+        "campaign",
+        "editorial",
+        "product-fidelity",
+        "multi-reference",
+        "approved-sample",
+        "eight-shot",
+        "gender-adaptive"
+      ],
+      "target_models": [
+        "GPT-5.5 reasoning models",
+        "Nano Banana 2",
+        "GPT Image 2.5"
+      ],
+      "title": {
+        "en-US": "Universal Trouser Brand Campaign with Approved-Sample Expansion",
+        "zh-CN": "通用裤装品牌 Campaign 与样板扩展"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-22",
+          "manifest": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
+        },
+        {
+          "version": "2.0.0",
+          "status": "draft",
+          "created_at": "2026-09-23",
+          "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/2.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/2.0.0/manifest.json"
+        },
+        {
+          "version": "3.0.0",
+          "status": "draft",
+          "created_at": "2026-09-23",
+          "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/3.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/3.0.0/manifest.json"
         }
       ]
     },

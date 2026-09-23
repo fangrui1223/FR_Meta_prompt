@@ -1,0 +1,13 @@
+Run the first-sample stage under MP-ECOM-TROUSERS-CAMPAIGN-001@3.0.0#en-US.
+
+Attachment order:
+Image 1 = person identity;
+Image 2 = front-and-back trouser composite;
+Image 3 = styling direction;
+Image 4 = setting, lighting, and photographic-language reference, with its first panel as the shot-01 blueprint;
+Image 5 = mandatory on-body trouser fit reference for reasoning only;
+Images 6 onward = optional trouser product details.
+
+First reconcile the reasoning attachments, show a compact Image-4 analysis, Image-5 fit analysis summary, batch lock, and generation attachment map, then output only one copyable prompt for sample shot 01. The image generator does not receive Image 5, and details from reasoning Image 6 onward shift forward. Resolve the fit completely into concrete natural language without mentioning Image 5 in the generation prompt. Do not transfer Image 5's trouser design, person, pose, styling, shoes, setting, or lighting. Default runtime output is Chinese, the full set contains eight images, the sample counts toward that total, and this call generates one image only. I control canvas and dimensions externally.
+
+I may add inspection notes for details from reasoning Image 6 onward below. When no note is provided, identify the visible region automatically.
