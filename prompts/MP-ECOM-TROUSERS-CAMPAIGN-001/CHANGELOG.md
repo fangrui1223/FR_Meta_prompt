@@ -1,5 +1,21 @@
 # Changelog — MP-ECOM-TROUSERS-CAMPAIGN-001
 
+## 4.0.0 — 2026-09-23 — draft
+
+从`2.0.0`建立“图5直传＋动态版型强化”后继草稿；不修改并列的文字转译分支`3.0.0`。
+
+- 一次GPT-5.5提示词输出与Nano Banana 2样板／扩展结果显示：01在完整图1—5与显式图5引用下仍出现大腿贴身、腿形透出、裤管体积不足；02—04继续继承较合体直筒，且部分逐镜头词丢失相关图号。该证据用于定义问题，不作为4.0.0成功证明。
+- 图5解析新增原始版型类别、身体接触、衣身脱离起点、腿形可见、两裤管负空间、各段宽度递进和张力褶／重力褶判断。
+- 仅当图5已有宽松、阔腿或明显松量证据时，允许适度减少大腿贴合与腿形透出、增强既有裤管体积和重力垂坠；修身、小脚、锥形或贴身图5明确禁用强化。
+- “人物显瘦”改为身体—衣身空间结果，禁止主动收窄人物胯部、大腿或骨架，也禁止改变图5版型类别和轮廓方向。
+- 样板与02—08在商品、版型、场景、人物、搭配或A01贡献的对应正文处就地引用实际参考；图2、图5和图4第一张通常为核心，镜头未呈现的非核心参考不机械点名。
+- 允许提示词适度加长，但新增内容只服务版型几何、身体—衣身空间、动作褶皱与参考绑定。
+- Nano Banana 2为主要视觉验收端；通过后再对GPT Image 2.5做兼容性抽测。
+
+兼容性：`parent_version=2.0.0`；固定附件顺序与图5直传方式不变，输出中的图5摘要字段和逐镜头引用要求增强。状态为draft，初始证据为untested；尚未完成4.0.0真实复测，不发布、不推荐。
+
+English: Successor to the direct-Image-5 branch. Adds relational fit analysis, evidence-gated emphasis for already-relaxed fits, body-to-garment slimness without anatomy narrowing, and contextual reference binding. Nano Banana 2 is the primary acceptance target; the new wording remains untested.
+
 ## 3.0.0 — 2026-09-23 — draft
 
 从`1.0.0`建立“图5仅推理、版型文字转译”并列分支，不以`2.0.0`为父版。

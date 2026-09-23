@@ -1,0 +1,156 @@
+{
+  "schema_version": 1,
+  "prompt_reference": "MP-ECOM-TROUSERS-CAMPAIGN-001@4.0.0",
+  "default_output_language": "zh-CN",
+  "default_deliverable_count": 8,
+  "default_candidates_per_shot": 1,
+  "primary_generation_target": "Nano Banana 2",
+  "compatibility_generation_target": "GPT Image 2.5",
+  "fixed_originals": [
+    {
+      "index": 1,
+      "role": "person_identity",
+      "required": true
+    },
+    {
+      "index": 2,
+      "role": "trouser_front_back_composite",
+      "required": true,
+      "must_contain": [
+        "front_view",
+        "back_view"
+      ]
+    },
+    {
+      "index": 3,
+      "role": "styling_direction",
+      "required": true
+    },
+    {
+      "index": 4,
+      "role": "setting_light_and_photographic_language_board",
+      "required": true,
+      "primary_panel": "explicit_panel_1_else_left_to_right_top_to_bottom_first",
+      "later_panels": "non_conflicting_expansion_vocabulary"
+    },
+    {
+      "index": 5,
+      "role": "on_body_trouser_fit_reference",
+      "required": true,
+      "authority": [
+        "fit_class",
+        "worn_rise_position",
+        "crotch_depth",
+        "hip_ease",
+        "body_contact",
+        "garment_separation_start",
+        "leg_contour_visibility",
+        "leg_width_progression",
+        "inter_leg_negative_space",
+        "outer_silhouette",
+        "fold_loading_character",
+        "drape_scale",
+        "trouser_length",
+        "hem_ground_relationship"
+      ],
+      "prohibited_transfer": [
+        "product_design",
+        "person_identity",
+        "body_proportions",
+        "pose",
+        "styling",
+        "shoes",
+        "setting",
+        "lighting"
+      ]
+    }
+  ],
+  "optional_details": {
+    "start_index": 6,
+    "count": "zero_or_more",
+    "role": "trouser_product_detail",
+    "region_detection": "automatic",
+    "user_note": "optional_inspection_focus_not_unverified_fact"
+  },
+  "fit_transfer_policy": {
+    "classify_before_emphasis": true,
+    "moderate_emphasis_condition": "only_when_image_5_already_shows_relaxed_wide_or_clear_ease",
+    "allowed_emphasis": [
+      "slightly_earlier_garment_separation",
+      "less_upper_thigh_contact",
+      "less_leg_contour_read_through",
+      "less_body_pressure_tension",
+      "slightly_stronger_existing_volume_and_gravity_drape"
+    ],
+    "must_preserve": [
+      "image_5_fit_class",
+      "image_5_width_progression",
+      "image_5_contour_direction",
+      "person_skeleton_and_identity"
+    ],
+    "disable_for": [
+      "fitted",
+      "skinny",
+      "tapered",
+      "body_hugging"
+    ]
+  },
+  "sample_stage": {
+    "reasoning_inputs": "all_originals_1_through_N",
+    "generation_inputs": "all_originals_1_through_N_including_image_5",
+    "output_shots": [
+      "01"
+    ]
+  },
+  "expansion_stage": {
+    "reasoning_inputs": "all_originals_1_through_N_plus_single_approved_A01_last",
+    "generation_inputs": "all_originals_1_through_N_including_image_5_plus_single_approved_A01_last",
+    "approved_anchor_index": "N+1",
+    "output_shots": [
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08"
+    ]
+  },
+  "shot_prompt_reference_binding": {
+    "policy": "cite_each_reference_at_the_visual_statement_it_governs",
+    "normally_core": [
+      "image_2_product",
+      "image_4_primary_setting_and_light",
+      "image_5_fit"
+    ],
+    "conditional": [
+      "image_1_when_identity_or_person_traits_are_visible",
+      "image_3_when_corresponding_styling_is_visible",
+      "final_A01_when_performance_wearing_state_or_finish_is_inherited"
+    ],
+    "omit_absent_non_core_references": true,
+    "detached_attachment_checklist_is_sufficient": false
+  },
+  "fit_summary_fields": [
+    "fit_class",
+    "waist_position",
+    "crotch_depth",
+    "hip_ease",
+    "body_contact",
+    "garment_separation_start",
+    "leg_contour_visibility",
+    "thigh_knee_calf_hem_width_progression",
+    "inter_leg_negative_space",
+    "tension_fold_vs_gravity_fold_character",
+    "drape",
+    "length",
+    "ground_clearance_or_contact",
+    "conditional_emphasis_decision"
+  ],
+  "external_controls": [
+    "canvas_orientation",
+    "aspect_ratio",
+    "pixel_dimensions",
+    "image_generation_backend"
+  ]
+}

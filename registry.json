@@ -120,7 +120,7 @@
         "zh-CN",
         "en-US"
       ],
-      "latest_draft": "3.0.0",
+      "latest_draft": "4.0.0",
       "latest_release": null,
       "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001",
       "prompt_id": "MP-ECOM-TROUSERS-CAMPAIGN-001",
@@ -168,6 +168,13 @@
           "created_at": "2026-09-23",
           "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/3.0.0",
           "manifest": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/3.0.0/manifest.json"
+        },
+        {
+          "version": "4.0.0",
+          "status": "draft",
+          "created_at": "2026-09-23",
+          "path": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/4.0.0",
+          "manifest": "prompts/MP-ECOM-TROUSERS-CAMPAIGN-001/versions/4.0.0/manifest.json"
         }
       ]
     },
