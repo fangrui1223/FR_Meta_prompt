@@ -46,6 +46,9 @@
 - `latest_release`、`recommended_version` 和 `latest_draft` 是不同字段，不得互相混用。
 - 日期使用 ISO 8601 格式 `YYYY-MM-DD` 或带时区的完整时间格式。
 - JSON 必须保持可解析，不添加注释或尾随逗号。
+- Codex 依据当前对话中的明确需求、已确认评估证据和最终实际差异，为每个新版本自动生成 `iteration_record`，至少包含 `reason`、`solved_issues` 和 `remaining_issues`；不得虚构未确认的问题或解决结果。
+- `manifest.json` 中的 `iteration_record` 是版本创建时的原始记录；用户在软件内修改后的文字保存到 `management.json`，作为可编辑覆盖值。界面优先显示用户覆盖，没有覆盖时回退到 Manifest 原始记录。
+- `change_summary` 只用于简短兼容说明，不能替代结构化迭代总结。若用户在版本完成前补充或纠正目标，Codex 必须按最终实际结果更新总结。
 
 ## 6. 评估规则
 
@@ -86,3 +89,13 @@
 - `提交待处理记录`：提交本地状态中明确列出的待处理Run，不补写虚构评估。
 
 稳定默认值读取`config/fr-meta-prompt-workflow.json`，当前Prompt、Case、语言和待处理Run读取Git忽略的`.fr-meta-prompt/state.json`。信息冲突时执行：用户当前明确说明 > `info.txt` > 本地活动状态 > 项目默认值。
+
+## 10. 资源型提示词迭代必须采用当前资源
+
+- 动作卡、动作集和版型卡使用独立资源维护规范。元提示词版本升级不自动升级资源规范；新要求先说明属于基础规则、组合配置还是通用卡片规范，修改通用规范须有用户确认。
+- “组合与融合”“按评估创建下一版”、模块变更集和对话中的资源型提示词迭代，都必须沿用明确绑定的稳定资源 ID，读取其当前有效内容；动作集采用当前成员和顺序，不自动加入未选资源。
+- 新版本必须通过 `scripts/New-MetaPromptVersion.ps1` 的资源编译路径或软件的同一组合编译器生成双语正文。禁止整目录复制父版本后继续使用旧动作段落、旧版型段落或旧资源锁；禁止仅改依赖记录而不重新生成正文。
+- 父版本缺少明确资源绑定时，先在组合中补齐选择，不得从长正文猜测绑定。当前资源待补充、待复核、已删除或不兼容时必须阻止生成，并列出具体资源与原因；不得自动退回旧修订、换卡或静默漏卡。
+- 资源型版本的规则改动只编辑新草稿的 `source/rules/zh-CN/` 与同步的 `source/rules/en-US/`，再运行 `scripts/Complete-MetaPromptVersion.ps1` 重编资源与正文；`source/modules/` 和完整 Prompt 是生成结果，不可手工覆盖。
+- 资源编译器在登记前复核本次依赖；新版本完成报告、更新活动 Prompt 和 Git 提交前，还须运行 `scripts/Test-MetaPromptResourceFreshness.ps1 -PromptId <ID> -Version <新版本>`。检查失败时停止完成流程，重新解析和构建；不能把过期结果认定为本次迭代成功。
+- 旧版本及已有完整成品保留原样。单目标新版本检查不得扩大为要求全部历史版本追随当前资源。

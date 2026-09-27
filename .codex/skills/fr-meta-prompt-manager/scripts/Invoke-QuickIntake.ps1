@@ -1,4 +1,4 @@
-[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+﻿[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory = $true)]
     [string]$InboxPath,
@@ -8,6 +8,7 @@ param(
 
     [string]$PromptReference,
     [string]$CaseReference,
+    [switch]$UnlinkedCase,
     [string]$ReasoningModel,
     [string]$ImagePlatform,
     [string]$ImageModel
@@ -23,6 +24,17 @@ $validatorScript = Join-Path $repositoryRoot 'scripts\Test-PromptRepository.ps1'
 $inboxRoot = [IO.Path]::GetFullPath((Join-Path $repositoryRoot 'inbox'))
 $resolvedInbox = (Resolve-Path -LiteralPath $InboxPath).Path
 
+function Write-JsonFile {
+    param(
+        [string]$Path,
+        [object]$Value,
+        [int]$Depth = 50
+    )
+
+    $json = $Value | ConvertTo-Json -Depth $Depth
+    [IO.File]::WriteAllText($Path, $json + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+}
+
 function Read-InfoFile {
     param([string]$Path)
 
@@ -30,7 +42,7 @@ function Read-InfoFile {
     if (-not (Test-Path -LiteralPath $Path -PathType Leaf)) {
         return $result
     }
-    foreach ($line in Get-Content -LiteralPath $Path) {
+    foreach ($line in Get-Content -LiteralPath $Path -Encoding utf8) {
         if ($line -match '^\s*([^：:]+)[：:]\s*(.*)\s*$') {
             $result[$matches[1].Trim()] = $matches[2].Trim()
         }
@@ -80,6 +92,40 @@ function Get-NextRunId {
     return ('RUN-{0}-{1:000}' -f $datePart, $next)
 }
 
+function Get-ChildDirectoryNames {
+    param([string]$Root)
+
+    if (-not (Test-Path -LiteralPath $Root -PathType Container)) {
+        return @()
+    }
+    return @(
+        Get-ChildItem -LiteralPath $Root -Directory -ErrorAction Stop |
+            ForEach-Object { $_.Name }
+    )
+}
+
+function Remove-NewChildDirectories {
+    param(
+        [string]$Root,
+        [string[]]$Before
+    )
+
+    if (-not (Test-Path -LiteralPath $Root -PathType Container)) {
+        return
+    }
+    $rootFull = [IO.Path]::GetFullPath($Root).TrimEnd('\')
+    foreach ($entry in @(Get-ChildItem -LiteralPath $rootFull -Directory -ErrorAction Stop)) {
+        if ($Before -contains $entry.Name) {
+            continue
+        }
+        $entryFull = [IO.Path]::GetFullPath($entry.FullName)
+        if ([IO.Path]::GetDirectoryName($entryFull).TrimEnd('\') -ne $rootFull) {
+            throw "Rollback refused a non-child path: $entryFull"
+        }
+        Remove-Item -LiteralPath $entryFull -Recurse -Force
+    }
+}
+
 if (-not (Test-Path -LiteralPath $configPath -PathType Leaf)) {
     throw "Workflow defaults are missing: $configPath"
 }
@@ -92,11 +138,11 @@ if (-not ($resolvedInbox.Equals($inboxRoot, [StringComparison]::OrdinalIgnoreCas
     throw "Quick intake only accepts folders inside the repository inbox: $inboxRoot"
 }
 
-$config = Get-Content -LiteralPath $configPath -Raw | ConvertFrom-Json
-$registry = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json
+$config = Get-Content -LiteralPath $configPath -Raw -Encoding utf8 | ConvertFrom-Json
+$registry = Get-Content -LiteralPath $registryPath -Raw -Encoding utf8 | ConvertFrom-Json
 $statePath = Join-Path $repositoryRoot $config.state_file
 $state = if (Test-Path -LiteralPath $statePath -PathType Leaf) {
-    Get-Content -LiteralPath $statePath -Raw | ConvertFrom-Json
+    Get-Content -LiteralPath $statePath -Raw -Encoding utf8 | ConvertFrom-Json
 }
 else {
     [PSCustomObject]@{
@@ -152,10 +198,39 @@ if (-not $resolvedPrompt) {
     $resolvedPrompt = "$($families[0].prompt_id)@$($families[0].latest_draft)#$($config.defaults.initial_language)"
 }
 
+if ($resolvedPrompt -match '^(MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-\d{3})@(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)#(?:zh-CN|en-US)$') {
+    $resolvedPromptId = $matches[1]
+    $resolvedPromptVersion = $matches[2]
+    $resolvedFamily = @($registry.prompt_families | Where-Object { $_.prompt_id -eq $resolvedPromptId })
+    if ($resolvedFamily.Count -eq 1) {
+        $resolvedVersionRecord = @($resolvedFamily[0].versions | Where-Object { $_.version -eq $resolvedPromptVersion })
+        if ($resolvedVersionRecord.Count -eq 1) {
+            $resolvedManifestPath = Join-Path $repositoryRoot ($resolvedVersionRecord[0].manifest -replace '/', '\')
+            if (Test-Path -LiteralPath $resolvedManifestPath -PathType Leaf) {
+                $resolvedManifest = Get-Content -LiteralPath $resolvedManifestPath -Raw -Encoding utf8 | ConvertFrom-Json
+                if ($null -ne $resolvedManifest.output_contract -and $resolvedManifest.output_contract.PSObject.Properties.Name -contains 'standalone_prompt_count') {
+                    $expectedPromptCount = [int]$resolvedManifest.output_contract.standalone_prompt_count
+                    $infoRemark = if ($info.ContainsKey('备注')) { [string]$info['备注'] } else { '' }
+                    $remarkCounts = @([regex]::Matches($infoRemark, '(?<count>\d+)\s*(?:段提示词|段|张)') | ForEach-Object { [int]$_.Groups['count'].Value } | Select-Object -Unique)
+                    $conflictingRemarkCounts = @($remarkCounts | Where-Object { $_ -ne $expectedPromptCount })
+                    if ($conflictingRemarkCounts.Count -gt 0) {
+                        $warnings.Add("info.txt 备注 mentions prompt/image total(s) '$($conflictingRemarkCounts -join ', ')' but the family configuration suggests $expectedPromptCount; source evidence is preserved and intake uses the explicit Run plan.")
+                    }
+                }
+            }
+        }
+    }
+}
+
 $referencesPath = Join-Path $resolvedInbox 'references'
 $hasReferences = Test-Path -LiteralPath $referencesPath -PathType Container
 $resolvedCase = $null
-if ($PSBoundParameters.ContainsKey('CaseReference') -and -not [string]::IsNullOrWhiteSpace($CaseReference)) {
+if ($UnlinkedCase) {
+    if ($hasReferences) {
+        throw 'UnlinkedCase cannot be used when the package contains references.'
+    }
+}
+elseif ($PSBoundParameters.ContainsKey('CaseReference') -and -not [string]::IsNullOrWhiteSpace($CaseReference)) {
     $resolvedCase = $CaseReference
 }
 elseif ($hasReferences) {
@@ -167,21 +242,24 @@ else {
     $resolvedCase = Get-NonEmptyValue -Candidates @($infoCase, $state.active_case_reference)
 }
 
-$resolvedReasoning = Get-NonEmptyValue -Candidates @(
-    $(if ($PSBoundParameters.ContainsKey('ReasoningModel')) { $ReasoningModel }),
-    $infoReasoning,
-    $config.defaults.reasoning_model
-)
-$resolvedPlatform = Get-NonEmptyValue -Candidates @(
-    $(if ($PSBoundParameters.ContainsKey('ImagePlatform')) { $ImagePlatform }),
-    $infoPlatform,
-    $config.defaults.image_platform
-)
-$resolvedImageModel = Get-NonEmptyValue -Candidates @(
-    $(if ($PSBoundParameters.ContainsKey('ImageModel')) { $ImageModel }),
-    $infoImageModel,
-    $config.defaults.image_model
-)
+$resolvedReasoning = if ($PSBoundParameters.ContainsKey('ReasoningModel')) {
+    [string]$ReasoningModel
+}
+else {
+    Get-NonEmptyValue -Candidates @($infoReasoning, $config.defaults.reasoning_model)
+}
+$resolvedPlatform = if ($PSBoundParameters.ContainsKey('ImagePlatform')) {
+    [string]$ImagePlatform
+}
+else {
+    Get-NonEmptyValue -Candidates @($infoPlatform, $config.defaults.image_platform)
+}
+$resolvedImageModel = if ($PSBoundParameters.ContainsKey('ImageModel')) {
+    [string]$ImageModel
+}
+else {
+    Get-NonEmptyValue -Candidates @($infoImageModel, $config.defaults.image_model)
+}
 
 if (-not $RunId) {
     $RunId = Get-NextRunId -Root (Join-Path $repositoryRoot 'evaluations\runs')
@@ -212,19 +290,28 @@ if ($WhatIfPreference) {
     return
 }
 
+$runsRoot = Join-Path $repositoryRoot 'evaluations\runs'
+$casesRoot = Join-Path $repositoryRoot 'evaluations\cases'
+$registrySnapshot = [IO.File]::ReadAllBytes($registryPath)
+$stateExisted = Test-Path -LiteralPath $statePath -PathType Leaf
+$stateSnapshot = if ($stateExisted) { [IO.File]::ReadAllBytes($statePath) } else { $null }
+$runsBefore = @(Get-ChildDirectoryNames -Root $runsRoot)
+$casesBefore = @(Get-ChildDirectoryNames -Root $casesRoot)
+
+try {
 & $importScript @importParams
 
 $runPath = Join-Path $repositoryRoot "evaluations\runs\$RunId\run.json"
 if (-not (Test-Path -LiteralPath $runPath -PathType Leaf)) {
     throw "Run import did not create the expected record: $runPath"
 }
-$run = Get-Content -LiteralPath $runPath -Raw | ConvertFrom-Json
+$run = Get-Content -LiteralPath $runPath -Raw -Encoding utf8 | ConvertFrom-Json
 
 if ($warnings.Count -gt 0) {
     $auditNote = 'Quick-intake metadata warnings: ' + ($warnings -join ' ')
     $existingNotes = [string]$run.notes
     $run.notes = if ([string]::IsNullOrWhiteSpace($existingNotes)) { $auditNote } else { "$existingNotes $auditNote" }
-    $run | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath $runPath -Encoding utf8
+    Write-JsonFile -Path $runPath -Value $run -Depth 50
 }
 
 Set-StateProperty -State $state -Name 'active_prompt_reference' -Value $run.prompt_reference
@@ -260,3 +347,22 @@ Write-Output "Coverage: $generatedCount/$contractTotal"
 Write-Output "Prompt artifacts: $($run.prompt_artifacts.completeness)"
 Write-Output 'Evaluation: pending'
 Write-Output 'Git commit: pending'
+}
+catch {
+    $failure = $_
+    try {
+        [IO.File]::WriteAllBytes($registryPath, $registrySnapshot)
+        if ($stateExisted) {
+            [IO.File]::WriteAllBytes($statePath, $stateSnapshot)
+        }
+        elseif (Test-Path -LiteralPath $statePath -PathType Leaf) {
+            Remove-Item -LiteralPath $statePath -Force
+        }
+        Remove-NewChildDirectories -Root $runsRoot -Before $runsBefore
+        Remove-NewChildDirectories -Root $casesRoot -Before $casesBefore
+    }
+    catch {
+        throw "Quick intake failed and rollback was incomplete. Original error: $($failure.Exception.Message) Rollback error: $($_.Exception.Message)"
+    }
+    throw $failure
+}

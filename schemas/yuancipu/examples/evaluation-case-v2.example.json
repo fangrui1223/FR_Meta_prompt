@@ -1,0 +1,88 @@
+{
+  "$schema": "../evaluation-case-v2.schema.json",
+  "schema_version": 2,
+  "case_id": "CASE-ECOM-DEMO-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "title": "动态参考职责示例",
+  "created_at": "2026-08-27",
+  "prompt_family": "MP-ECOM-TROUSERS-001",
+  "domain": "ecom",
+  "subject": "demo",
+  "reference_signature_version": 2,
+  "reference_signature": "567af65ee864755d1f010595817d46ce9c657b563e88a56e46b2bf2043ff021e",
+  "required_reference_roles": [
+    "identity",
+    "garment-front",
+    "lighting-mood"
+  ],
+  "reference_role_definitions": {
+    "identity": {
+      "display_name": "人物身份",
+      "description": "固定模特身份和外观特征。",
+      "required": true
+    },
+    "garment-front": {
+      "display_name": "服装正面",
+      "description": "约束商品正面结构、材质和颜色。",
+      "required": true
+    },
+    "lighting-mood": {
+      "display_name": "灯光氛围",
+      "description": "约束布光方向、硬度和画面情绪。",
+      "required": true
+    }
+  },
+  "reference_roles": {
+    "identity": [
+      {
+        "sequence": 1,
+        "path": "references/identity/model.png",
+        "file_name": "model.png",
+        "width": 1024,
+        "height": 1536,
+        "bytes": 100000,
+        "sha256": "1111111111111111111111111111111111111111111111111111111111111111"
+      }
+    ],
+    "garment-front": [
+      {
+        "sequence": 1,
+        "path": "references/garment-front/front.png",
+        "file_name": "front.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 90000,
+        "sha256": "2222222222222222222222222222222222222222222222222222222222222222"
+      },
+      {
+        "sequence": 2,
+        "path": "references/garment-front/detail.png",
+        "file_name": "detail.png",
+        "width": 1024,
+        "height": 1024,
+        "bytes": 80000,
+        "sha256": "3333333333333333333333333333333333333333333333333333333333333333"
+      }
+    ],
+    "lighting-mood": [
+      {
+        "sequence": 1,
+        "path": "references/lighting-mood/soft-side-light.jpg",
+        "file_name": "soft-side-light.jpg",
+        "width": 1200,
+        "height": 1600,
+        "bytes": 70000,
+        "sha256": "4444444444444444444444444444444444444444444444444444444444444444"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "notes": "只用于契约校验；示例文件不要求实际存在。",
+  "content_hashes": {
+    "references/identity/model.png": "sha256:1111111111111111111111111111111111111111111111111111111111111111",
+    "references/garment-front/front.png": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+    "references/garment-front/detail.png": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+    "references/lighting-mood/soft-side-light.jpg": "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+  }
+}

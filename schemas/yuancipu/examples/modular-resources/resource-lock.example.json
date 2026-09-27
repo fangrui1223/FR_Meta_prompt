@@ -1,0 +1,31 @@
+{
+  "$schema": "../../modular-resources/resource-lock.schema.json",
+  "schema_version": 1,
+  "resource_type": "resource_lock",
+  "prompt_id": "MP-EXAMPLE-MODULAR-001",
+  "version": "1.0.0",
+  "action_set_references": ["ASET-TOPS-900@1.0.0"],
+  "action_card_references": ["ACT-POSE-9001@1.0.0"],
+  "source_assets": [
+    {
+      "source_asset_id": "SRC-POSE-9001",
+      "sha256": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"
+    },
+    {
+      "source_asset_id": "SRC-MODEL-9001",
+      "sha256": "sha256:bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"
+    },
+    {
+      "source_asset_id": "SRC-LOOK-9001",
+      "sha256": "sha256:cccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccccc"
+    }
+  ],
+  "model_reference": "MODEL-9001",
+  "appearance_reference": "LOOK-9001@1.0.0",
+  "locked_at": "2026-08-27T16:00:00+08:00",
+  "integrity": {
+    "algorithm": "sha256",
+    "scope": "canonical-json-excluding-integrity",
+    "value": "sha256:5555555555555555555555555555555555555555555555555555555555555555"
+  }
+}

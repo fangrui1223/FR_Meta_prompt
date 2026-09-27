@@ -1,0 +1,87 @@
+{
+  "$schema": "../management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-EXAMPLE-DEMO-001",
+  "updated_at": "2026-08-27T12:00:00+08:00",
+  "family": {
+    "display_name": "示例家族",
+    "notes": "仅用于验证管理注释契约，不登记到 registry.json。",
+    "recommended_version": "2.0.0",
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-08-27T12:00:00+08:00"
+    },
+    "tags": [
+      "example"
+    ],
+    "reference_role_templates": [
+      {
+        "id": "identity",
+        "display_name": "人物身份",
+        "description": "确定人物身份与身体设定。",
+        "required_by_default": true,
+        "sort_order": 10
+      },
+      {
+        "id": "product",
+        "display_name": "核心商品",
+        "description": "确定商品结构、材质和颜色。",
+        "required_by_default": true,
+        "sort_order": 20
+      }
+    ]
+  },
+  "versions": {
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "双语首版",
+      "notes": "示例 Prompt。",
+      "satisfaction_grade": "A",
+      "iteration_summary": {
+        "reason": "建立初始规则。",
+        "solved_issues": [
+          "形成可复用双语元提示词。"
+        ],
+        "remaining_issues": [
+          "尚未形成 Skill 文件包。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "passed"
+      },
+      "updated_at": "2026-08-27T12:00:00+08:00"
+    },
+    "2.0.0": {
+      "content_type": "skill",
+      "display_name": "Skill 化首版",
+      "notes": "示例 Skill。",
+      "satisfaction_grade": "S",
+      "iteration_summary": {
+        "reason": "把稳定 Prompt 升级为可复用 Skill 文件包。",
+        "solved_issues": [
+          "增加英文 SKILL.md 执行母版。",
+          "保留中文审阅与来源追溯。"
+        ],
+        "remaining_issues": []
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "en-US",
+        "secondary_languages": {
+          "zh-CN": "pending_semantic_review"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-08-27T12:00:00+08:00"
+    }
+  }
+}

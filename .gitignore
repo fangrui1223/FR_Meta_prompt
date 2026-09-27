@@ -26,3 +26,13 @@ Desktop.ini
 # Editor-local settings.
 .vscode/
 .idea/
+
+# Reproducible build, packaging, and browser-verification output.
+/target/
+.playwright-cli/
+/apps/yuancipu-desktop/output/
+/apps/yuancipu-desktop/apps/yuancipu-desktop/output/
+
+# Verified empty shell artifact and interrupted atomic-write residue.
+/apps/yuancipu-desktop/([{]text
+/prompts/MP-ECOM-TOPS-001/versions/6.0.0/source/generated-artifacts.json.tmp.ac477e00e0a84b2c81d72b7b727b1b42

@@ -1,0 +1,49 @@
+{
+  "$schema": "../../modular-resources/action-card.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_card",
+  "action_card_id": "ACT-POSE-9001",
+  "version": "1.0.0",
+  "legacy_labels": ["P01"],
+  "action_family": "H",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "source_asset_references": ["SRC-POSE-9001"],
+  "source_language": "zh-CN",
+  "synced_languages": ["en-US"],
+  "native_framing": "knee_up",
+  "orientation": "front_three_quarter",
+  "body": {
+    "zh-CN": "身体微向右转，重心落在右腿。",
+    "en-US": "Turn the body slightly right with weight on the right leg."
+  },
+  "hands": {
+    "zh-CN": "右手自然靠近腰侧，左臂放松。",
+    "en-US": "Keep the right hand near the waist and relax the left arm."
+  },
+  "head": {"zh-CN": "头部保持自然竖直。", "en-US": "Keep the head naturally upright."},
+  "gaze": {"zh-CN": "视线看向镜头。", "en-US": "Look toward the camera."},
+  "expression": {"zh-CN": "自然放松。", "en-US": "Use a naturally relaxed expression."},
+  "hair_state": {"zh-CN": "发丝轻微移动。", "en-US": "Allow slight natural hair movement."},
+  "core_locks": {
+    "zh-CN": ["不得改变原生膝上景别。", "不得镜像动作。"],
+    "en-US": ["Preserve the native knee-up framing.", "Do not mirror the action."]
+  },
+  "adaptable_fields": {
+    "zh-CN": ["道具可按穿搭兼容性调整。"],
+    "en-US": ["Props may adapt to outfit compatibility."]
+  },
+  "compatibility_tags": ["tops", "trousers", "dresses", "knee-up"],
+  "exclusion_tags": ["back-view"],
+  "allowed_action_sets": ["ASET-TOPS-900@1.0.0"],
+  "content_hashes": {
+    "card.zh-CN.md": "sha256:dddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddddd",
+    "card.en-US.md": "sha256:eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee"
+  },
+  "created_at": "2026-08-27T16:00:00+08:00",
+  "updated_at": "2026-08-27T16:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "建立可追溯的示例动作卡。",
+    "en-US": "Create a traceable example action card."
+  }
+}

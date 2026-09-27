@@ -1,0 +1,25 @@
+{
+  "$schema": "../../modular-resources/appearance-profile.schema.json",
+  "schema_version": 1,
+  "resource_type": "appearance_profile",
+  "appearance_id": "LOOK-9001",
+  "version": "1.0.0",
+  "model_reference": "MODEL-9001",
+  "lifecycle_status": "verified",
+  "source_status": "complete",
+  "appearance_source_assets": ["SRC-LOOK-9001"],
+  "features": {
+    "hair_length": "short",
+    "hair_color": "dark brown",
+    "bangs": "none",
+    "hairstyle": "natural short bob",
+    "makeup": "light natural makeup",
+    "notes": "示例外观；与同一模特的其他长发外观并存。"
+  },
+  "content_hash": "sha256:2222222222222222222222222222222222222222222222222222222222222222",
+  "created_at": "2026-08-27T16:00:00+08:00",
+  "change_summary": {
+    "zh-CN": "为示例模特新增独立短发外观。",
+    "en-US": "Add a separate short-hair appearance for the example model."
+  }
+}

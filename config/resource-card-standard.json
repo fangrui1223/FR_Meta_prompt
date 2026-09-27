@@ -1,0 +1,13 @@
+{
+  "$schema": "../schemas/yuancipu/resource-card-standard.schema.json",
+  "schema_version": 1,
+  "standard_id": "FR-RESOURCE-CARD",
+  "revision": 5,
+  "resource_format": 3,
+  "title": "通用资源卡维护规范",
+  "specification_path": "docs/resource-standards/FR-RESOURCE-CARD/5.md",
+  "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+  "schema_path": "schemas/yuancipu/modular-resources/current-resource.schema.json",
+  "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+  "change_policy": "explicit_user_confirmation"
+}

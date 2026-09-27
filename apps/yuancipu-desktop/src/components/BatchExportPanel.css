@@ -1,0 +1,15 @@
+.batch-export-panel { padding: 20px; border: 1px solid var(--colorNeutralStroke2, #d9dfe7); border-radius: 12px; background: var(--colorNeutralBackground1, #fff); margin: 16px 0; }
+.batch-export-panel h3 { margin: 0; }
+.batch-export-panel p { color: var(--colorNeutralForeground2, #526070); line-height: 1.6; }
+.batch-export-fields { display: grid; grid-template-columns: minmax(240px, 3fr) minmax(100px, 1fr) minmax(120px, 1fr); gap: 12px; margin: 16px 0; }
+.batch-export-panel label { display: grid; gap: 6px; font-weight: 600; }
+.batch-export-panel select, .batch-export-panel input, .batch-export-panel textarea { width: 100%; min-width: 0; box-sizing: border-box; padding: 8px; color: inherit; background: var(--colorNeutralBackground1, #fff); border: 1px solid var(--colorNeutralStroke1, #bcc6d0); border-radius: 6px; font: inherit; }
+.batch-export-panel .batch-fit-note { padding: 10px 12px; background: var(--colorNeutralBackground2, #f4f6f8); border-radius: 6px; }
+.batch-export-panel .batch-export-error { color: var(--colorPaletteRedForeground1, #a4262c); }
+.batch-export-result { display: grid; gap: 12px; margin-top: 18px; padding-top: 18px; border-top: 1px solid var(--colorNeutralStroke2, #d9dfe7); }
+.batch-export-result p { margin: 0; }
+.batch-export-result button { justify-self: start; }
+.batch-export-result textarea { height: 320px; margin-top: 10px; font-family: Consolas, monospace; font-size: 12px; }
+@media (max-width: 800px) { .batch-export-fields { grid-template-columns: 1fr; } }
+
+.batch-export-fields .unified-select-root{width:100%}.batch-export-fields .unified-select-trigger{height:42px}

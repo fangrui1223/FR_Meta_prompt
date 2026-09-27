@@ -1,0 +1,178 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/evaluation-case-v2.schema.json",
+  "title": "Yuancipu Evaluation Case V2",
+  "type": "object",
+  "additionalProperties": true,
+  "required": [
+    "schema_version",
+    "case_id",
+    "version",
+    "status",
+    "title",
+    "created_at",
+    "prompt_family",
+    "reference_signature_version",
+    "reference_signature",
+    "required_reference_roles",
+    "reference_role_definitions",
+    "reference_roles",
+    "content_hashes"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 2
+    },
+    "case_id": {
+      "type": "string",
+      "pattern": "^CASE-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "version": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)$"
+    },
+    "status": {
+      "enum": ["draft", "released", "deprecated"]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 200
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "prompt_family": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "reference_signature_version": {
+      "const": 2
+    },
+    "reference_signature": {
+      "type": "string",
+      "pattern": "^[0-9a-f]{64}$"
+    },
+    "required_reference_roles": {
+      "type": "array",
+      "minItems": 1,
+      "uniqueItems": true,
+      "items": {
+        "$ref": "#/$defs/roleId"
+      }
+    },
+    "reference_role_definitions": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/roleId"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/roleDefinition"
+      }
+    },
+    "reference_roles": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/roleId"
+      },
+      "additionalProperties": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "$ref": "#/$defs/referenceImage"
+        }
+      }
+    },
+    "reference_board": {
+      "$ref": "#/$defs/relativePath"
+    },
+    "source_references": {
+      "type": "string"
+    },
+    "notes": {
+      "type": "string"
+    },
+    "content_hashes": {
+      "type": "object",
+      "minProperties": 1,
+      "propertyNames": {
+        "$ref": "#/$defs/relativePath"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      }
+    }
+  },
+  "$defs": {
+    "roleId": {
+      "type": "string",
+      "pattern": "^[a-z][a-z0-9-]{1,63}$"
+    },
+    "relativePath": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))(?!.*\\\\).+$"
+    },
+    "roleDefinition": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["display_name", "description", "required"],
+      "properties": {
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 500
+        },
+        "required": {
+          "type": "boolean"
+        }
+      }
+    },
+    "referenceImage": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["sequence", "path", "file_name", "width", "height", "bytes", "sha256"],
+      "properties": {
+        "sequence": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 9999
+        },
+        "path": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "file_name": {
+          "type": "string",
+          "minLength": 1
+        },
+        "width": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "height": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "bytes": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        }
+      }
+    }
+  }
+}

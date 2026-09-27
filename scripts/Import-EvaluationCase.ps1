@@ -1,4 +1,4 @@
-[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+﻿[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory = $true)]
     [string]$ReferencesPath,
@@ -22,7 +22,7 @@ $repositoryRoot = Split-Path -Parent $PSScriptRoot
 $registryPath = Join-Path $repositoryRoot 'registry.json'
 $casesRoot = Join-Path $repositoryRoot 'evaluations\cases'
 $resolvedReferences = (Resolve-Path -LiteralPath $ReferencesPath).Path
-$requiredRoles = @('identity', 'product', 'styling', 'style')
+$defaultRequiredRoles = @('identity', 'product', 'styling', 'style')
 $rolePrefixes = @{
     identity = '01-identity'
     product = '02-product'
@@ -30,6 +30,17 @@ $rolePrefixes = @{
     style = '04-style'
 }
 $allowedExtensions = @('.png', '.jpg', '.jpeg', '.webp', '.avif', '.heic', '.tif', '.tiff', '.bmp')
+
+function Write-JsonFile {
+    param(
+        [string]$Path,
+        [object]$Value,
+        [int]$Depth = 50
+    )
+
+    $json = $Value | ConvertTo-Json -Depth $Depth
+    [IO.File]::WriteAllText($Path, $json + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+}
 
 function Get-ImageMetadata {
     param([string]$Path)
@@ -136,13 +147,13 @@ function Set-RunCaseLink {
         throw "Run does not exist: $RunId"
     }
 
-    $run = Get-Content -LiteralPath $runJsonPath -Raw | ConvertFrom-Json
+    $run = Get-Content -LiteralPath $runJsonPath -Raw -Encoding utf8 | ConvertFrom-Json
     if ($run.case_reference -and $run.case_reference -ne $CaseReference) {
         throw "Run $RunId is already linked to a different case: $($run.case_reference)"
     }
     $run.case_reference = $CaseReference
     $run.reference_evidence_status = 'linked'
-    $run | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath $runJsonPath -Encoding utf8
+    Write-JsonFile -Path $runJsonPath -Value $run -Depth 50
 
     $runRecord = @($Registry.evaluation_runs | Where-Object { $_.run_id -eq $RunId })
     if ($runRecord.Count -ne 1) {
@@ -152,14 +163,14 @@ function Set-RunCaseLink {
     $runRecord[0].reference_evidence_status = 'linked'
 }
 
-$registry = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json
+$registry = Get-Content -LiteralPath $registryPath -Raw -Encoding utf8 | ConvertFrom-Json
 
 if ([string]::IsNullOrWhiteSpace($PromptReference) -and $LinkRunId) {
     $runPath = Join-Path $repositoryRoot "evaluations\runs\$LinkRunId\run.json"
     if (-not (Test-Path -LiteralPath $runPath -PathType Leaf)) {
         throw "Run does not exist: $LinkRunId"
     }
-    $PromptReference = (Get-Content -LiteralPath $runPath -Raw | ConvertFrom-Json).prompt_reference
+    $PromptReference = (Get-Content -LiteralPath $runPath -Raw -Encoding utf8 | ConvertFrom-Json).prompt_reference
 }
 
 if ($PromptReference -notmatch '^(MP-([A-Z0-9]+)-([A-Z0-9]+(?:-[A-Z0-9]+)*)-(\d{3}))@(\d+\.\d+\.\d+(?:-[0-9A-Za-z.-]+)?)#(zh-CN|en-US)$') {
@@ -168,9 +179,88 @@ if ($PromptReference -notmatch '^(MP-([A-Z0-9]+)-([A-Z0-9]+(?:-[A-Z0-9]+)*)-(\d{
 $promptId = $matches[1]
 $domain = $matches[2]
 $subject = $matches[3]
+$promptVersion = $matches[5]
 $promptFamily = @($registry.prompt_families | Where-Object { $_.prompt_id -eq $promptId })
 if ($promptFamily.Count -ne 1) {
     throw "Prompt family is not registered: $promptId"
+}
+$matchingVersion = @($promptFamily[0].versions | Where-Object { $_.version -eq $promptVersion })
+if ($matchingVersion.Count -ne 1) {
+    throw "Prompt version is not registered: $promptId@$promptVersion"
+}
+$promptManifestPath = Join-Path $repositoryRoot ($matchingVersion[0].manifest -replace '/', '\')
+if (-not (Test-Path -LiteralPath $promptManifestPath -PathType Leaf)) {
+    throw "Prompt manifest does not exist: $promptManifestPath"
+}
+$promptManifest = Get-Content -LiteralPath $promptManifestPath -Raw -Encoding utf8 | ConvertFrom-Json
+$requiredRoles = $defaultRequiredRoles
+$referenceCount = $null
+$referenceSignatureVersion = 1
+$roleManifestPath = Join-Path $resolvedReferences 'roles.json'
+$roleManifest = $null
+$roleDefinitions = [ordered]@{}
+if ($promptManifest.input_contract.PSObject.Properties.Name -contains 'reference_count') {
+    $referenceCount = [int]$promptManifest.input_contract.reference_count
+    if ($referenceCount -lt 1) {
+        Write-Warning "Prompt Manifest reference_count is not a positive intake default; explicit roles or the legacy role layout will determine this Case."
+        $referenceCount = $null
+    }
+    # Explicit, user-confirmed roles are independent of the number of images.
+    if ($null -ne $referenceCount -and -not (Test-Path -LiteralPath $roleManifestPath -PathType Leaf)) {
+        switch ($referenceCount) {
+            2 { $requiredRoles = @('identity', 'product') }
+            4 { $requiredRoles = $defaultRequiredRoles }
+            default { throw "This input contract requires references/roles.json with explicit roles. Use desktop intake to confirm each reference role." }
+        }
+    }
+}
+
+function Get-Sha256File {
+    param([string]$Path)
+
+    $stream = [IO.File]::OpenRead($Path)
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try {
+        return ([BitConverter]::ToString($sha.ComputeHash($stream))).Replace('-', '').ToLowerInvariant()
+    }
+    finally {
+        $sha.Dispose()
+        $stream.Dispose()
+    }
+}
+
+$roleManifestEntries = @()
+if (Test-Path -LiteralPath $roleManifestPath -PathType Leaf) {
+    $roleManifest = Get-Content -LiteralPath $roleManifestPath -Raw -Encoding utf8 | ConvertFrom-Json
+    if ([int]$roleManifest.schema_version -ne 1) {
+        throw 'references/roles.json must use schema_version 1.'
+    }
+    $roleManifestEntries = @($roleManifest.roles)
+    if ($roleManifestEntries.Count -eq 0) {
+        throw 'references/roles.json must define at least one role.'
+    }
+    $seenRoleIds = @{}
+    foreach ($entry in $roleManifestEntries) {
+        $roleId = [string]$entry.id
+        if ($roleId -notmatch '^[a-z][a-z0-9-]{1,63}$') {
+            throw "Invalid dynamic reference role ID: $roleId"
+        }
+        if ($seenRoleIds.ContainsKey($roleId)) {
+            throw "Duplicate dynamic reference role ID: $roleId"
+        }
+        $seenRoleIds[$roleId] = $true
+        $displayName = [string]$entry.display_name
+        if ([string]::IsNullOrWhiteSpace($displayName) -or $displayName.Length -gt 80) {
+            throw "Dynamic reference role '$roleId' must have a display name of 1-80 characters."
+        }
+        $roleDefinitions[$roleId] = [PSCustomObject]@{
+            display_name = $displayName.Trim()
+            description = [string]$entry.description
+            required = if ($null -eq $entry.required) { $true } else { [bool]$entry.required }
+        }
+    }
+    $requiredRoles = @($roleManifestEntries | ForEach-Object { [string]$_.id })
+    $referenceSignatureVersion = 2
 }
 
 $items = @()
@@ -189,7 +279,7 @@ foreach ($role in $requiredRoles) {
     $flatFiles = @(
         Get-ChildItem -LiteralPath $resolvedReferences -File |
             Where-Object { $allowedExtensions -contains $_.Extension.ToLowerInvariant() } |
-            Where-Object { $_.BaseName -match ('^' + [regex]::Escape($prefix) + '(?:[-_. ]|$)') } |
+            Where-Object { $prefix -and $_.BaseName -match ('^' + [regex]::Escape($prefix) + '(?:[-_. ]|$)') } |
             Sort-Object Name
     )
 
@@ -197,32 +287,83 @@ foreach ($role in $requiredRoles) {
         throw "Reference role '$role' is supplied both as a role directory and as flat prefixed files. Keep only one form."
     }
 
-    $files = if ($directoryFiles.Count -gt 0) { $directoryFiles } else { $flatFiles }
+    $manifestRole = if ($roleManifest) { @($roleManifestEntries | Where-Object { [string]$_.id -eq $role })[0] } else { $null }
+    $files = if ($manifestRole) {
+        $manifestImages = @($manifestRole.images | Sort-Object { [int]$_.sequence })
+        if ($manifestImages.Count -eq 0) {
+            throw "Dynamic reference role '$role' must contain at least one image."
+        }
+        $seenSequences = @{}
+        $manifestFiles = @()
+        foreach ($imageEntry in $manifestImages) {
+            $sequence = [int]$imageEntry.sequence
+            $fileName = [string]$imageEntry.file_name
+            if ($sequence -lt 1 -or $sequence -gt 9999 -or $seenSequences.ContainsKey($sequence)) {
+                throw "Dynamic reference role '$role' has an invalid or duplicate sequence: $sequence"
+            }
+            if ([IO.Path]::GetFileName($fileName) -ne $fileName -or [string]::IsNullOrWhiteSpace($fileName)) {
+                throw "Dynamic reference role '$role' contains an unsafe file name."
+            }
+            $seenSequences[$sequence] = $true
+            $candidatePath = Join-Path $rolePath $fileName
+            if (-not (Test-Path -LiteralPath $candidatePath -PathType Leaf)) {
+                throw "Dynamic reference role '$role' image is missing: $fileName"
+            }
+            $file = Get-Item -LiteralPath $candidatePath
+            if ($allowedExtensions -notcontains $file.Extension.ToLowerInvariant()) {
+                throw "Dynamic reference role '$role' image format is unsupported: $fileName"
+            }
+            $file | Add-Member -NotePropertyName YuancipuSequence -NotePropertyValue $sequence
+            $manifestFiles += $file
+        }
+        if ($directoryFiles.Count -ne $manifestFiles.Count) {
+            throw "Dynamic reference role '$role' contains images not listed in roles.json."
+        }
+        $manifestFiles
+    }
+    elseif ($directoryFiles.Count -gt 0) { $directoryFiles } else { $flatFiles }
     if ($files.Count -eq 0) {
         throw "No supported images found for reference role '$role'. Use references/$role/ or files beginning with '$prefix'."
     }
+    $legacySequence = 0
     foreach ($file in $files) {
+        $legacySequence++
         $metadata = Get-ImageMetadata -Path $file.FullName
         $items += [PSCustomObject]@{
             Role = $role
+            Sequence = if ($file.PSObject.Properties.Name -contains 'YuancipuSequence') { [int]$file.YuancipuSequence } else { $legacySequence }
             File = $file
             Width = $metadata.Width
             Height = $metadata.Height
             Bytes = $file.Length
-            Sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $file.FullName).Hash.ToLowerInvariant()
+            Sha256 = Get-Sha256File -Path $file.FullName
         }
     }
 }
 
-$signatureLines = @($items | Sort-Object Role, @{ Expression = { $_.File.Name } } | ForEach-Object { "$($_.Role)|$($_.Sha256)" })
+if ($null -ne $referenceCount -and $items.Count -ne $referenceCount) {
+    if ($null -ne $roleManifest) {
+        Write-Warning "Reference count differs from the selected version: configured $referenceCount, received $($items.Count). Explicit roles.json is authoritative for this intake."
+    }
+    else {
+        throw "Reference count does not match the selected version and no explicit roles.json resolves the difference: expected $referenceCount, received $($items.Count)."
+    }
+}
+
+$signatureLines = if ($referenceSignatureVersion -eq 2) {
+    @($items | Sort-Object Role, Sequence | ForEach-Object { 'v2|{0}|{1:0000}|{2}' -f $_.Role, $_.Sequence, $_.Sha256 })
+}
+else {
+    @($items | Sort-Object Role, @{ Expression = { $_.File.Name } } | ForEach-Object { "$($_.Role)|$($_.Sha256)" })
+}
 $referenceSignature = Get-Sha256Text -Text ($signatureLines -join "`n")
 
 $existingCaseReference = $null
 foreach ($caseRecord in @($registry.evaluation_cases)) {
     $caseJsonPath = Join-Path $repositoryRoot (($caseRecord.path + '/case.json') -replace '/', '\')
     if (Test-Path -LiteralPath $caseJsonPath -PathType Leaf) {
-        $existingCase = Get-Content -LiteralPath $caseJsonPath -Raw | ConvertFrom-Json
-        if ($existingCase.reference_signature -eq $referenceSignature) {
+        $existingCase = Get-Content -LiteralPath $caseJsonPath -Raw -Encoding utf8 | ConvertFrom-Json
+        if ($existingCase.prompt_family -eq $promptId -and $existingCase.reference_signature -eq $referenceSignature) {
             $existingCaseReference = "$($existingCase.case_id)@$($existingCase.version)"
             break
         }
@@ -236,7 +377,7 @@ if ($existingCaseReference) {
     }
     Set-RunCaseLink -Registry $registry -RunId $LinkRunId -CaseReference $existingCaseReference
     $registry.updated_at = [DateTime]::Now.ToString('yyyy-MM-dd')
-    $registry | ConvertTo-Json -Depth 60 | Set-Content -LiteralPath $registryPath -Encoding utf8
+    Write-JsonFile -Path $registryPath -Value $registry -Depth 60
     Write-Output "Reused case: $existingCaseReference"
     if ($LinkRunId) { Write-Output "Linked run: $LinkRunId" }
     return
@@ -290,6 +431,7 @@ foreach ($item in $items) {
     Copy-Item -LiteralPath $item.File.FullName -Destination $targetFile
     $relativePath = "references/$($item.Role)/$($item.File.Name)"
     $roleRecords[$item.Role] += [PSCustomObject]@{
+        sequence = $item.Sequence
         path = $relativePath
         file_name = $item.File.Name
         width = $item.Width
@@ -304,7 +446,7 @@ $referenceBoardPath = Join-Path $targetPath 'reference-board.jpg'
 New-ReferenceBoard -Items $items -Destination $referenceBoardPath
 
 $case = [ordered]@{
-    schema_version = 1
+    schema_version = if ($referenceSignatureVersion -eq 2) { 2 } else { 1 }
     case_id = $CaseId
     version = $Version
     status = 'released'
@@ -313,14 +455,19 @@ $case = [ordered]@{
     prompt_family = $promptId
     domain = $domain.ToLowerInvariant()
     subject = $subject.ToLowerInvariant()
+    reference_signature_version = $referenceSignatureVersion
     reference_signature = $referenceSignature
+    required_reference_roles = $requiredRoles
     reference_roles = $roleRecords
     reference_board = 'reference-board.jpg'
     source_references = $resolvedReferences
     notes = 'Imported from a unified inbox package; original source files were copied and not deleted.'
     content_hashes = $contentHashes
 }
-$case | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath (Join-Path $targetPath 'case.json') -Encoding utf8
+if ($referenceSignatureVersion -eq 2) {
+    $case['reference_role_definitions'] = $roleDefinitions
+}
+Write-JsonFile -Path (Join-Path $targetPath 'case.json') -Value $case -Depth 50
 
 $caseRecord = [PSCustomObject]@{
     case_id = $CaseId
@@ -329,6 +476,7 @@ $caseRecord = [PSCustomObject]@{
     title = $Title
     created_at = [DateTime]::Now.ToString('yyyy-MM-dd')
     prompt_family = $promptId
+    reference_signature_version = $referenceSignatureVersion
     reference_signature = $referenceSignature
     reference_count = $items.Count
     path = "evaluations/cases/$CaseId/$Version"
@@ -337,7 +485,7 @@ $caseRecord = [PSCustomObject]@{
 $registry.evaluation_cases = @($registry.evaluation_cases) + $caseRecord
 Set-RunCaseLink -Registry $registry -RunId $LinkRunId -CaseReference $caseReference
 $registry.updated_at = [DateTime]::Now.ToString('yyyy-MM-dd')
-$registry | ConvertTo-Json -Depth 60 | Set-Content -LiteralPath $registryPath -Encoding utf8
+Write-JsonFile -Path $registryPath -Value $registry -Depth 60
 
 Write-Output "Created case: $caseReference"
 Write-Output "Reference images: $($items.Count)"

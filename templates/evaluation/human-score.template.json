@@ -6,6 +6,13 @@
   "reviewer": "",
   "reviewed_at": null,
   "coverage_confirmed": false,
+  "initial_assessment": {
+    "schema_version": 1,
+    "status": "not_started",
+    "notes": "",
+    "created_at": null,
+    "updated_at": null
+  },
   "categories": {
     "product_fidelity": { "score": null, "max_score": 40, "applicable": true, "notes": "" },
     "identity_and_body": { "score": null, "max_score": 20, "applicable": true, "notes": "" },

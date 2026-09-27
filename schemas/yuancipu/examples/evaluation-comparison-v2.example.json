@@ -1,0 +1,60 @@
+{
+  "$schema": "../evaluation-comparison-v2.schema.json",
+  "schema_version": 2,
+  "comparison_id": "CMP-20260827-001",
+  "status": "completed",
+  "created_at": "2026-08-27T19:00:00+08:00",
+  "updated_at": "2026-08-27T19:10:00+08:00",
+  "runs": {
+    "a": {
+      "run_id": "RUN-20260824-001",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@9.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
+      "reasoning_model": "gpt5.5",
+      "image_generation": "gpt image 2",
+      "coverage": 1.0
+    },
+    "b": {
+      "run_id": "RUN-20260825-001",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@10.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERS-005@1.0.0",
+      "reasoning_model": "gpt5.5",
+      "image_generation": "gpt image 2",
+      "coverage": 1.0
+    }
+  },
+  "common_shots": ["01", "02"],
+  "non_comparable_shots": {},
+  "control_assessment": {
+    "state": "risk_acknowledged",
+    "acknowledged": true,
+    "acknowledged_at": "2026-08-27T19:00:00+08:00",
+    "risks": [
+      {
+        "code": "different_case",
+        "message": "Case 不同，已确认继续比较。"
+      }
+    ]
+  },
+  "shot_judgments": {
+    "01": {
+      "result": "a_better",
+      "reason": "商品轮廓更准确。"
+    },
+    "02": {
+      "result": "equal",
+      "reason": "两版在该机位表现接近。"
+    }
+  },
+  "summary": {
+    "counts": {
+      "a_better": 1,
+      "b_better": 0,
+      "equal": 1,
+      "unreviewed": 0
+    },
+    "preferred_run": "RUN-20260824-001",
+    "overall_notes": "示例 Comparison，不登记到注册表。",
+    "improvement_requirements": "保留 A 的商品轮廓并继续改善光照一致性。"
+  }
+}

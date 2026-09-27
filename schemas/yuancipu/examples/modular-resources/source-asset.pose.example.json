@@ -1,0 +1,19 @@
+{
+  "$schema": "../../modular-resources/source-asset.schema.json",
+  "schema_version": 1,
+  "resource_type": "source_asset",
+  "source_asset_id": "SRC-POSE-9001",
+  "asset_kind": "pose",
+  "relative_path": "resources/source-assets/SRC-POSE-9001/original.jpg",
+  "media_type": "image/jpeg",
+  "byte_length": 123456,
+  "sha256": "sha256:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+  "created_at": "2026-08-27T16:00:00+08:00",
+  "provenance": {
+    "description": "示例姿势来源图，仅用于契约验证，不进入注册表。",
+    "original_filename": "pose-example.jpg",
+    "license_notes": null
+  },
+  "sensitivity": "normal",
+  "lifecycle_status": "verified"
+}

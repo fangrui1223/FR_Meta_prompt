@@ -38,7 +38,7 @@ try {
     Test-RCCondition (Test-Path -LiteralPath $standardConfigPath -PathType Leaf) 'Independent resource standard is missing.'
     if (Test-Path -LiteralPath $standardConfigPath -PathType Leaf) {
         $standard = Read-RCJson $standardConfigPath
-        Test-RCCondition ($standard.standard_id -eq 'FR-RESOURCE-CARD' -and $standard.revision -ge 1 -and $standard.resource_format -eq 2) 'Independent resource standard identity/revision/format is invalid.'
+        Test-RCCondition ($standard.standard_id -eq 'FR-RESOURCE-CARD' -and $standard.revision -ge 1 -and ($standard.resource_format -in @(2, 3))) 'Independent resource standard identity/revision/format is invalid.'
         Test-RCCondition ($standard.change_policy -eq 'explicit_user_confirmation') 'Independent resource standard must require explicit confirmation for generic rule changes.'
         Test-RCHash (Resolve-RCFile ([string]$standard.specification_path)) ([string]$standard.specification_hash)
         Test-RCHash (Resolve-RCFile ([string]$standard.schema_path)) ([string]$standard.schema_hash)
@@ -53,7 +53,7 @@ try {
     foreach ($file in $currentFiles) {
         try {
             $card = Read-RCJson $file.FullName
-            Test-RCCondition ($card.schema_version -eq 2) "Wrong current resource format: $($file.FullName)"
+            Test-RCCondition (($card.schema_version -in @(2, 3))) "Wrong current resource format: $($file.FullName)"
             Test-RCCondition ($card.id -eq $file.Directory.Name) "Current resource identity/path mismatch: $($file.FullName)"
             Test-RCCondition ($card.revision -ge 1) "Current resource lacks a committed revision: $($card.id)"
             if (Get-Command Test-Json -ErrorAction SilentlyContinue) {

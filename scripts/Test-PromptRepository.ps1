@@ -22,6 +22,20 @@ function Add-ValidationWarning {
     $script:warnings.Add($Message)
 }
 
+function Get-Sha256File {
+    param([string]$Path)
+
+    $stream = [IO.File]::OpenRead($Path)
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try {
+        return ([BitConverter]::ToString($sha.ComputeHash($stream))).Replace('-', '').ToLowerInvariant()
+    }
+    finally {
+        $sha.Dispose()
+        $stream.Dispose()
+    }
+}
+
 function Resolve-RepositoryPath {
     param([string]$RelativePath)
     return Join-Path $RepositoryRoot ($RelativePath -replace '/', '\')
@@ -35,7 +49,7 @@ function Read-JsonFile {
         return $null
     }
     try {
-        return Get-Content -LiteralPath $Path -Raw | ConvertFrom-Json
+        return Get-Content -LiteralPath $Path -Raw -Encoding utf8 | ConvertFrom-Json
     }
     catch {
         Add-ValidationError "Invalid JSON: $Path — $($_.Exception.Message)"
@@ -61,7 +75,7 @@ function Test-FileHash {
         Add-ValidationError "Invalid hash format for: $Path"
         return
     }
-    $actual = (Get-FileHash -Algorithm SHA256 -LiteralPath $Path).Hash.ToLowerInvariant()
+    $actual = Get-Sha256File -Path $Path
     if ($actual -ne $matches[1].ToLowerInvariant()) {
         Add-ValidationError "Content hash mismatch: $Path"
     }
@@ -105,20 +119,54 @@ if ($null -ne $registry) {
             }
 
             $versionPath = Split-Path -Parent $manifestPath
-            foreach ($language in @('zh-CN', 'en-US')) {
+            $contentType = if ($manifest.PSObject.Properties.Name -contains 'content_type') { [string]$manifest.content_type } else { 'prompt' }
+            Add-Check
+            if (@('prompt', 'skill') -notcontains $contentType) {
+                Add-ValidationError "Unsupported content_type in $manifestPath`: $contentType"
+                continue
+            }
+            if ($contentType -eq 'prompt') {
+                foreach ($language in @('zh-CN', 'en-US')) {
+                    Add-Check
+                    $fileName = $manifest.files.$language
+                    if ([string]::IsNullOrWhiteSpace($fileName)) {
+                        Add-ValidationError "Missing $language file mapping in $manifestPath"
+                        continue
+                    }
+                    $contentPath = Join-Path $versionPath $fileName
+                    $expectedHash = $manifest.content_hashes.$fileName
+                    if ($manifest.status -eq 'released') {
+                        Test-FileHash -Path $contentPath -Expected $expectedHash
+                    }
+                    elseif (-not (Test-Path -LiteralPath $contentPath -PathType Leaf)) {
+                        Add-ValidationError "Missing draft content file: $contentPath"
+                    }
+                }
+            }
+            else {
                 Add-Check
-                $fileName = $manifest.files.$language
-                if ([string]::IsNullOrWhiteSpace($fileName)) {
-                    Add-ValidationError "Missing $language file mapping in $manifestPath"
-                    continue
+                if ([string]$versionRecord.content_type -ne 'skill') {
+                    Add-ValidationError "Skill registry record must declare content_type skill: $($family.prompt_id)@$($versionRecord.version)"
                 }
-                $contentPath = Join-Path $versionPath $fileName
-                $expectedHash = $manifest.content_hashes.$fileName
-                if ($manifest.status -eq 'released') {
-                    Test-FileHash -Path $contentPath -Expected $expectedHash
-                }
-                elseif (-not (Test-Path -LiteralPath $contentPath -PathType Leaf)) {
-                    Add-ValidationError "Missing draft content file: $contentPath"
+                $skillFiles = @(
+                    [string]$manifest.package.entrypoint,
+                    [string]$manifest.package.review_file,
+                    [string]$manifest.package.source_prompt_files.'zh-CN',
+                    [string]$manifest.package.source_prompt_files.'en-US'
+                )
+                foreach ($fileName in $skillFiles) {
+                    Add-Check
+                    if ([string]::IsNullOrWhiteSpace($fileName) -or [IO.Path]::IsPathRooted($fileName) -or $fileName -match '(^|/)\.\.(/|$)' -or $fileName.Contains('\')) {
+                        Add-ValidationError "Invalid Skill package path in $manifestPath`: $fileName"
+                        continue
+                    }
+                    $contentPath = Join-Path $versionPath ($fileName -replace '/', '\')
+                    if ($manifest.status -eq 'released') {
+                        Test-FileHash -Path $contentPath -Expected ([string]$manifest.content_hashes.$fileName)
+                    }
+                    elseif (-not (Test-Path -LiteralPath $contentPath -PathType Leaf)) {
+                        Add-ValidationError "Missing draft Skill file: $contentPath"
+                    }
                 }
             }
         }
@@ -165,7 +213,17 @@ if ($null -ne $registry) {
         if ($caseJson.case_id -ne $case.case_id -or $caseJson.version -ne $case.version) {
             Add-ValidationError "Case identity mismatch in $($case.path)/case.json"
         }
-        foreach ($role in @('identity', 'product', 'styling', 'style')) {
+        $requiredReferenceRoles = if ($caseJson.PSObject.Properties.Name -contains 'required_reference_roles') {
+            @($caseJson.required_reference_roles)
+        }
+        else {
+            @('identity', 'product', 'styling', 'style')
+        }
+        Add-Check
+        if ($requiredReferenceRoles.Count -eq 0) {
+            Add-ValidationError "Case $($case.case_id) has no required reference roles."
+        }
+        foreach ($role in $requiredReferenceRoles) {
             $entries = @($caseJson.reference_roles.$role)
             Add-Check
             if ($entries.Count -eq 0) {
@@ -184,6 +242,8 @@ if ($null -ne $registry) {
     }
 
     $registeredCaseReferences = @($registry.evaluation_cases | ForEach-Object { "$($_.case_id)@$($_.version)" })
+    $registeredRunIds = @($registry.evaluation_runs.run_id)
+    $runDocuments = @{}
     foreach ($run in @($registry.evaluation_runs)) {
         $runPath = Resolve-RepositoryPath $run.path
         Add-Check
@@ -195,6 +255,7 @@ if ($null -ne $registry) {
         if ($null -eq $runJson) {
             continue
         }
+        $runDocuments[$run.run_id] = $runJson
         Add-Check
         if ($runJson.run_id -ne $run.run_id) {
             Add-ValidationError "Run identity mismatch in $($run.path)/run.json"
@@ -217,19 +278,112 @@ if ($null -ne $registry) {
     }
 
     foreach ($comparison in @($registry.comparisons)) {
+        $comparisonPath = Resolve-RepositoryPath $comparison.path
         Add-Check
-        if (-not (Test-Path -LiteralPath (Resolve-RepositoryPath $comparison.path))) {
+        if (-not (Test-Path -LiteralPath $comparisonPath -PathType Container)) {
             Add-ValidationError "Missing registered comparison path: $($comparison.path)"
+            continue
+        }
+        $comparisonJson = Read-JsonFile -Path (Join-Path $comparisonPath 'comparison.json')
+        if ($null -eq $comparisonJson) { continue }
+        Add-Check
+        if ([string]$comparisonJson.comparison_id -ne [string]$comparison.comparison_id) {
+            Add-ValidationError "Comparison identity mismatch in $($comparison.path)/comparison.json"
+        }
+        $comparisonRunIds = if ([int]$comparisonJson.schema_version -eq 2) {
+            @([string]$comparisonJson.runs.a.run_id, [string]$comparisonJson.runs.b.run_id)
+        }
+        else {
+            @($comparisonJson.run_ids)
+        }
+        Add-Check
+        if ($comparisonRunIds.Count -ne 2 -or $comparisonRunIds[0] -eq $comparisonRunIds[1]) {
+            Add-ValidationError "Comparison must identify two distinct Runs: $($comparison.comparison_id)"
+            continue
+        }
+        foreach ($runId in $comparisonRunIds) {
+            Add-Check
+            if ($registeredRunIds -notcontains $runId) {
+                Add-ValidationError "Comparison links an unregistered Run: $($comparison.comparison_id) -> $runId"
+            }
+        }
+        if ([int]$comparisonJson.schema_version -eq 2 -and $runDocuments.ContainsKey($comparisonRunIds[0]) -and $runDocuments.ContainsKey($comparisonRunIds[1])) {
+            $runA = $runDocuments[$comparisonRunIds[0]]
+            $runB = $runDocuments[$comparisonRunIds[1]]
+            $shotsA = @($runA.shot_results.PSObject.Properties | Where-Object { $_.Value.status -eq 'generated' } | ForEach-Object Name)
+            $shotsB = @($runB.shot_results.PSObject.Properties | Where-Object { $_.Value.status -eq 'generated' } | ForEach-Object Name)
+            $expectedCommon = @($shotsA | Where-Object { $shotsB -contains $_ } | Sort-Object -Unique)
+            $storedCommon = @($comparisonJson.common_shots | Sort-Object -Unique)
+            Add-Check
+            if (($expectedCommon -join ',') -ne ($storedCommon -join ',')) {
+                Add-ValidationError "Comparison common_shots are stale: $($comparison.comparison_id)"
+            }
+            $countA = 0; $countB = 0; $countEqual = 0
+            foreach ($judgmentProperty in @($comparisonJson.shot_judgments.PSObject.Properties)) {
+                Add-Check
+                if ($storedCommon -notcontains $judgmentProperty.Name) {
+                    Add-ValidationError "Comparison judgment is not a common shot: $($comparison.comparison_id) shot $($judgmentProperty.Name)"
+                }
+                Add-Check
+                if ([string]::IsNullOrWhiteSpace([string]$judgmentProperty.Value.reason)) {
+                    Add-ValidationError "Comparison judgment reason is empty: $($comparison.comparison_id) shot $($judgmentProperty.Name)"
+                }
+                switch ([string]$judgmentProperty.Value.result) {
+                    'a_better' { $countA++ }
+                    'b_better' { $countB++ }
+                    'equal' { $countEqual++ }
+                    default { Add-ValidationError "Invalid Comparison judgment result: $($comparison.comparison_id) shot $($judgmentProperty.Name)" }
+                }
+            }
+            $judgedCount = @($comparisonJson.shot_judgments.PSObject.Properties).Count
+            Add-Check
+            if ($comparisonJson.status -eq 'completed' -and $judgedCount -ne $storedCommon.Count) {
+                Add-ValidationError "Completed Comparison has unreviewed common shots: $($comparison.comparison_id)"
+            }
+            Add-Check
+            if ([int]$comparisonJson.summary.counts.a_better -ne $countA -or [int]$comparisonJson.summary.counts.b_better -ne $countB -or [int]$comparisonJson.summary.counts.equal -ne $countEqual -or [int]$comparisonJson.summary.counts.unreviewed -ne ($storedCommon.Count - $judgedCount)) {
+                Add-ValidationError "Comparison summary counts are inconsistent: $($comparison.comparison_id)"
+            }
+            $expectedPreferred = if ($countA -gt $countB) { $comparisonRunIds[0] } elseif ($countB -gt $countA) { $comparisonRunIds[1] } else { '' }
+            Add-Check
+            if ([string]$comparisonJson.summary.preferred_run -ne $expectedPreferred) {
+                Add-ValidationError "Comparison preferred_run is inconsistent: $($comparison.comparison_id)"
+            }
         }
     }
 }
 
 $jsonFiles = Get-ChildItem -LiteralPath $RepositoryRoot -Recurse -Filter '*.json' -File |
-    Where-Object { $_.FullName -notmatch '[\\/]inbox[\\/]' }
+    Where-Object {
+        $_.FullName -notmatch '[\\/]inbox[\\/]' -and
+        $_.FullName -notmatch '[\\/]\.fr-meta-prompt[\\/]' -and
+        $_.FullName -notmatch '[\\/]node_modules[\\/]' -and
+        $_.FullName -notmatch '[\\/]src-tauri[\\/]target[\\/]' -and
+        $_.FullName -notmatch '[\\/]dist[\\/]' -and
+        $_.FullName -notmatch '[\\/]output[\\/]playwright[\\/]'
+    }
 foreach ($jsonFile in $jsonFiles) {
     Add-Check
     try {
-        Get-Content -LiteralPath $jsonFile.FullName -Raw | ConvertFrom-Json | Out-Null
+        # Generic syntax validation must accept legal JSON object keys such as the
+        # empty root-package key used by npm package-lock.json.
+        $jsonText = Get-Content -LiteralPath $jsonFile.FullName -Raw -Encoding utf8
+        $convertFromJson = Get-Command ConvertFrom-Json
+        if ($convertFromJson.Parameters.ContainsKey('AsHashtable')) {
+            $jsonText | ConvertFrom-Json -AsHashtable | Out-Null
+        }
+        else {
+            Add-Type -AssemblyName System.Web.Extensions
+            $legacyJsonText = if ($jsonFile.Name -like 'tsconfig*.json') {
+                [regex]::Replace($jsonText, '(?s)/\*.*?\*/', '')
+            }
+            else {
+                $jsonText
+            }
+            $serializer = New-Object System.Web.Script.Serialization.JavaScriptSerializer
+            $serializer.MaxJsonLength = [int]::MaxValue
+            $serializer.DeserializeObject($legacyJsonText) | Out-Null
+        }
     }
     catch {
         Add-ValidationError "Invalid JSON: $($jsonFile.FullName) — $($_.Exception.Message)"
@@ -242,12 +396,21 @@ if (-not (Test-Path -LiteralPath $attributesPath -PathType Leaf)) {
     Add-ValidationError 'Missing .gitattributes.'
 }
 else {
-    $attributes = Get-Content -LiteralPath $attributesPath -Raw
+    $attributes = Get-Content -LiteralPath $attributesPath -Raw -Encoding utf8
     foreach ($pattern in @('*.png', '*.jpg', '*.jpeg', '*.webp')) {
         Add-Check
         if ($attributes -notmatch [regex]::Escape("$pattern filter=lfs")) {
             Add-ValidationError "Git LFS pattern missing: $pattern"
         }
+    }
+}
+
+$resourceCompositionValidator = Join-Path $PSScriptRoot 'Test-ResourceComposition.ps1'
+if (Test-Path -LiteralPath $resourceCompositionValidator -PathType Leaf) {
+    $resourceCompositionResult = & $resourceCompositionValidator -RepositoryRoot $RepositoryRoot -PassThru
+    $checks += $resourceCompositionResult.Checks
+    foreach ($resourceCompositionError in $resourceCompositionResult.Errors) {
+        Add-ValidationError $resourceCompositionError
     }
 }
 

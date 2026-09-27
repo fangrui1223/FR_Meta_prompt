@@ -1,0 +1,42 @@
+{
+  "$schema": "../../modular-resources/generated-artifacts.schema.json",
+  "schema_version": 1,
+  "resource_type": "generated_artifacts",
+  "build_id": "BUILD-20260827-900",
+  "prompt_id": "MP-EXAMPLE-MODULAR-001",
+  "version": "1.0.0",
+  "builder_version": "1.0.0",
+  "input_hashes": {
+    "source/assembly.json": "sha256:6666666666666666666666666666666666666666666666666666666666666666",
+    "source/resource-lock.json": "sha256:7777777777777777777777777777777777777777777777777777777777777777"
+  },
+  "artifacts": {
+    "zh-CN": {
+      "path": "prompt.zh-CN.md",
+      "byte_length": 1200,
+      "sha256": "sha256:3333333333333333333333333333333333333333333333333333333333333333"
+    },
+    "en-US": {
+      "path": "prompt.en-US.md",
+      "byte_length": 1100,
+      "sha256": "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  },
+  "generated_at": "2026-08-27T16:00:00+08:00",
+  "validation_state": "passed",
+  "direct_edit_detected": false,
+  "baseline_comparison": {
+    "mode": "byte_equal",
+    "state": "exact",
+    "expected_hashes": {
+      "zh-CN": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "en-US": "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+    },
+    "actual_hashes": {
+      "zh-CN": "sha256:3333333333333333333333333333333333333333333333333333333333333333",
+      "en-US": "sha256:4444444444444444444444444444444444444444444444444444444444444444"
+    }
+  },
+  "blockers": [],
+  "warnings": []
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../skill-version-manifest.schema.json",
+  "schema_version": 1,
+  "content_type": "skill",
+  "prompt_id": "MP-EXAMPLE-DEMO-001",
+  "version": "2.0.0",
+  "status": "draft",
+  "created_at": "2026-08-27",
+  "parent_version": "1.0.0",
+  "title": {
+    "zh-CN": "示例 Skill",
+    "en-US": "Example Skill"
+  },
+  "source_prompt_references": {
+    "zh-CN": "MP-EXAMPLE-DEMO-001@1.0.0#zh-CN",
+    "en-US": "MP-EXAMPLE-DEMO-001@1.0.0#en-US"
+  },
+  "authority": {
+    "master_language": "en-US",
+    "entrypoint": "SKILL.md",
+    "review_language": "zh-CN",
+    "review_file": "references/skill-review.zh-CN.md"
+  },
+  "package": {
+    "entrypoint": "SKILL.md",
+    "review_file": "references/skill-review.zh-CN.md",
+    "source_prompt_files": {
+      "zh-CN": "references/source-prompt.zh-CN.md",
+      "en-US": "references/source-prompt.en-US.md"
+    },
+    "agent_manifest": "agents/openai.yaml",
+    "included_directories": [
+      "references",
+      "scripts",
+      "assets",
+      "agents"
+    ]
+  },
+  "execution_policy": {
+    "manager_may_install": false,
+    "manager_may_invoke": false,
+    "manager_may_execute_scripts": false
+  },
+  "static_validation": {
+    "state": "pending",
+    "checked_at": null,
+    "errors": [],
+    "warnings": []
+  },
+  "release_readiness": {
+    "semantic_review": "pending",
+    "source_traceability": true,
+    "iteration_summary_complete": true
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Upgrade the example bilingual Prompt into a statically managed Skill package.",
+  "content_hashes": {},
+  "extensions": {}
+}

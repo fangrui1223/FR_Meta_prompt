@@ -1,0 +1,356 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/skill-version-manifest.schema.json",
+  "title": "Yuancipu Skill Version Manifest",
+  "description": "Manifest for a Skill version managed in a Prompt family version tree without installation or execution.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "content_type",
+    "prompt_id",
+    "version",
+    "status",
+    "created_at",
+    "parent_version",
+    "title",
+    "source_prompt_references",
+    "authority",
+    "package",
+    "execution_policy",
+    "static_validation",
+    "release_readiness",
+    "initial_evaluation_evidence_status",
+    "change_summary",
+    "content_hashes",
+    "extensions"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "content_type": {
+      "const": "skill"
+    },
+    "prompt_id": {
+      "$ref": "#/$defs/promptId"
+    },
+    "version": {
+      "$ref": "#/$defs/semanticVersion"
+    },
+    "status": {
+      "enum": [
+        "draft",
+        "release-candidate",
+        "released",
+        "deprecated"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date"
+    },
+    "parent_version": {
+      "oneOf": [
+        {
+          "$ref": "#/$defs/semanticVersion"
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "title": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        },
+        "en-US": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 200
+        }
+      }
+    },
+    "source_prompt_references": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "zh-CN",
+        "en-US"
+      ],
+      "properties": {
+        "zh-CN": {
+          "type": "string",
+          "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}@[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?#zh-CN$"
+        },
+        "en-US": {
+          "type": "string",
+          "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}@[0-9]+\\.[0-9]+\\.[0-9]+(?:-[0-9A-Za-z.-]+)?#en-US$"
+        }
+      }
+    },
+    "authority": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "master_language",
+        "entrypoint",
+        "review_language",
+        "review_file"
+      ],
+      "properties": {
+        "master_language": {
+          "const": "en-US"
+        },
+        "entrypoint": {
+          "const": "SKILL.md"
+        },
+        "review_language": {
+          "const": "zh-CN"
+        },
+        "review_file": {
+          "$ref": "#/$defs/relativePath"
+        }
+      }
+    },
+    "package": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "entrypoint",
+        "review_file",
+        "source_prompt_files",
+        "agent_manifest",
+        "included_directories"
+      ],
+      "properties": {
+        "entrypoint": {
+          "const": "SKILL.md"
+        },
+        "review_file": {
+          "$ref": "#/$defs/relativePath"
+        },
+        "source_prompt_files": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "zh-CN",
+            "en-US"
+          ],
+          "properties": {
+            "zh-CN": {
+              "$ref": "#/$defs/relativePath"
+            },
+            "en-US": {
+              "$ref": "#/$defs/relativePath"
+            }
+          }
+        },
+        "agent_manifest": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/relativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "included_directories": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "references",
+              "scripts",
+              "assets",
+              "agents"
+            ]
+          },
+          "uniqueItems": true
+        }
+      }
+    },
+    "execution_policy": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "manager_may_install",
+        "manager_may_invoke",
+        "manager_may_execute_scripts"
+      ],
+      "properties": {
+        "manager_may_install": {
+          "const": false
+        },
+        "manager_may_invoke": {
+          "const": false
+        },
+        "manager_may_execute_scripts": {
+          "const": false
+        }
+      }
+    },
+    "static_validation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "state",
+        "checked_at",
+        "errors",
+        "warnings"
+      ],
+      "properties": {
+        "state": {
+          "enum": [
+            "pending",
+            "passed",
+            "failed"
+          ]
+        },
+        "checked_at": {
+          "oneOf": [
+            {
+              "type": "string",
+              "format": "date-time"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "errors": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        },
+        "warnings": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "release_readiness": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "semantic_review",
+        "source_traceability",
+        "iteration_summary_complete"
+      ],
+      "properties": {
+        "semantic_review": {
+          "enum": [
+            "pending",
+            "passed",
+            "failed"
+          ]
+        },
+        "source_traceability": {
+          "type": "boolean"
+        },
+        "iteration_summary_complete": {
+          "type": "boolean"
+        }
+      }
+    },
+    "initial_evaluation_evidence_status": {
+      "enum": [
+        "untested",
+        "text-validated",
+        "partial-visual-tested",
+        "full-visual-tested",
+        "benchmark-validated"
+      ]
+    },
+    "change_summary": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 10000
+    },
+    "content_hashes": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/relativePath"
+      },
+      "additionalProperties": {
+        "type": "string",
+        "pattern": "^sha256:[0-9a-f]{64}$"
+      }
+    },
+    "extensions": {
+      "type": "object",
+      "additionalProperties": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "status": {
+            "const": "released"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "static_validation": {
+            "properties": {
+              "state": {
+                "const": "passed"
+              }
+            }
+          },
+          "release_readiness": {
+            "properties": {
+              "semantic_review": {
+                "const": "passed"
+              },
+              "source_traceability": {
+                "const": true
+              },
+              "iteration_summary_complete": {
+                "const": true
+              }
+            }
+          },
+          "content_hashes": {
+            "minProperties": 4
+          }
+        }
+      }
+    }
+  ],
+  "$defs": {
+    "promptId": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "semanticVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "relativePath": {
+      "type": "string",
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+    }
+  }
+}

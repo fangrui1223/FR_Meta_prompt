@@ -14,7 +14,7 @@
     "schema_version": {"const": 1},
     "resource_type": {"const": "source_asset"},
     "source_asset_id": {"$ref": "./common.schema.json#/$defs/sourceAssetId"},
-    "asset_kind": {"enum": ["pose", "model_identity", "appearance", "other"]},
+    "asset_kind": {"enum": ["pose", "fit", "model_identity", "appearance", "other"]},
     "relative_path": {"$ref": "./common.schema.json#/$defs/relativePath"},
     "media_type": {"type": "string", "pattern": "^[a-z]+/[a-z0-9.+-]+$"},
     "byte_length": {"type": "integer", "minimum": 1},

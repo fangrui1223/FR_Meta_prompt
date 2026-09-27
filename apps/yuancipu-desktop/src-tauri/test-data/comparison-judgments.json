@@ -1,0 +1,38 @@
+{
+  "01": {
+    "result": "a_better",
+    "reason": "隔离回归：A 的商品轮廓更准确。"
+  },
+  "02": {
+    "result": "equal",
+    "reason": "隔离回归：两侧表现接近。"
+  },
+  "03": {
+    "result": "b_better",
+    "reason": "隔离回归：B 的姿态更自然。"
+  },
+  "04": {
+    "result": "equal",
+    "reason": "隔离回归：两侧商品细节一致。"
+  },
+  "05": {
+    "result": "a_better",
+    "reason": "隔离回归：A 的比例更稳定。"
+  },
+  "06": {
+    "result": "b_better",
+    "reason": "隔离回归：B 的光照更均匀。"
+  },
+  "07": {
+    "result": "equal",
+    "reason": "隔离回归：两侧差异不明显。"
+  },
+  "08": {
+    "result": "a_better",
+    "reason": "隔离回归：A 的边缘更干净。"
+  },
+  "09": {
+    "result": "b_better",
+    "reason": "隔离回归：B 的构图更完整。"
+  }
+}

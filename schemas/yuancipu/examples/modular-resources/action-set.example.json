@@ -1,0 +1,39 @@
+{
+  "$schema": "../../modular-resources/action-set.schema.json",
+  "schema_version": 1,
+  "resource_type": "action_set",
+  "action_set_id": "ASET-TOPS-900",
+  "version": "1.0.0",
+  "display_name": {"zh-CN": "示例上衣动作集", "en-US": "Example Tops Action Set"},
+  "purpose": {"zh-CN": "验证动作集精确引用。", "en-US": "Validate exact action-set references."},
+  "lifecycle_status": "verified",
+  "member_action_cards": ["ACT-POSE-9001@1.0.0"],
+  "member_order_semantics": "ordered",
+  "rotation_policy": {
+    "variation_count": 28,
+    "start_step": 5,
+    "selection_count": 1,
+    "slot_start_offsets": [0],
+    "scan_mode": "cyclic_compatible_scan",
+    "unique_within_selection": true
+  },
+  "selection_policy": {
+    "hard_filters": {
+      "zh-CN": ["必须兼容商品类型和原生景别。"],
+      "en-US": ["Require compatible product type and native framing."]
+    },
+    "soft_preferences": {
+      "zh-CN": ["相邻机位优先使用不同动作。"],
+      "en-US": ["Prefer different actions in adjacent shots."]
+    },
+    "fallback": {
+      "zh-CN": "无兼容动作时停止并报告。",
+      "en-US": "Stop and report when no compatible action exists."
+    }
+  },
+  "supported_product_types": ["tops"],
+  "inherited_sets": [],
+  "content_hash": "sha256:ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+  "created_at": "2026-08-27T16:00:00+08:00",
+  "change_summary": {"zh-CN": "建立最小动作集示例。", "en-US": "Create a minimal action-set example."}
+}

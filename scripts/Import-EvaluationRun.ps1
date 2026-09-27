@@ -1,4 +1,4 @@
-[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
+﻿[CmdletBinding(SupportsShouldProcess = $true, ConfirmImpact = 'Medium')]
 param(
     [Parameter(Mandatory = $true)]
     [string]$InboxPath,
@@ -20,6 +20,17 @@ $runsRoot = Join-Path $repositoryRoot 'evaluations\runs'
 $templateRoot = Join-Path $repositoryRoot 'templates\evaluation'
 $registryPath = Join-Path $repositoryRoot 'registry.json'
 
+function Write-JsonFile {
+    param(
+        [string]$Path,
+        [object]$Value,
+        [int]$Depth = 50
+    )
+
+    $json = $Value | ConvertTo-Json -Depth $Depth
+    [IO.File]::WriteAllText($Path, $json + [Environment]::NewLine, [Text.UTF8Encoding]::new($false))
+}
+
 function Read-InfoFile {
     param([string]$Path)
 
@@ -28,7 +39,7 @@ function Read-InfoFile {
         return $result
     }
 
-    foreach ($line in Get-Content -LiteralPath $Path) {
+    foreach ($line in Get-Content -LiteralPath $Path -Encoding utf8) {
         if ($line -match '^\s*([^：:]+)[：:]\s*(.*)\s*$') {
             $result[$matches[1].Trim()] = $matches[2].Trim()
         }
@@ -64,14 +75,15 @@ function Test-IsPlaceholderReference {
 function Split-StandalonePrompts {
     param(
         [string]$Content,
-        [string]$Destination
+        [string]$Destination,
+        [int]$ContractTotal
     )
 
     $blocks = @{}
     # Some reasoning models Markdown-escape the opening bracket as \[PROMPT ...].
     # Accept both forms and normalize the copied standalone prompt heading.
-    $englishPattern = '(?ms)^\\?\[PROMPT\s+(0[1-9])\s+—[^\]]+\]\s*\r?\n(.*?)(?=^\\?\[PROMPT\s+0[1-9]\s+—|\z)'
-    $chinesePattern = '(?ms)^【提示词(0[1-9])｜[^】]+】\s*\r?\n(.*?)(?=^【提示词0[1-9]｜|\z)'
+    $englishPattern = '(?ms)^\\?\[PROMPT\s+(\d{2})\s+(?:—|\|)[^\]]+\]\s*\r?\n(.*?)(?=^\\?\[PROMPT\s+\d{2}\s+(?:—|\|)|\z)'
+    $chinesePattern = '(?ms)^(?:\\?\[|【)提示词\s*(\d{2})\s*(?:｜|\|)[^\]】]+(?:\]|】)\s*\r?\n(.*?)(?=^(?:\\?\[|【)提示词\s*\d{2}\s*(?:｜|\|)|\z)'
 
     foreach ($match in [regex]::Matches($Content, $englishPattern)) {
         $normalizedBlock = [regex]::Replace($match.Value.Trim(), '^\\(?=\[PROMPT)', '')
@@ -83,6 +95,12 @@ function Split-StandalonePrompts {
         }
     }
 
+    # A single-output contract accepts a plain paragraph without synthetic shot headings.
+    if ($ContractTotal -eq 1 -and $blocks.Count -eq 0 -and -not [string]::IsNullOrWhiteSpace($Content)) {
+        $blocks['01'] = $Content.Trim() + "`n"
+    }
+    $invalidBlocks = @($blocks.Keys | Where-Object { [int]$_ -lt 1 -or [int]$_ -gt $ContractTotal })
+    if ($invalidBlocks.Count -gt 0) { throw "Prompt text contains IDs outside the version contract: $($invalidBlocks -join ', ')" }
     $encoding = [Text.UTF8Encoding]::new($false)
     foreach ($shot in @($blocks.Keys)) {
         $path = Join-Path $Destination "prompt-$shot.md"
@@ -115,7 +133,7 @@ function New-ContactSheet {
 
     Add-Type -AssemblyName System.Drawing
     $shots = @($Files.Keys | Sort-Object)
-    $columns = 3
+    $columns = [Math]::Min(3, $shots.Count)
     $rows = [Math]::Ceiling($shots.Count / $columns)
     $padding = 20
     $labelHeight = 34
@@ -200,7 +218,7 @@ $promptId = $matches[1]
 $promptVersion = $matches[2]
 $promptLanguage = $matches[3]
 
-$registryForValidation = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json
+$registryForValidation = Get-Content -LiteralPath $registryPath -Raw -Encoding utf8 | ConvertFrom-Json
 $matchingFamily = @($registryForValidation.prompt_families | Where-Object { $_.prompt_id -eq $promptId })
 if ($matchingFamily.Count -ne 1) {
     throw "Prompt family is not registered: $promptId"
@@ -210,6 +228,69 @@ if (-not (@($matchingFamily[0].versions.version) -contains $promptVersion)) {
 }
 if (-not (@($matchingFamily[0].languages) -contains $promptLanguage)) {
     throw "Prompt language is not registered for ${promptId}: $promptLanguage"
+}
+
+$matchingVersion = @($matchingFamily[0].versions | Where-Object { $_.version -eq $promptVersion })
+if ($matchingVersion.Count -ne 1) {
+    throw "Expected exactly one registered version record for $promptId@$promptVersion, found $($matchingVersion.Count)."
+}
+$promptManifestPath = Join-Path $repositoryRoot ($matchingVersion[0].manifest -replace '/', '\')
+if (-not (Test-Path -LiteralPath $promptManifestPath -PathType Leaf)) {
+    throw "Prompt manifest does not exist: $promptManifestPath"
+}
+$promptManifest = Get-Content -LiteralPath $promptManifestPath -Raw -Encoding utf8 | ConvertFrom-Json
+$manifestContractTotal = $null
+if ($null -ne $promptManifest.output_contract -and $promptManifest.output_contract.PSObject.Properties.Name -contains 'standalone_prompt_count') {
+    $candidateManifestTotal = [int]$promptManifest.output_contract.standalone_prompt_count
+    if ($candidateManifestTotal -ge 1) { $manifestContractTotal = $candidateManifestTotal }
+}
+$contractTotal = $manifestContractTotal
+if ($info.ContainsKey('收件输出总数') -and -not [string]::IsNullOrWhiteSpace([string]$info['收件输出总数'])) {
+    if ([string]$info['收件输出总数'] -notmatch '^\d+$') {
+        throw "Intake output total must be an integer: $($info['收件输出总数'])"
+    }
+    $contractTotal = [int]$info['收件输出总数']
+}
+elseif ($null -eq $contractTotal -and $info.ContainsKey('计划测试机位')) {
+    $candidatePlannedNumbers = @(([string]$info['计划测试机位'] -split '[,，、;；\s]+') | Where-Object { $_ -match '^\d{2}$' } | ForEach-Object { [int]$_ })
+    if ($candidatePlannedNumbers.Count -gt 0) { $contractTotal = ($candidatePlannedNumbers | Measure-Object -Maximum).Maximum }
+}
+if ($null -eq $contractTotal) { $contractTotal = 1 }
+if ($contractTotal -lt 1 -or $contractTotal -gt 60) {
+    throw "Intake output total must be between 1 and 60: $contractTotal"
+}
+if ($null -eq $manifestContractTotal) {
+    Write-Warning "Prompt Manifest does not declare standalone_prompt_count; intake uses this Run's $contractTotal-output plan."
+}
+elseif ($manifestContractTotal -ne $contractTotal) {
+    Write-Warning "Prompt Manifest declares $manifestContractTotal output(s), while this Run declares $contractTotal; intake preserves the Run plan without blocking."
+}
+
+function Get-Sha256File {
+    param([string]$Path)
+
+    $stream = [IO.File]::OpenRead($Path)
+    $sha = [Security.Cryptography.SHA256]::Create()
+    try {
+        return ([BitConverter]::ToString($sha.ComputeHash($stream))).Replace('-', '').ToLowerInvariant()
+    }
+    finally {
+        $sha.Dispose()
+        $stream.Dispose()
+    }
+}
+$contractShots = @(1..$contractTotal | ForEach-Object { '{0:00}' -f $_ })
+$plannedShots = $contractShots
+if ($info.ContainsKey('计划测试机位') -and -not [string]::IsNullOrWhiteSpace([string]$info['计划测试机位'])) {
+    $plannedTokens = @(([string]$info['计划测试机位'] -split '[,，、;；\s]+') | Where-Object { -not [string]::IsNullOrWhiteSpace($_) })
+    $invalidPlannedShots = @($plannedTokens | Where-Object { $_ -notmatch '^\d{2}$' -or $contractShots -notcontains $_ })
+    if ($invalidPlannedShots.Count -gt 0) {
+        throw "Planned output IDs are invalid for this Run's $contractTotal-output scope: $($invalidPlannedShots -join ', ')"
+    }
+    $plannedShots = @($plannedTokens | Select-Object -Unique)
+    if ($plannedShots.Count -eq 0) {
+        throw 'At least one planned shot is required.'
+    }
 }
 
 if (Test-IsPlaceholderReference -Reference $CaseReference) {
@@ -230,7 +311,7 @@ $imageFiles = @(
 
 $shotFiles = @{}
 foreach ($file in $imageFiles) {
-    if ($file.BaseName -notmatch '^(0[1-9])(?:\D|$)') {
+    if ($file.BaseName -notmatch '^(\d{2})(?:\D|$)') {
         continue
     }
     $shot = $matches[1]
@@ -241,7 +322,11 @@ foreach ($file in $imageFiles) {
 }
 
 if ($shotFiles.Count -eq 0) {
-    throw 'No image filenames beginning with shot IDs 01 through 09 were found.'
+    throw 'No image filenames beginning with two-digit output IDs were found.'
+}
+$unexpectedShots = @($shotFiles.Keys | Where-Object { $plannedShots -notcontains $_ } | Sort-Object)
+if ($unexpectedShots.Count -gt 0) {
+    throw "Generated shot IDs are not included in the planned shots: $($unexpectedShots -join ', ')"
 }
 
 $targetPath = Join-Path $runsRoot $RunId
@@ -293,29 +378,64 @@ catch {
 
 $promptBlocks = @{}
 if (Test-Path -LiteralPath $promptsPath -PathType Leaf) {
-    $promptContent = Get-Content -LiteralPath $promptsPath -Raw
-    $promptBlocks = Split-StandalonePrompts -Content $promptContent -Destination $individualPromptsPath
+    $promptContent = Get-Content -LiteralPath $promptsPath -Raw -Encoding utf8
+    $promptBlocks = Split-StandalonePrompts -Content $promptContent -Destination $individualPromptsPath -ContractTotal $contractTotal
 }
 
 $runTemplatePath = Join-Path $templateRoot 'run.template.json'
-$run = Get-Content -LiteralPath $runTemplatePath -Raw | ConvertFrom-Json
+$run = Get-Content -LiteralPath $runTemplatePath -Raw -Encoding utf8 | ConvertFrom-Json
 $generatedShots = @($shotFiles.Keys | Sort-Object)
 $run.run_id = $RunId
 $run.status = 'complete'
-$run.run_mode = if ($generatedShots.Count -eq 9) { 'full' } else { 'partial' }
-$run.created_at = [DateTime]::Now.ToString('yyyy-MM-dd')
+$run.run_mode = if ($generatedShots.Count -eq $contractTotal -and $plannedShots.Count -eq $contractTotal) { 'full' } else { 'partial' }
+$generationDate = if ($info.ContainsKey('生成日期')) { [string]$info['生成日期'] } else { '' }
+if (-not [string]::IsNullOrWhiteSpace($generationDate)) {
+    if ($generationDate -notmatch '^\d{4}-\d{2}-\d{2}$') {
+        throw "Generation date must use YYYY-MM-DD: $generationDate"
+    }
+    try { [void][DateTime]::ParseExact($generationDate, 'yyyy-MM-dd', [Globalization.CultureInfo]::InvariantCulture) }
+    catch { throw "Generation date is not valid: $generationDate" }
+}
+$run.created_at = if ($generationDate) { $generationDate } else { [DateTime]::Now.ToString('yyyy-MM-dd') }
 $run.prompt_reference = if ($PromptReference) { $PromptReference } else { '' }
 $run.case_reference = if ($CaseReference) { $CaseReference } else { $null }
 $run.reference_evidence_status = if ($CaseReference) { 'linked' } else { 'unlinked' }
 $run.reasoning_model.model = if ($ReasoningModel) { $ReasoningModel } else { '' }
 $run.image_generation.platform = if ($ImagePlatform) { $ImagePlatform } else { '' }
 $run.image_generation.model = if ($ImageModel) { $ImageModel } else { '' }
-$run.prompt_artifacts.completeness = if ($promptBlocks.Count -eq 9) { 'full' } elseif ($promptBlocks.Count -gt 0) { 'partial' } elseif (Test-Path -LiteralPath $promptsPath) { 'unparsed' } else { 'missing' }
+$parsedPromptShots = @($promptBlocks.Keys | Sort-Object)
+$missingPromptShots = @($plannedShots | Where-Object { $parsedPromptShots -notcontains $_ })
+$extraPromptShots = @($parsedPromptShots | Where-Object { $plannedShots -notcontains $_ })
+$run.prompt_artifacts.completeness = if ($promptBlocks.Count -eq $contractTotal -and $missingPromptShots.Count -eq 0 -and $extraPromptShots.Count -eq 0) { 'full' } elseif ($promptBlocks.Count -gt 0) { 'partial' } elseif (Test-Path -LiteralPath $promptsPath) { 'unparsed' } else { 'missing' }
 $run.contact_sheet = if (Test-Path -LiteralPath $contactSheetPath -PathType Leaf) { 'contact-sheet.jpg' } else { $null }
-$run.shot_contract.selected_for_test = $generatedShots
+$run.shot_contract.total_shots = $contractTotal
+$run.shot_contract.planned_shots = $plannedShots
+$run.shot_contract.selected_for_test = $plannedShots
 $run.shot_contract.generated_shots = $generatedShots
 $run.shot_contract.coverage.generated_count = $generatedShots.Count
-$run.shot_contract.coverage.ratio = [Math]::Round($generatedShots.Count / 9, 4)
+$run.shot_contract.coverage.contract_total = $plannedShots.Count
+$run.shot_contract.coverage.ratio = [Math]::Round($generatedShots.Count / $plannedShots.Count, 4)
+
+$plannedShotResults = [ordered]@{}
+foreach ($shot in $contractShots) {
+    $existingShot = $run.shot_results.PSObject.Properties[$shot]
+    $plannedShotResults[$shot] = if ($null -ne $existingShot) {
+        $existingShot.Value
+    }
+    else {
+        [PSCustomObject][ordered]@{
+            status = 'not_generated'
+            image = $null
+            prompt = $null
+            sha256 = $null
+            width = $null
+            height = $null
+            bytes = $null
+            notes = ''
+        }
+    }
+}
+$run.shot_results = [PSCustomObject]$plannedShotResults
 
 foreach ($shot in $generatedShots) {
     $file = $shotFiles[$shot]
@@ -323,7 +443,7 @@ foreach ($shot in $generatedShots) {
     $imageMetadata = Get-ImageMetadata -Path $copiedImagePath
     $run.shot_results.$shot.status = 'generated'
     $run.shot_results.$shot.image = "generated-images/$($file.Name)"
-    $run.shot_results.$shot.sha256 = (Get-FileHash -Algorithm SHA256 -LiteralPath $copiedImagePath).Hash.ToLowerInvariant()
+    $run.shot_results.$shot.sha256 = Get-Sha256File -Path $copiedImagePath
     $run.shot_results.$shot.width = $imageMetadata.Width
     $run.shot_results.$shot.height = $imageMetadata.Height
     $run.shot_results.$shot.bytes = $file.Length
@@ -333,27 +453,40 @@ foreach ($shot in @($promptBlocks.Keys)) {
     $run.shot_results.$shot.prompt = "reasoning-output/individual-prompts/prompt-$shot.md"
 }
 
-$run.evaluation.evidence_status = if ($generatedShots.Count -eq 9) { 'full-visual-tested' } else { 'partial-visual-tested' }
+$run.evaluation.evidence_status = if ($generatedShots.Count -eq $contractTotal) { 'full-visual-tested' } else { 'partial-visual-tested' }
 $run.source_inbox = $resolvedInbox
-$run | ConvertTo-Json -Depth 40 | Set-Content -LiteralPath (Join-Path $targetPath 'run.json') -Encoding utf8
+$runNotes = @()
+foreach ($entry in @(
+    @{ Label = 'Run名称'; Key = 'Run名称' },
+    @{ Label = '批次变体码'; Key = '批次变体码' },
+    @{ Label = '是否重试'; Key = '是否重试' },
+    @{ Label = '备注'; Key = '备注' }
+)) {
+    if ($info.ContainsKey($entry.Key) -and -not [string]::IsNullOrWhiteSpace([string]$info[$entry.Key])) {
+        $runNotes += "$($entry.Label)：$([string]$info[$entry.Key])"
+    }
+}
+$run.notes = $runNotes -join '；'
+Write-JsonFile -Path (Join-Path $targetPath 'run.json') -Value $run -Depth 40
 
-$aiScore = Get-Content -LiteralPath (Join-Path $templateRoot 'ai-score.template.json') -Raw | ConvertFrom-Json
+$aiScore = Get-Content -LiteralPath (Join-Path $templateRoot 'ai-score.template.json') -Raw -Encoding utf8 | ConvertFrom-Json
 $aiScore.run_id = $RunId
 $aiScore.scope = $run.run_mode
 $aiScore.coverage.generated_shots = $generatedShots
 $aiScore.coverage.generated_count = $generatedShots.Count
-$aiScore.coverage.ratio = [Math]::Round($generatedShots.Count / 9, 4)
+$aiScore.coverage.contract_total = $plannedShots.Count
+$aiScore.coverage.ratio = [Math]::Round($generatedShots.Count / $plannedShots.Count, 4)
 $aiScore.categories.cross_image_consistency.applicable = ($generatedShots.Count -ge 2)
-$aiScore | ConvertTo-Json -Depth 30 | Set-Content -LiteralPath (Join-Path $evaluationPath 'ai-score.json') -Encoding utf8
+Write-JsonFile -Path (Join-Path $evaluationPath 'ai-score.json') -Value $aiScore -Depth 30
 
-$humanScore = Get-Content -LiteralPath (Join-Path $templateRoot 'human-score.template.json') -Raw | ConvertFrom-Json
+$humanScore = Get-Content -LiteralPath (Join-Path $templateRoot 'human-score.template.json') -Raw -Encoding utf8 | ConvertFrom-Json
 $humanScore.run_id = $RunId
 $humanScore.categories.cross_image_consistency.applicable = ($generatedShots.Count -ge 2)
-$humanScore | ConvertTo-Json -Depth 30 | Set-Content -LiteralPath (Join-Path $evaluationPath 'human-score.json') -Encoding utf8
+Write-JsonFile -Path (Join-Path $evaluationPath 'human-score.json') -Value $humanScore -Depth 30
 
 Copy-Item -LiteralPath (Join-Path $templateRoot 'review.template.md') -Destination (Join-Path $evaluationPath 'review.md')
 
-$registry = Get-Content -LiteralPath $registryPath -Raw | ConvertFrom-Json
+$registry = Get-Content -LiteralPath $registryPath -Raw -Encoding utf8 | ConvertFrom-Json
 $runRecord = [PSCustomObject]@{
     run_id = $RunId
     created_at = $run.created_at
@@ -383,13 +516,13 @@ if ($evidenceRank[$newEvidence] -gt $evidenceRank[$currentEvidence]) {
     $registryFamily.current_evaluation_evidence_status = $newEvidence
 }
 $registry.updated_at = [DateTime]::Now.ToString('yyyy-MM-dd')
-$registry | ConvertTo-Json -Depth 50 | Set-Content -LiteralPath $registryPath -Encoding utf8
+Write-JsonFile -Path $registryPath -Value $registry -Depth 50
 
 if ($shouldImportReferences) {
     & (Join-Path $PSScriptRoot 'Import-EvaluationCase.ps1') -ReferencesPath $referencesPath -PromptReference $PromptReference -LinkRunId $RunId -Title $caseTitle
 }
 
 Write-Output "Imported run: $RunId"
-Write-Output "Mode: $($run.run_mode); coverage: $($generatedShots.Count)/9"
+Write-Output "Mode: $($run.run_mode); coverage: $($generatedShots.Count)/$($plannedShots.Count)"
 Write-Output "Shots: $($generatedShots -join ', ')"
 Write-Output 'Source files were copied, not deleted.'

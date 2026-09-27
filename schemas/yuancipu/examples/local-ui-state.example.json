@@ -1,0 +1,58 @@
+{
+  "$schema": "../local-ui-state.schema.json",
+  "schema_version": 1,
+  "repository_id": "FR-META-PROMPT",
+  "updated_at": "2026-08-27T13:00:00+08:00",
+  "navigation": {
+    "last_family": "MP-EXAMPLE-DEMO-001",
+    "last_version": "2.0.0",
+    "last_view": "tree",
+    "last_run": null
+  },
+  "preferences": {
+    "theme": "system",
+    "prompt_language": "zh-CN",
+    "copy_action": "exact-reference",
+    "tree_mode": "focus"
+  },
+  "tree_layouts": {
+    "MP-EXAMPLE-DEMO-001": {
+      "scale": 0.8,
+      "offset": {
+        "x": 40,
+        "y": 20
+      },
+      "node_positions": {
+        "1.0.0": {
+          "x": 240,
+          "y": 600
+        },
+        "2.0.0": {
+          "x": 240,
+          "y": 480
+        }
+      },
+      "collapsed_versions": [],
+      "node_appearances": {
+        "2.0.0": {
+          "color": "#159A80",
+          "shape": "leaf"
+        }
+      }
+    }
+  },
+  "intake_defaults": {
+    "reasoning_model": "gpt5.6",
+    "image_platform": "runninghub.cn",
+    "image_model": "gpt image 2"
+  },
+  "draft_sessions": {
+    "example-skill-2.0.0": {
+      "target_reference": "MP-EXAMPLE-DEMO-001@2.0.0#skill",
+      "content_type": "skill",
+      "last_saved_at": "2026-08-27T13:00:00+08:00",
+      "recovery_directory": "recovery/example-skill-2.0.0",
+      "external_conflict": false
+    }
+  }
+}

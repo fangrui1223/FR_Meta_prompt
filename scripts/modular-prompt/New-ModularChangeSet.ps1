@@ -1,4 +1,4 @@
-[CmdletBinding(SupportsShouldProcess = $true)]
+﻿[CmdletBinding(SupportsShouldProcess = $true)]
 param(
     [Parameter(Mandatory = $true)]
     [ValidatePattern('^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-\d{3}$')]
@@ -82,7 +82,7 @@ $task = @"
 - 模块：$ModuleName
 - 用户说明：$Summary
 
-执行要求：读取 AGENTS.md 和混合模块化计划书；先做影响分析，再以中文为母版完成英文语义同步；更新必要的数据、资源锁和 Manifest；用 canonical-prep 构建器渲染完整双语 Prompt；所有校验通过后才原子化创建新草稿。不得直接覆盖父版本，不得发布、推荐、切换 canonical 或删除历史。
+执行要求：读取 AGENTS.md 和混合模块化计划书；先做影响分析，再以中文为母版完成英文语义同步；更新必要的数据、资源锁和 Manifest；资源型父版本必须通过 scripts/New-MetaPromptVersion.ps1 的统一资源编译路径创建新草稿，采用明确绑定的当前动作卡、当前动作集成员和当前版型卡；卡片待补充、待复核、删除或不兼容时停止，不回退、不漏卡。新资源草稿只修改 source/rules/ 中的双语规则来源，再运行 scripts/Complete-MetaPromptVersion.ps1；完成、更新活动 Prompt 或提交前运行 scripts/Test-MetaPromptResourceFreshness.ps1 检查该新版本。禁止通过父版旧资源锁或旧构建器绕过当前资源检查。普通无资源版本仍按其 assembly 构建器处理。不得直接覆盖父版本，不得发布、推荐、切换 canonical 或删除历史。
 "@
 
 if ($PSCmdlet.ShouldProcess($workspace, "Create isolated pending change set $changeId")) {

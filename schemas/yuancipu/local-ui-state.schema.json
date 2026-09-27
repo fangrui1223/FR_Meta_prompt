@@ -1,0 +1,318 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/local-ui-state.schema.json",
+  "title": "Yuancipu Local UI State",
+  "description": "Git-ignored local presentation state. It must not contain repository facts or secrets.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "repository_id",
+    "updated_at",
+    "navigation",
+    "preferences",
+    "tree_layouts",
+    "intake_defaults",
+    "draft_sessions"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "repository_id": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 160
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "navigation": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "last_family",
+        "last_version",
+        "last_view",
+        "last_run"
+      ],
+      "properties": {
+        "last_family": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/promptId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_version": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/semanticVersion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "last_view": {
+          "enum": [
+            "families",
+            "tree",
+            "detail",
+            "resources",
+            "compare",
+            "intake",
+            "drafts",
+            "diagnostics"
+          ]
+        },
+        "last_run": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/runId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      }
+    },
+    "preferences": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "theme",
+        "prompt_language",
+        "copy_action",
+        "tree_mode"
+      ],
+      "properties": {
+        "theme": {
+          "enum": [
+            "system",
+            "light",
+            "dark"
+          ]
+        },
+        "prompt_language": {
+          "enum": [
+            "zh-CN",
+            "en-US"
+          ]
+        },
+        "copy_action": {
+          "enum": [
+            "prompt-zh-CN",
+            "prompt-en-US",
+            "skill-master",
+            "exact-reference"
+          ]
+        },
+        "tree_mode": {
+          "enum": [
+            "focus",
+            "full"
+          ]
+        }
+      }
+    },
+    "tree_layouts": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/promptId"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/treeLayout"
+      }
+    },
+    "intake_defaults": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reasoning_model",
+        "image_platform",
+        "image_model"
+      ],
+      "properties": {
+        "reasoning_model": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "image_platform": {
+          "type": "string",
+          "maxLength": 200
+        },
+        "image_model": {
+          "type": "string",
+          "maxLength": 200
+        }
+      }
+    },
+    "draft_sessions": {
+      "type": "object",
+      "propertyNames": {
+        "type": "string",
+        "pattern": "^[A-Za-z0-9._-]{1,100}$"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/draftSession"
+      }
+    }
+  },
+  "$defs": {
+    "promptId": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "semanticVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "runId": {
+      "type": "string",
+      "pattern": "^RUN-[0-9]{8}-[0-9]{3}$"
+    },
+    "treeLayout": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "scale",
+        "offset",
+        "node_positions",
+        "collapsed_versions"
+      ],
+      "properties": {
+        "scale": {
+          "type": "number",
+          "minimum": 0.1,
+          "maximum": 4
+        },
+        "offset": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "x",
+            "y"
+          ],
+          "properties": {
+            "x": {
+              "type": "number"
+            },
+            "y": {
+              "type": "number"
+            }
+          }
+        },
+        "node_positions": {
+          "type": "object",
+          "propertyNames": {
+            "$ref": "#/$defs/semanticVersion"
+          },
+          "additionalProperties": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": [
+              "x",
+              "y"
+            ],
+            "properties": {
+              "x": {
+                "type": "number"
+              },
+              "y": {
+                "type": "number"
+              }
+            }
+          }
+        },
+        "collapsed_versions": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/semanticVersion"
+          },
+          "uniqueItems": true
+        },
+        "node_appearances": {
+          "type": "object",
+          "description": "Optional per-version presentation overrides. They are local-only and never alter repository facts.",
+          "propertyNames": {
+            "$ref": "#/$defs/semanticVersion"
+          },
+          "additionalProperties": {
+            "$ref": "#/$defs/nodeAppearance"
+          }
+        }
+      }
+    },
+    "nodeAppearance": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "color",
+        "shape"
+      ],
+      "properties": {
+        "color": {
+          "type": "string",
+          "pattern": "^#[0-9A-Fa-f]{6}$"
+        },
+        "shape": {
+          "enum": [
+            "rounded",
+            "pill",
+            "square",
+            "leaf"
+          ]
+        }
+      }
+    },
+    "draftSession": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "target_reference",
+        "content_type",
+        "last_saved_at",
+        "recovery_directory",
+        "external_conflict"
+      ],
+      "properties": {
+        "target_reference": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 300
+        },
+        "content_type": {
+          "enum": [
+            "prompt",
+            "skill"
+          ]
+        },
+        "last_saved_at": {
+          "type": "string",
+          "format": "date-time"
+        },
+        "recovery_directory": {
+          "$ref": "#/$defs/localRelativePath"
+        },
+        "external_conflict": {
+          "type": "boolean"
+        }
+      }
+    },
+    "localRelativePath": {
+      "type": "string",
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+    }
+  }
+}

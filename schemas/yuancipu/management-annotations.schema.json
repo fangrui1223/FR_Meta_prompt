@@ -1,0 +1,389 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-ai.local/schemas/yuancipu/management-annotations.schema.json",
+  "title": "Yuancipu Management Annotations",
+  "description": "Editable family and version annotations stored separately from immutable Prompt or Skill content.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "$schema",
+    "schema_version",
+    "prompt_id",
+    "updated_at",
+    "family",
+    "versions"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string",
+      "minLength": 1
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "prompt_id": {
+      "$ref": "#/$defs/promptId"
+    },
+    "updated_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "family": {
+      "$ref": "#/$defs/familyAnnotations"
+    },
+    "versions": {
+      "type": "object",
+      "propertyNames": {
+        "$ref": "#/$defs/semanticVersion"
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/versionAnnotations"
+      }
+    }
+  },
+  "$defs": {
+    "promptId": {
+      "type": "string",
+      "pattern": "^MP-[A-Z0-9]+(?:-[A-Z0-9]+)+-[0-9]{3}$"
+    },
+    "semanticVersion": {
+      "type": "string",
+      "pattern": "^(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)\\.(0|[1-9][0-9]*)(?:-[0-9A-Za-z-]+(?:\\.[0-9A-Za-z-]+)*)?$"
+    },
+    "relativePath": {
+      "type": "string",
+      "pattern": "^(?![A-Za-z]:)(?!/)(?!.*(?:^|/)\\.\\.(?:/|$))[A-Za-z0-9._/-]+$"
+    },
+    "familyAnnotations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "display_name",
+        "notes",
+        "recommended_version",
+        "cover",
+        "tags",
+        "reference_role_templates"
+      ],
+      "properties": {
+        "display_name": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "recommended_version": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/semanticVersion"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "cover": {
+          "$ref": "#/$defs/cover"
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          },
+          "uniqueItems": true
+        },
+        "reference_role_templates": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/referenceRoleTemplate"
+          }
+        }
+      }
+    },
+    "cover": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "mode",
+        "run_id",
+        "image_path",
+        "updated_at"
+      ],
+      "properties": {
+        "mode": {
+          "enum": [
+            "auto",
+            "manual"
+          ]
+        },
+        "run_id": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/runId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "image_path": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/relativePath"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "mode": {
+                "const": "manual"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "image_path": {
+                "$ref": "#/$defs/relativePath"
+              }
+            }
+          }
+        }
+      ]
+    },
+    "referenceRoleTemplate": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "display_name",
+        "description",
+        "required_by_default",
+        "sort_order"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z][a-z0-9-]{1,63}$"
+        },
+        "display_name": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 80
+        },
+        "description": {
+          "type": "string",
+          "maxLength": 1000
+        },
+        "required_by_default": {
+          "type": "boolean"
+        },
+        "sort_order": {
+          "type": "integer",
+          "minimum": 0
+        }
+      }
+    },
+    "runId": {
+      "type": "string",
+      "pattern": "^RUN-[0-9]{8}-[0-9]{3}$"
+    },
+    "iterationSummary": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "reason",
+        "solved_issues",
+        "remaining_issues"
+      ],
+      "properties": {
+        "reason": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "solved_issues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        },
+        "remaining_issues": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 2000
+          }
+        }
+      }
+    },
+    "languageWorkflow": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "master_language",
+        "secondary_languages",
+        "semantic_review"
+      ],
+      "properties": {
+        "master_language": {
+          "enum": [
+            "zh-CN",
+            "en-US"
+          ]
+        },
+        "secondary_languages": {
+          "type": "object",
+          "propertyNames": {
+            "enum": [
+              "zh-CN",
+              "en-US"
+            ]
+          },
+          "additionalProperties": {
+            "enum": [
+              "synced",
+              "pending_sync",
+              "pending_semantic_review",
+              "not_applicable"
+            ]
+          }
+        },
+        "semantic_review": {
+          "enum": [
+            "not_required",
+            "pending",
+            "passed",
+            "failed"
+          ]
+        }
+      }
+    },
+    "versionAnnotations": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "content_type",
+        "display_name",
+        "notes",
+        "satisfaction_grade",
+        "iteration_summary",
+        "representative_run",
+        "visibility",
+        "language_workflow",
+        "updated_at"
+      ],
+      "properties": {
+        "content_type": {
+          "enum": [
+            "prompt",
+            "skill"
+          ]
+        },
+        "display_name": {
+          "type": "string",
+          "maxLength": 160
+        },
+        "notes": {
+          "type": "string",
+          "maxLength": 10000
+        },
+        "satisfaction_grade": {
+          "enum": [
+            null,
+            "C",
+            "B",
+            "A",
+            "S",
+            "SS",
+            "SSS"
+          ]
+        },
+        "iteration_summary": {
+          "$ref": "#/$defs/iterationSummary"
+        },
+        "representative_run": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/runId"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "visibility": {
+          "enum": [
+            "visible",
+            "hidden",
+            "archived"
+          ]
+        },
+        "language_workflow": {
+          "$ref": "#/$defs/languageWorkflow"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "content_type": {
+                "const": "prompt"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "language_workflow": {
+                "properties": {
+                  "master_language": {
+                    "const": "zh-CN"
+                  }
+                }
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "properties": {
+              "content_type": {
+                "const": "skill"
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "language_workflow": {
+                "properties": {
+                  "master_language": {
+                    "const": "en-US"
+                  }
+                }
+              }
+            }
+          }
+        }
+      ]
+    }
+  }
+}

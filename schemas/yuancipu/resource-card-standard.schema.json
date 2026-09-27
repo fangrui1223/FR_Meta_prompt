@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://fr-meta-prompt.local/schemas/resource-card-standard.schema.json",
+  "title": "Reviewed independent resource-card standard",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "standard_id",
+    "revision",
+    "resource_format",
+    "title",
+    "specification_path",
+    "specification_hash",
+    "schema_path",
+    "schema_hash",
+    "change_policy"
+  ],
+  "properties": {
+    "$schema": {
+      "type": "string"
+    },
+    "schema_version": {
+      "const": 1
+    },
+    "standard_id": {
+      "const": "FR-RESOURCE-CARD"
+    },
+    "revision": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "resource_format": {
+      "enum": [
+        2,
+        3
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "specification_path": {
+      "type": "string",
+      "pattern": "^docs/resource-standards/"
+    },
+    "specification_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "schema_path": {
+      "type": "string",
+      "pattern": "^schemas/"
+    },
+    "schema_hash": {
+      "type": "string",
+      "pattern": "^sha256:[0-9a-f]{64}$"
+    },
+    "change_policy": {
+      "const": "explicit_user_confirmation"
+    }
+  }
+}
