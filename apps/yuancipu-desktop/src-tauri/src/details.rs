@@ -2,10 +2,11 @@ use crate::{
     error::CommandError,
     indexer::resolve_registered_path,
     repository::validate_repository_path,
-    run_initial_assessment::{RunInitialAssessmentResult, read_run_initial_assessment_path},
+    run_initial_assessment::{read_run_initial_assessment_path, RunInitialAssessmentResult},
 };
 use serde::Serialize;
 use serde_json::Value;
+use sha2::{Digest, Sha256};
 use std::{
     fs,
     path::{Component, Path, PathBuf},
@@ -19,6 +20,9 @@ pub struct VersionRunDetail {
     pub status: String,
     pub run_mode: String,
     pub prompt_reference: String,
+    pub primary_prompt_reference: Option<String>,
+    pub execution_reference: Option<String>,
+    pub execution_artifact: Option<Value>,
     pub case_reference: String,
     pub reasoning_model: String,
     pub image_platform: String,
@@ -80,6 +84,83 @@ pub struct ShotPrompt {
     pub body: String,
 }
 
+#[derive(Debug, Serialize)]
+#[serde(rename_all = "camelCase")]
+pub struct ExecutionPrompt {
+    pub run_id: String,
+    pub reference: String,
+    pub language: String,
+    pub body: String,
+}
+
+#[tauri::command]
+pub fn read_run_execution_prompt(
+    repository_path: String,
+    run_id: String,
+    language: String,
+) -> Result<ExecutionPrompt, CommandError> {
+    read_execution_prompt_path(Path::new(&repository_path), &run_id, &language)
+        .map_err(|message| CommandError::new("execution_prompt_read_failed", message, true))
+}
+
+fn read_execution_prompt_path(
+    repository_path: &Path,
+    run_id: &str,
+    language: &str,
+) -> Result<ExecutionPrompt, String> {
+    if !matches!(language, "zh-CN" | "en-US") {
+        return Err("执行稿语言不受支持。".into());
+    }
+    let (root, registry) = load_registry(repository_path)?;
+    let entry = find_run(&registry, run_id)?;
+    let run_root = resolve_registered_path(&root, required_text(entry, "path")?)?;
+    let run: Value = read_json(&run_root.join("run.json"), "Run")?;
+    if text(&run, "run_id") != run_id {
+        return Err("Run身份不一致。".into());
+    }
+    let artifact = &run["execution_artifact"];
+    let experiment = text(artifact, "experiment_id");
+    let revision = text(artifact, "revision_id");
+    if !experiment.starts_with("EXP-")
+        || !revision.starts_with("REV-")
+        || !experiment
+            .bytes()
+            .chain(revision.bytes())
+            .all(|b| b.is_ascii_alphanumeric() || b == b'-')
+    {
+        return Err("该Run没有有效的试验执行稿。".into());
+    }
+    let reference = format!("{experiment}@{revision}");
+    let relative = format!("evaluations/experiments/{experiment}/revisions/{revision}");
+    if text(artifact, "reference") != reference
+        || text(&run, "execution_reference") != reference
+        || text(entry, "execution_reference") != reference
+        || text(artifact, "path") != relative
+    {
+        return Err("执行稿身份或路径不一致。".into());
+    }
+    let name = format!("prompt.{language}.md");
+    if text(&artifact["files"], language) != name {
+        return Err("执行稿文件名不符合契约。".into());
+    }
+    let snapshot = resolve_registered_path(&root, &relative)?;
+    let file = safe_existing_file(&snapshot, &name)?;
+    if fs::metadata(&file).map_err(|e| e.to_string())?.len() > 16 * 1024 * 1024 {
+        return Err("执行稿超过16MiB。".into());
+    }
+    let bytes = fs::read(file).map_err(|e| e.to_string())?;
+    let digest = format!("sha256:{:x}", Sha256::digest(&bytes));
+    if text(&artifact["content_hashes"], &name) != digest {
+        return Err("执行稿内容哈希不一致，不能展示为已保存证据。".into());
+    }
+    Ok(ExecutionPrompt {
+        run_id: run_id.into(),
+        reference,
+        language: language.into(),
+        body: String::from_utf8(bytes).map_err(|e| e.to_string())?,
+    })
+}
+
 #[tauri::command]
 pub fn read_version_run_detail(
     repository_path: String,
@@ -112,7 +193,14 @@ fn read_version_run_detail_path(
     let run_entry = find_run(&registry, run_id)?;
     let expected_prefix = format!("{prompt_id}@{version}#");
     let prompt_reference = text(run_entry, "prompt_reference");
-    if !prompt_reference.starts_with(&expected_prefix) {
+    let primary_reference = text(run_entry, "primary_prompt_reference");
+    let execution_reference = text(run_entry, "execution_reference");
+    let association = if prompt_reference.is_empty() && !execution_reference.is_empty() {
+        primary_reference
+    } else {
+        prompt_reference
+    };
+    if !association.starts_with(&expected_prefix) {
         return Err("Run 未关联到请求的 Prompt 版本。".into());
     }
     let run_relative = required_text(run_entry, "path")?;
@@ -121,26 +209,36 @@ fn read_version_run_detail_path(
     if text(&run, "run_id") != run_id || text(&run, "prompt_reference") != prompt_reference {
         return Err("Run 文件身份与注册表不一致。".into());
     }
+    if text(&run, "primary_prompt_reference") != primary_reference
+        || text(&run, "execution_reference") != execution_reference
+    {
+        return Err("Run 执行稿或整轮归属与注册表不一致。".into());
+    }
 
     let case_reference = text(&run, "case_reference").to_string();
-    let (case_id, case_version) = case_reference
-        .split_once('@')
-        .ok_or("Case 稳定引用无效。")?;
-    let case_entry = registry
-        .get("evaluation_cases")
-        .and_then(Value::as_array)
-        .and_then(|items| {
-            items.iter().find(|item| {
-                text(item, "case_id") == case_id && text(item, "version") == case_version
+    let (case_relative, case_root, case) = if case_reference.is_empty() {
+        ("", root.clone(), serde_json::json!({}))
+    } else {
+        let (case_id, case_version) = case_reference
+            .split_once('@')
+            .ok_or("Case 稳定引用无效。")?;
+        let case_entry = registry
+            .get("evaluation_cases")
+            .and_then(Value::as_array)
+            .and_then(|items| {
+                items.iter().find(|item| {
+                    text(item, "case_id") == case_id && text(item, "version") == case_version
+                })
             })
-        })
-        .ok_or("Run 关联的 Case 未登记。")?;
-    let case_relative = required_text(case_entry, "path")?;
-    let case_root = resolve_registered_path(&root, case_relative)?;
-    let case: Value = read_json(&case_root.join("case.json"), "Case")?;
-    if text(&case, "case_id") != case_id || text(&case, "version") != case_version {
-        return Err("Case 文件身份与注册表不一致。".into());
-    }
+            .ok_or("Run 关联的 Case 未登记。")?;
+        let case_relative = required_text(case_entry, "path")?;
+        let case_root = resolve_registered_path(&root, case_relative)?;
+        let case: Value = read_json(&case_root.join("case.json"), "Case")?;
+        if text(&case, "case_id") != case_id || text(&case, "version") != case_version {
+            return Err("Case 文件身份与注册表不一致。".into());
+        }
+        (case_relative, case_root, case)
+    };
 
     let mut reference_images = Vec::new();
     if let Some(roles) = case.get("reference_roles").and_then(Value::as_object) {
@@ -223,6 +321,14 @@ fn read_version_run_detail_path(
         status: text(&run, "status").into(),
         run_mode: text(&run, "run_mode").into(),
         prompt_reference: prompt_reference.into(),
+        primary_prompt_reference: (!primary_reference.is_empty())
+            .then(|| primary_reference.to_owned()),
+        execution_reference: (!execution_reference.is_empty())
+            .then(|| execution_reference.to_owned()),
+        execution_artifact: run
+            .get("execution_artifact")
+            .filter(|v| !v.is_null())
+            .cloned(),
         case_reference,
         reasoning_model: run
             .pointer("/reasoning_model/model")

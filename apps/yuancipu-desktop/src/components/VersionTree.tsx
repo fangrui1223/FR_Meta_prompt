@@ -11,6 +11,8 @@ import {
   ZoomOutRegular,
 } from "@fluentui/react-icons";
 import type { FamilyIndex, TreeNodeAppearance, VersionIndex } from "../App";
+import { versionIsVisible } from "../versionVisibility";
+import "./VersionTree.css";
 
 type TreeMode = "focus" | "full";
 
@@ -53,9 +55,15 @@ export function VersionTree({
   onVersionChange,
 }: VersionTreeProps) {
   const [showManagedVersions, setShowManagedVersions] = useState(false);
+  const [retainedFilter, setRetainedFilter] = useState<{ promptId: string; enabled: boolean } | null>(null);
+  const hasRetained = family.versions.some((version) => Boolean(version.experimentId));
+  const onlyRetained = retainedFilter?.promptId === family.promptId ? retainedFilter.enabled : family.versions.some((version) => version.experimentId && versionIsVisible(version));
   const viewportRef = useRef<HTMLDivElement | null>(null);
   const [viewportWidth, setViewportWidth] = useState(0);
-  const visibleVersions = useMemo(() => selectVisibleVersions(family, mode, showManagedVersions), [family, mode, showManagedVersions]);
+  const visibleVersions = useMemo(() => selectVisibleVersions(family, mode, showManagedVersions, onlyRetained), [family, mode, showManagedVersions, onlyRetained]);
+  useEffect(() => {
+    if (onlyRetained && visibleVersions.length && !visibleVersions.some((version) => version.version === selectedVersion)) onVersionChange(visibleVersions[visibleVersions.length - 1].version);
+  }, [onlyRetained, visibleVersions, selectedVersion, onVersionChange]);
   const layout = useMemo(
     () => buildTreeLayout(visibleVersions, Math.max(900, viewportWidth)),
     [viewportWidth, visibleVersions],
@@ -110,9 +118,9 @@ export function VersionTree({
     () => collectAncestors(family.versions, family.latestDraft),
     [family.latestDraft, family.versions],
   );
-  const managedCount = family.versions.filter((version) => version.visibility !== "visible").length;
-  const shownActiveCount = visibleVersions.filter((version) => version.visibility === "visible").length;
-  const branchHiddenCount = family.versions.filter((version) => version.visibility === "visible").length - shownActiveCount;
+  const managedCount = family.versions.filter((version) => !versionIsVisible(version)).length;
+  const shownActiveCount = visibleVersions.filter(versionIsVisible).length;
+  const branchHiddenCount = family.versions.filter(versionIsVisible).length - shownActiveCount;
   const selectedAppearance = selectedVersion ? nodeAppearances[selectedVersion] : undefined;
 
   function updateSelectedAppearance(next: Partial<TreeNodeAppearance>) {
@@ -288,8 +296,9 @@ export function VersionTree({
           </UnifiedSelect>
         </label>
         <div className="tree-mode" role="group" aria-label="版本树显示模式">
-          <Button appearance={mode === "focus" ? "primary" : "subtle"} onClick={() => onModeChange("focus")} aria-pressed={mode === "focus"}>聚焦</Button>
-          <Button appearance={mode === "full" ? "primary" : "subtle"} onClick={() => onModeChange("full")} aria-pressed={mode === "full"}>完整树</Button>
+          {hasRetained && <Button appearance={onlyRetained ? "primary" : "subtle"} onClick={() => setRetainedFilter({ promptId: family.promptId, enabled: !onlyRetained })} aria-pressed={onlyRetained}>只看保留成果</Button>}
+          <Button appearance={!onlyRetained && mode === "focus" ? "primary" : "subtle"} onClick={() => { setRetainedFilter({ promptId: family.promptId, enabled: false }); onModeChange("focus"); }} aria-pressed={!onlyRetained && mode === "focus"}>聚焦</Button>
+          <Button appearance={!onlyRetained && mode === "full" ? "primary" : "subtle"} onClick={() => { setRetainedFilter({ promptId: family.promptId, enabled: false }); onModeChange("full"); }} aria-pressed={!onlyRetained && mode === "full"}>完整树</Button>
           {managedCount > 0 && <Button appearance={showManagedVersions ? "primary" : "subtle"} onClick={() => setShowManagedVersions((current) => !current)} aria-pressed={showManagedVersions}>{showManagedVersions ? "收起隐藏/归档" : `查看隐藏/归档 ${managedCount}`}</Button>}
         </div>
         <div className="tree-zoom" role="group" aria-label="版本树缩放">
@@ -329,7 +338,7 @@ export function VersionTree({
         </section>
       )}
       <div className="tree-context">
-        <span><BranchForkRegular /> {visibleVersions.length} 个当前展示{branchHiddenCount > 0 ? ` · 收起 ${branchHiddenCount} 个旁支` : ""}{!showManagedVersions && managedCount > 0 ? ` · 隐藏/归档 ${managedCount} 个` : ""}</span>
+        <span><BranchForkRegular /> {visibleVersions.length} 个当前展示{branchHiddenCount > 0 ? ` · 收起 ${branchHiddenCount} 个${onlyRetained ? "历史版本" : "旁支"}` : ""}{!showManagedVersions && managedCount > 0 ? ` · 隐藏/归档 ${managedCount} 个` : ""}</span>
         <span className="growth-direction"><ArrowUpRegular /> 演进方向</span>
       </div>
       <div
@@ -368,13 +377,13 @@ export function VersionTree({
                   onPointerCancel={endDrag}
                   onClick={() => { if (!suppressClick.current) onVersionChange(version.version); }}
                   title="点击选择；拖动可永久保存自定义位置；工具栏可修改颜色和形状"
-                  aria-label={`${version.version} ${version.status === "released" ? "正式版" : "草稿"}${isRecommended ? " 推荐版本" : ""}${isLatestDraft ? " 最新草稿" : ""}${version.visibility === "hidden" ? " 已隐藏" : version.visibility === "archived" ? " 已归档" : ""}`}
+                  aria-label={`${version.version}${version.experimentId ? " 已保留" : ""} ${version.status === "released" ? "正式版" : "草稿"}${isRecommended ? " 推荐版本" : ""}${isLatestDraft ? " 最新草稿" : ""}${version.visibility === "hidden" ? " 已隐藏" : version.visibility === "archived" ? " 已归档" : ""}`}
                   aria-pressed={selectedVersion === version.version}
                 >
                   <span className="version-node-head"><strong>{version.version}</strong><i className={version.status === "released" ? "released" : "draft"} /></span>
                   <span className="version-node-kind">{version.displayName ?? version.titleZhCn ?? (version.contentType === "skill" ? "Skill 版本" : "Prompt 版本")}</span>
                   <span className="version-node-meta">{version.contentType === "skill" ? "Skill" : "Prompt"} · {version.runs.length} Run</span>
-                  <span className="version-node-flags">{version.satisfactionGrade && <em className="satisfaction">{version.satisfactionGrade}</em>}{isRecommended && <em>推荐</em>}{isLatestDraft && <em>当前</em>}{version.visibility === "hidden" && <em className="muted">隐藏</em>}{version.visibility === "archived" && <em className="muted">归档</em>}{!version.contentComplete && <em className="warning">不完整</em>}</span>
+                  <span className="version-node-flags">{version.experimentId && <em>已保留</em>}{version.satisfactionGrade && <em className="satisfaction">{version.satisfactionGrade}</em>}{isRecommended && <em>推荐</em>}{isLatestDraft && <em>当前</em>}{version.visibility === "hidden" && <em className="muted">隐藏</em>}{version.visibility === "archived" && <em className="muted">归档</em>}{!version.contentComplete && <em className="warning">不完整</em>}</span>
                 </button>
               );
             })}
@@ -404,14 +413,15 @@ const NODE_SHAPES: Array<{ value: TreeNodeAppearance["shape"]; label: string }> 
   { value: "leaf", label: "叶片" },
 ];
 
-function selectVisibleVersions(family: FamilyIndex, mode: TreeMode, showManagedVersions: boolean) {
-  const available = showManagedVersions ? family.versions : family.versions.filter((version) => version.visibility === "visible");
+function selectVisibleVersions(family: FamilyIndex, mode: TreeMode, showManagedVersions: boolean, onlyRetained: boolean) {
+  const available = showManagedVersions ? family.versions : family.versions.filter(versionIsVisible);
+  if (onlyRetained) return available.filter((version) => Boolean(version.experimentId)).sort(compareVersions);
   if (mode === "full") return [...available].sort(compareVersions);
   const visible = new Set<string>();
   for (const target of [family.recommendedVersion, family.latestRelease, family.latestDraft]) {
     collectAncestors(family.versions, target).forEach((version) => visible.add(version));
   }
-  return available.filter((version) => visible.has(version.version) || (showManagedVersions && version.visibility !== "visible")).sort(compareVersions);
+  return available.filter((version) => visible.has(version.version) || (showManagedVersions && !versionIsVisible(version))).sort(compareVersions);
 }
 
 function collectAncestors(versions: VersionIndex[], start: string | null) {

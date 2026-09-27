@@ -128,7 +128,7 @@ fn default_state(repository_id: &str) -> LocalUiState {
         navigation: NavigationState {
             last_family: None,
             last_version: None,
-            last_view: "families".into(),
+            last_view: "experiments".into(),
             last_run: None,
         },
         preferences: PreferenceState {
@@ -158,7 +158,7 @@ fn validate_state(state: &LocalUiState, expected_repository_id: &str) -> Result<
         .map_err(|_| "本机界面状态 updated_at 不是有效的 RFC 3339 时间。".to_string())?;
     if !matches!(
         state.navigation.last_view.as_str(),
-        "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics"
+        "experiments" | "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics"
     ) {
         return Err("last_view 不受支持。".into());
     }
@@ -292,7 +292,7 @@ fn validate_state(state: &LocalUiState, expected_repository_id: &str) -> Result<
 
 fn normalize_loaded_state(state: &mut LocalUiState) {
     state.navigation.last_view = match state.navigation.last_view.as_str() {
-        "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics" => {
+        "experiments" | "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics" => {
             state.navigation.last_view.clone()
         }
         "detail" => "tree".into(),

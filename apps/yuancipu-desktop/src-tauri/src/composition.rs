@@ -12,6 +12,7 @@ use std::{
 use time::{format_description::well_known::Rfc3339, OffsetDateTime};
 
 include!("composition_iteration.rs");
+include!("composition_experiment.rs");
 
 const BASE_ID: &str = "MP-ECOM-TOPS-001";
 const BASE_VERSION: &str = "8.0.0";
@@ -41,6 +42,7 @@ fn bytes_hash(bytes: &[u8]) -> String {
 fn compiler_hash() -> String {
     let mut bytes = include_bytes!("composition.rs").to_vec();
     bytes.extend_from_slice(include_bytes!("composition_iteration.rs"));
+    bytes.extend_from_slice(include_bytes!("composition_experiment.rs"));
     bytes_hash(&bytes)
 }
 fn json_bytes(value: &Value) -> Result<Vec<u8>, String> {
@@ -2024,6 +2026,46 @@ mod tests {
     }
     fn path(root: &Fixture) -> String {
         root.0.to_string_lossy().into()
+    }
+
+    #[test]
+    fn experiment_preview_and_stage_preserve_parent_and_verify_current_resources() {
+        let f=fixture();
+        let built=build_composition(path(&f),recipe()).unwrap();
+        let parent=text(&built,"version");
+        let registry_before=fs::read(f.0.join("registry.json")).unwrap();
+        let parent_dir=f.0.join(format!("prompts/{BASE_ID}/versions/{parent}"));
+        let before=tree_hash(&parent_dir).unwrap();
+        let preview=experiment_preview(&f.0,BASE_ID,parent,None).unwrap();
+        assert_eq!(preview["resourceBound"],true);
+        assert!(preview["resourceSnapshot"]["cards"].as_array().unwrap().len()>=9);
+        let mut rules=preview["ruleSources"].clone();
+        for lang in LANGUAGES {
+            rules[lang]["30-product-structure.md"]=json!(format!("{}\nEXPERIMENT-EDIT-{lang}\n",text(&rules[lang],"30-product-structure.md")));
+        }
+        let changed=experiment_preview(&f.0,BASE_ID,parent,Some(&rules)).unwrap();
+        assert_ne!(changed["resourceFingerprint"],preview["resourceFingerprint"]);
+        assert!(text(&changed["draft"],"zh-CN").contains("EXPERIMENT-EDIT-zh-CN"));
+        let stage=f.0.join(".fr-meta-prompt/experiment-stage/version");
+        let package=stage_experiment_version(&f.0,BASE_ID,parent,"8.2.0",Some(&rules),text(&changed,"resourceFingerprint"),&stage).unwrap();
+        assert_eq!(fs::read(f.0.join("registry.json")).unwrap(),registry_before);
+        assert_eq!(tree_hash(&parent_dir).unwrap(),before);
+        assert!(!f.0.join(format!("prompts/{BASE_ID}/versions/8.2.0")).exists());
+        // Simulate the archive registrar solely in this isolated fixture.
+        let relative=format!("prompts/{BASE_ID}/versions/8.2.0");
+        copy_tree(&stage,&f.0.join(&relative)).unwrap();
+        let mut registry=read_json(&f.0.join("registry.json")).unwrap();
+        registry["prompt_families"][0]["versions"].as_array_mut().unwrap().push(json!({"version":"8.2.0","status":"draft","path":relative,"manifest":format!("{relative}/manifest.json")}));
+        register_recipe(&mut registry,&package["recipe"]).unwrap();
+        write_json(&f.0.join("registry.json"),&registry).unwrap();
+        write_json(&recipe_file(&f.0,text(&package["recipe"],"id")).unwrap(),&package["recipe"]).unwrap();
+        let verified=verify_iteration(path(&f),BASE_ID.into(),"8.2.0".into()).unwrap();
+        assert_eq!(verified["valid"],true,"{verified}");
+        let card_path=f.0.join("resources/action-cards/ACT-TEST-001/current.json");
+        let mut card=read_json(&card_path).unwrap();card["revision"]=json!(2);write_json(&card_path,&card).unwrap();
+        let next_stage=f.0.join(".fr-meta-prompt/experiment-stage/outdated");
+        assert!(stage_experiment_version(&f.0,BASE_ID,parent,"8.3.0",Some(&rules),text(&changed,"resourceFingerprint"),&next_stage).is_err());
+        assert!(!next_stage.exists());
     }
 
     #[test]

@@ -26,6 +26,8 @@ Desktop.ini
 # Editor-local settings.
 .vscode/
 .idea/
+# Host-specific Codex permissions are not shared project content.
+/.codex/config.toml
 
 # Reproducible build, packaging, and browser-verification output.
 /target/

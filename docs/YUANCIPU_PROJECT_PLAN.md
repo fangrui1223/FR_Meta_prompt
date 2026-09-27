@@ -2,7 +2,7 @@
 
 > 副标题：元提示词与 Skill 版本演进工作台
 
-> 2026-09-27 专项计划：[试验工作台实施计划](YUANCIPU_EXPERIMENT_WORKBENCH_PLAN.md)。用户已明确确认恢复执行，先执行 H1 保全既有资料并分类提交，再进入 E1—E9 开发、验证及最终提交。当前 H1 进行中。以下既有阶段记录保留，专项详细步骤以该附件为准。
+> 2026-09-27 专项计划：[试验工作台实施计划](YUANCIPU_EXPERIMENT_WORKBENCH_PLAN.md)。H1及E1—E9已完成：历史软件与业务分别保存，试验工作台0.2.0已实现、验收并生成独立便携包。入口及真实测试边界见[交付记录](YUANCIPU_EXPERIMENT_IMPLEMENTATION_RECORD.md)，操作见[使用说明](YUANCIPU_EXPERIMENT_USER_GUIDE.md)。以下既有阶段记录保留，专项最新状态以该附件为准。
 
 ## 0. 文档控制
 

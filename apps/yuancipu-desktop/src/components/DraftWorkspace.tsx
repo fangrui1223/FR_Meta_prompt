@@ -19,6 +19,7 @@ import {
 } from "@fluentui/react-components";
 import { WarningRegular } from "@fluentui/react-icons";
 import type { FamilyIndex, VersionIndex } from "../App";
+import { versionIsVisible } from "../versionVisibility";
 import {
   changeMarkdownBlockKind,
   createMarkdownBlock,
@@ -92,6 +93,7 @@ type DraftWorkspaceProps = {
   isTauri: boolean;
   initialFamilyId: string | null;
   initialVersionId: string | null;
+  onRestoreVisibility?: (family: FamilyIndex, version: VersionIndex) => Promise<void>;
   onRecoverySessionChange?: (key: string, session: {
     target_reference: string;
     content_type: "prompt" | "skill";
@@ -119,16 +121,18 @@ export function DraftWorkspace({
   isTauri,
   initialFamilyId,
   initialVersionId,
+  onRestoreVisibility,
   onRecoverySessionChange,
 }: DraftWorkspaceProps) {
+  const [showManagedVersions, setShowManagedVersions] = useState(false);
   const editableFamilies = useMemo(
     () => families
       .map((family) => ({
         ...family,
-        versions: family.versions.filter((version) => ["prompt", "skill"].includes(version.contentType) && version.status === "draft"),
+        versions: family.versions.filter((version) => ["prompt", "skill"].includes(version.contentType) && version.status === "draft" && (showManagedVersions || versionIsVisible(version))),
       }))
       .filter((family) => family.versions.length > 0),
-    [families],
+    [families, showManagedVersions],
   );
   const initialFamily = chooseInitialFamily(editableFamilies, initialFamilyId);
   const [familyId, setFamilyId] = useState(initialFamily?.promptId ?? "");
@@ -587,6 +591,7 @@ export function DraftWorkspace({
       <section className="empty-canvas" aria-label="草稿编辑空状态">
         <h2>当前没有可直接编辑的 Prompt 或 Skill 草稿</h2>
         <p>正式版本保持不可变；只有已登记且 lifecycle 为 draft 的内容可进入编辑器。</p>
+        <Button onClick={() => setShowManagedVersions(!showManagedVersions)}>{showManagedVersions ? "收起隐藏与归档" : "查看隐藏与归档草稿"}</Button>
       </section>
     );
   }
@@ -598,6 +603,8 @@ export function DraftWorkspace({
           <p className="panel-step">01 · 选择可编辑对象</p>
           <h2>只编辑已登记的 Prompt / Skill 草稿</h2>
           <p>正式版本不可编辑；Skill 只管理迭代，不安装、不调用、不执行脚本。</p>
+          <label><input type="checkbox" checked={showManagedVersions} disabled={dirty || saveState === "saving"} onChange={(event) => setShowManagedVersions(event.target.checked)} />显示隐藏与归档草稿</label>
+          {selectedFamily && selectedVersion && !versionIsVisible(selectedVersion) && onRestoreVisibility && <Button size="small" disabled={dirty || saveState === "saving"} onClick={() => void onRestoreVisibility(selectedFamily, selectedVersion).catch((reason: unknown) => setError(normalizeError(reason)))}>恢复正常显示</Button>}
         </div>
         <div className="draft-selectors">
           <label>

@@ -1,0 +1,8 @@
+.tree-workspace .tree-toolbar{display:flex;flex-wrap:wrap;align-items:flex-end;min-width:0}
+.tree-workspace .tree-family-select{flex:1 1 250px;min-width:180px;max-width:100%}
+.tree-workspace .tree-mode{flex:0 1 auto;flex-wrap:wrap;max-width:100%}
+.tree-workspace .tree-mode button{white-space:nowrap;flex-shrink:0}
+.tree-workspace .tree-zoom{flex:0 1 auto;flex-wrap:wrap;max-width:100%;margin-left:auto}
+.tree-workspace .tree-context{height:auto;min-height:34px;flex-wrap:wrap;gap:6px 12px}
+.tree-workspace .tree-context>span{flex-wrap:wrap}
+.tree-workspace .version-node-flags{flex-wrap:wrap}

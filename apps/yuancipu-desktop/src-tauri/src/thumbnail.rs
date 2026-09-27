@@ -181,13 +181,19 @@ fn resolve_image_source(root: &Path, relative: &str) -> Result<PathBuf, String> 
         && components[0].as_os_str() == "evaluations"
         && matches!(
             components[1].as_os_str().to_string_lossy().as_ref(),
-            "cases" | "runs"
+            "cases" | "runs" | "experiments"
         );
+    let experiment_scope = components.len() >= 6
+        && components[0].as_os_str() == ".fr-meta-prompt"
+        && components[1].as_os_str() == "yuancipu"
+        && components[2].as_os_str() == "experiments"
+        && components[3].as_os_str().to_string_lossy().starts_with("EXP-")
+        && components[4].as_os_str() == "assets";
     let resource_scope = components.len() >= 3 && components[0].as_os_str() == "resources";
-    let allowed_scope = evaluation_scope || resource_scope;
+    let allowed_scope = evaluation_scope || resource_scope || experiment_scope;
     if !allowed_scope {
         return Err(
-            "只允许读取 evaluations/cases、evaluations/runs 或 resources 中的图片。".into(),
+            "只允许读取正式测试资料、资源图片或试验的assets图片。".into(),
         );
     }
 
@@ -206,6 +212,12 @@ fn resolve_image_source(root: &Path, relative: &str) -> Result<PathBuf, String> 
         .map_err(|_| "图片不存在或无法访问。".to_string())?;
     if !source.starts_with(root) || !source.is_file() {
         return Err("图片路径越出仓库边界或不是普通文件。".into());
+    }
+    if experiment_scope {
+        let scope: PathBuf = components[..5].iter().collect();
+        if !source.starts_with(root.join(scope)) {
+            return Err("试验图片链接越出所属assets目录。".into());
+        }
     }
     Ok(source)
 }
@@ -368,7 +380,14 @@ mod tests {
             .expect("repository should resolve");
         let result = resolve_image_source(&root, "prompts/example.png");
         assert!(result.is_err());
-        assert!(result.unwrap_err().contains("resources"));
+        assert!(result.unwrap_err().contains("只允许读取"));
+        for rejected in [
+            ".fr-meta-prompt/state.png",
+            ".fr-meta-prompt/yuancipu/experiments/EXP-TEST/other/image.png",
+            ".fr-meta-prompt/yuancipu/experiments/EXP-TEST/assets/../../state.png",
+        ] {
+            assert!(resolve_image_source(&root, rejected).is_err(), "{rejected}");
+        }
     }
 
     #[test]

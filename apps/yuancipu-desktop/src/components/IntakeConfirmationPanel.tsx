@@ -40,11 +40,27 @@ type Props = {
   onStartNext: () => void;
 };
 
-const roleOptions = [
+const defaultRoleOptions = [
   ["identity", "人物身份"], ["product", "商品"], ["styling", "造型"], ["style", "摄影风格"], ["other", "其他参考"], ["custom", "临时新职责…"],
 ] as const;
 
 export function IntakeConfirmationPanel({ family, versionId, referenceItems, generatedItems, repositoryPath, isTauri, promptLanguage, defaults, onDefaultsChange, onStartNext }: Props) {
+  const [persistentRoles, setPersistentRoles] = useState<Array<{ id: string; label: string }>>([]);
+  const roleOptions = useMemo(() => {
+    const values = new Map<string, string>(defaultRoleOptions.filter(([id]) => id !== "custom"));
+    for (const role of persistentRoles) values.set(role.id, role.label);
+    return [...values.entries(), ["custom", "临时新职责…"]];
+  }, [persistentRoles]);
+  useEffect(() => {
+    let active = true;
+    setPersistentRoles([]);
+    if (isTauri && repositoryPath) {
+      invoke<{ roles: Array<{ id: string; label: string }> }>("experiment_command", { repositoryPath, action: "list_roles", payload: { promptId: family.promptId } })
+        .then((result) => { if (active) setPersistentRoles(result.roles); })
+        .catch((reason: unknown) => { if (active) setImportError(`无法读取已保存的参考职责：${String(reason)}`); });
+    }
+    return () => { active = false; };
+  }, [family.promptId, isTauri, repositoryPath]);
   const version = family.versions.find((item) => item.version === versionId);
   const configuredOutputTotal = Number.isInteger(version?.outputCount) && Number(version?.outputCount) >= 1 ? Number(version?.outputCount) : null;
   const [outputTotal, setOutputTotal] = useState(() => configuredOutputTotal != null && configuredOutputTotal <= 60 ? configuredOutputTotal : Math.max(1, generatedItems.length));

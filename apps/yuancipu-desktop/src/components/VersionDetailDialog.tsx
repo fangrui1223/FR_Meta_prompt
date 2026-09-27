@@ -25,6 +25,9 @@ type RunDetail = {
   status: string;
   runMode: string;
   promptReference: string;
+  primaryPromptReference?: string | null;
+  executionReference?: string | null;
+  executionArtifact?: Record<string, unknown> | null;
   caseReference: string;
   reasoningModel: string;
   imagePlatform: string;
@@ -47,6 +50,8 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
   const [images, setImages] = useState<Record<string, string>>({});
   const [status, setStatus] = useState("正在读取版本、Run 与 Case…");
   const [error, setError] = useState<string | null>(null);
+  const [executionPrompt, setExecutionPrompt] = useState<{ reference: string; language: string; body: string } | null>(null);
+  const [executionLoading, setExecutionLoading] = useState(false);
   const [lightbox, setLightbox] = useState<{ path: string; label: string; thumbnail?: string } | null>(null);
   const [original, setOriginal] = useState<OriginalImageData | null>(null);
   const [originalError, setOriginalError] = useState<string | null>(null);
@@ -119,6 +124,14 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
     }
   }
 
+  async function readExecutionPrompt(language: "zh-CN" | "en-US") {
+    if (!runId || !repositoryPath || !isTauri) return;
+    setExecutionLoading(true);
+    try { setExecutionPrompt(await invoke<{ reference: string; language: string; body: string }>("read_run_execution_prompt", { repositoryPath, runId, language })); }
+    catch (reason) { setStatus(`实际执行稿读取失败：${normalizeError(reason)}`); }
+    finally { setExecutionLoading(false); }
+  }
+
   async function openImage(path: string, label: string, thumbnail?: string) {
     const request = ++originalRequest.current;
     setLightbox({ path, label, thumbnail });
@@ -169,8 +182,15 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
         </header>
         {error ? <div className="detail-error"><h3>详情读取失败</h3><p>{error}</p></div> : !detail ? <div className="detail-loading"><Spinner label={status} /></div> : <>
           <div className="detail-meta">
-            <span><b>Run</b>{detail.runId || "尚无 Run"}</span><span><b>Case</b>{detail.caseReference || "尚未关联"}</span><span><b>思考模型</b>{detail.reasoningModel || "未填写"}</span><span><b>生图</b>{[detail.imagePlatform, detail.imageModel].filter(Boolean).join(" · ") || "未填写"}</span><span><b>覆盖</b>{detail.coverage.contractTotal ? `${detail.coverage.generatedCount}/${detail.coverage.contractTotal}` : "无测试"}</span><span><b>评估</b>{detail.evaluation.humanScore ?? detail.evaluation.aiScore ?? "待评估"}</span>
+            <span><b>Run</b>{detail.runId || "尚无 Run"}</span><span><b>Case</b>{detail.caseReference || "尚未关联"}</span><span><b>思考模型</b>{detail.reasoningModel || "未填写"}</span><span><b>生图</b>{[detail.imagePlatform, detail.imageModel].filter(Boolean).join(" · ") || "未填写"}</span><span><b>{detail.executionReference ? "收到结果" : "覆盖"}</b>{detail.executionReference ? `${detail.coverage.generatedCount} 张` : detail.coverage.contractTotal ? `${detail.coverage.generatedCount}/${detail.coverage.contractTotal}` : "无测试"}</span><span><b>评估</b>{detail.evaluation.humanScore ?? detail.evaluation.aiScore ?? "待评估"}</span>
           </div>
+          {detail.executionReference && <section className="experiment-execution-evidence" style={{ margin: "12px 24px", padding: "14px", border: "1px solid var(--line)", borderRadius: "10px", background: "var(--surface-muted)" }}>
+            <strong>{detail.promptReference ? "本批使用的实际执行稿" : "本轮历史执行稿，不代表最终稿效果"}</strong>
+            <p style={{ margin: "6px 0", overflowWrap: "anywhere", fontSize: "14px", color: "var(--text-muted)" }}>{detail.executionReference}</p>
+            <Button size="small" disabled={executionLoading} onClick={() => void readExecutionPrompt("zh-CN")}>查看实际中文稿</Button>{" "}<Button size="small" disabled={executionLoading} onClick={() => void readExecutionPrompt("en-US")}>查看实际英文稿</Button>
+            {executionLoading && <Spinner size="tiny" label="正在读取实际稿" />}
+            {executionPrompt && <details open><summary>{executionPrompt.language === "zh-CN" ? "实际中文稿" : "实际英文稿"}</summary><pre style={{ whiteSpace: "pre-wrap", maxHeight: "260px", overflow: "auto", overflowWrap: "anywhere", font: "14px/1.65 inherit" }}>{executionPrompt.body}</pre><Button size="small" icon={<CopyRegular />} onClick={async () => { try { if (isTauri) await writeText(executionPrompt.body); else await navigator.clipboard.writeText(executionPrompt.body); setStatus("已复制这批图片实际使用的稿件"); } catch (reason) { setStatus(normalizeError(reason)); } }}>复制实际稿</Button></details>}
+          </section>}
           <nav className="detail-view-tabs" aria-label="完整详情内容切换">
             <Button appearance={detailView === "evidence" ? "primary" : "subtle"} aria-pressed={detailView === "evidence"} onClick={() => { setDetailView("evidence"); closeLightbox(); }}>图片与评估</Button>
             <Button appearance={detailView === "content" ? "primary" : "subtle"} aria-pressed={detailView === "content"} onClick={() => { setDetailView("content"); closeLightbox(); }}>内容与差异</Button>
@@ -183,7 +203,7 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
               {detail.referenceImages.length ? <div className="reference-grid">{detail.referenceImages.map((item) => <figure key={item.key}><ImageTile source={images[item.path]} label={roleLabel(item.label)} onOpen={() => openImage(item.path, roleLabel(item.label), images[item.path])} /><figcaption><b>{roleLabel(item.label)}</b><span>{item.width && item.height ? `${item.width}×${item.height}` : item.path.split("/").pop()}</span></figcaption></figure>)}</div> : <EmptyEvidence label="尚无参考图" />}
             </section>
             <section className="generated-gallery" aria-label="生成图">
-              <div className="detail-section-title"><div><h3>生成图</h3><p>{detail.runId} · {Math.round(detail.coverage.ratio * 100)}% 覆盖率</p></div><span>{detail.shots.filter((shot) => shot.image).length} 张</span></div>
+              <div className="detail-section-title"><div><h3>生成图</h3><p>{detail.runId} · {detail.executionReference ? `收到 ${detail.coverage.generatedCount} 张结果，不代表家族机位覆盖` : `${Math.round(detail.coverage.ratio * 100)}% 覆盖率`}</p></div><span>{detail.shots.filter((shot) => shot.image).length} 张</span></div>
               {detail.shots.length ? <div className="generated-grid">{detail.shots.map((shot) => <article key={shot.shot} className="shot-card"><ImageTile source={shot.image ? images[shot.image] : undefined} label={`机位 ${shot.shot}`} disabled={!shot.image} onOpen={() => shot.image && openImage(shot.image, `机位 ${shot.shot}`, images[shot.image])} /><div><span>机位 {shot.shot}</span><Button appearance="subtle" size="small" icon={<CopyRegular />} aria-label={`复制机位 ${shot.shot} 实际提示词`} disabled={!shot.promptAvailable} onClick={() => copyShotPrompt(shot.shot)}>复制提示词</Button></div></article>)}</div> : <EmptyEvidence label="尚无生成图" />}
             </section>
             {runId && <RunInitialAssessmentPanel
@@ -194,7 +214,7 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
               onSaved={(initialAssessment) => setDetail((current) => current ? { ...current, evaluation: { ...current.evaluation, initialAssessment } } : current)}
             />}
           </div> : detailView === "content" ? <VersionContentPanel family={family} version={version} repositoryPath={repositoryPath} isTauri={isTauri} /> : <ModularSourcePanel family={family} version={version} repositoryPath={repositoryPath} isTauri={isTauri} />}
-          <footer className="detail-footer"><span>{status}</span><span>{detail.promptReference || `${family.promptId}@${version.version}#${version.contentType === "skill" ? "skill" : "zh-CN"}`}</span></footer>
+          <footer className="detail-footer"><span>{status}</span><span>{detail.executionReference || detail.promptReference || `${family.promptId}@${version.version}#${version.contentType === "skill" ? "skill" : "zh-CN"}`}</span></footer>
         </>}
         {lightbox && (
           <div className="image-lightbox" role="dialog" aria-modal="true" aria-label={`${lightbox.label} 大图浏览`}>

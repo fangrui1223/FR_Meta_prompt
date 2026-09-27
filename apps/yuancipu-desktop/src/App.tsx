@@ -25,6 +25,7 @@ import {
   TrayItemAddRegular,
 } from "@fluentui/react-icons";
 import "./App.css";
+import { versionIsVisible } from "./versionVisibility";
 import { VersionTree } from "./components/VersionTree";
 import { FamilyWorkspaceTree } from "./components/FamilyWorkspaceTree";
 import { NewFamilyWizard } from "./components/NewFamilyWizard";
@@ -122,6 +123,7 @@ export type FamilyIndex = {
 
 export type VersionIndex = {
   version: string;
+  experimentId?: string | null;
   status: string;
   createdAt: string;
   parentVersion: string | null;
@@ -148,6 +150,9 @@ export type RunIndex = {
   status?: string;
   runMode?: string;
   promptReference?: string;
+  primaryPromptReference?: string | null;
+  executionReference?: string | null;
+  executionArtifact?: Record<string, unknown> | null;
   caseReference?: string;
   generatedShots?: string[];
   coverage?: number;
@@ -188,12 +193,13 @@ export type TreeNodeAppearance = {
 };
 
 type ThumbnailData = { dataUrl: string };
-type ViewId = "families" | "tree" | "compare" | "intake" | "resources" | "drafts" | "diagnostics";
+type ViewId = "experiments" | "families" | "tree" | "compare" | "intake" | "resources" | "drafts" | "diagnostics";
 type FamilyFilter = "all" | "released" | "draft";
 type ManagementLinkResult = { promptId: string; version: string | null; updatedAt: string; representativeRun: string | null; coverMode: string; coverRunId: string | null; coverImage: string | null };
 type ManagementVisibilityResult = { promptId: string; version: string; updatedAt: string; visibility: "visible" | "hidden" | "archived" };
 
 const navigation = [
+  { id: "experiments" as const, label: "试验", icon: <DocumentEditRegular /> },
   { id: "families" as const, label: "家族", icon: <GridRegular /> },
   { id: "tree" as const, label: "版本树", icon: <BranchForkRegular /> },
   { id: "compare" as const, label: "对比", icon: <BranchCompareRegular /> },
@@ -206,6 +212,7 @@ const IntakeWorkspace = lazy(() => import("./components/IntakeWorkspace").then((
 const CompareWorkspace = lazy(() => import("./components/CompareWorkspace").then((module) => ({ default: module.CompareWorkspace })));
 const ResourceLibraryWorkspace = lazy(() => import("./components/ResourceLibraryWorkspace").then((module) => ({ default: module.ResourceLibraryWorkspace })));
 const DraftWorkspace = lazy(() => import("./components/DraftWorkspace").then((module) => ({ default: module.DraftWorkspace })));
+const ExperimentWorkspace = lazy(() => import("./components/ExperimentWorkspace").then((module) => ({ default: module.ExperimentWorkspace })));
 
 function App() {
   const [health, setHealth] = useState<HealthStatus | null>(null);
@@ -224,7 +231,8 @@ function App() {
   const [indexStatus, setIndexStatus] = useState<"idle" | "loading" | "ready" | "error">("idle");
   const [refreshMessage, setRefreshMessage] = useState<string | null>(null);
   const [localUiState, setLocalUiState] = useState<LocalUiState | null>(null);
-  const [activeView, setActiveView] = useState<ViewId>("families");
+  const [activeView, setActiveView] = useState<ViewId>("experiments");
+  const [experimentStart, setExperimentStart] = useState<{ promptId: string; version: string; token: number } | null>(null);
   const [selectedFamilyId, setSelectedFamilyId] = useState<string | null>(null);
   const [familyQuery, setFamilyQuery] = useState("");
   const [familyFilter, setFamilyFilter] = useState<FamilyFilter>("all");
@@ -302,6 +310,16 @@ function App() {
     import("./previewData").then(({ createPreviewData }) => {
       if (!active) return;
       const { repository: previewRepository, index: previewRepositoryIndex } = createPreviewData(familyCount, previewParameters.has("skill-preview"), versionCount);
+      if (previewParameters.has("preview-retained")) {
+        for (const family of previewRepositoryIndex.families) {
+          const versions: VersionIndex[] = family.versions;
+          const visible = versions.filter(versionIsVisible);
+          const retained = visible[visible.length - 1];
+          if (retained) retained.experimentId = "EXP-PREVIEW-RETAINED";
+          const hidden = versions.find((version) => version.version !== retained?.version);
+          if (hidden) { hidden.experimentId = "EXP-PREVIEW-HIDDEN"; hidden.visibility = "hidden"; }
+        }
+      }
       setRepository(previewRepository);
       setRepositoryIndex(previewRepositoryIndex);
       setRepositoryStatus("ready");
@@ -312,7 +330,7 @@ function App() {
         setSelectedFamilyId("MP-ECOM-DRESSES-001");
         setActiveView("tree");
       } else {
-        setActiveView("families");
+        setActiveView("experiments");
       }
     });
     return () => {
@@ -353,7 +371,8 @@ function App() {
           if (!active) return;
           setLocalStateWarning(null);
           setLocalUiState(state);
-          if (isViewId(state.navigation.last_view)) setActiveView(state.navigation.last_view);
+          // Daily work opens on the current experiment; tree positions are restored separately.
+          setActiveView("experiments");
           setSelectedFamilyId(state.navigation.last_family);
           setSelectedVersionId(state.navigation.last_version);
           setTreeMode(state.preferences.tree_mode === "full" ? "full" : "focus");
@@ -625,7 +644,13 @@ function App() {
             </MessageBarBody>
           </MessageBar>
         )}
-        {repositoryIndex && activeView === "families" ? (
+        {repositoryIndex && activeView === "experiments" ? (
+          <Suspense fallback={<section className="empty-canvas"><Spinner label="正在打开试验工作台" /></section>}>
+            <ExperimentWorkspace families={repositoryIndex.families} repositoryPath={repository?.path ?? null} isTauri={isTauri} startFrom={experimentStart}
+              onRepositoryChanged={() => { if (isTauri && repository) void invoke<RepositoryIndex>("build_repository_index", { path: repository.path }).then(setRepositoryIndex).catch((error: unknown) => setRefreshMessage(normalizeError(error))); }}
+              onViewVersion={(promptId, version) => { setSelectedFamilyId(promptId); setSelectedVersionId(version); setActiveView("tree"); }} />
+          </Suspense>
+        ) : repositoryIndex && activeView === "families" ? (
           <>
             <section className="family-toolbar" aria-label="家族搜索与筛选">
               <Input
@@ -722,6 +747,7 @@ function App() {
                   }) : current)}
                   onOpenDetails={(runId) => setDetailTarget({ family: selectedFamily, version: selectedVersion, runId })}
                   onEditManagement={() => setManagementTarget({ family: selectedFamily, version: selectedVersion })}
+                  onContinueExperiment={selectedVersion.contentType === "prompt" ? () => { setExperimentStart({ promptId: selectedFamily.promptId, version: selectedVersion.version, token: Date.now() }); setActiveView("experiments"); } : undefined}
                   onSetRepresentative={(runId) => setRepresentativeRun(selectedFamily, selectedVersion, runId)}
                   onSetFamilyCover={(runId) => setFamilyCoverRun(selectedFamily, runId)}
                   onSetVisibility={(visibility) => setVersionVisibility(selectedFamily, selectedVersion, visibility)}
@@ -736,7 +762,7 @@ function App() {
         ) : activeView === "compare" && repositoryIndex ? (
           <Suspense fallback={<section className="empty-canvas"><Spinner size="medium" label="正在打开 A/B 选择" /></section>}>
             <CompareWorkspace
-              families={repositoryIndex.families}
+              families={repositoryIndex.families.map((family) => ({ ...family, versions: family.versions.filter(versionIsVisible) })).filter((family) => family.versions.length > 0)}
               repositoryPath={repository?.path ?? null}
               isTauri={isTauri}
               initialFamilyId={selectedFamilyId}
@@ -746,7 +772,7 @@ function App() {
         ) : activeView === "intake" && repositoryIndex ? (
           <Suspense fallback={<section className="empty-canvas"><Spinner size="medium" label="正在打开收件工作区" /></section>}>
             <IntakeWorkspace
-              families={repositoryIndex.families}
+              families={repositoryIndex.families.map((family) => ({ ...family, versions: family.versions.filter(versionIsVisible) })).filter((family) => family.versions.length > 0)}
               repositoryPath={repository?.path ?? null}
               isTauri={isTauri}
               initialFamilyId={selectedFamilyId}
@@ -772,6 +798,7 @@ function App() {
               initialFamilyId={selectedFamilyId}
               initialVersionId={selectedVersionId}
               onRecoverySessionChange={handleRecoverySessionChange}
+              onRestoreVisibility={(family, version) => setVersionVisibility(family, version, "visible")}
             />
           </Suspense>
         ) : activeView === "diagnostics" && repositoryIndex ? (
@@ -941,6 +968,10 @@ function App() {
       versions: candidate.versions.map((item) => item.version === result.version ? ({ ...item, visibility: result.visibility }) : item),
     })) }) : current);
     setRefreshMessage(`${result.promptId}@${result.version} 已${result.visibility === "visible" ? "恢复显示" : result.visibility === "hidden" ? "隐藏" : "归档"}`);
+    if (result.visibility !== "visible" && selectedFamilyId === result.promptId && selectedVersionId === result.version) {
+      const remaining = family.versions.filter((item) => item.version !== result.version && versionIsVisible(item));
+      setSelectedVersionId(remaining[remaining.length - 1]?.version ?? null);
+    }
   }
 }
 
@@ -974,10 +1005,6 @@ function chooseFamilyCover(family: FamilyIndex) {
   return runs.length ? runs[runs.length - 1].contactSheet : null;
 }
 
-function isViewId(value: string): value is ViewId {
-  return ["families", "tree", "compare", "intake", "resources", "drafts", "diagnostics"].includes(value);
-}
-
 function previewFamilyWorkspace(): FamilyWorkspaceSummary {
   return {
     workspaceId: "FAMILY-WORKSPACE-MP-ECOM-DRESSES-001",
@@ -996,6 +1023,8 @@ function previewFamilyWorkspace(): FamilyWorkspaceSummary {
 
 function getViewHeading(view: ViewId, family: FamilyIndex | null, workspace: FamilyWorkspaceSummary | null = null) {
   switch (view) {
+    case "experiments":
+      return { eyebrow: "测试 · 讨论 · 保留成果", title: "试验工作台", description: "持续改稿和测试，满意时保留完整的一轮。" };
     case "families":
       return { eyebrow: "P4 浏览与辨认", title: "Prompt 家族", description: "从封面、状态和标签快速找到要继续演进的家族。" };
     case "tree":

@@ -821,7 +821,7 @@ function Test-LocalUiState {
     }
     Test-DateTimeValue -Value ([string]$Document.updated_at) -Context "$Path updated_at"
     Add-Check
-    if (@('families', 'tree', 'detail', 'resources', 'compare', 'intake', 'drafts', 'diagnostics') -notcontains [string]$Document.navigation.last_view) {
+    if (@('experiments', 'families', 'tree', 'detail', 'resources', 'compare', 'intake', 'drafts', 'diagnostics') -notcontains [string]$Document.navigation.last_view) {
         Add-ContractError "Invalid last_view in local UI state: $Path"
     }
     Add-Check

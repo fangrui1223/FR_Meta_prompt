@@ -2,6 +2,9 @@
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 
 fn main() {
+    if let Some(code) = yuancipu_desktop_lib::run_experiment_cli(&std::env::args_os().collect::<Vec<_>>()) {
+        std::process::exit(code);
+    }
     if let Some(code) =
         yuancipu_desktop_lib::run_resource_iteration_cli(&std::env::args_os().collect::<Vec<_>>())
     {

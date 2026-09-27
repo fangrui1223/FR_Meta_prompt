@@ -18,6 +18,7 @@ type Props = {
   onPromptLanguageChange: (language: "zh-CN" | "en-US") => void;
   onOpenDetails: (runId: string | null) => void;
   onEditManagement: () => void;
+  onContinueExperiment?: () => void;
   onSetRepresentative: (runId: string | null) => Promise<void>;
   onSetFamilyCover: (runId: string | null) => Promise<void>;
   onSetVisibility: (visibility: "visible" | "hidden" | "archived") => Promise<void>;
@@ -28,7 +29,7 @@ type Props = {
 type ThumbnailData = { dataUrl: string };
 type VersionContent = { stableReference: string; body: string };
 
-export function VersionQuickView({ family, version, repositoryPath, isTauri, promptLanguage, onPromptLanguageChange, onOpenDetails, onEditManagement, onSetRepresentative, onSetFamilyCover, onSetVisibility, onRecommendationApplied, onPublicationApplied }: Props) {
+export function VersionQuickView({ family, version, repositoryPath, isTauri, promptLanguage, onPromptLanguageChange, onOpenDetails, onEditManagement, onContinueExperiment, onSetRepresentative, onSetFamilyCover, onSetVisibility, onRecommendationApplied, onPublicationApplied }: Props) {
   const defaultRun = useMemo(() => chooseDefaultRun(version), [version]);
   const [runId, setRunId] = useState<string | null>(defaultRun?.runId ?? null);
   const [preview, setPreview] = useState<string | null>(null);
@@ -146,7 +147,7 @@ export function VersionQuickView({ family, version, repositoryPath, isTauri, pro
     <aside className="version-quick-view" aria-label={`${version.version} 版本速览`}>
       <div className="quick-head">
         <div><p>{version.contentType === "skill" ? "SKILL 版本" : "PROMPT 版本"}</p><h2>{version.version}</h2></div>
-        <span className={version.status === "released" ? "released" : "draft"}>{statusLabel}</span>
+        <span className={version.status === "released" ? "released" : "draft"}>{version.experimentId ? "已保留 · " : ""}{statusLabel}</span>
       </div>
       <p className="quick-title">{version.displayName ?? version.titleZhCn ?? version.changeSummary ?? "尚未填写版本名称"}</p>
 
@@ -168,7 +169,7 @@ export function VersionQuickView({ family, version, repositoryPath, isTauri, pro
         <div><dt>父版本</dt><dd>{version.parentVersion ?? "首版"}</dd></div>
         <div><dt>创建</dt><dd>{version.createdAt}</dd></div>
         <div><dt>Case</dt><dd>{selectedRun?.caseReference ?? "暂无 Run"}</dd></div>
-        <div><dt>满意度</dt><dd>{version.satisfactionGrade ?? "未评级"}</dd></div>
+        <div><dt>{version.experimentId ? "本稿独立评级" : "满意度"}</dt><dd>{version.satisfactionGrade ?? "未评级"}</dd></div>
       </dl>
 
       <section className="iteration-summary" aria-label="版本迭代总结">
@@ -177,7 +178,7 @@ export function VersionQuickView({ family, version, repositoryPath, isTauri, pro
         {summary?.solvedIssues?.length ? <ul>{summary.solvedIssues.slice(0, 3).map((issue) => <li key={issue}>{issue}</li>)}</ul> : <small>尚未记录已解决的问题</small>}
       </section>
 
-      <div className="quick-primary-actions"><Button appearance="primary" icon={<OpenRegular />} aria-label="查看完整详情" onClick={() => onOpenDetails(selectedRun?.runId ?? null)}>查看完整详情</Button><Button icon={<EditRegular />} aria-label="编辑管理信息" onClick={onEditManagement}>编辑管理信息</Button><Button className="codex-task-action" appearance="subtle" onClick={() => setTaskOpen(true)}>生成 Codex 任务</Button></div>
+      <div className="quick-primary-actions">{onContinueExperiment && <Button appearance="primary" icon={<EditRegular />} aria-label="继续优化" onClick={onContinueExperiment}>继续优化</Button>}<Button icon={<OpenRegular />} aria-label="查看完整详情" onClick={() => onOpenDetails(selectedRun?.runId ?? null)}>查看完整详情</Button><Button icon={<EditRegular />} aria-label="编辑管理信息" onClick={onEditManagement}>编辑管理信息</Button><Button className="codex-task-action" appearance="subtle" onClick={() => setTaskOpen(true)}>生成 Codex 任务</Button></div>
       <div className="quick-copy" aria-label="复制版本内容">
         {version.contentType === "skill" ? <>
           <Button icon={<CopyRegular />} aria-label="复制 Skill 正文" onClick={() => copyContent("skill", " Skill 正文")}>复制 Skill 正文</Button>

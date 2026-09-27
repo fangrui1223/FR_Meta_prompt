@@ -260,6 +260,58 @@ if ($null -ne $registry) {
         if ($runJson.run_id -ne $run.run_id) {
             Add-ValidationError "Run identity mismatch in $($run.path)/run.json"
         }
+        if ($runJson.execution_reference) {
+            $artifact = $runJson.execution_artifact
+            Add-Check
+            if ($runJson.execution_reference -notmatch '^EXP-[A-Za-z0-9-]+@REV-[A-Za-z0-9-]+$' -or
+                $artifact.reference -ne $runJson.execution_reference -or
+                $artifact.reference -ne "$($artifact.experiment_id)@$($artifact.revision_id)" -or
+                $run.execution_reference -ne $runJson.execution_reference) {
+                Add-ValidationError "Invalid execution snapshot identity: $($run.run_id)"
+            }
+            $expectedArtifactPath = "evaluations/experiments/$($artifact.experiment_id)/revisions/$($artifact.revision_id)"
+            Add-Check
+            if ($artifact.path -ne $expectedArtifactPath -or $artifact.path -match '(^|/)\.\.(/|$)') {
+                Add-ValidationError "Invalid execution snapshot path: $($run.run_id)"
+            }
+            else {
+                foreach ($language in @('zh-CN','en-US')) {
+                    $filename = "prompt.$language.md"
+                    Add-Check
+                    if ($artifact.files.$language -ne $filename -or !$artifact.content_hashes.$filename) {
+                        Add-ValidationError "Execution snapshot language/hash missing: $($run.run_id) $language"
+                    }
+                    else { Test-FileHash -Path (Resolve-RepositoryPath "$expectedArtifactPath/$filename") -Expected $artifact.content_hashes.$filename }
+                }
+                if ($artifact.resource_snapshot) {
+                    Add-Check
+                    if ($artifact.resource_snapshot -ne 'resource-snapshot.json') {
+                        Add-ValidationError "Invalid resource snapshot filename: $($run.run_id)"
+                    }
+                    else { $null = Read-JsonFile -Path (Resolve-RepositoryPath "$expectedArtifactPath/resource-snapshot.json") }
+                }
+            }
+            Add-Check
+            if ($runJson.primary_prompt_reference -ne $run.primary_prompt_reference -or
+                $runJson.primary_prompt_reference -notmatch '^([^@#]+)@([0-9]+\.[0-9]+\.[0-9]+)#(zh-CN|en-US)$') {
+                Add-ValidationError "Invalid primary prompt association: $($run.run_id)"
+            }
+            else {
+                $primaryId = $matches[1]; $primaryVersion = $matches[2]; $primaryLanguage = $matches[3]
+                $primaryFamily = @($registry.prompt_families | Where-Object {$_.prompt_id -eq $primaryId})
+                $primaryEntry = @($primaryFamily.versions | Where-Object {$_.version -eq $primaryVersion})
+                Add-Check
+                if ($primaryEntry.Count -ne 1) { Add-ValidationError "Unregistered primary prompt: $($run.run_id)" }
+                elseif ($runJson.prompt_reference) {
+                    Add-Check
+                    if ($runJson.prompt_reference -ne $runJson.primary_prompt_reference) { Add-ValidationError "Tested prompt differs from retained primary: $($run.run_id)" }
+                    else { Test-FileHash -Path (Resolve-RepositoryPath "$($primaryEntry[0].path)/prompt.$primaryLanguage.md") -Expected $artifact.content_hashes."prompt.$primaryLanguage.md" }
+                }
+            }
+            $archiveEntry = @($registry.experiments | Where-Object {$_.experiment_id -eq $artifact.experiment_id})
+            Add-Check
+            if ($archiveEntry.Count -ne 1) { Add-ValidationError "Unregistered retained experiment: $($run.run_id)" }
+        }
         if ($runJson.reference_evidence_status -eq 'linked') {
             Add-Check
             if (-not ($registeredCaseReferences -contains $runJson.case_reference)) {
@@ -274,6 +326,29 @@ if ($null -ne $registry) {
             $entry = $runJson.shot_results.$shot
             $imagePath = Join-Path $runPath ($entry.image -replace '/', '\')
             Test-FileHash -Path $imagePath -Expected ("sha256:" + $entry.sha256)
+        }
+    }
+
+    foreach ($experiment in @($registry.experiments)) {
+        if ($null -eq $experiment) { continue }
+        Add-Check
+        if ($experiment.experiment_id -notmatch '^EXP-[A-Za-z0-9-]+$' -or $experiment.path -ne "evaluations/experiments/$($experiment.experiment_id)") {
+            Add-ValidationError "Invalid retained experiment identity/path: $($experiment.experiment_id)"
+            continue
+        }
+        $archive = Read-JsonFile -Path (Resolve-RepositoryPath "$($experiment.path)/index.json")
+        if ($null -eq $archive) { continue }
+        Add-Check
+        if ($archive.experiment_id -ne $experiment.experiment_id -or $archive.primary_prompt_reference -ne $experiment.primary_prompt_reference) {
+            Add-ValidationError "Retained experiment index mismatch: $($experiment.experiment_id)"
+        }
+        foreach ($batch in @($archive.batches)) {
+            foreach ($runId in @($batch.run_ids)) {
+                Add-Check
+                if (!$runDocuments.ContainsKey($runId) -or $runDocuments[$runId].execution_reference -ne $batch.execution_reference) {
+                    Add-ValidationError "Retained batch Run source mismatch: $($experiment.experiment_id) $runId"
+                }
+            }
         }
     }
 

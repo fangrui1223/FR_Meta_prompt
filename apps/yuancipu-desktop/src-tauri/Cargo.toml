@@ -1,6 +1,6 @@
 [package]
 name = "yuancipu-desktop"
-version = "0.1.0"
+version = "0.2.0"
 description = "元词谱：本地优先的 Prompt 与 Skill 版本演进工作台"
 authors = ["FR AI"]
 edition = "2024"

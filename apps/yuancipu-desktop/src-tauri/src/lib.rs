@@ -8,6 +8,11 @@ mod details;
 mod diagnostics;
 mod draft_editor;
 mod error;
+mod experiments;
+mod experiments_ai;
+mod experiment_archive;
+mod experiment_cli;
+pub use experiment_cli::run as run_experiment_cli;
 mod family_workspace;
 mod indexer;
 mod intake;
@@ -30,6 +35,9 @@ mod thumbnail;
 mod watcher;
 
 use batch_planner::{export_batch_meta_prompt, list_batch_fit_cards};
+use experiments::experiment_command;
+use experiments_ai::experiment_ai_command;
+use experiment_archive::experiment_archive_command;
 use codex_task::{build_codex_task, list_version_comparisons};
 use resource_create::{create_current_resource, update_current_resource_images};
 use resource_current::{get_current_resource_usage, set_current_resource_archived, list_current_resources, read_current_resource, save_current_resource, undo_current_resource};
@@ -40,7 +48,7 @@ use comparison_control::assess_comparison_controls;
 use comparison_draft::{load_comparison_draft, save_comparison_draft};
 use comparison_record::{list_formal_comparisons, read_formal_comparison, save_formal_comparison};
 use content::{read_skill_package_index, read_version_content};
-use details::{read_run_shot_prompt, read_version_run_detail};
+use details::{read_run_execution_prompt, read_run_shot_prompt, read_version_run_detail};
 use diagnostics::{run_environment_diagnostics, run_repository_diagnostics};
 use draft_editor::{
     list_prompt_draft_recoveries, read_prompt_draft, read_prompt_draft_recovery, save_prompt_draft,
@@ -99,6 +107,9 @@ pub fn run() {
         .manage(RepositoryWatcherState::default())
         .invoke_handler(tauri::generate_handler![
             health_check,
+            experiment_command,
+            experiment_ai_command,
+            experiment_archive_command,
             get_resource_card_standard,
             create_current_resource,
             update_current_resource_images,
@@ -129,6 +140,7 @@ pub fn run() {
             read_version_content,
             read_skill_package_index,
             read_version_run_detail,
+            read_run_execution_prompt,
             read_run_shot_prompt,
             read_modular_package_summary,
             read_modular_module,

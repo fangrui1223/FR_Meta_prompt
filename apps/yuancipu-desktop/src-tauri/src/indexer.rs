@@ -1,5 +1,5 @@
 use crate::error::CommandError;
-use crate::repository::{RepositorySummary, validate_repository_path};
+use crate::repository::{validate_repository_path, RepositorySummary};
 use serde::{Deserialize, Serialize};
 use serde_json::Value;
 use std::{
@@ -50,6 +50,7 @@ pub struct FamilyIndex {
 pub struct VersionIndex {
     pub prompt_id: String,
     pub version: String,
+    pub experiment_id: Option<String>,
     pub status: String,
     pub created_at: String,
     pub parent_version: Option<String>,
@@ -94,9 +95,23 @@ pub struct RunIndex {
     pub status: String,
     #[serde(alias = "run_mode")]
     pub run_mode: String,
-    #[serde(alias = "prompt_reference")]
+    #[serde(
+        default,
+        alias = "prompt_reference",
+        deserialize_with = "nullable_string"
+    )]
     pub prompt_reference: String,
-    #[serde(alias = "case_reference")]
+    #[serde(default, alias = "primary_prompt_reference")]
+    pub primary_prompt_reference: Option<String>,
+    #[serde(default, alias = "execution_reference")]
+    pub execution_reference: Option<String>,
+    #[serde(default, alias = "execution_artifact")]
+    pub execution_artifact: Option<Value>,
+    #[serde(
+        default,
+        alias = "case_reference",
+        deserialize_with = "nullable_string"
+    )]
     pub case_reference: String,
     #[serde(default, alias = "generated_shots")]
     pub generated_shots: Vec<String>,
@@ -105,6 +120,10 @@ pub struct RunIndex {
     #[serde(alias = "contact_sheet")]
     pub contact_sheet: Option<String>,
     pub path: String,
+}
+
+fn nullable_string<'de, D: serde::Deserializer<'de>>(deserializer: D) -> Result<String, D::Error> {
+    Ok(Option::<String>::deserialize(deserializer)?.unwrap_or_default())
 }
 
 #[derive(Debug, Serialize)]
@@ -221,7 +240,14 @@ fn build_repository_index_path(path: &Path) -> Result<RepositoryIndex, String> {
     let mut diagnostics = Vec::new();
     let mut runs_by_version: HashMap<(String, String), Vec<RunIndex>> = HashMap::new();
     for run in &registry.evaluation_runs {
-        if let Some((prompt_id, version)) = parse_prompt_reference(&run.prompt_reference) {
+        // Primary reference groups a retained round; it is never substituted for
+        // the actual tested prompt reference exposed to callers.
+        let association = if run.prompt_reference.is_empty() && run.execution_reference.is_some() {
+            run.primary_prompt_reference.as_deref().unwrap_or("")
+        } else {
+            &run.prompt_reference
+        };
+        if let Some((prompt_id, version)) = parse_prompt_reference(association) {
             runs_by_version
                 .entry((prompt_id.to_string(), version.to_string()))
                 .or_default()
@@ -399,6 +425,7 @@ fn build_repository_index_path(path: &Path) -> Result<RepositoryIndex, String> {
             versions.push(VersionIndex {
                 prompt_id: family.prompt_id.clone(),
                 version: registered.version.clone(),
+                experiment_id: optional_string_at(&manifest, "experiment_id"),
                 status: string_at(&manifest, "status")
                     .unwrap_or(&registered.status)
                     .to_string(),
@@ -517,6 +544,7 @@ fn fallback_version(
     VersionIndex {
         prompt_id: prompt_id.into(),
         version: registered.version,
+        experiment_id: None,
         status: registered.status,
         created_at: registered.created_at,
         parent_version: None,
@@ -703,19 +731,15 @@ mod tests {
                 .sum::<usize>(),
             index.repository.run_count
         );
-        assert!(
-            index
-                .families
-                .iter()
-                .all(|family| !family.versions.is_empty())
-        );
-        assert!(
-            index
-                .families
-                .iter()
-                .flat_map(|family| &family.versions)
-                .all(|version| version.content_complete)
-        );
+        assert!(index
+            .families
+            .iter()
+            .all(|family| !family.versions.is_empty()));
+        assert!(index
+            .families
+            .iter()
+            .flat_map(|family| &family.versions)
+            .all(|version| version.content_complete));
     }
 
     #[test]
