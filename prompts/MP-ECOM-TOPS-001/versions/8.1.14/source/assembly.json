@@ -1,0 +1,113 @@
+{
+  "architecture": "fusion_current_v1",
+  "builder": "yuancipu::composition::build_composition",
+  "canonical_authorization": {
+    "scope": "User-authorized current-resource fusion draft",
+    "state": "approved"
+  },
+  "composition_id": "CMP-COMPLETE-POSE-PILOT-20260918",
+  "header": {
+    "en-US": "# MP-ECOM-TOPS-001@8.1.14#en-US\n\nLifecycle: draft\nBATCH_VARIATION_CODE: V01\nFIT_REFERENCE: FIT-CARD-0003#revision-2\nCOMPOSITION: CMP-COMPLETE-POSE-PILOT-20260918\n\n",
+    "zh-CN": "# MP-ECOM-TOPS-001@8.1.14#zh-CN\n\nLifecycle: draft\nBATCH_VARIATION_CODE: V01\nFIT_REFERENCE: FIT-CARD-0003#revision-2\nCOMPOSITION: CMP-COMPLETE-POSE-PILOT-20260918\n\n"
+  },
+  "modular_state": "canonical",
+  "module_sources": {
+    "10-task-and-input.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/10-task-and-input.md",
+      "kind": "rule_template"
+    },
+    "20-decision-workflow.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/20-decision-workflow.md",
+      "kind": "rule_template"
+    },
+    "30-product-structure.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/30-product-structure.md",
+      "kind": "rule_template"
+    },
+    "35-batch-facts.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/35-batch-facts.md",
+      "kind": "rule_template"
+    },
+    "38-fit-resolution.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/38-fit-resolution.md",
+      "kind": "rule_template"
+    },
+    "40-shot-and-rotation.md": {
+      "editable": false,
+      "kind": "current_resource_generated"
+    },
+    "50-action-compatibility.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/50-action-compatibility.md",
+      "kind": "rule_template"
+    },
+    "60-action-cards.md": {
+      "editable": false,
+      "kind": "current_resource_generated"
+    },
+    "70-camera-and-realism.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/70-camera-and-realism.md",
+      "kind": "rule_template"
+    },
+    "80-output-contract.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/80-output-contract.md",
+      "kind": "rule_template"
+    },
+    "90-self-check.md": {
+      "editable": false,
+      "editable_source": "source/rules/{language}/90-self-check.md",
+      "kind": "rule_template"
+    }
+  },
+  "ordered_modules": {
+    "en-US": [
+      "source/modules/en-US/10-task-and-input.md",
+      "source/modules/en-US/20-decision-workflow.md",
+      "source/modules/en-US/30-product-structure.md",
+      "source/modules/en-US/35-batch-facts.md",
+      "source/modules/en-US/38-fit-resolution.md",
+      "source/modules/en-US/40-shot-and-rotation.md",
+      "source/modules/en-US/50-action-compatibility.md",
+      "source/modules/en-US/60-action-cards.md",
+      "source/modules/en-US/70-camera-and-realism.md",
+      "source/modules/en-US/80-output-contract.md",
+      "source/modules/en-US/90-self-check.md"
+    ],
+    "zh-CN": [
+      "source/modules/zh-CN/10-task-and-input.md",
+      "source/modules/zh-CN/20-decision-workflow.md",
+      "source/modules/zh-CN/30-product-structure.md",
+      "source/modules/zh-CN/35-batch-facts.md",
+      "source/modules/zh-CN/38-fit-resolution.md",
+      "source/modules/zh-CN/40-shot-and-rotation.md",
+      "source/modules/zh-CN/50-action-compatibility.md",
+      "source/modules/zh-CN/60-action-cards.md",
+      "source/modules/zh-CN/70-camera-and-realism.md",
+      "source/modules/zh-CN/80-output-contract.md",
+      "source/modules/zh-CN/90-self-check.md"
+    ]
+  },
+  "output_policy": {
+    "emit_aspect_ratio": false,
+    "emit_fixed_orientation": false,
+    "emit_pixel_dimensions": false,
+    "emit_resolution": false
+  },
+  "parent_version": "8.0.0",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "resource_type": "prompt_source_package",
+  "rule_revision": null,
+  "schema_version": 4,
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "version": "8.1.14"
+}

@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The right elbow below shoulder height, right hair contact and nearly parallel legs are visible. Complete left-leg support, grounded feet and a light fingertip technique. Fix a small hidden rightward head turn and forward-right gaze without assuming a completed hair-moving phase. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右肘低于肩、手触右侧发丝及近乎平行双腿可见；补全左腿主承重、双脚落地与轻触指法。隐藏头部微向右转、视线向前右；不推断已经完成移发阶段。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and maintain only light fingertip contact without gripping the hair. Relax the left wrist, fingers, shoulders and neck, keeping the right elbow from rising excessively.",
+      "zh-CN": "左腿支撑，右手只维持轻触，指腹不抓紧发束；左腕指和肩颈自然放松，右肘不过分抬高。"
+    },
+    "expression": {
+      "en-US": "Use a quiet relaxed face with softly closed lips, oriented away from the camera without turning back to display the expression.",
+      "zh-CN": "保持自然放松、双唇轻合的安静表情；面部朝向画外，不为展示表情回望镜头。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair gather at the right neck-shoulder with light fingertip contact and some ends falling inside the right upper arm, without large movement or prescribed front-shoulder distribution or further hair transfer.",
+      "zh-CN": "发丝聚在右侧颈肩，局部被右指腹轻触，部分发尾垂在右上臂内侧；不大幅扬动，不指定肩前发量或额外移发。"
+    },
+    "head_gaze": {
+      "en-US": "Keep the head facing away with only a slight rightward turn accompanying the hair contact, natural chin and level forward-right gaze, without looking back.",
+      "zh-CN": "头保持背向，仅向人物右侧微转以配合颈肩触发丝；下巴自然，视线平视前右方画外，不回望镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Keep the right elbow below the shoulder and outward, lifting the forearm. Lightly touch right neck-shoulder hair with index and middle fingertips, other fingers softly separated and palm partly open, without bearing the whole bundle’s weight. Lower the left hand lightly against the outer thigh.",
+      "zh-CN": "右肘低于肩并向侧面打开，右前臂抬起；食指与中指指腹轻触右侧颈肩发丝，其他手指微分开、掌心半开，不承担整束头发重量。左臂下垂、左手轻贴大腿外侧。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair at the right side of the neck and shoulder, the right hand, and the raised forearm may obscure parts of the right back neckline, right shoulder line, or right sleeve. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右侧颈肩发丝、右手及抬起的前臂可能遮挡后领右侧、右肩线或右袖局部。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "back",
+    "physical_requirements": {
+      "en-US": "The pose requires stable footing and room for the right elbow to extend outward and the right forearm to rise. Hair near the right side of the neck and shoulder must be reachable by the right hand. No leaning support, pockets, or handheld prop is required. If no reachable strands are available, select another card instead of removing the hand-to-hair contact.",
+      "zh-CN": "需要可稳定站立的地面及容纳右肘外展、右前臂抬起的空间；右侧颈肩附近须有右手能够触及的发丝。无需倚靠支撑、口袋或手持道具；若没有可触及的发丝，应换卡，不能删除触发丝的接触关系。"
+    },
+    "pose_summary": {
+      "en-US": "Stand nearly back-facing with the right hand lightly touching hair at the right neck-shoulder and the left arm hanging, weight settled through the left leg.",
+      "zh-CN": "近正背站立，右手轻触右侧颈肩发丝、左臂垂落，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep ribcage and pelvis nearly back-facing over steady left-leg support, letting the right shoulder open gently with the bent arm without a waist twist.",
+      "zh-CN": "胸廓和骨盆近正背，左腿稳定承托，右肩随屈肘轻打开；保持自然直立，不为触发丝扭腰。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0040",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:cb64bfcb30ffbd8da80e4e91cf5ef59da9f9a209692b5e97f08132b864aff239",
+  "origin_reference": "ACT-POSE-0040@1.1.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 3,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0040"
+  ],
+  "title": {
+    "en-US": "Back view with the right hand touching hair",
+    "zh-CN": "背向右手触碰发丝"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

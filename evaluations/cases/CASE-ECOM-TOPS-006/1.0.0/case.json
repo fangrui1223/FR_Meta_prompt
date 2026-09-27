@@ -1,0 +1,96 @@
+{
+    "schema_version":  2,
+    "case_id":  "CASE-ECOM-TOPS-006",
+    "version":  "1.0.0",
+    "status":  "released",
+    "title":  "Reference case for MP-ECOM-TOPS-001",
+    "created_at":  "2026-09-14",
+    "prompt_family":  "MP-ECOM-TOPS-001",
+    "domain":  "ecom",
+    "subject":  "tops",
+    "reference_signature_version":  2,
+    "reference_signature":  "5b974ae6a1b3b58665f736d694b75eaacd85170cb34f55f4ca4c7bb834cdc96c",
+    "required_reference_roles":  [
+                                     "identity",
+                                     "product",
+                                     "style",
+                                     "styling"
+                                 ],
+    "reference_roles":  {
+                            "identity":  [
+                                             {
+                                                 "sequence":  1,
+                                                 "path":  "references/identity/0001-____26_.jpg",
+                                                 "file_name":  "0001-____26_.jpg",
+                                                 "width":  1792,
+                                                 "height":  2400,
+                                                 "bytes":  2490947,
+                                                 "sha256":  "1c0ebce64288939ac5fb67622aacd6588f7708800105f901b79cc3930c952d22"
+                                             }
+                                         ],
+                            "product":  [
+                                            {
+                                                "sequence":  1,
+                                                "path":  "references/product/0001-02-product.jpg",
+                                                "file_name":  "0001-02-product.jpg",
+                                                "width":  5424,
+                                                "height":  3000,
+                                                "bytes":  4772814,
+                                                "sha256":  "9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9"
+                                            }
+                                        ],
+                            "style":  [
+                                          {
+                                              "sequence":  1,
+                                              "path":  "references/style/0001-_____20260825101900_108_58.jpg",
+                                              "file_name":  "0001-_____20260825101900_108_58.jpg",
+                                              "width":  1500,
+                                              "height":  2000,
+                                              "bytes":  275912,
+                                              "sha256":  "143a4257455f7f60a55124935c11597827b21d99eb638b6b3309b05c34bb4d37"
+                                          }
+                                      ],
+                            "styling":  [
+                                            {
+                                                "sequence":  1,
+                                                "path":  "references/styling/0001-03-styling.jpg",
+                                                "file_name":  "0001-03-styling.jpg",
+                                                "width":  1792,
+                                                "height":  1344,
+                                                "bytes":  1303224,
+                                                "sha256":  "4dacc8044a0e057ae0b97a3295362c0f5777621c2611a4e406508cd86c342cc9"
+                                            }
+                                        ]
+                        },
+    "reference_board":  "reference-board.jpg",
+    "source_references":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260914-18d51adeb0d5b0b4\\references",
+    "notes":  "Imported from a unified inbox package; original source files were copied and not deleted.",
+    "content_hashes":  {
+                           "references/identity/0001-____26_.jpg":  "sha256:1c0ebce64288939ac5fb67622aacd6588f7708800105f901b79cc3930c952d22",
+                           "references/product/0001-02-product.jpg":  "sha256:9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9",
+                           "references/style/0001-_____20260825101900_108_58.jpg":  "sha256:143a4257455f7f60a55124935c11597827b21d99eb638b6b3309b05c34bb4d37",
+                           "references/styling/0001-03-styling.jpg":  "sha256:4dacc8044a0e057ae0b97a3295362c0f5777621c2611a4e406508cd86c342cc9"
+                       },
+    "reference_role_definitions":  {
+                                       "identity":  {
+                                                        "display_name":  "人物身份",
+                                                        "description":  "",
+                                                        "required":  true
+                                                    },
+                                       "product":  {
+                                                       "display_name":  "商品",
+                                                       "description":  "",
+                                                       "required":  true
+                                                   },
+                                       "style":  {
+                                                     "display_name":  "摄影风格",
+                                                     "description":  "",
+                                                     "required":  true
+                                                 },
+                                       "styling":  {
+                                                       "display_name":  "造型",
+                                                       "description":  "",
+                                                       "required":  true
+                                                   }
+                                   }
+}

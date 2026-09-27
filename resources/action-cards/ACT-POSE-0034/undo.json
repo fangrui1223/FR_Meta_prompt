@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The face is not shown, so the expression is unknown.",
+        "zh-CN": "面部未显示，表情未知。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally, shifting slightly toward the right with the head and resting near the nape and shoulders, partly covering the upper edge of the back neckline. No clear wind-driven movement is visible, and neither hand touches the hair.",
+        "zh-CN": "发丝自然下垂，随头部略偏向右侧，贴近后颈和肩部，局部覆盖后领上缘；无明显飘动，双手均不触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns slightly toward the subject's right relative to the torso, without looking back toward the camera. The eyes are not visible and the exact gaze target is unknown. No precise turn or pitch angle is specified.",
+        "zh-CN": "头部相对躯干略向人物右侧转，保持不回望镜头的朝向。眼睛不可见，具体视线落点未知；不指定精确转角或俯仰幅度。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's left hand rests against the clothing at the left rear waist/hip, with the left elbow bent outward; the fingertips and exact contact are partly obscured. The right arm relaxes low along the right side, and the bag partly hides the right hand, so any assisting grip is unconfirmed. A strap supports the bag on the right shoulder and descends along the right back, with the bag beside the right hip and thigh. No unseen leg or foot action is specified.",
+        "zh-CN": "人物左手停在左后侧腰胯衣料处，左肘弯曲并向外伸出，指尖及具体接触方式局部遮挡。右臂沿身体右侧低位放松，右手局部被包袋遮住，是否辅助持握不可确认。包袋由右肩肩带承托，肩带沿右后背下垂，包体位于右侧髋部至大腿旁；不指定不可见腿脚动作。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "The strap crosses the right rear shoulder and right side of the back, and the bag may obscure the right hem and hip area. The left hand and bent forearm may obscure clothing at the left waist/hip, while falling hair may cover the upper edge of the back neckline. Assess these risks against the current product and camera view. If essential details must be shown and the obstruction cannot be avoided while preserving the pose and fixed outfit, select another card; do not eliminate the obstruction by removing the shoulder-carry relationship or replacing the bag.",
+        "zh-CN": "肩带经过右后肩和右侧后背，包体可能遮住右侧下摆及髋部附近；左手和弯曲前臂可能遮住左侧腰胯衣料，垂落发丝可能遮住后领上缘。结合当前商品与机位判断；若关键结构必须清楚展示而这些遮挡无法在保留动作及固定搭配时避开，应换卡，不通过删除肩背关系或替换包袋消除遮挡。"
+      },
+      "orientation": "back",
+      "physical_requirements": {
+        "en-US": "The pose requires stable footing, room for the left elbow to extend outward and space for the bag to hang naturally; no external leaning support is required. The rear waist/hip hand placement does not require a functional pocket. A bag consistent with the fixed outfit must be supportable by a strap on the right shoulder; select another card if this carrying condition is unavailable. Any assisting right-hand grip is unknown, so no specific grip is added.",
+        "zh-CN": "需要稳定站立面、左肘外展空间及包体自然悬垂空间，无需外部倚靠支撑。后腰胯落手不以真实口袋为必要条件。必须有符合固定搭配、可由右肩肩带承托的包袋；缺少该肩背条件时换卡。右手是否辅助持握未知，不增设具体握法。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly square to the rear view, with slight shoulder asymmetry and a small lateral offset between the upper body and hips. Maintain the stationary pose with the left elbow extended outward and the right arm low. The supporting leg and weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "躯干近正背，肩线略有错位，上身与胯部有轻微侧向偏移。保持左肘外展、右臂低垂的静态姿势；无法确认具体支撑腿或左右腿承重分配。"
+      },
+      "visible_extent": {
+        "en-US": "The crown, nape, shoulders, back, both arms and portions of the thighs are visible, with the frame cutting through the thighs. Knees, lower legs and feet are not shown. The bag partly obscures the right hand and right hip/thigh area.",
+        "zh-CN": "头顶、后颈、肩背、双臂及部分大腿可见，画面在大腿处裁切；膝盖、小腿和双脚未显示。右手与右侧髋腿区域局部被包袋遮挡。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0034",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:6d360088c85dd665df0d37c58d208879d8229eccacb6a8f749f14138b3ce523b",
+    "origin_reference": "ACT-POSE-0034@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0034"
+    ],
+    "title": {
+      "en-US": "Back view with left hand at rear waist/hip and bag on right shoulder",
+      "zh-CN": "背向左手扶后腰胯、右肩背包"
+    },
+    "unknowns": [
+      "膝盖以下未显示，具体支撑腿及承重分配不可确认。 / The knees and everything below them are not shown; the supporting leg and weight distribution are unconfirmed.",
+      "眼睛和面部不可见，具体视线落点与表情未知；头部精确转角及俯仰幅度未确定。 / The eyes and face are not visible, so the exact gaze target and expression are unknown; precise head turn and pitch angles are undetermined.",
+      "左手指尖与衣料的接触细节局部遮挡，不能据此推定插袋；右手是否辅助握住包袋不可确认。 / Details of the left fingertips contacting the clothing are partly obscured and do not establish pocket insertion; whether the right hand assists in gripping the bag is unconfirmed."
+    ],
+    "update_summary": "完成格式2双语结构化，依据原图明确左手后腰胯落手、右肩背包及大腿处裁切；纠正旧文移除包袋和头发完全让出后背的要求，保留实际肩背关系与遮挡风险，不推断腿部承重。 / Completed bilingual format-2 structuring, identifying the left hand at the rear waist/hip, right-shoulder bag and thigh-level crop from the reference. Corrected the legacy requirements to remove the bag and fully clear the back of hair, retaining the actual shoulder-carry relationship and occlusion risks without inferring leg loading."
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:cffb6e9060e62690dd5063fc7653992acbf364e05eaa1767a1cf3ea9bd06fd41",
+  "target_revision": 2
+}

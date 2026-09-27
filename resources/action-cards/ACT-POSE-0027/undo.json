@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and focused, with naturally closed lips and no evident smile.",
+        "zh-CN": "神情平静、专注，嘴唇自然闭合，无明显笑意。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair visibly streams and fans out behind the direction of travel, toward image right, while some strands remain draped beside the neck and behind the shoulders. Neither hand touches the hair.",
+        "zh-CN": "发丝明显向行进后方、即画面右侧飘扬散开，部分发束仍垂落在颈侧与肩后；双手均不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces approximately the same direction as the torso, toward image left, and remains nearly level without a pronounced upward, downward, or sideways tilt. The gaze is directed ahead along the direction of travel, away from the camera.",
+        "zh-CN": "头部与躯干大致同向，朝画面左侧，保持接近水平，无明显俯仰或侧倾。视线投向行进方向前方，不看镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The near-camera arm swings low behind the body, with its hand below the hip and close to the outside of the garment; the far-camera arm swings low in front. Both elbows are slightly bent, the fingers are relaxed, and both hands are empty, outside pockets, and away from the hair. The leading lower leg extends downward, while the trailing lower leg extends toward the lower right of the image, with the trailing heel raised and toes pointing down. The hem spreading backward obscures the thighs and knees, so the degree of knee flexion cannot be established. Whether the near-camera hand touches the fabric is unclear.",
+        "zh-CN": "近镜侧手臂向身后低位摆动，手在髋部下方、衣物外侧附近；远镜侧手臂向身前低位摆出。双肘轻微弯曲，手指放松，双手空置，未插袋或触发。前方小腿向下伸展，后方小腿向画面右下方伸出，后脚脚跟抬高、脚尖朝下。向后展开的衣摆遮住大腿和膝部，不能确定屈膝程度；近镜侧手是否接触衣料不明确。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The near-camera upper arm may obscure the side and sleeve of the top, and an arm swing may bring a forearm or hand across the hem. Hair beside the neck and behind the shoulders may obscure parts of the neckline, shoulders, and upper back. The profile orientation also limits visibility of front details. Assess these risks against the current product and camera view, and select another card if essential product areas cannot be shown.",
+        "zh-CN": "近镜侧上臂可能遮住上衣侧部和袖部，摆臂时前臂或手可能与下摆重叠；颈侧和肩后的发束可能遮挡领口、肩部及上背局部。侧身朝向也会限制正面细节的可见范围。须结合当前商品与机位判断，若关键商品部位无法展示，应换卡。"
+      },
+      "orientation": "side",
+      "physical_requirements": {
+        "en-US": "The action requires stable walkable ground and unobstructed space for stepping, forward and backward arm swings, and garment movement. It requires no additional leaning support, usable pockets, or handheld prop.",
+        "zh-CN": "需要稳定可行走的地面，以及容纳迈步、前后摆臂和衣摆活动的无障碍移动空间；不需要额外倚靠支撑、可用口袋或持握道具。"
+      },
+      "torso_balance": {
+        "en-US": "The body faces image left in a profile walking pose, with the torso nearly upright and leaning slightly into the direction of travel, and the shoulders relaxed. The image does not establish which leg bears weight or the instantaneous weight distribution.",
+        "zh-CN": "身体朝画面左侧呈侧面行走姿态，躯干接近直立，略向行进方向前倾，肩部自然放松。当前画面不能确认具体承重腿及瞬间重心分配。"
+      },
+      "visible_extent": {
+        "en-US": "The top of the head, torso, both arms and hands, and both lower legs and ankles below the garment hem are visible. The trailing foot is fully visible; the leading foot is partly cropped by the bottom edge. Clothing obscures the thighs and knees. Do not complete limbs beyond the crop or beneath the occlusion.",
+        "zh-CN": "头顶、躯干、双臂、双手及衣摆以下的双侧小腿和踝部可见；后脚完整可见，前脚被画面下缘部分裁切。大腿和膝部被衣物遮挡，不补全裁切外或遮挡下的肢体形态。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": true,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0027",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:02d4465e662b5cd0c0bb2e2add3001dfa509a76ad6abc760aa0aa95c5375acfe",
+    "origin_reference": "ACT-POSE-0027@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0027"
+    ],
+    "title": {
+      "en-US": "Profile walk with opposing arm swing and hair streaming backward",
+      "zh-CN": "侧身行走，双臂前后摆动与发丝后扬"
+    },
+    "unknowns": [
+      "双臂采用近镜侧／远镜侧描述，双腿采用前方／后方描述；解剖左右未可靠确认，不据此镜像。",
+      "前脚部分被裁切，无法确认落地点、确切承重分配或后脚是否完全离地；大腿和膝部被衣物遮挡，屈膝程度未知。",
+      "近镜侧手与衣料距离很近，无法确认是否存在轻微接触。"
+    ],
+    "update_summary": "完成格式2结构化迁移，保留侧身行走、双臂前后摆动、向前视线、平静专注表情及发丝后扬的组合。删除泛化场景偏好、静态发长及绝对清晰度要求；注明前脚裁切，将无法确认的落地、承重和屈膝程度列为未知。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:efab65f91d099bd281b63d16966bebea8f152a2aa857168891a4ed4119e8ae37",
+  "target_revision": 2
+}

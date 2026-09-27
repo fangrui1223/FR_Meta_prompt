@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The left knee in front, backward lean and tilted raised head are visible. Complete right-leg support, a grounded left foot ahead and inward, and light upper-back contact. The crossing is observed and is not replaced by the uncrossed standing default. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "左膝在右腿前、后倚和抬头侧倾可见；补全右腿主承重、左脚前内侧落地与上背轻靠接触。交叠来自可见证据，不套入无交叉的补全站姿。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Share support between the right leg and upper back while the left knee softens naturally. Grip the bag lightly and relax the left wrist, fingers, shoulders, neck and mouth.",
+      "zh-CN": "右腿与上背接触分担重量，左膝自然松弯；提包手保持轻握，左腕指、肩颈和口部放松。"
+    },
+    "expression": {
+      "en-US": "The lips are slightly parted, the mouth corners are relaxed, and the expression is calm without a visible smile.",
+      "zh-CN": "嘴唇微启，嘴角放松，无明显笑意，表情平静。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair fall near both shoulders, with ends spreading loosely outside the right shoulder and some strands resting on its upper-chest edge. Keep both hands clear and add no large wind motion.",
+      "zh-CN": "发束自然落在两肩附近，人物右侧发梢向外松散展开、部分覆在右肩及上胸边缘；双手不触发丝，不新增大幅风动。"
+    },
+    "head_gaze": {
+      "en-US": "The head turns slightly toward the subject's left (image right) relative to the torso, with the chin gently raised and the head tilted toward the subject's right shoulder (image left). The gaze is directed toward a high point outside the upper-right area of the frame.",
+      "zh-CN": "头相对躯干略向人物左侧（画面右侧）转，轻抬下巴，同时向人物右肩（画面左侧）侧倾；视线看向画面右上方的画外高处。"
+    },
+    "limbs_contacts": {
+      "en-US": "Lower the right arm and hold the bag strap beside the right thigh. Let the left arm hang with fingertips lightly against the left thigh garment. Retain the left leg crossed inward in front of the right.",
+      "zh-CN": "右臂低垂，右手在右大腿外侧握包提带；左臂下垂，左手指尖轻贴左大腿衣面。左腿在右腿前侧内收交叠。"
+    },
+    "lower_body": {
+      "en-US": "Ground the right sole under a naturally extended support leg. Cross the left leg in front along the visible line, with a softly bent knee and the left sole lightly grounded ahead and inward. Retain the modest crossing without adding a heel lift or outward extension.",
+      "zh-CN": "右腿自然伸展支撑，右脚全掌着地；左腿沿可见方向交在右腿前，左膝轻弯，左脚在右脚前内侧轻放并全掌触地。保持小幅交叠，不再加抬跟或外伸。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair on the subject's right may obscure the right shoulder, the neckline area and the edge of the upper chest. The lowered arms, bag handles held in the right hand and bag body may obscure garment sides or a longer hem. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "人物右侧发束可能遮挡右肩、领口附近及上胸边缘；下垂的双臂、右手持握的包提带和包体可能遮挡商品侧缘或较长下摆。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Provide a stable vertical surface behind the upper back, adding and fixing it coherently if needed. Require a usable handle or strap on the fixed-outfit bag and space ahead of the legs and outside the right thigh.",
+      "zh-CN": "需要背后稳固竖直面供上背轻靠，可与场景协调补入并固定；右手须有可握的固定搭配包提带，腿前与右大腿外侧留足空间。"
+    },
+    "pose_summary": {
+      "en-US": "Lean back lightly with the left leg crossed in front of the right, carrying the bag low in the right hand and tilting the raised head to gaze up-left in a quiet pause.",
+      "zh-CN": "背侧轻倚、左腿交在右腿前，右手低提包，头侧倾微仰望向左上方，保留安静停顿。"
+    },
+    "torso_balance": {
+      "en-US": "Use light upper-back support and right-leg loading, keeping the ribcage nearly upright and left shoulder slightly higher without an added pelvic jut from the crossing.",
+      "zh-CN": "上背轻靠支撑、右腿主承重，胸廓接近直立，左肩略高；骨盆不随交叠腿额外侧顶。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": true,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0022",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:402cd8bf4170bd44c134de4dc9b46b354a93a850545bf5eff7a5313cbfad34cc",
+  "origin_reference": "ACT-POSE-0022@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0022"
+  ],
+  "title": {
+    "en-US": "Light backward lean with crossed legs, a low one-hand bag hold, and a tilted upward gaze",
+    "zh-CN": "轻倚支撑面交叠腿，单手低位持包并侧倾仰望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

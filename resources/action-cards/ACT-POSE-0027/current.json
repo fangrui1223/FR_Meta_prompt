@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "Leftward side-view walking, the near arm swinging back and the raised trailing heel are visible. Infer anatomical left as the near arm, left-leg forward ground contact and right-leg trailing release to preserve contralateral coordination without mirroring. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "侧身左行、近镜臂后摆、后侧脚抬跟朝下可见。解剖左右及前脚接地被遮挡/裁切，固定近镜左臂、左腿前接重、右腿后离地的一帧，保持对侧摆臂而不镜像。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Receive weight through the left leg and release the right. Let the shoulder girdle drive the arm swing with soft elbows, wrists and fingers, keeping the head steady toward travel.",
+      "zh-CN": "左腿接重，右腿顺势释放；摆臂由肩带自然带动，肘腕与手指柔软，头颈稳定看向前方。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and focused, with naturally closed lips and no evident smile.",
+      "zh-CN": "神情平静、专注，嘴唇自然闭合，无明显笑意。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair visibly streams and fans out behind the direction of travel, toward image right, while some strands remain draped beside the neck and behind the shoulders. Neither hand touches the hair.",
+      "zh-CN": "发丝明显向行进后方、即画面右侧飘扬散开，部分发束仍垂落在颈侧与肩后；双手均不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head faces approximately the same direction as the torso, toward image left, and remains nearly level without a pronounced upward, downward, or sideways tilt. The gaze is directed ahead along the direction of travel, away from the camera.",
+      "zh-CN": "头部与躯干大致同向，朝画面左侧，保持接近水平，无明显俯仰或侧倾。视线投向行进方向前方，不看镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Fix the camera-near side as anatomical left: swing the left arm low behind and right arm low forward, opposing the forward left and trailing right legs. Keep elbows soft and hands open, without gripping fabric or props.",
+      "zh-CN": "固定近镜侧为人物左侧：左臂低位向身后摆，右臂低位向前摆，与左腿前、右腿后的步态相配。两肘微弯、手指松开，手不抓衣料、不持物。"
+    },
+    "lower_body": {
+      "en-US": "Let the forward left sole receive weight with a soft absorbing knee. Keep the right leg trailing with a slight knee bend, raised heel and downward toes just off the ground, retaining the visible trailing lower-leg line without a kick.",
+      "zh-CN": "左腿在前，左脚全掌刚接住重心，左膝自然吸收重量；右腿在后，右膝微弯、脚跟抬高、脚尖朝下且刚离地，保留原图后摆小腿轮廓。步幅自然，不加踢腿。"
+    },
+    "occlusion_risks": {
+      "en-US": "The near-camera upper arm may obscure the side and sleeve of the top, and an arm swing may bring a forearm or hand across the hem. Hair beside the neck and behind the shoulders may obscure parts of the neckline, shoulders, and upper back. The profile orientation also limits visibility of front details. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "近镜侧上臂可能遮住上衣侧部和袖部，摆臂时前臂或手可能与下摆重叠；颈侧和肩后的发束可能遮挡领口、肩部及上背局部。侧身朝向也会限制正面细节的可见范围。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "side",
+    "physical_requirements": {
+      "en-US": "The action requires stable walkable ground and unobstructed space for stepping, forward and backward arm swings, and garment movement. It requires no additional leaning support, usable pockets, or handheld prop.",
+      "zh-CN": "需要稳定可行走的地面，以及容纳迈步、前后摆臂和衣摆活动的无障碍移动空间；不需要额外倚靠支撑、可用口袋或持握道具。"
+    },
+    "pose_summary": {
+      "en-US": "Walk toward image left in side view, receiving weight on the forward left leg while the right trails off the ground, with natural counter-swinging arms and hair streaming back.",
+      "zh-CN": "侧身向画面左侧迈步，左腿在前接重、右腿在后离地，双臂自然反向摆动，发丝后扬。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage nearly upright with a small forward lean, letting the pelvis move smoothly over the loading left leg with only the counter-rotation needed for walking.",
+      "zh-CN": "胸廓近直立并向行进方向微倾，骨盆随左腿接重平稳前移；肩胯只保留步态所需的小幅错转。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": true,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0027",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:02d4465e662b5cd0c0bb2e2add3001dfa509a76ad6abc760aa0aa95c5375acfe",
+  "origin_reference": "ACT-POSE-0027@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0027"
+  ],
+  "title": {
+    "en-US": "Profile walk with opposing arm swing and hair streaming backward",
+    "zh-CN": "侧身行走，双臂前后摆动与发丝后扬"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

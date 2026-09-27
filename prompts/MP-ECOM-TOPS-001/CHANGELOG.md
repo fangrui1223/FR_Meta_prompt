@@ -1,3 +1,39 @@
+## [资源库更新] — 2026-09-18
+
+- 用户明确授权将其余37张动作卡逐张更新至规范5；全库41张均采用格式3，移除原生景别/可见范围并固定完整动作，保留原图可见步态、交叠和倚靠。
+- 双语、接触条件与标记同步；37张逐张来源审阅及结构/组合校验通过，未新增生图。
+- 本条为独立资源更新，不是Prompt新版本；8.1.16及历史成品不改写，后续主动融合读取当前卡。
+- [逐卡修订与验证记录](../../docs/ACTION_CARD_ALL_LIBRARY_MIGRATION.md)。
+
+## [8.1.16] — 2026-09-18
+
+- 父版本：8.1.15；生命周期：draft，视觉证据untested。
+- 原因：用户偏好B并确认以“身体自然把重量放下来”为目标，采用收敛后的自然主要承重与另一腿原位放松。
+- 修订：独立规范5、软件整理指令与0003/0026/0036三张试点卡；双脚落地，避免额外腿部动作及夸张肩胯曲线，保持全身松紧与参考状态一致。
+- 兼容：格式3不变；原9张动作ID、顺序、版型、四图职责和九机位保留；0029可见腿部动作及历史版本、试图保持。
+- 验证边界：依据已获用户定性偏好的B预览收敛措辞；本次正式文本未新增生图，四图生产流程和稳定性未评估。
+- [采用与验证记录](../../docs/ACTION_CARD_NATURAL_WEIGHT_ADOPTION.md)。
+
+## [8.1.15] — 2026-09-18
+
+- 父版本：8.1.14；生命周期：draft。
+- 原因：用户反馈试图腿部动作过多，并明确选择双脚自然落地、轻微重心差的A方案。
+- 修订：独立规范4；0003、0026、0036三张半身卡取消额外腿部编排，并同步整理指令和新草稿双语规则。
+- 兼容：格式3不变；既有可见腿部动作、原资源ID、版型、四图职责与九机位保留，父版本和旧试图不覆盖。
+- 验证：当前资源重新编译；三张直接动作文本检查另存quiet-legs-pilot-20260918，实际效果与稳定性不提前宣称通过。
+
+<!-- composition:CMP-COMPLETE-POSE-PILOT-20260918@8.1.14 -->
+## [8.1.14] — 2026-09-18
+
+- Lifecycle: draft; Parent version: 8.0.0.
+- Reason: 用户确认完整动作卡试点。格式3移除原生景别与可见范围，依据整图姿态与表现状态补全一次并固定动作；按输出机位裁切。
+- Priority: 保留真实商品设计与基础版型，姿态表现优先于衣物平整和局部无遮挡，允许协调补入必要支撑。
+- Scope: 0003、0026、0029、0036四张新格式卡；为九机位补入的其余五张已选卡沿用格式2，未迁移全库。试点绑定当前FIT-CARD-0003（长袖卫衣），不恢复已归档基线版型。
+- Evidence: 12张直接动作文本试图（8张新旧对照、1张倚靠修正、3张全身补全检查）及失败图保存在workbench/drafts/complete-pose-pilot-20260918/。它们不是四图生产Run；整体效果与稳定性未通过人工验收。
+- Compatibility: format-3 fixed complete poses and format-2 evidence-limited cards coexist. Product construction, base fit, nine-shot duties and bilingual output contracts remain. MP-ECOM-TOPS-001@7.5.0 remains unchanged.
+- 完成时通过资源编译器重建双语正文与当前依赖；完整记录见docs/ACTION_CARD_COMPLETE_POSE_PILOT.md。
+<!-- /composition:CMP-COMPLETE-POSE-PILOT-20260918@8.1.14 -->
+
 ## [8.1.13] — 2026-09-18
 
 ## [7.5.0] — 2026-09-18
@@ -154,6 +190,17 @@
 - Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.
 - 本次依赖摘要：sha256:88ee7ea91746213aeddf343c19d1239859dbc831139b0bb18428c04bca05fb90。仅未发布且未关联Run的当前融合草稿允许原地重建。
 <!-- /composition:CMP-1789387319995275700-51908@8.1.1 -->
+
+
+<!-- composition:CMP-1789381871457148200-32008@8.1.0 -->
+## [8.1.0] — 2026-09-14
+
+- Lifecycle: draft; Parent version: 8.0.0; Evidence: untested.
+- 组合 CMP-1789381871457148200-32008：代表卡验证方案。所选结构化资源替换原动作池；01—05保持原生半身／膝上，不补造不可见肢体。
+- 保留四图职责、商品构造优先级、九段独立输出及不输出画幅／尺寸／分辨率规则。
+- Compatibility: selected candidate pool replaces the base pool; native half-body evidence is no longer extended to knee-up. Physical compatibility still requires runtime four-image inspection.
+- 本次依赖摘要：sha256:8cc6cda4e70709a0a034b79ba3028251c40287b91fa053beabeb8ffe1ed77077。仅未发布且未关联Run的当前融合草稿允许原地重建。
+<!-- /composition:CMP-1789381871457148200-32008@8.1.0 -->
 
 # CHANGELOG
 

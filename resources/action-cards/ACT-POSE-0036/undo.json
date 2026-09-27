@@ -1,0 +1,86 @@
+{
+  "previous": {
+    "completion_notes": {
+      "en-US": "The reference does not show the complete legs and feet. Following the user-confirmed A option, replace the earlier invented one-leg stance and foot gestures with both feet naturally planted and only a slight weight difference. This is inferred support, not an observed photo fact. Preserve the original upper body and separate arm tasks.",
+      "zh-CN": "原图未展示完整腿脚。本次依据用户确认的A方案，将此前推演的明显单腿承重、屈膝、点脚或抬跟改为双脚自然落地，仅轻微重心差。这是支撑补全，不是照片可见事实；保留原有上半身与双臂职责。"
+    },
+    "facts": {
+      "body_tension": {
+        "en-US": "Both feet provide stable weight bearing. Let the right shoulder carry the bag without shrugging to clamp it. Keep both legs naturally extended, with the left arm, wrist and fingers loose. Couple the head turn to a small ribcage response rather than rigidly twisting the neck.",
+        "zh-CN": "双脚稳定承重，右肩自然承托包袋而不耸肩夹包；两腿自然舒展，左臂、腕和手指松弛下垂。头转与胸廓轻微连动，不孤立绷扭颈部。"
+      },
+      "expression": {
+        "en-US": "The visible profile has a calm, restrained expression, with slightly parted lips and no evident smile. The eye expression is unknown because of the obstruction.",
+        "zh-CN": "可见侧脸表情平静克制，嘴唇微张，无明显笑意；眼部表情因遮挡未知。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally along the sides of the head and the nape, with a few ends splaying outward and no pronounced airborne movement. Some strands obscure the ear area and nape; neither hand touches the hair.",
+        "zh-CN": "发丝沿头侧和后颈自然垂落，发梢少量向外散开，未见明显飞扬；部分发丝遮住耳侧和后颈，双手未接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "Turn the head naturally left relative to the ribcage, profile directed off-frame left with near-neutral pitch. Let the gaze follow that direction away from the camera with relaxed lids. Keep head, neck and shoulders connected and do not add a waist twist to reveal more face.",
+        "zh-CN": "头相对胸廓自然转向人物左侧，侧脸朝画外左侧，俯仰接近中性；视线沿面朝方向落在画外，不回看镜头。眼睑放松，头、颈与肩胸的转向连续，不为了增加露脸量额外扭腰。"
+      },
+      "limbs_contacts": {
+        "en-US": "Drop the left arm beside the body with a softly curled hand at the outer left thigh. Carry the same bag by its strap on the right shoulder, hanging beside the right hip. Keep the right upper arm near the side and elbow softly bent, forearm inside the bag outline and hand lightly resting at the inner upper edge to steady it, without gripping the strap or lifting the bag.",
+        "zh-CN": "左臂沿身体左侧下垂，左手在左大腿外侧，掌指放松微曲。右肩承托同一只包的肩带，包体靠右髋自然垂挂；右上臂靠近体侧，右肘轻弯，右前臂位于包体内侧，右手轻搭包口或上缘内侧以稳定包体，不紧抓肩带或抬高包。"
+      },
+      "lower_body": {
+        "en-US": "Place both feet fully flat on the floor beneath the body with a small natural gap, at approximately the same front-back level. Let both legs extend naturally with unlocked knees. Allow only a slight weight shift; the legs make no separate posing gesture.",
+        "zh-CN": "双脚全掌自然平放在地面，位于身体下方，保留自然小间距，前后大致齐平。两腿自然舒展，膝盖不锁死；重量只轻微偏移，腿部没有独立摆姿动作。"
+      },
+      "occlusion_risks": {
+        "en-US": "The right strap, bag and nape strands may naturally cover portions of the shoulder/back, right waist or rear collar; diagonal folds may form on the loaded side. Allow these real occlusions and contours while preserving design and base fit. Do not swap the bag shoulder or square the body to expose a flat back panel.",
+        "zh-CN": "右肩带、包体和后颈发丝可以自然遮住局部肩背、右侧腰胯或后领；承重侧衣料可出现斜向褶皱。允许这类真实遮挡与起伏，商品款式和基础版型保持，不把包挪到另一肩或把身体摆正来露出整片后背。"
+      },
+      "orientation": "back_three_quarter",
+      "physical_requirements": {
+        "en-US": "The fixed outfit must provide a bag with a usable strap that can rest on the right shoulder and allow the bag to hang beside the right hip, with room for the left arm to hang and the right elbow to bend. The action does not require pocket insertion, external leaning support, or locomotion. If the fixed bag cannot maintain this right-shoulder carrying relationship, select another card.",
+        "zh-CN": "需要既定搭配中可由右肩承托的包袋及可用肩带，使包体沿右侧髋旁悬垂，并留出左臂下垂及右肘屈曲的空间。动作不要求插袋、外部倚靠支撑或位移；若既定包袋无法维持右肩肩背关系，应换卡。"
+      },
+      "pose_summary": {
+        "en-US": "Present the back three-quarter view with both feet naturally planted. Carry the bag on the right shoulder and let the left arm hang. Turn the head left toward off-frame space with a small coordinated shoulder/ribcage response, preserving a paused turn with quiet legs.",
+        "zh-CN": "背侧面向镜头，双脚自然站稳，右肩承托包袋，左臂顺身体垂落；头向左侧画外转动，肩胸小幅跟随，保留回身停留的状态，腿部安静。"
+      },
+      "torso_balance": {
+        "en-US": "Both feet support the pelvis, which remains facing away, with only a slight rightward weight bias. Let the ribcage follow the head a little to the left without adding a waist twist. Keep the left shoulder slightly higher and let the bag-weighted right shoulder settle. Preserve the reference upper-body relationship without amplifying the shift through invented leg placement.",
+        "zh-CN": "骨盆由双脚共同支撑并保留背向镜头，重量仅略偏右侧。胸廓略随头向左转，不额外扭腰；左肩略高，右肩随包重自然下沉。上身延续原图柔和关系，不通过新腿位放大侧移。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0036",
+    "maintenance_basis": {
+      "content_hash": "sha256:d9fd34733b4d06060e283e34ed36be1bd2028add8da142b330a3307a2d7d7186",
+      "resource_format": 3,
+      "revision": 4,
+      "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+      "specification_hash": "sha256:c8ed21487d78091b6fb7a424066b9a90b9742c144a6055e0648cb8cc87a82c6b",
+      "standard_id": "FR-RESOURCE-CARD"
+    },
+    "origin_content_hash": "sha256:73aedc5ec8772f1b1f53aeb3fc1bdb687d12abdd0dbaf54e5cdd2bb02435845a",
+    "origin_reference": "ACT-POSE-0036@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 3,
+    "schema_version": 3,
+    "source_asset_references": [
+      "SRC-POSE-0036"
+    ],
+    "title": {
+      "en-US": "Back three-quarter pose with a right-shoulder bag, lowered left arm, and leftward head turn",
+      "zh-CN": "背侧右肩背包、左臂下垂并向左转头"
+    },
+    "unknowns": [],
+    "update_summary": "依据用户对腿部动作过多的反馈，简化不可见腿脚为双脚全掌自然落地、轻微重心差；保留上半身姿态。尚待本轮生图检查。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:3aa94c48df103f757379332db6aa56735de8f215957edc9e68904c89b2ae89d8",
+  "target_revision": 4
+}

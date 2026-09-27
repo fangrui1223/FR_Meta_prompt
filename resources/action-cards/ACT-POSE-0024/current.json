@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The right-hand garment contact is visible. Keep adjacent hair clear of the hand and complete a lightly resting left hand, left-leg support and grounded feet. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右手贴肩衣面可见；将相邻发丝固定为不被手触碰，补全左手轻贴衣面、左腿主支撑与双脚落地。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the left leg, resting the right hand without pressing into the shoulder and releasing the left wrist, fingers, shoulders and neck.",
+      "zh-CN": "左腿稳定，右手轻放而不压紧肩部，左腕指与肩颈自然松弛。"
+    },
+    "expression": {
+      "en-US": "The expression is gentle and relaxed, with slightly parted lips and no teeth showing.",
+      "zh-CN": "神情柔和放松，嘴唇略微分开，未露齿。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair fall naturally beside and in front of the shoulders, partly covering the garment. The right hand rests on fabric clear of the hair without moving it; no pronounced wind motion.",
+      "zh-CN": "发丝自然垂于双肩及肩前，部分覆盖衣面，右手贴衣料并与发丝留开，不主动拨发；整体无明显风动。"
+    },
+    "head_gaze": {
+      "en-US": "The head is broadly aligned with the torso, with the face nearly square to the camera, no pronounced upward, downward, or sideways tilt, and both eyes looking directly at the camera.",
+      "zh-CN": "头部与躯干基本同向，面部近正对镜头，无明显俯仰或侧倾，双眼直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Rest the right hand lightly on same-side shoulder fabric near the outer clavicle, back of hand toward camera and fingers naturally open, elbow softly outward. Lower the left arm and rest its hand against the outer thigh without pinching the bottom garment.",
+      "zh-CN": "右手轻搭同侧肩前衣料、靠锁骨外缘，手背向镜头、手指自然展开；右肘柔和外开。左臂下垂，左手轻贴大腿外侧，不捏住下装。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The right hand and hair in front of the shoulder may obscure parts of the right shoulder, outer neckline, and upper chest. The bent right arm may obscure the same-side sleeve or side edge of the top. The lowered left arm may overlap the side edge of the top. If key details of the current product lie in these areas and the intended camera view cannot avoid the obstruction, select another action card. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右手及肩前发丝可能遮挡右肩、外侧领口和上胸局部；屈起的右臂可能遮住同侧袖部或衣身侧缘。下垂的左臂可能与衣身侧缘重叠。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Space is needed in front of the right shoulder and beside the right side of the body to raise the hand, bend the elbow, and open the arm slightly outward. The confirmed action does not depend on pockets, a leaning support surface, or a separate handheld prop.",
+      "zh-CN": "右肩前与身体右侧须留有抬手、屈肘和轻微外展的空间。可确认的动作不依赖口袋、倚靠支撑面或独立手持道具。"
+    },
+    "pose_summary": {
+      "en-US": "Face the camera softly, right hand resting on the front of the right shoulder and left hand hanging, with weight settled through the left leg.",
+      "zh-CN": "正面柔和直视，右手轻搭右肩前衣面，左手自然垂落，重量落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage frontal and right shoulder gently following the raised arm over left-leg support, retaining the nearly upright posture and small shoulder offset.",
+      "zh-CN": "胸廓近正面，右肩随手臂轻抬，左腿自然承托骨盆；保留原有近直立与小幅肩线差。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0024",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:463c47b4644db3da44f8d1e5c4453f419d58152dcef9a338c4bc1bd2dcfd4f02",
+  "origin_reference": "ACT-POSE-0024@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0024"
+  ],
+  "title": {
+    "en-US": "Front-facing with right hand resting lightly at the same-side shoulder",
+    "zh-CN": "正面右手轻搭同侧肩前"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

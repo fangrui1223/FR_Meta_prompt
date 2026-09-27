@@ -1,0 +1,168 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260911-002",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-09-11",
+  "prompt_reference": "MP-ECOM-TOPS-001@7.1.0#en-US",
+  "case_reference": "CASE-ECOM-TOPS-004@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2.5",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "unparsed",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 9,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "selected_for_test": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06",
+      "07",
+      "08",
+      "09"
+    ],
+    "coverage": {
+      "generated_count": 9,
+      "contract_total": 9,
+      "ratio": 1.0
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.png",
+      "prompt": null,
+      "sha256": "4c8f038da0a9222c34de8cb9f3de23414bc6a968900829407e3536e0d5dd7f79",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3820264,
+      "notes": ""
+    },
+    "02": {
+      "status": "generated",
+      "image": "generated-images/02.png",
+      "prompt": null,
+      "sha256": "fb38178c4de6982e536b95b55f5ccb4aa449c11490a65fe4adc4c3dd9add1181",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3565088,
+      "notes": ""
+    },
+    "03": {
+      "status": "generated",
+      "image": "generated-images/03.png",
+      "prompt": null,
+      "sha256": "fefa3a069c9d413cd5ff1b9de74e2c71c9ee292e5d5fff87501a0d0703d3dea2",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 4126077,
+      "notes": ""
+    },
+    "04": {
+      "status": "generated",
+      "image": "generated-images/04.png",
+      "prompt": null,
+      "sha256": "d876b3e96b6dcdd1f65eff769abdf28e4343ae8d924073b821a31854eba7e081",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3800258,
+      "notes": ""
+    },
+    "05": {
+      "status": "generated",
+      "image": "generated-images/05.png",
+      "prompt": null,
+      "sha256": "6d4aa1b58c573804b1a347b2e458f96e3598660c8432daceae7dbc72b2a63fec",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3677373,
+      "notes": ""
+    },
+    "06": {
+      "status": "generated",
+      "image": "generated-images/06.png",
+      "prompt": null,
+      "sha256": "ffb49bb6d73ec2f5d7c290a971bb74498579455f1e67b5e0efa82074046016e6",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3611148,
+      "notes": ""
+    },
+    "07": {
+      "status": "generated",
+      "image": "generated-images/07.png",
+      "prompt": null,
+      "sha256": "7b1bfd090a1bf96abb3a5ff0447c02c2f31eafc69762bbd66f989ed205b4264f",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3069687,
+      "notes": ""
+    },
+    "08": {
+      "status": "generated",
+      "image": "generated-images/08.png",
+      "prompt": null,
+      "sha256": "39185d724f736dc1c423f3f6bf863c322db55beff7d617d4335d888da4bdf98c",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3329187,
+      "notes": ""
+    },
+    "09": {
+      "status": "generated",
+      "image": "generated-images/09.png",
+      "prompt": null,
+      "sha256": "eb2aaeba3ada8dd70e6c2ca81ed40cb2156a5a4d47f07ebb2a331656f341b727",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3299219,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\女装上衣-en-v1.0.0-007.1",
+  "notes": "批次变体码：BATCH_VARIATION_CODE: V01；备注：思考大模型生成的9段提示词是按顺序分别给gpt image 2生图的，每次一张换提示词再生成，总共9张。 Quick-intake metadata warning: info.txt generation date '2026.09.11' was normalized in memory to '2026-09-11'; source-info.txt preserves the original evidence. User confirmed after intake that this batch was generated with MP-ECOM-TOPS-001@7.1.0#en-US; the original source-info.txt 7.0.0 value is retained as conflicting source evidence."
+}

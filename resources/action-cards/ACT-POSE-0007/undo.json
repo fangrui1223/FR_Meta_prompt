@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is relaxed, with slightly narrowed eyelids and gently parted lips, without a clear smile.",
+        "zh-CN": "神情放松，眼睑略收，双唇微启，无明显笑意。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls around the sides of the face and shoulders and lifts gently in the wind, with some strands drifting outward on image right (the subject's left). Some strands rest on the shoulders and outer upper arms. Neither hand touches the hair.",
+        "zh-CN": "发丝在脸侧和肩侧散落并受风轻扬，画面右侧（人物左侧）的部分发丝向外飘开；部分发丝搭在肩部和上臂外侧。双手不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is slightly raised and gently tilted toward the subject's right (image left), facing generally in the same direction as the torso. The gaze extends forward past the camera; its exact fixation point cannot be confirmed.",
+        "zh-CN": "头部略抬并轻向人物右侧（画面左侧）侧倾，与躯干基本同向；视线朝前越过镜头，精确注视点无法确认。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both arms extend downward in front of the body, with the elbows naturally close to the torso and the forearms drawing slightly inward. Both hands come close together low in front of the pelvis, holding the two handles of the same bag. The subject's right hand is on image left and slightly lower; the left hand is on image right and slightly higher. Occlusion prevents confirmation of the hands' exact front-to-back depth and the distribution of finger contacts across the handles. Only part of the thighs is visible, so the complete leg pose cannot be established.",
+        "zh-CN": "双臂向下伸至身体正前方，肘部自然靠近躯干，前臂轻向内收。双手在骨盆前方低位靠拢，持住同一包袋的两根提手；人物右手位于画面左侧且略低，左手位于画面右侧且略高。双手精确的前后深度及手指与各提手的接触分配受遮挡，无法确认。仅见部分大腿，不能确定完整腿部姿态。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair may obscure the shoulders and outer neckline edges. The forearms, hands and handles may obscure the lower product front, waist area or hem, and the bag may cover the lower edge depending on garment length and framing. Assess these risks against the current product and camera view. Select another card if essential details remain obscured and this cannot be avoided while preserving the complete pose relationships.",
+        "zh-CN": "发丝可能遮住肩部和领口外缘；前臂、双手及提手可能遮住商品前身下部、腰部或下摆，包袋也可能随商品长度和取景遮住下缘。须结合当前商品和机位判断；关键细节被遮挡且无法在保留整套动作关系的条件下避免时换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires stable ground for standing and space below and in front of the body for both hands and the bag to hang naturally. The same bag must have two handles suitable for a low two-hand grip. No leaning support or pockets are required. If the bag in the fixed outfit is absent or cannot support this grip, select another card; do not remove the holding relationship or replace the specified bag.",
+        "zh-CN": "需要稳固的站立地面，以及身体前下方供双手和包袋自然下垂的空间。同一包袋必须有可供双手低位持握的两根提手；不需要倚靠支撑或口袋。固定搭配中的包袋缺失或不满足持握条件时须换卡，不能删除持握关系或替换指定包袋。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces essentially toward the camera in a relaxed, stationary pose, with a very subtle natural front-to-back curve and relaxed shoulders. The visible extent does not establish how weight is distributed between the legs.",
+        "zh-CN": "躯干基本正对镜头，呈放松的静止姿态，有非常轻微的自然前后曲线，肩部放松。可见范围不足以确认左右腿的承重分配。"
+      },
+      "visible_extent": {
+        "en-US": "Visible from the complete head to part of the thighs, with framing ending above the knees. Both shoulders, the torso, both arms and both hands are visible. The bag obscures part of the thighs, and its lower portion is cropped by the bottom edge. The knees, lower legs and feet are not shown.",
+        "zh-CN": "从完整头部至部分大腿，裁切位于膝部以上。双肩、躯干、双臂和双手可见；包袋遮住部分大腿，包袋下部被画面下缘裁切。膝盖、小腿和脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0007",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:033a07fdc994c1ad0124235f0e5e0f137079646efca3ba96152738b217c70e27",
+    "origin_reference": "ACT-POSE-0007@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0007"
+    ],
+    "title": {
+      "en-US": "Front-facing low two-hand bag hold with a slight head lift and tilt",
+      "zh-CN": "正面双手低位持包，略抬头侧倾"
+    },
+    "unknowns": [
+      "膝盖、小腿和脚未显示，完整腿部姿态及左右腿承重分配无法确认。",
+      "双手的精确前后深度及各手指与两根提手的接触分配受遮挡，无法确认。",
+      "视线的精确注视点无法由单张参考图确认。"
+    ],
+    "update_summary": "完成格式2结构化迁移；依据原图将景别明确为膝上，记录双手的解剖左右和可见高低关系，将无法核实的精确前后深度列为未知。保留身体、持握、头部视线、表情及风动发丝的原有组合，移除泛化场景、静态发型和包袋款式限定，补齐持握条件与条件性遮挡风险。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:a1b37b797bae352a18c15431a6a76238e5319d005284c6fd43b6c2da60b50047",
+  "target_revision": 2
+}

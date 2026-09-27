@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The full body, shoes and left waistband contact are visible. Infer slightly greater left-leg loading and a soft right knee beneath the trousers without repositioning the visible feet. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "全身与双鞋可见，左手腰头接触明确；裤内膝部和载荷不明，固定左腿较多承重与右膝自然松开，不重排可见脚位。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and release the right. Rest the left fingers at the waistband without pulling it taut and relax the right shoulder, wrist and fingers.",
+      "zh-CN": "左腿稳定，右腿自然松开；左指轻搭腰头、不上提绷紧，右肩和腕指放松。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and neutral, with lips gently closed and no evident smile.",
+      "zh-CN": "表情平静中性，嘴唇自然轻合，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "A few strands beside the face and ears fall naturally close to the face, with no evident outward movement. Neither hand touches the hair.",
+      "zh-CN": "脸侧和耳侧少量发丝自然垂落，贴近脸侧，无明显向外飘动；双手均不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "Bring the head slightly more frontal than the torso while still turned gently right, with a natural chin and gaze just to the subject’s right of the camera.",
+      "zh-CN": "头较躯干略回向正面，仍轻朝人物右侧；下巴自然，视线投向镜头旁人物右前方。"
+    },
+    "limbs_contacts": {
+      "en-US": "Bend the left elbow outward and rest softly curved fingers on the front-left waistband, outside the pocket. Lower the right hand naturally beside the right thigh.",
+      "zh-CN": "左肘向外屈曲，左指松弯轻搭左前侧下装腰头，手不入袋。右臂下垂、右手自然停在右大腿外侧。"
+    },
+    "lower_body": {
+      "en-US": "Retain the small grounded spacing, left foot slightly ahead and right slightly behind, toes naturally turned with the shallow side orientation. Favor left-leg support with a soft right knee, without lifting or extending a leg.",
+      "zh-CN": "双脚保持原图小间距着地，左脚略靠前、右脚略靠后，脚尖随浅侧向自然转开；左腿较多承重，右膝轻松，不抬脚或额外伸腿。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left hand and bent forearm sit near the waistline. If the current top's hem extends into this area, they may cover or press against the front-left hem and waist-side details. The hanging right arm may obscure the top's right edge from some camera positions. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "左手及弯曲前臂位于腰线附近；当当前上装下摆延伸至此处时，可能遮挡或压住左前侧下摆及腰侧细节。自然下垂的右臂在部分机位可能遮住上装右侧边缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "A stable standing surface and an accessible waistband on the bottoms for the left hand to rest lightly on are required. This contact does not require a real pocket, and the pose does not depend on a support to lean against or a held prop. Select another card if no usable waistband contact position is available.",
+      "zh-CN": "需要稳定地面供双脚站立，以及左手可轻搭的下装腰头接触位置。该接触不要求真实口袋，动作不依赖倚靠支撑物或持握道具；若没有可用腰头接触位置，应换卡。"
+    },
+    "pose_summary": {
+      "en-US": "Stand naturally in a front three-quarter view with the left hand at the waistband and right arm hanging, preserving the grounded foot positions.",
+      "zh-CN": "浅前侧自然站立，左手轻搭腰头、右臂垂落，保留原有双脚落地位置。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the torso nearly upright, slightly favoring left-leg support while retaining the small shoulder-hip offset without a deliberate hip jut.",
+      "zh-CN": "躯干近直立，左腿自然承担较多重量，肩线与髋线保持微小错位，不刻意顶胯。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0030",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:66bc2dbcc7399199084a63d2eec2012d58f95379737fa6d0bfef279e96f3aeb6",
+  "origin_reference": "ACT-POSE-0030@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 3,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0030"
+  ],
+  "title": {
+    "en-US": "Front three-quarter stance with left hand resting lightly on waistband",
+    "zh-CN": "前侧站立，左手轻搭腰头"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

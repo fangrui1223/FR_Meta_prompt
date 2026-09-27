@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The lips are slightly parted, the face is relaxed, and the expression is calm and composed, without a pronounced smile.",
+        "zh-CN": "嘴唇微启，面部放松，神情平静从容，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally downward, with more strands draping over the front of the subject's right shoulder and part of the chest, and other strands falling behind the left shoulder. There is no obvious wind-driven movement, and neither hand touches the hair.",
+        "zh-CN": "发丝自然向下垂落，较多经人物右肩前覆在部分胸前，另有发丝沿左肩后侧垂下；无明显风吹飘动，双手不触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns to the subject's right relative to the thorax, toward image left, and the gaze extends off-frame in that direction. The specific gaze target and whether the gaze is distinctly upward cannot be confirmed; no precise turn angle is specified.",
+        "zh-CN": "头部相对胸廓转向人物右侧（画面左侧），视线投向同侧画外；具体注视目标及是否明确上望无法确认，不设定精确转角。"
+      },
+      "limbs_contacts": {
+        "en-US": "Left and right refer to the subject's own sides. The left elbow opens outward, the left forearm angles inward and downward, and the left hand rests against the left waist–hip junction with the fingers pointing down. The right arm hangs naturally beside the body, with the right hand near the outer thigh and the fingers loosely curved. Both feet are planted apart; the skirt conceals the knees, so knee flexion is unknown.",
+        "zh-CN": "左右均以人物自身为准。左肘向外展开，左前臂斜向内下方收回，左手贴在左侧腰胯交界，手指朝下；右臂沿身体右侧自然垂落，右手位于大腿外侧附近，手指放松微曲。双脚分开落地；膝部被裙装遮挡，屈膝状态未知。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "Hair falling over the right shoulder may obscure the right neckline, shoulder and part of the front chest. The left hand resting on the hip may obscure the left hem edge or side-seam details near the waist and hip. Assess these risks against the current product and camera view; use another action card if essential product features cannot be shown clearly.",
+        "zh-CN": "右肩前的垂发可能遮挡右侧领口、肩部及部分前胸；左手贴胯可能遮挡左侧下摆边缘或腰胯附近的侧缝细节。应结合当前商品和机位检查，若关键商品部位因此无法清楚展示，应换用其他动作卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "The pose requires stable ground for standing with the feet apart and lateral clearance for the left elbow to open outward. The left hand must be able to rest against the subject's own left waist–hip area. No additional leaning support, functional pockets, held prop or walking space is required.",
+        "zh-CN": "需要可供双脚分开站立的平稳地面，以及左肘向外展开的侧向空间；左手需能贴在自身左侧腰胯处。动作不需要额外倚靠支撑、真实口袋或持握道具，也不需要行走空间。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal with a slight front three-quarter orientation and a subtle sideways lean; the subject's left shoulder is higher than the right. The feet are planted apart, but the distribution of weight between the legs cannot be confirmed.",
+        "zh-CN": "躯干接近正面、略呈前侧向，身体轻微侧倾，人物左肩高于右肩；双脚分开站立，左右腿的承重分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The figure is fully in frame from the top of the head to both feet, with both arms and hands visible. The skirt conceals the thighs, knees and part of the lower legs; the lower portions of the calves, ankles and both feet are visible below the hem.",
+        "zh-CN": "头顶至双脚完整入画，双臂及双手可见；裙装遮住大腿、膝部及部分小腿，裙摆下可见小腿下段、脚踝和双脚。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0025",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:0ec47efadf73e541588e980c654b89d2b1d211fa562c2c9d1ca1ff0b0f181da6",
+    "origin_reference": "ACT-POSE-0025@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0025"
+    ],
+    "title": {
+      "en-US": "Standing with left hand on hip, right arm lowered and gaze to the right",
+      "zh-CN": "左手搭胯、右臂垂落向右侧望站姿"
+    },
+    "unknowns": [
+      "裙装遮挡大腿及膝部，无法确认具体屈膝状态和左右腿承重分配。",
+      "左手可见贴在腰胯外侧，但是否进一步接触后腰以及接触用力程度无法确认。",
+      "视线的具体目标及是否明确上望无法确认。"
+    ],
+    "update_summary": "完成格式2结构化迁移，按原图明确左手搭胯、右臂垂落及向人物右侧看。删除泛化场景偏好、帽款条件和静态发型要求；旧文中的屈膝、重心偏向叉腰侧、后腰接触及侧上方远望未获充分图像证实，改为具体未知项。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:a3fa29439250229684df76e49197fc7ce9d6cb75a9dcd120484da12b6b7f3cb8",
+  "target_revision": 2
+}

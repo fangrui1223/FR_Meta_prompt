@@ -1,0 +1,69 @@
+{
+  "creation_input": "这个是宽松版型的卫衣，手自然垂下时袖口可以遮盖住手，当袖口在手腕处时会应该太长形成堆积的自然褶皱。下摆也是自然堆积褶皱，",
+  "fit": {
+    "applicability": {
+      "en-US": "Applies to long-sleeve sweatshirts. Zip-front or pullover construction, the presence of a hood, and sleeve construction and seams are determined by the actual product. Apply these geometry targets where compatible with its existing construction.",
+      "zh-CN": "适用于长袖卫衣。拉链、套头、连帽与否以及袖型接缝由实际商品决定，在原有构造兼容时应用本卡几何目标。"
+    },
+    "applicable_categories": [
+      "tops"
+    ],
+    "evidence_scope": {
+      "en-US": "The reference provides a near-frontal view of the top front and both sleeves; the back is not shown. Hair obscures part of the shoulders, one bent elbow affects the sleeve and side silhouette, and the cuff-to-hand relationship is only partly visible. Sleeve behavior with the arms hanging naturally or the cuffs resting at the wrists, and natural gathering at the hem, are based on explicit user statements. This single image does not verify the full range of those states.",
+      "zh-CN": "参考图为近正面视角，可见上衣前侧与两侧袖身，背面未展示。头发遮挡部分肩部，一侧屈肘影响袖身及侧身轮廓，袖口与手部关系仅部分可见。自然垂臂及袖口停腕时的袖长表现、下摆自然堆叠依据用户明确文字说明；单图不能验证这些状态的完整变化。"
+    },
+    "features": {
+      "body_ease": {
+        "en-US": "The overall fit is loose, with clear ease through the chest, waist, and sides of the torso. The body is broad and relatively straight rather than close-fitting. Maintain the user-confirmed degree of looseness with the arms lowered, across changes in pose, and when worn open where the construction permits. Local contact, opening drape, and folds change naturally with the actual wearing state.",
+        "zh-CN": "整体为宽松版型，胸部、腰部及躯干两侧保留明显松量，衣身宽而较直，不贴体。用户确认的宽松程度在垂臂、变换动作及兼容的敞开穿着状态下保持；局部接触、开口垂落与褶皱随实际状态自然变化。"
+      },
+      "hem_landmark": {
+        "en-US": "The front hem falls below the waist, around the lower hip near the top of the thighs. As explicitly specified by the user, retain enough length for natural gathering at the hem, with individual folds varying with how the garment is worn and with movement.",
+        "zh-CN": "前侧下摆低于腰部，落在髋部下段、接近大腿上端。按用户明确说明，下摆保留可自然堆叠的长度余量，具体堆褶随穿着状态与动作变化。"
+      },
+      "shoulder_placement": {
+        "en-US": "The outer shoulder silhouette is rounded and extends outward beyond the natural shoulder position. The transition from the shoulder to the upper arm is loose, with space away from the body. This describes the silhouette relative to the body without prescribing shoulder-seam placement or sleeve construction.",
+        "zh-CN": "肩部外轮廓圆顺并向两侧外扩，超出自然肩部位置；肩头至上臂的过渡宽松，保留离体空间。此处描述外轮廓与身体的关系，不指定肩缝位置或袖型。"
+      },
+      "sleeve_endpoint": {
+        "en-US": "As explicitly specified by the user, the sleeves are long: with the arms hanging naturally, the cuffs can extend past the wrists and cover the hands. When the cuffs rest at the wrists, the excess sleeve length gathers naturally. The exact endpoint of coverage on the hands is unspecified.",
+        "zh-CN": "按用户明确说明，袖长偏长：手臂自然垂下时，袖口可越过手腕并覆盖手部；袖口停在手腕处时，多余袖长形成自然堆叠。具体覆盖到手部何处尚未确定。"
+      },
+      "sleeve_volume": {
+        "en-US": "The sleeves are roomy from the upper arms through the forearms, with clear volume away from the arms, and narrow toward the cuffs. Local bulges and folds vary with arm position; shapes caused by a bent elbow are not fixed features.",
+        "zh-CN": "上臂至前臂的袖管均宽松，具有明显容量，不贴合手臂；袖身接近袖口时收拢。局部鼓包与堆褶随手臂姿态变化，不固定复制屈肘造成的形状。"
+      }
+    },
+    "kind": "reference_fit",
+    "structural_constraints": {
+      "en-US": "Design construction from the actual product source takes precedence; the prompt interface using this card determines the specific product input number. Preserve the product's own neckline, front opening or zipper, pockets, sleeve construction and seams, ribbing, and other actual design features. Apply this card's geometry targets only where structurally compatible. Rounded, outward-extending shoulders do not require conversion to raglan or dropped-shoulder sleeves. Do not add construction absent from the product or copy the reference person, colors, patterns, materials, bottoms, accessories, or pose. If the construction is incompatible, select another fit card or explicitly identify the conflict instead of silently changing the confirmed degree of looseness.",
+      "zh-CN": "实际商品来源的设计结构优先，具体商品输入编号由使用本卡的提示词接口决定。保留商品自身的领口、门襟／拉链、口袋、袖型与接缝、罗纹等实际设计，仅在构造兼容范围内应用本卡几何目标。肩部圆顺外扩不构成改为插肩袖或落肩袖的要求，不添加商品没有的结构，也不复制参考人物、颜色、图案、材质、下装、配饰或动作。若构造不能兼容，应换版型卡或明确说明冲突，不能静默改变已确认的宽松程度。"
+    }
+  },
+  "id": "FIT-CARD-0003",
+  "maintenance_basis": {
+    "content_hash": "sha256:6edda9a9618720a400c2fcfbad7d579d8a52ec575471f5fbc46dde8e7f927292",
+    "resource_format": 2,
+    "revision": 2,
+    "schema_hash": "sha256:1470c25d783e360f423700d80580dd79eb1d940905705d81df7067e27e4e4b01",
+    "specification_hash": "sha256:2e3fe1b91ea529bde7506563f6863804eea90bb061b26c6b2129197db0d652e7",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_reference": null,
+  "readiness": "ready",
+  "resource_type": "fit_card",
+  "revision": 2,
+  "schema_version": 2,
+  "source_asset_references": [
+    "SRC-FIT-0004"
+  ],
+  "title": {
+    "en-US": "Loose-fit long-sleeve sweatshirt fit",
+    "zh-CN": "宽松长袖卫衣版型"
+  },
+  "unknowns": [
+    "参考图未展示背面，无法确定背长、后摆形状及背部局部轮廓。",
+    "用户明确袖口可覆盖手部，但未指定精确覆盖终点，参考图也不能确认该边界。"
+  ],
+  "update_summary": "依据参考图与用户明确说明完成上衣五项几何及双语同步，保持宽松程度，区分图像证据与用户指定的袖长和下摆堆叠表现；补充适用范围、证据限制与实际商品结构优先规则。"
+}

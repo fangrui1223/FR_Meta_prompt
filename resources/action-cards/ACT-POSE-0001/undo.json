@@ -1,0 +1,76 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "A natural smile showing teeth, with raised mouth corners, slightly lifted cheeks and a relaxed expression.",
+        "zh-CN": "自然露齿微笑，嘴角上扬，面颊轻抬，神态放松。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally, mainly over the subject's right shoulder and right chest, while the other side descends beside the head toward the back of the shoulder. It contacts and obscures parts of the shoulder and chest, with no visible pronounced movement; neither hand touches the hair.",
+        "zh-CN": "头发自然垂落，主要落在人物右肩及右侧胸前，另一侧沿头侧落向肩后；发丝接触并遮挡部分肩胸区域，未见明显飘动，双手均未触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head remains nearly frontal relative to the torso, without pronounced upward or downward pitch or lateral tilt; both eyes look directly at the camera.",
+        "zh-CN": "头部相对躯干保持近正面，未见明显俯仰或侧倾，双眼直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "All left and right labels refer to the subject's anatomical sides. The left forearm crosses the lower abdomen and low waist, supporting the right elbow near the wrist; the left hand rests near the subject's right low waist with fingers naturally curled downward. The right elbow is bent and the right forearm rises diagonally outward toward the subject's right. The right hand is outside the right shoulder, with its highest fingertip approximately at chin level; the wrist is relaxed and the fingers are naturally curved and slightly separated, without touching the face or hair. Leg relationships are not visible.",
+        "zh-CN": "左右均以人物解剖左右为准。左前臂横过下腹与低腰，靠近手腕处承托右肘，左手停在人物右侧低腰附近，手指自然向下弯曲。右肘弯曲，右前臂向上并向人物右侧斜出；右手位于右肩外侧，最高指尖约至下颏高度，手腕放松，手指自然弯曲并略分开，不接触面部或头发。腿部关系不可见。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair over the subject's right shoulder and chest may obscure the top's shoulder area, part of the neckline and front panel. The crossed arms and left hand may obscure the lower front panel, side waist and part of the hem. Assess this against the current product and camera view; choose another card if these areas must be clearly shown and the occlusion is unacceptable.",
+        "zh-CN": "人物右肩及胸前的头发可能遮挡上衣肩部、局部领缘和前片；身前交叠的手臂及左手可能遮挡下前片、腰侧与局部下摆。应结合当前商品和机位判断；若这些区域必须清晰展示且遮挡不可接受，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Hold the pose in place. The subject's own left forearm supports the right elbow, without an external support surface. No usable pockets or handheld props are required; only enough local space to raise and cross the arms is needed.",
+        "zh-CN": "原地保持姿态；右肘由自身左前臂承托，不依赖外部支撑面。无需真实口袋或手持道具，只需足够容纳手臂抬起与交叠的局部空间。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal, with the upper body shifted slightly toward the subject's right relative to the waist and the left shoulder (image right) higher. The pose is stationary; weight distribution between the legs cannot be determined.",
+        "zh-CN": "躯干近正面，上身相对腰部轻微向人物右侧偏移，人物左肩（画面右侧）较高。姿态静止，不能据此确定左右腿承重。"
+      },
+      "visible_extent": {
+        "en-US": "The upper edge slightly crops the crown hair. The face, shoulders, both arms and hands, torso, waist and hips, and part of the lower garment over the upper-thigh area are visible. The lower edge is above the knees; leg positioning, knees and feet are not visible.",
+        "zh-CN": "头顶发丝略被上缘裁切；面部、双肩、双臂、双手、躯干、腰胯及大腿上段区域的部分下装可见。下缘位于膝部上方，腿部姿态、膝部及双脚不可见。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0001",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:20e3588722fba196308f4a846cadf7f551c0e4baf6019e93330c5d58a2c20f82",
+    "origin_reference": "ACT-POSE-0001@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0001"
+    ],
+    "title": {
+      "en-US": "Front-facing smile with supported elbow and raised hand",
+      "zh-CN": "正面托肘抬手微笑"
+    },
+    "unknowns": [
+      "腿部姿态、双脚位置及左右腿承重无法从原生半身参考确认；不补造不可见下肢。"
+    ],
+    "update_summary": "已完成格式2迁移，依据原图明确左右与动作细节；候选 readiness 为 ready。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:e38faf3915362a86edf92d1b382030ccab3c0980be2358c47979300db42557b2",
+  "target_revision": 2
+}

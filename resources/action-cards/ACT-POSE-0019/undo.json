@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and neutral, with the lips gently closed and no evident smile.",
+        "zh-CN": "表情冷静、中性，嘴唇轻合，没有明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally, mainly over the front of the subject's right shoulder and chest, while the other side falls back along the shoulder. There is no evident outward lifting motion, and neither hand touches the hair.",
+        "zh-CN": "发丝自然垂落，主要落在人物右侧肩前及胸前，另一侧沿肩部向后垂落；没有明显向外扬起的动态，双手不触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal and faces the camera more directly than the slightly turned torso, with the gaze directed approximately into the camera. There is no pronounced upward, downward, or lateral head tilt; no exact angle is specified.",
+        "zh-CN": "头部接近正面，较轻侧转的躯干更朝向镜头，视线近直视镜头；没有明显的大幅俯仰或侧倾，不指定精确角度。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's left hand, on the right side of the image, rests against her left waist–hip area, with the left elbow bent and extended outward. Only part of the left hand is visible; the hidden fingers and extent of contact behind the waist are unknown. Her right arm, on the left side of the image, descends in a long line beside the body, with the right hand below the top's hem and the fingers relaxed and slightly curved. The visible thighs overlap near the lower edge; this does not establish foot placement or weight distribution.",
+        "zh-CN": "人物左手位于画面右侧，贴在自身左侧腰胯处，左肘弯曲并向外展开；左手仅部分可见，隐藏手指的位置及腰后接触范围未知。人物右臂位于画面左侧，沿体侧形成下垂长线，右手低于上衣下摆，手指松弛、略微弯曲。可见大腿在画面下缘呈交叠关系，不据此推定脚位或承重。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair falling over the subject's right shoulder and chest may obscure neckline, shoulder, and chest details. The left hand may cover the side waist or side seam, while the bent left elbow creates pose-related sleeve folds and the cuff is partly obscured. If the current product and camera view require these areas to be clearly shown and the complete pose cannot satisfy that requirement, select another card.",
+        "zh-CN": "人物右侧肩胸前的垂发可能遮挡领口、肩部及胸前细节；左手可能遮挡侧腰或侧缝，左臂屈肘会使袖部形成姿态褶皱，袖口也有局部遮挡。若当前商品和机位要求清楚展示这些部位，而保持完整动作无法满足，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "Allow room for the left elbow to extend outward and the right arm to hang naturally. The left hand must be able to rest against the clothing over the subject's left waist–hip area. The pose does not depend on usable pockets, external leaning support, or a handheld prop, and does not require walking space.",
+        "zh-CN": "需留出左肘向外展开及右臂自然下垂的空间，左手须能贴住自身左侧腰胯处的衣物表面。动作不依赖真实口袋、外部倚靠支撑或手持道具，也不要求行走空间。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces mostly forward with a slight turn, a gently sloping shoulder line, and a subtle lateral curve through the body. The direction of hip displacement beneath the clothing and weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "躯干以正面为主轻微侧转，肩线略有倾斜，身体呈轻微侧向弧线。衣物遮挡下的髋部偏移方向及左右腿承重无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The head, torso, both arms, visible portions of both hands, and part of the thighs are in frame. A small amount of hair at the crown is cropped by the upper edge, and the lower edge cuts through the thighs. The knees, lower legs, and feet are not shown and must not be completed.",
+        "zh-CN": "头部、躯干、双臂、双手的可见部分及部分大腿入镜；头顶少量发丝被上缘裁切，下缘截于大腿。膝部、小腿和双脚未显示，不补全这些部位。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0019",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:d66530e05899f47826addec8cf66bf4a49dcd42c57f694c76ddf4ee5f765ac1a",
+    "origin_reference": "ACT-POSE-0019@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0019"
+    ],
+    "title": {
+      "en-US": "Left hand on hip, right arm lowered, direct gaze",
+      "zh-CN": "左手叉腰、右臂下垂直视"
+    },
+    "unknowns": [
+      "膝部、小腿和双脚未入镜，双脚落点及左右腿承重无法确认。",
+      "衣物遮挡骨盆轮廓，无法可靠确认髋部偏移方向。",
+      "左手部分被遮挡，完整指位及腰后侧接触范围无法确认。"
+    ],
+    "update_summary": "完成格式2结构化整理；依据原图确定膝上裁切及人物左手叉腰、右臂下垂的左右关系，保留轻侧转、近正面直视、冷静表情与自然垂发的组合。删除泛化场景和静态发型要求；旧文的腰后接触范围及髋部偏移方向缺少清楚图像证据，改记未知。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c3a89124705e0a130f710a7264fcae5604f80ebbe5c5b80207454db98f43ff8e",
+  "target_revision": 2
+}

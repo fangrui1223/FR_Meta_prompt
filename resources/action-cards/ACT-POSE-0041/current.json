@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The diagonal left forearm, rear-facing palm, lowered right hand and parallel thighs are visible. Resolve the ambiguous contact as a light left-fingertip touch to the right wrist and complete left-leg support, grounded feet and a small rightward head orientation. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "左前臂斜跨、掌心朝后、右手低垂和并列大腿可见；固定模糊接触为左指轻触右腕，补全左腿主承重、双脚落地及轻向右的头部方向。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and release the right in place. Rest the left forearm lightly, touching rather than gripping the right wrist, and let the right hand hang with relaxed neck and shoulders.",
+      "zh-CN": "左腿稳定、右腿原位轻松；左前臂轻搭，指尖接触不抓握右腕，右手自然垂落，肩颈松弛。"
+    },
+    "expression": {
+      "en-US": "Use a quiet relaxed face with softly closed lips, oriented away from the camera without turning back to display the expression.",
+      "zh-CN": "保持自然放松、双唇轻合的安静表情；面部朝向画外，不为展示表情回望镜头。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls mainly toward the person's left side, near the left side of the neck and shoulder edge, with no obvious airborne movement. Its course in front of the shoulder is not visible; neither hand touches the hair.",
+      "zh-CN": "发丝集中向人物左侧垂落，位于左侧颈部及肩缘附近，未见明显飘动。肩前的发丝走向不可见；双手均未触碰头发。"
+    },
+    "head_gaze": {
+      "en-US": "Keep the head mostly facing away with a small rightward turn, natural chin and forward-right gaze off-frame, without added lateral tilt or looking back.",
+      "zh-CN": "头保持总体背向，轻向人物右侧转，下巴自然，视线朝人物右前方画外；不额外侧倾或回望。"
+    },
+    "limbs_contacts": {
+      "en-US": "Bend the left elbow and cross its forearm diagonally down-right behind the body. Face the left palm backward with relaxed fingers lightly touching the outer right wrist. Lower the right hand below the left with fingers down; do not clasp the hands.",
+      "zh-CN": "左肘弯曲，左前臂从左侧斜向右下跨身后；左掌朝后、手指松弯，指尖轻触右腕外侧。右臂沿右侧下垂，右手低于左手、指尖朝下，两手不交握。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left forearm may obscure parts of the lower back, rear hem, and left waistline; the hands and right arm may obscure the buttocks and the outer right waist, hip, and leg. Hair may obscure the left rear neckline and shoulder edge. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "左前臂可能遮挡下背、后下摆及左侧腰线的局部；双手及右臂可能遮挡臀部和右侧腰胯、腿部外缘。发丝可能遮挡左侧后领及肩缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "back",
+    "physical_requirements": {
+      "en-US": "Space behind the waist and hips and beside the right leg is needed for the diagonal left forearm and lowered right hand. Both hands are empty; the action does not depend on usable pockets, props, or external leaning support, and does not require walking space.",
+      "zh-CN": "身后腰胯区域及右侧腿旁需有空间容纳左前臂斜跨和右手下垂。双手空置，动作不依赖真实口袋、道具或外部倚靠支撑，也不要求行走空间。"
+    },
+    "pose_summary": {
+      "en-US": "Stand quietly back-facing with the left forearm crossing behind, its fingertips lightly at the right wrist and the right hand hanging, weight settled through the left leg.",
+      "zh-CN": "正背安静站立，左前臂斜跨身后、左指轻触右腕，右手低垂，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep ribcage and pelvis facing away, shoulders naturally open and weight supported through the left leg, retaining the soft torso line without twisting for the rear hand contact.",
+      "zh-CN": "胸廓与骨盆背向，肩部自然展开，左腿稳定承托；保留原图柔和躯干线，不因身后接触增加扭腰。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0041",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:51aa8d9099c09b358e4fdf95adf7bad3082336c351c84c43d4037d472944aa25",
+  "origin_reference": "ACT-POSE-0041@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0041"
+  ],
+  "title": {
+    "en-US": "Back-facing stance with left arm crossing behind and right hand lowered",
+    "zh-CN": "正背站姿，左臂斜跨身后、右手低垂"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

@@ -33,7 +33,6 @@
     "standalone_prompt_count": 1,
     "single_paragraph_per_prompt": true,
     "response_mode": "concise_editing_prompt_only",
-    "target_sentence_count": "2–3",
     "input_labels": [
       "图1",
       "图2",
@@ -42,15 +41,18 @@
     "content": [
       "what_to_replace",
       "what_old_garment_remnants_to_remove",
+      "brief_product_design_structure_and_features",
       "fit_reference",
       "original_wearing_state_and_pose_preserved",
       "everything_else_preserved"
     ],
     "required_closing": "其他全部保留",
-    "exhaustive_person_pose_or_component_redescription_allowed": false,
     "unseen_detail_inference_allowed": false,
     "analysis_summary_allowed": false,
-    "headings_lists_explanations_or_placeholders_allowed": false
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "max_characters": 200,
+    "exhaustive_person_or_pose_redescription_allowed": false,
+    "brief_product_design_structure_and_features_required": true
   },
   "preservation_contract": {
     "base": "image_2",
@@ -68,10 +70,10 @@
     "en-US": "prompt.en-US.md"
   },
   "initial_evaluation_evidence_status": "untested",
-  "change_summary": "Concise bilingual rewrite: 2–3 Chinese sentences covering replacement, removal, Image 3 fit, Image 2 wearing state and pose, and preservation of everything else.",
+  "change_summary": "Concise bilingual draft synchronized with user-edited Chinese: one Chinese paragraph within 200 characters, including brief Image 1 product design/construction/features, replacement, removal, Image 3 fit, and Image 2 preservation.",
   "content_hashes": {
-    "prompt.zh-CN.md": "sha256:cf69dcaa6366477a06d8b0eaf1f6e10c8babf17c7e1e6757cd886bbae5ef5510",
-    "prompt.en-US.md": "sha256:4c30a03db508266d03279aaf1f0359f40142cb30351be2f5122b5ae872d4ae58"
+    "prompt.zh-CN.md": "sha256:2cae3cbcdc93f18591dd3c897e40ed1b3660d4b134560a2af2796a7e37bd94f8",
+    "prompt.en-US.md": "sha256:cb6a218425faad2ed4b3a321009d84fe15ea04f8f6b0578e2d262d6fdbe62a4b"
   },
   "iteration_record": {
     "reason": "RUN-20260916-008 的姿势及穿着状态未保持；用户提供同工作流首次生成的手写短提示词对照，并最终要求简化为换什么、移除什么、其他全部保留。",

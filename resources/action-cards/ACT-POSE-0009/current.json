@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "Both grounded feet, the straighter right lower leg and diagonal left lower leg are visible. Resolve the obscured upper legs as right support and the left leg angled across the front to connect those endpoints. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "双脚落地、右小腿较直和左小腿斜伸可见；遮挡下的上段腿位固定为右腿支撑、左腿在前侧斜出，与可见端点连接。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the right leg and release the left. Rest the left hand without clamping the right arm, using only the grip needed for the prop and keeping the neck easy.",
+      "zh-CN": "右腿支撑，左腿轻松；左手轻扶不夹紧右臂，右手只用持物所需握力，肩颈保持平静。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and restrained, with the lips slightly parted and no evident smile.",
+      "zh-CN": "神情平静、克制，双唇轻微分开，无明显笑意。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair mainly falls beside and behind the shoulders, with a few loose strands lifting slightly toward the subject's right, or image left. The eyes, nose, and mouth are not noticeably obscured, and neither hand touches the hair.",
+      "zh-CN": "发丝主要垂落于肩侧及肩后，少量散发向人物右侧、即画面左侧轻微外扬；眼睛与口鼻未被明显遮挡，双手均未触发。"
+    },
+    "head_gaze": {
+      "en-US": "The head turns relative to the torso toward the subject's right, which is image left, with the chin approximately level. The gaze is directed off-frame on that same side, without eye contact with the camera.",
+      "zh-CN": "头部相对躯干转向人物右侧，即画面左侧，下颌大致平稳；视线朝同侧画外，未与镜头对视。"
+    },
+    "limbs_contacts": {
+      "en-US": "Cross the left forearm over the upper abdomen and waist, lightly resting the left hand near the right elbow. Lower the right arm and hold the prop beside the front-outside of the right thigh, allowing it to hang.",
+      "zh-CN": "左前臂横过上腹与腰前，左手轻扶右肘附近。右臂下垂，右手在右大腿前外侧单手握住道具，任其自然向下悬垂。"
+    },
+    "lower_body": {
+      "en-US": "Keep the right leg relatively straight over its grounded foot. Connect the left leg across the front of the pelvis diagonally toward the visible left-side foot, with a softly unlocked knee and grounded sole. Retain separated ankles and the visible depth relationship without lifting a foot.",
+      "zh-CN": "右腿较直、右脚稳稳着地；左腿从骨盆前侧斜向人物左侧伸至可见脚位，左膝柔和松开、左脚全掌落地。双踝分开，保留原图斜线与轻微前后层次，不加抬脚。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left forearm across the body may obscure the top's abdominal or waist area and any placket or graphics there; the left hand at the elbow may obscure details on the right sleeve. The low right hand and prop may obscure the hem of a longer top, and hair beside the shoulders may cover shoulder edges. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "横在身前的左前臂可能遮挡上衣腹部、腰部及该处门襟或图案；扶肘的左手可能遮挡右侧袖部细节。低位右手与道具可能遮挡较长上衣的下摆，肩侧发丝可能遮住肩缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "The pose requires ground suitable for stable standing and enough placement space for separated feet and the diagonally extended left lower leg. The right hand must have an available prop that can be securely held with one hand at thigh height, with room for it to hang downward. Select another card if the fixed outfit provides no usable prop. No pockets or additional leaning support are required.",
+      "zh-CN": "需要可稳定站立的地面，以及容纳双脚分开和左小腿斜伸的落脚空间。右手必须有实际可用、能在大腿高度单手握稳的道具，并有容纳道具向下悬垂的空间。若固定造型中没有可用道具，应换卡。无需口袋或额外倚靠支撑。"
+    },
+    "pose_summary": {
+      "en-US": "Stand frontally looking sideways, the left hand lightly supporting the right elbow and the right hand holding a prop low; retain the visible diagonal left-leg placement.",
+      "zh-CN": "正面站立侧望，左手轻扶右肘，右手低持物；保留左腿斜向外侧的可见落脚。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage frontal and shoulders settled. Let the right leg carry the pelvis while the left relaxes along its existing diagonal without a stronger side bend.",
+      "zh-CN": "胸廓近正面，肩部松沉；右腿主要承托骨盆，左腿沿原有斜线放松，不借此扩大侧弯。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0009",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:13ef861730522fb8217cf3633a469ba5359dad1c6461b89dbd05204bf5f21e27",
+  "origin_reference": "ACT-POSE-0009@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0009"
+  ],
+  "title": {
+    "en-US": "One Hand at Opposite Elbow, Other Holding a Prop Low, Looking Aside",
+    "zh-CN": "单手扶肘、另一手低位持物侧望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is gentle and neutral, with relaxed lips and no pronounced smile.",
+        "zh-CN": "表情柔和中性，嘴唇自然放松，没有明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally mainly in front of the subject's right shoulder, close to the right upper chest, while the other side falls toward the back of the shoulder. It remains mostly still, with no pronounced airborne movement, and neither hand touches it.",
+        "zh-CN": "头发主要自然垂落在人物右肩前，贴近右侧上胸，另一侧落向肩后；整体较静止，无明显飘动，双手均不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces nearly forward, with no pronounced turn relative to the torso and no pronounced upward, downward, or sideways tilt. The gaze is directed at the camera.",
+        "zh-CN": "头部近正面，相对躯干无明显侧转，俯仰和侧倾不明显；视线直向镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm, on the left side of the image, hangs naturally, with the right hand holding the bag handles low beside the body and the bag hanging downward. The left arm, on the right side of the image, hangs along the body, with the left hand clearly visible beside the outer thigh and the fingers relaxed. The visible legs are close together, with the left leg angling inward toward the body's midline; foot positions outside the frame are unknown.",
+        "zh-CN": "人物右臂（画面左侧）自然下垂，右手在身侧低位握住包把，包向下悬垂；左臂（画面右侧）沿体侧下垂，左手在大腿外侧清楚可见，手指自然放松。可见双腿靠近，左腿向身体中线斜收；画外脚位未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair falling in front of the right shoulder may obscure that shoulder and the upper chest. The lowered arms may obscure the garment sides, while the right hand and low-held bag may obscure the hem of a longer top. Assess these risks against the current product and camera view; use another card if essential details are obscured and cannot be cleared while preserving this card's pose relationships and the fixed outfit.",
+        "zh-CN": "右肩前的垂发可能遮住该侧肩部和上胸；两侧下垂手臂可能遮住衣侧，右手及低位包袋可能遮住较长上衣的下摆。须结合当前商品与机位判断；若关键结构被遮挡且无法在保持本卡动作关系和固定搭配的条件下避让，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "A stable support surface is required for light contact with the back or one shoulder blade, with enough space to stand and let the bag hang naturally beside the body. The bag must have handles or a strap that the right hand can hold low at the side; use another card if the selected outfit cannot provide this holding condition.",
+        "zh-CN": "需要稳固支撑面供背部或单侧肩胛轻靠，并留出站立及身侧包袋自然悬垂的空间。需要包具备可由右手在身侧低位持握的包把或提带；所选搭配无法提供此持握条件时须换卡。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces nearly forward, with the back or one shoulder blade resting lightly against a support behind the body. The shoulders are relaxed, the hips shift slightly to one side, and the opposite body line relaxes; the specific weight-bearing leg is unknown.",
+        "zh-CN": "躯干近正面，背部或单侧肩胛轻靠身后支撑面，肩部放松，髋部向一侧轻偏，另一侧身体线条放松；具体承重腿未知。"
+      },
+      "visible_extent": {
+        "en-US": "The head, torso, both arms and hands, and thighs down to around the knees are visible. The lower frame edge crops the legs and the lower part of the bag; the complete lower legs and feet are not shown.",
+        "zh-CN": "头部、躯干、双臂双手及大腿至膝部附近可见；画面下缘裁切腿部和包袋下部，完整小腿与双脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": true,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0006",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:c3a7ac5346f826ffa090ddc8847497e82bab29eb6019b1de93ec2d11114b9591",
+    "origin_reference": "ACT-POSE-0006@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0006"
+    ],
+    "title": {
+      "en-US": "Leaning lightly against a support with the bag held low in the right hand",
+      "zh-CN": "轻靠支撑面、右手低位提包"
+    },
+    "unknowns": [
+      "完整小腿和双脚未显示，脚位及具体承重腿无法确认。",
+      "背部或单侧肩胛轻靠的要求来自原卡；原图未清楚显示具体接触点。"
+    ],
+    "update_summary": "完成格式2结构化迁移及中英逐字段同步。依据原图将前三分之四朝向更正为近正面，景别确定为膝部附近裁切，明确人物右手低位提包、左臂沿体侧下垂且左手可见。保留轻靠支撑及同一卡动作组合，移除泛化场景偏好、静态发型和包款限定。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:2b3796cd16b45e12383e85930eec0dfb049e29430d0e9ccf144282532e10db10",
+  "target_revision": 2
+}

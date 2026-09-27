@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The hand near the lower chest, shoulder-waist offset and smiling side gaze are visible. Fix a light fingertip touch rather than pinching, and complete the left hand and legs for a stationary pose. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右手胸腹前、肩腰轻错位和浅笑侧望可见；右手固定轻贴而非捏拉，左手及腿脚按静止姿态补全。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and release the right. Let right fingertips rest without pinching, soften the hanging left wrist and fingers, and keep the neck and slight smile easy.",
+      "zh-CN": "左腿稳定、右腿松开；右指轻贴不捏拉，左腕指顺重力放松，颈部与浅笑保持柔和。"
+    },
+    "expression": {
+      "en-US": "The lips are gently closed with the corners slightly raised in a soft, natural smile; the face is relaxed.",
+      "zh-CN": "嘴唇轻合，嘴角略微上扬，呈轻柔自然的浅笑，面部放松。"
+    },
+    "hair_dynamics": {
+      "en-US": "Hair falls naturally along the sides of the neck and the shoulders, with a few loose strands crossing the lower face and front of the neck and lifting lightly toward image right.",
+      "zh-CN": "发丝在颈侧及肩部自然垂落，少量散发横过下脸和颈前，并向画面右侧轻扬。"
+    },
+    "head_gaze": {
+      "en-US": "The head turns relative to the torso toward the subject's left, or image right, with the chin slightly lowered. The gaze is directed off-camera toward image right and slightly downward, away from the lens.",
+      "zh-CN": "头相对躯干转向人物左侧，即画面右侧，下巴微收；视线看向画面右侧略低的画外方向，不看镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Bend the right elbow and angle its forearm toward the lower chest, resting fingertips lightly on the upper-abdominal garment without pinching. Hang the left arm and relaxed hand beside the same-side thigh.",
+      "zh-CN": "右肘弯曲，右前臂斜向胸部下方，右指轻贴上腹衣面、不捏拉衣料。左臂沿体侧下垂，左手在同侧大腿旁松开。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The right hand and diagonally positioned right forearm partially obscure the lower chest and upper abdomen, while loose hair may cross the neckline edge. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右手和斜跨衣身的右前臂局部遮挡胸部下方至上腹区域，散发可能掠过领口边缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Space in front of the torso is needed for the bent right elbow, diagonally raised right forearm and held right hand. The action requires no leaning support, functional pockets or handheld prop, and includes no walking or stepping requirement.",
+      "zh-CN": "躯干前方需留出右肘屈曲、右前臂斜向抬起及右手停留的空间。动作不需要倚靠支撑面、真实口袋或手持道具，也不包含行走或跨步要求。"
+    },
+    "pose_summary": {
+      "en-US": "Pause in a shallow front three-quarter view with the right hand lightly at the lower chest, left arm lowered and head turned down-left with a soft smile, supported through the left leg.",
+      "zh-CN": "浅前侧停留，右手轻贴胸腹前，左臂垂落，头向左下轻转并浅笑，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Retain the slightly higher left shoulder and leftward waist offset, allowing the pelvis to settle over the left leg without amplifying the soft ribcage offset.",
+      "zh-CN": "左肩略高，腰部略偏人物左侧；骨盆自然落在左腿上方，胸廓保留柔和错位，不刻意加大侧弯。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0028",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:91938a92af009af09d01f9afee46e585633351c269e07f2f9449ebfc6f51dfdb",
+  "origin_reference": "ACT-POSE-0028@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0028"
+  ],
+  "title": {
+    "en-US": "Right hand before the lower chest and upper abdomen, sideward gaze and subtle smile",
+    "zh-CN": "右手停于胸腹前，侧望浅笑"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

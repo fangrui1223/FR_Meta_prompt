@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "creation_input": "远镜侧右手被遮挡，",
+    "facts": {
+      "expression": {
+        "en-US": "The expression is quiet, with relaxed brows and eyes, naturally slightly parted lips and no evident smile.",
+        "zh-CN": "表情安静，眉眼放松，双唇自然微分，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "Most hair falls naturally forward and downward on image left, covering the subject's right neck and shoulder area and part of the upper chest. Hair on the other side falls behind the shoulder, with the ends extending slightly outward. No pronounced lifting, swinging or hand-driven movement is visible.",
+        "zh-CN": "主要发束向前下方自然垂落，集中在画面左侧，覆盖人物右侧颈肩及部分上胸；另一侧发束沿肩后垂落，发尾略向外伸。未见明显扬起、甩动或手部触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns slightly toward the subject's right, image left, relative to the thorax and tips downward. The gaze falls toward the lower left of the image, away from the lens.",
+        "zh-CN": "头相对胸廓略向人物右侧（画面左侧）转并微低，视线投向画面左下方，离开镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The near-side left arm is on image right and extends down beside the body with a bent elbow and the forearm angled toward the lower left of the image. The left hand emerges from the cuff and hangs beside the left thigh, with some fingers visible outside the bottoms; contact with the fabric is unclear. Most of the far-side right arm is obscured by the torso, and the right hand's position and possible pocket insertion are unknown. The visible thigh on image left extends diagonally toward the lower left; foot placement and support relationships cannot be confirmed.",
+        "zh-CN": "近镜侧左臂位于画面右侧，沿体侧下伸，肘部弯曲，前臂斜向画面左下方；左手从袖口露出，在左侧大腿旁低垂，部分手指在裤装外可见，与裤面的接触不清。远镜侧右臂大部分被躯干遮挡，右手位置及是否插袋未知。画面左侧可见的大腿斜向左下方延伸，脚步和支撑关系不可确认。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Forward-falling hair may obscure the subject's right neckline, shoulder and part of the upper chest. The near-side left arm may obscure the top's left outline, side seam or hem edge. Select another card if the current product and camera view require these areas to be clearly visible and this pose obstructs them. Also select another card if a pocket or support surface is confirmed as necessary but is unavailable.",
+        "zh-CN": "前垂发束可能遮挡人物右侧领口、肩部及部分前胸；近镜侧左臂可能遮挡上衣左侧轮廓、侧缝或下摆边缘。若当前商品和机位要求清楚呈现这些部位，且此动作的遮挡妨碍展示，应换卡；若确认需要口袋或支撑面而实际条件不满足，也应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "The right hand is obscured, so whether a pocket in the bottoms is required remains to be confirmed. If pocket insertion is confirmed, a real usable pocket on the corresponding side is required. Whether the lean depends on a support surface, and the actual contact point, also require confirmation. The visible action has no requirement for a held prop or movement space.",
+        "zh-CN": "右手被遮挡，是否必须使用下装口袋待确认；若确认为插袋动作，下装须有对应侧真实可用的口袋。侧倾是否依赖支撑面及实际接触部位待确认。可见动作无持握道具或移动空间要求。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces the camera in a front three-quarter view and forms a gentle diagonal, with the shoulders displaced toward image left relative to the hips and the hips toward image right. Weight distribution between the legs and contact with a support surface cannot be confirmed.",
+        "zh-CN": "躯干以前侧四分之三朝向镜头，形成柔和斜线；肩部相对髋部偏向画面左侧，髋部相对偏向画面右侧。双腿承重分配及身体是否接触支撑面无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The frame includes the top of the head through part of the thighs, ending above the knees. The knees, lower legs and feet are not shown. The near-side left hand is partially visible; the far-side right hand is obscured.",
+        "zh-CN": "头顶至部分大腿入镜，下缘在膝盖以上截断；膝部、小腿与双脚未显示。近镜侧左手部分可见，远镜侧右手被遮挡。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0012",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:ad61a3dcf9eea1a337f5de6039be0f4eed85f1d35ad4452ec2e690a292f80630",
+    "origin_reference": "ACT-POSE-0012@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0012"
+    ],
+    "title": {
+      "en-US": "Side lean with lowered head and one hand hanging low",
+      "zh-CN": "侧倾低头，单手低垂"
+    },
+    "unknowns": [
+      "远镜侧右手被遮挡，无法确认确切手位、接触对象或是否进入下装口袋；需能显示该手与腰侧关系的证据。",
+      "身体与背景平面的接触点不清，无法确认侧倾是否需要支撑面；需明确支撑依赖及接触部位。",
+      "膝部、小腿和双脚未显示，脚步、落脚点与双腿承重分配未知；仅保留原生可见范围，不补造下肢。"
+    ],
+    "update_summary": "完成格式2字段整理并同步中英文。依据原图将景别明确为膝上，确认画面右侧为人物左臂及低垂的部分左手；旧文所述插袋、另一臂侧后收及腿部承重未获充分图像确认，不列为已知事实。移除泛化场景偏好、静态发型要求及绝对商品可见性表述。右手关系和支撑需求待确认。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:b72a4790d7cd2bfa923c54836f1ed58112371fe0f16c1ebbf261a3baab0b94f1",
+  "target_revision": 3
+}

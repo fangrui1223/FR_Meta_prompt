@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The low arm lines, rightward waist offset and sideways hair are visible. Complete empty hanging hands, right-leg support and both feet grounded. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "双臂低位走向、右侧腰部偏移和侧扬发丝可见；画外双手固定为空手自然垂落，补全右腿主承重与双脚落地。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the right leg and release the left, letting arms, wrists and fingers hang naturally. Relax neck, shoulders and lips while retaining movement in the hair.",
+      "zh-CN": "右腿稳定、左腿松开，双臂与腕指自然垂落；肩颈和唇部放松，让动感留在发丝。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and neutral, without a distinct smile; the lips are relaxed and slightly parted.",
+      "zh-CN": "表情平静中性，无明显笑意；嘴唇放松、轻微分开。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair visibly lifts toward the subject's left (image right) and spreads behind the shoulders; some strands on the subject's right (image left) still fall in front of the shoulder. Both arms remain low without touching the hair.",
+      "zh-CN": "发丝明显向人物左侧（画面右侧）扬起，并向肩后展开；人物右侧（画面左侧）仍有部分发丝垂落至肩前。双臂保持低位，不触碰头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head is nearly frontal and approximately aligned with the torso, with both eyes looking directly into the camera. The chin is relaxed, without pronounced upward or downward pitch.",
+      "zh-CN": "头部近正面，与躯干朝向基本一致，双眼直视镜头；下巴姿态自然，未见明显大幅仰俯。"
+    },
+    "limbs_contacts": {
+      "en-US": "Hang both arms at the sides with soft elbows. Place each empty hand beside its outer thigh, fingers loosely curved downward without support or pocket contact.",
+      "zh-CN": "双臂沿体侧下垂、肘部自然松开；双手在各自大腿外侧，手指朝下微弯，空手、不倚靠、不插袋。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right leg while the left leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向右腿，左腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Moving and falling strands may cross the neckline, shoulders and sides of the face; the lowered arms may obscure details along the sides of the top. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "飘动及垂落的发丝可能掠过领口、肩部和脸侧；低垂双臂可能遮住上衣侧边局部细节。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Provide stable ground, room for the lowered arms and side airflow carrying hair toward the subject’s left. No pockets, props, leaning support or walking space are required.",
+      "zh-CN": "需要稳定地面、身体两侧的垂臂空间，以及让发丝向人物左侧展开的侧向气流。无需口袋、持物、倚靠或行走空间。"
+    },
+    "pose_summary": {
+      "en-US": "Face the camera with both arms low and weight settled through the right leg, retaining the original sideways hair movement.",
+      "zh-CN": "正面低垂双臂、直视镜头，重量自然落向右腿，侧向扬发保持原有动感。"
+    },
+    "torso_balance": {
+      "en-US": "Retain the slightly higher left shoulder and rightward waist offset. Support the pelvis through the right leg while keeping the ribcage nearly frontal without an added twist.",
+      "zh-CN": "左肩略高，腰部略向人物右侧偏移；右腿承接骨盆，胸廓保持近正面，不额外扭身。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0020",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:762dac8df17fcc59f2037930d91cf53b90ebc4eb1a0f204ab0e6f16d4169bf74",
+  "origin_reference": "ACT-POSE-0020@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0020"
+  ],
+  "title": {
+    "en-US": "Front-facing low arms with sideways windblown hair",
+    "zh-CN": "正面低臂侧向扬发"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

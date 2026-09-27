@@ -1,0 +1,12 @@
+元提示词版本：MP-ECOM-TOPS-001@7.2.0#en-US
+参考案例：CASE-ECOM-TOPS-004@1.0.0
+思考模型：gpt5.5
+生图平台：runninghub.cn
+生图模型：gpt image 2.5
+生成日期：2026.09.12
+计划测试机位：
+已生成机位：9
+批次变体码：BATCH_VARIATION_CODE: V01
+是否重试：
+备注：思考大模型生成的9段提示词是按顺序分别给gpt image 2生图的，每次一张换提示词再生成，总共9张。
+

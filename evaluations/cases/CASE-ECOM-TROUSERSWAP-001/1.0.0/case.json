@@ -1,0 +1,78 @@
+{
+    "schema_version":  2,
+    "case_id":  "CASE-ECOM-TROUSERSWAP-001",
+    "version":  "1.0.0",
+    "status":  "released",
+    "title":  "Reference case for MP-ECOM-TROUSERSWAP-001",
+    "created_at":  "2026-09-22",
+    "prompt_family":  "MP-ECOM-TROUSERSWAP-001",
+    "domain":  "ecom",
+    "subject":  "trouserswap",
+    "reference_signature_version":  2,
+    "reference_signature":  "e8b5a01031b6793558d564ef9bd056e8293c13a9eec3f58d05360f2a7c5a64ba",
+    "required_reference_roles":  [
+                                     "identity",
+                                     "product",
+                                     "style"
+                                 ],
+    "reference_roles":  {
+                            "identity":  [
+                                             {
+                                                 "sequence":  1,
+                                                 "path":  "references/identity/0001-____61_.jpg",
+                                                 "file_name":  "0001-____61_.jpg",
+                                                 "width":  1792,
+                                                 "height":  2400,
+                                                 "bytes":  2011738,
+                                                 "sha256":  "849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0"
+                                             }
+                                         ],
+                            "product":  [
+                                            {
+                                                "sequence":  1,
+                                                "path":  "references/product/0001-_____2____.jpg",
+                                                "file_name":  "0001-_____2____.jpg",
+                                                "width":  2609,
+                                                "height":  1958,
+                                                "bytes":  2319917,
+                                                "sha256":  "92a688e7eb018884475d05d0d9cdd6c54d33cec2771fa60bac3c92b1e71a53f6"
+                                            }
+                                        ],
+                            "style":  [
+                                          {
+                                              "sequence":  1,
+                                              "path":  "references/style/0001-1_1___2.jpg",
+                                              "file_name":  "0001-1_1___2.jpg",
+                                              "width":  1440,
+                                              "height":  1440,
+                                              "bytes":  284708,
+                                              "sha256":  "3ac87f2ccd1c16f9c57ba565950226746033b4981b038b2dc190476427f9dd6d"
+                                          }
+                                      ]
+                        },
+    "reference_board":  "reference-board.jpg",
+    "source_references":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260922-18d786ec24de75ec\\references",
+    "notes":  "Imported from a unified inbox package; original source files were copied and not deleted.",
+    "content_hashes":  {
+                           "references/identity/0001-____61_.jpg":  "sha256:849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0",
+                           "references/product/0001-_____2____.jpg":  "sha256:92a688e7eb018884475d05d0d9cdd6c54d33cec2771fa60bac3c92b1e71a53f6",
+                           "references/style/0001-1_1___2.jpg":  "sha256:3ac87f2ccd1c16f9c57ba565950226746033b4981b038b2dc190476427f9dd6d"
+                       },
+    "reference_role_definitions":  {
+                                       "identity":  {
+                                                        "display_name":  "人物身份",
+                                                        "description":  "",
+                                                        "required":  true
+                                                    },
+                                       "product":  {
+                                                       "display_name":  "商品",
+                                                       "description":  "",
+                                                       "required":  true
+                                                   },
+                                       "style":  {
+                                                     "display_name":  "摄影风格",
+                                                     "description":  "",
+                                                     "required":  true
+                                                 }
+                                   }
+}

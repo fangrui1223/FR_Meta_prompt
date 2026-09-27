@@ -1,0 +1,114 @@
+{
+  "schema_version": 2,
+  "case_id": "CASE-ECOM-TOPS-004",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "Reference case for MP-ECOM-TOPS-001",
+  "created_at": "2026-09-11",
+  "prompt_family": "MP-ECOM-TOPS-001",
+  "domain": "ecom",
+  "subject": "tops",
+  "reference_signature_version": 2,
+  "reference_signature": "5d0c2e624ada011d07a9b5c9ce5a9bf82d52953028a31fb1153d14c42f6e859b",
+  "required_reference_roles": [
+    "identity",
+    "product",
+    "styling",
+    "visual-master",
+    "worn-fit"
+  ],
+  "reference_roles": {
+    "identity": [
+      {
+        "sequence": 1,
+        "path": "references/identity/01-identity.jpg",
+        "file_name": "01-identity.jpg",
+        "width": 1792,
+        "height": 2400,
+        "bytes": 2472112,
+        "sha256": "4131c6a47b309a0dc1e9afdc765a4fc78ceca5741027c368334b56cb107cf687"
+      }
+    ],
+    "product": [
+      {
+        "sequence": 1,
+        "path": "references/product/02-product.jpg",
+        "file_name": "02-product.jpg",
+        "width": 5424,
+        "height": 3000,
+        "bytes": 4772814,
+        "sha256": "9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9"
+      }
+    ],
+    "styling": [
+      {
+        "sequence": 1,
+        "path": "references/styling/03-styling.jpeg",
+        "file_name": "03-styling.jpeg",
+        "width": 1792,
+        "height": 1344,
+        "bytes": 1346115,
+        "sha256": "efe0ef2673fa24bae2aefdf889f0c76af4a2a00820534637029dd3798795801b"
+      }
+    ],
+    "visual-master": [
+      {
+        "sequence": 1,
+        "path": "references/visual-master/04-style.jpg",
+        "file_name": "04-style.jpg",
+        "width": 790,
+        "height": 1053,
+        "bytes": 45841,
+        "sha256": "3e133962b55b22b778f9b6adfebe5f6c6b60039a5a938dffff984a2f2ce6a07b"
+      }
+    ],
+    "worn-fit": [
+      {
+        "sequence": 1,
+        "path": "references/worn-fit/05-版型参考.png",
+        "file_name": "05-版型参考.png",
+        "width": 412,
+        "height": 550,
+        "bytes": 175050,
+        "sha256": "86d9f96945274c79f8b2b134eacd225269dd7563b9192eaf16ec1ea2310047c2"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\女装上衣-en-v1.0.0-007\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/01-identity.jpg": "sha256:4131c6a47b309a0dc1e9afdc765a4fc78ceca5741027c368334b56cb107cf687",
+    "references/product/02-product.jpg": "sha256:9b82737bb9eb087829e23c54ed0741e42b23bde6703780776d44d893e177c7d9",
+    "references/styling/03-styling.jpeg": "sha256:efe0ef2673fa24bae2aefdf889f0c76af4a2a00820534637029dd3798795801b",
+    "references/visual-master/04-style.jpg": "sha256:3e133962b55b22b778f9b6adfebe5f6c6b60039a5a938dffff984a2f2ce6a07b",
+    "references/worn-fit/05-版型参考.png": "sha256:86d9f96945274c79f8b2b134eacd225269dd7563b9192eaf16ec1ea2310047c2"
+  },
+  "reference_role_definitions": {
+    "identity": {
+      "display_name": "图1｜人物身份参考",
+      "description": "Identity only",
+      "required": true
+    },
+    "product": {
+      "display_name": "图2｜核心上衣商品参考",
+      "description": "Product appearance and construction only",
+      "required": true
+    },
+    "styling": {
+      "display_name": "图3｜完整穿搭参考",
+      "description": "Complete outfit only",
+      "required": true
+    },
+    "visual-master": {
+      "display_name": "图4｜固定视觉母版",
+      "description": "Scene, lighting, tone, camera and lens only",
+      "required": true
+    },
+    "worn-fit": {
+      "display_name": "图5｜穿着版型参考",
+      "description": "Worn fit only",
+      "required": true
+    }
+  }
+}

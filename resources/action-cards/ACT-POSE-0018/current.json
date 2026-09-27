@@ -1,0 +1,82 @@
+{
+  "completion_notes": {
+    "en-US": "The right-shoulder bag, visible left thumb at the hip and bent left elbow are visible. Fix the concealed left hand in the pocket and infer a hanging right hand with left-leg support. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右肩包、左髋露出拇指及左肘弯曲可见；将隐藏左手固定为入袋，右手松垂、左腿主支撑为合理补全。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "creation_input": "左髋侧袋口及多数手指被衣物遮挡左手手指进入真实下装口袋；",
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and release the right, softening the pocketed left hand and hanging right arm and fingers while retaining the restrained expression.",
+      "zh-CN": "左腿稳住身体，右腿松开；左手袋内松放，右臂与手指自然垂落，面部保持克制。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and restrained, with naturally closed lips and no pronounced smile.",
+      "zh-CN": "表情平静、克制，嘴唇自然闭合，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally without noticeable wind-driven movement. On the subject's right, it falls in front of the shoulder and covers part of the upper chest; on the left, it falls beside the face and neck toward the back of the shoulder. Neither hand touches the hair.",
+      "zh-CN": "发丝自然下垂，无明显风吹飘动；人物右侧发丝落在肩前并覆盖部分上胸，左侧发丝沿脸侧、颈侧落向肩部后方。双手未触碰头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head is nearly frontal and broadly aligned with the torso, without pronounced upward or downward pitch or sideways tilt. The gaze is directed toward the camera.",
+      "zh-CN": "头部近正面，与躯干大致同向，无明显俯仰或侧倾；视线朝向镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Bend the left elbow and place the hand naturally in the left bottom pocket, thumb outside and fingers relaxed. Let the right arm and hand hang beside the thigh while the shoulder strap carries the bag at the right hip.",
+      "zh-CN": "左肘屈曲，左手自然插入下装左侧口袋，拇指留在袋口外，手指不紧握。右臂垂落，右手松开在大腿外侧；包带由右肩承托，包身垂在右腰髋旁。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair may obscure the subject's right neckline, shoulder line, and upper chest. The right shoulder strap and bag may obscure the right shoulder, side of the top, and hem. The left hand and bent forearm may obscure the hem near the left waist and hip, as well as the cuff. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "发丝可能遮住人物右侧领口、肩线及上胸；右肩包带和包身可能遮住右侧肩部、衣身侧面及衣摆。左手和屈曲前臂可能遮住左侧腰髋附近的衣摆与袖口。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Require a real usable left bottom pocket and a strap that carries the fixed-outfit bag from the right shoulder beside the right hip. Provide stable ground; no external lean is needed.",
+      "zh-CN": "下装须有真实可用的左侧口袋；固定搭配包须能由右肩肩带承托并在右髋旁自然垂落。需要稳定地面，无外部倚靠要求。"
+    },
+    "pose_summary": {
+      "en-US": "Stand facing the camera with a right-shoulder bag and pocketed left hand, weight settled through the left leg and shoulders relaxed.",
+      "zh-CN": "正面静立直视，右肩背包、左手插袋，重量自然落向左腿，双肩松沉。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage frontal over left-leg support and retain the small shoulder-waist offset, carrying the bag without clamping or shrugging the right shoulder.",
+      "zh-CN": "胸廓近正面，骨盆自然由左腿承托；右肩承包而不夹紧，保留轻微肩腰错位。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": true,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0018",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:6c34255c28aba2743f48b2e21ceebf942be18a03305316acb270f8f1d1540c43",
+  "origin_reference": "ACT-POSE-0018@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 3,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0018"
+  ],
+  "title": {
+    "en-US": "Front-facing shoulder bag carry with one hand at the hip",
+    "zh-CN": "正面肩背包、单手置于髋侧"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

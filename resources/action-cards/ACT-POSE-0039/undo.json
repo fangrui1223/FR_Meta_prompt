@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "Most of the face is obscured by its orientation and by hair, so the expression cannot be determined.",
+        "zh-CN": "大部分面部被朝向和发丝遮住，无法确认表情。"
+      },
+      "hair_dynamics": {
+        "en-US": "The lower edge of the hair at the nape meets the left fingertips, with a few nearby loose strands splaying outward. A few strands on the subject's right hang beside the ear and facial profile. No clear directional movement is visible, and it cannot be confirmed that the left hand is moving the hair to either side.",
+        "zh-CN": "后颈处发丝下缘与左手指尖相接，附近少量散发向外散开；人物右侧少量发丝垂落在耳侧和侧脸旁。未见明确的定向飘动，无法确认左手正在将发丝拨向某一侧。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns toward the subject's right relative to the torso, opposite the raised left hand. The right ear and a small portion of the facial profile are visible, with the face directed toward frame right. The eyes are not visible, so the specific gaze target is unknown. Additional head pitch or lateral tilt cannot be clearly determined, and no precise angle is specified.",
+        "zh-CN": "头部相对躯干向人物右侧转，与左侧抬手相反；右耳和少量侧脸轮廓可见，面部朝画面右侧。眼睛不可见，具体视线目标未知；无法明确判定额外的俯仰或侧倾，不设定精确角度。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's left upper arm extends downward along the left side, with the elbow bent beside the body and part of the forearm hidden by the body. The left hand is raised to the left side of the nape, with fingertips lightly touching the lower edge of the nape hair and the adjacent neck. The right arm hangs naturally along the right side, with the hand beside the right thigh and relaxed fingers pointing downward; some fingertips extend out of frame. Only the upper thighs are visible, so the complete leg relationship and foot placement cannot be determined.",
+        "zh-CN": "人物左上臂沿身体左侧向下，左肘在身体侧旁屈曲，前臂部分被身体遮挡；左手抬至后颈左侧，指尖轻触后颈发丝下缘及邻近颈部。右臂沿身体右侧自然下垂，右手落在右侧大腿旁，手指放松向下，部分指端出画。仅见大腿上段，无法确定完整腿部关系和脚位。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "The raised left hand and nape hair may obscure the left rear neckline or details near the nape. The right arm lies close to the body and may obscure the right side seam or hem edge. The arms do not cover the center of the back in this pose. Assess these risks against the actual product and camera view; select another card if essential rear neckline, shoulder, back, or side details are obscured.",
+        "zh-CN": "抬起的左手和后颈发丝可能遮住后领左侧或后颈附近细节；右臂贴近身侧，可能遮住右侧缝或下摆边缘。背部中央在此姿势下未被手臂覆盖。需结合实际商品与机位判断；若关键后领、肩背或侧边细节被遮挡，应换卡。"
+      },
+      "orientation": "back_three_quarter",
+      "physical_requirements": {
+        "en-US": "The left hand must be able to reach the hair at the nape, with room around the left elbow for flexion and room for the right arm to hang naturally. The action does not depend on a leaning surface, usable pockets, or a handheld prop, and it does not require walking space. If the established hairstyle cannot support touching hair at the nape, select another card.",
+        "zh-CN": "左手需能触及后颈处发丝，左肘周围需有屈肘空间，右臂需有自然下垂的空间。动作不依赖倚靠面、可用口袋或手持道具，也不要求行走空间；若既定发型无法支持后颈触发关系，应换卡。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is broadly upright in a predominantly rear, slight back three-quarter orientation. The subject's right shoulder is higher than the left, while the waist and hip outline slopes slightly in the opposite direction to the shoulder line, creating a gentle lateral curve. Support at the feet is outside the frame, so leg weight bearing is unknown.",
+        "zh-CN": "躯干大体直立，以背面为主略呈背侧三分之四。人物右肩高于左肩，腰胯轮廓与肩线呈轻微反向倾斜，形成柔和的侧向曲线。脚下支撑不在画面内，具体腿部承重未知。"
+      },
+      "visible_extent": {
+        "en-US": "The frame extends from the top of the head through the buttocks to the upper thighs, with the lower edge cutting through the upper thighs. Part of the left forearm is hidden by the body; the right hand is near the lower frame edge, with some fingertips cropped. The knees, lower legs, and feet are not shown.",
+        "zh-CN": "画面从头顶延伸至臀部及大腿上段，下缘裁在大腿上段。左前臂部分被身体遮挡；右手靠近画面下缘，部分指端被裁切。膝部、小腿和双脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": true,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0039",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:db629c3218a88695c6335147967f6e1cb18a2fa39fac0d76bdbddcf224c015b0",
+    "origin_reference": "ACT-POSE-0039@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0039"
+    ],
+    "title": {
+      "en-US": "Back three-quarter pose with left hand touching nape hair and right arm lowered",
+      "zh-CN": "背侧左手触后颈发丝、右臂低垂"
+    },
+    "unknowns": [
+      "膝部、小腿、双脚及落地点未显示，无法确认腿部承重、脚位或支撑脚。",
+      "眼睛及大部分面部不可见，具体视线目标和表情未知。",
+      "左前臂部分被身体遮挡，右手部分指端出画，无法确认这些局部的完整形态。"
+    ],
+    "update_summary": "完成格式2结构化。依据原图明确左手触后颈发丝、右臂低垂，并将旧文中头朝抬手侧的关系更正为头向人物右侧转。保留上大腿裁切；删除无法证实的单侧腿部承重、主动拨发，以及泛化场景和静态发型要求。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:57b988da73e491a7bb2ee7c9a43b2d1b5d48dde30d9ed58d795ef2e96a57a311",
+  "target_revision": 2
+}

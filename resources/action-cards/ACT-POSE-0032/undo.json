@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and composed, with naturally relaxed lips and no pronounced smile.",
+        "zh-CN": "神情平静、沉着，嘴唇自然放松，未见明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "A few strands fall naturally beside the face without covering the eyes. No pronounced lifting or sideways movement is visible, and neither hand touches the hair.",
+        "zh-CN": "脸侧少量发丝自然垂落，未遮住双眼；未见明显扬起或横向飘动，双手未触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is approximately upright and faces forward with the torso, without a pronounced sideways turn. The gaze is directed at the camera.",
+        "zh-CN": "头部大致直立，并随躯干朝向正前方，未见明显侧转；目光直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The arms cross in front of the lower chest and upper abdomen, with the left forearm higher and closer to the camera and the right forearm passing underneath. The left fingers rest on the right upper arm near the elbow, while the visible right fingers contact the left upper arm; the exact contact positions of the right palm and some fingertips are obscured. Both elbows point downward near the sides of the body, with any slight height difference unclear. The feet are spaced apart laterally, with the toes directed approximately forward.",
+        "zh-CN": "双臂在下胸至上腹前交叉，左前臂位于较上方并靠近镜头，右前臂从下方横过。左手手指搭在右上臂近肘处，右手可见手指贴在左上臂；右手掌及部分指尖的具体接触位置被遮挡。双肘向下靠近身体两侧，细微高低差无法可靠判断。双脚左右分开，脚尖大致朝前。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The crossed forearms obscure the front of the top across the lower chest and upper abdomen. The hands contact the opposite upper arms and may obscure parts of the sleeves when a sleeved top is worn. Use another action card if product graphics, the front opening, or other required details fall within these areas and must be visible in the current shot.",
+        "zh-CN": "交叉前臂遮挡上衣下胸至上腹的前片；双手接触对侧上臂，穿有袖上衣时可能遮挡部分袖部。若商品图案、门襟或其他必须展示的细节落在遮挡区，且当前机位要求露出这些细节，应换用其他动作卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires a stable standing surface and enough space in front of the body to cross the arms. No additional leaning support, usable pockets, or handheld prop is required.",
+        "zh-CN": "需要稳定的站立面，以及身体前方供双臂交叉的空间；无需额外倚靠物、可用口袋或持握道具。"
+      },
+      "torso_balance": {
+        "en-US": "The body is essentially upright, with the torso and pelvis approximately facing the camera. The subject's right shoulder is slightly higher than the left, neither shoulder is visibly shrugged, and the pelvis is approximately level. Both feet contact the ground; the actual weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "身体基本直立，躯干与胯部大致正对镜头；人物右肩略高于左肩，双肩未明显耸起，胯部大致水平。双脚着地，左右腿的实际承重分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The frame includes the top of the head, both shoes, and their contact with the ground, with no limbs cropped by the frame edges. Crossed arms conceal some hand-contact areas, and loose trousers conceal the knee and leg contours.",
+        "zh-CN": "从头顶到双鞋及脚下接触面均入镜，无肢体被画面边缘截断；双手的部分接触区域被交叉手臂遮挡，膝部和腿部轮廓被宽松裤装遮住。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0032",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:6ab05ff5698d0dbb8985e6dac024147e8a5916e685c5e119a48baf31f46ce817",
+    "origin_reference": "ACT-POSE-0032@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0032"
+    ],
+    "title": {
+      "en-US": "Front-facing standing pose with crossed arms",
+      "zh-CN": "正面站立交叉抱臂"
+    },
+    "unknowns": [
+      "宽松裤装遮住膝部及腿部轮廓，无法确认哪侧膝盖放松或左右腿的实际承重分配。",
+      "右手掌及部分指尖的精确接触位置被交叉手臂遮挡。",
+      "双肘的细微高低差无法可靠判断。"
+    ],
+    "update_summary": "依据原图完成格式2结构化整理，明确人物解剖左右及左前臂在前上方的交叉关系。删除泛化场景偏好和静态长发要求；旧文中的单侧膝盖放松、承重分配和肘部不对称高度缺少清楚图像证据，列为未知。保留同一动作的身体、手位、头部、视线、表情与发丝状态，并补充交叉手臂的商品遮挡风险。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c4cb6d0cec195444e6d02d9ebb7ed139332041c013bd08e1ca62c3ae2184c222",
+  "target_revision": 2
+}

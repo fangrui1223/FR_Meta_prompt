@@ -1,0 +1,172 @@
+{
+    "schema_version":  1,
+    "run_id":  "RUN-20260916-001",
+    "status":  "complete",
+    "run_mode":  "full",
+    "created_at":  "2026-09-16",
+    "prompt_reference":  "MP-ECOM-TOPS-001@8.1.7#en-US",
+    "case_reference":  "CASE-ECOM-TOPS-008@1.0.0",
+    "reference_evidence_status":  "linked",
+    "reasoning_model":  {
+                            "provider":  "",
+                            "model":  "gpt5.5",
+                            "settings":  {
+
+                                         }
+                        },
+    "image_generation":  {
+                             "platform":  "runninghub.cn",
+                             "model":  "gpt image 2.5",
+                             "settings":  {
+
+                                          },
+                             "seed_available":  false
+                         },
+    "prompt_artifacts":  {
+                             "complete_output":  "reasoning-output/complete-output.md",
+                             "completeness":  "unparsed",
+                             "individual_prompt_directory":  "reasoning-output/individual-prompts"
+                         },
+    "contact_sheet":  "contact-sheet.jpg",
+    "shot_contract":  {
+                          "total_shots":  9,
+                          "planned_shots":  [
+                                                "01",
+                                                "02",
+                                                "03",
+                                                "04",
+                                                "05",
+                                                "06",
+                                                "07",
+                                                "08",
+                                                "09"
+                                            ],
+                          "selected_for_test":  [
+                                                    "01",
+                                                    "02",
+                                                    "03",
+                                                    "04",
+                                                    "05",
+                                                    "06",
+                                                    "07",
+                                                    "08",
+                                                    "09"
+                                                ],
+                          "generated_shots":  [
+                                                  "01",
+                                                  "02",
+                                                  "03",
+                                                  "04",
+                                                  "05",
+                                                  "06",
+                                                  "07",
+                                                  "08",
+                                                  "09"
+                                              ],
+                          "coverage":  {
+                                           "generated_count":  9,
+                                           "contract_total":  9,
+                                           "ratio":  1
+                                       }
+                      },
+    "shot_results":  {
+                         "01":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/01.jpg",
+                                    "prompt":  null,
+                                    "sha256":  "515b10fbdf07198c0d391825ae145af7b0cc6c503d543c6915e144690725895b",
+                                    "width":  1792,
+                                    "height":  2400,
+                                    "bytes":  2357470,
+                                    "notes":  ""
+                                },
+                         "02":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/02.png",
+                                    "prompt":  null,
+                                    "sha256":  "67084c280dd4c003efb898aba6c2c1b93a926344ba7caf66c57bae8404b49ebb",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3920959,
+                                    "notes":  ""
+                                },
+                         "03":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/03.png",
+                                    "prompt":  null,
+                                    "sha256":  "b19640fcb2a3282e0c7cb3d0973642e1947488468f703ff4667fafc3b07bcd72",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3919898,
+                                    "notes":  ""
+                                },
+                         "04":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/04.png",
+                                    "prompt":  null,
+                                    "sha256":  "8cff35df815d87209247a08c74a60d54fe4a2f8d75e2db0b1a3d4aed04d46573",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3679694,
+                                    "notes":  ""
+                                },
+                         "05":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/05.png",
+                                    "prompt":  null,
+                                    "sha256":  "26d0156adc179ff674f41e4ee71ac2bcf23cef290a2bff5a09c706e97437939f",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3831613,
+                                    "notes":  ""
+                                },
+                         "06":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/06.png",
+                                    "prompt":  null,
+                                    "sha256":  "9a19f337caa495376ccac7503e4c2324d8a1df5c433cd328d24a32fb845e9566",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3689721,
+                                    "notes":  ""
+                                },
+                         "07":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/07.png",
+                                    "prompt":  null,
+                                    "sha256":  "b6467189c7ca07912d06837140d9d5670f6f2bcabb6c185ee86b6bd36747cd99",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3831826,
+                                    "notes":  ""
+                                },
+                         "08":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/08.png",
+                                    "prompt":  null,
+                                    "sha256":  "a1f47d25061375b48ec1db855db1c89be79ea38f22a39cc0223c636a7e8d95c1",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3346234,
+                                    "notes":  ""
+                                },
+                         "09":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/09.png",
+                                    "prompt":  null,
+                                    "sha256":  "7d92d9ca4f03b7c706546f02b7b131d60e877bcc38b6488d1d12dd5185a0c252",
+                                    "width":  1536,
+                                    "height":  2048,
+                                    "bytes":  3432058,
+                                    "notes":  ""
+                                }
+                     },
+    "evaluation":  {
+                       "evidence_status":  "full-visual-tested",
+                       "stability_status":  "not_assessed",
+                       "ai_score":  null,
+                       "human_score":  null
+                   },
+    "source_inbox":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260916-18d5a8aec1798658",
+    "notes":  "Run名称：测试批次 2026-09-16；批次变体码：V01；是否重试：否"
+}

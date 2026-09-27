@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and restrained, with the lips slightly parted and no evident smile.",
+        "zh-CN": "神情平静、克制，双唇轻微分开，无明显笑意。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair mainly falls beside and behind the shoulders, with a few loose strands lifting slightly toward the subject's right, or image left. The eyes, nose, and mouth are not noticeably obscured, and neither hand touches the hair.",
+        "zh-CN": "发丝主要垂落于肩侧及肩后，少量散发向人物右侧、即画面左侧轻微外扬；眼睛与口鼻未被明显遮挡，双手均未触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the torso toward the subject's right, which is image left, with the chin approximately level. The gaze is directed off-frame on that same side, without eye contact with the camera.",
+        "zh-CN": "头部相对躯干转向人物右侧，即画面左侧，下颌大致平稳；视线朝同侧画外，未与镜头对视。"
+      },
+      "limbs_contacts": {
+        "en-US": "Left and right refer to the subject's anatomical sides. The left elbow bends, the left forearm crosses the front of the upper abdomen toward the waist, and the left hand rests lightly around the right elbow. The right arm hangs down, with the right hand holding a prop at thigh height slightly forward of the body's right side; the main part of the prop hangs below the grip. The visible right lower leg is relatively straight, while the left lower leg extends diagonally toward the subject's left. The ankles are separated, and each foot contacts the ground.",
+        "zh-CN": "左右均以人物自身为准。左肘弯曲，左前臂横过上腹至腰部前方，左手轻扶右臂肘部附近。右臂下垂，右手在身体右侧偏前、大腿高度握持道具，道具主体从握点向下垂落。可见右小腿较直，左小腿斜向人物左侧伸出；双踝分开，两脚分别着地。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The left forearm across the body may obscure the top's abdominal or waist area and any placket or graphics there; the left hand at the elbow may obscure details on the right sleeve. The low right hand and prop may obscure the hem of a longer top, and hair beside the shoulders may cover shoulder edges. Assess these risks against the actual product and camera view; select another card when required details are obscured.",
+        "zh-CN": "横在身前的左前臂可能遮挡上衣腹部、腰部及该处门襟或图案；扶肘的左手可能遮挡右侧袖部细节。低位右手与道具可能遮挡较长上衣的下摆，肩侧发丝可能遮住肩缘。须结合实际商品与机位判断；必须展示的细节受挡时应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires ground suitable for stable standing and enough placement space for separated feet and the diagonally extended left lower leg. The right hand must have an available prop that can be securely held with one hand at thigh height, with room for it to hang downward. Select another card if the fixed outfit provides no usable prop. No pockets or additional leaning support are required.",
+        "zh-CN": "需要可稳定站立的地面，以及容纳双脚分开和左小腿斜伸的落脚空间。右手必须有实际可用、能在大腿高度单手握稳的道具，并有容纳道具向下悬垂的空间。若固定造型中没有可用道具，应换卡。无需口袋或额外倚靠支撑。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces approximately toward the camera and remains upright, with relaxed shoulders and no leaning against an external object. Both feet contact the ground; the primary weight-bearing leg and distribution of weight between the legs cannot be confirmed.",
+        "zh-CN": "躯干近正对镜头并保持直立，双肩自然放松，没有倚靠外物。双脚接触地面，主要承重腿及左右承重分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The crown, torso, both arms, both hands, portions of the lower legs, and both feet are visible; the foot on image right is close to the lower edge. Clothing obscures the hips, thighs, and knees, preventing identification of their precise joint positions and the relationship between the upper portions of the legs.",
+        "zh-CN": "头顶、躯干、双臂、双手、部分小腿与双脚可见；画面右侧的脚贴近下缘。髋部、大腿及膝部被衣物遮挡，无法辨认其具体关节位置及上段双腿关系。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0009",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:13ef861730522fb8217cf3633a469ba5359dad1c6461b89dbd05204bf5f21e27",
+    "origin_reference": "ACT-POSE-0009@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0009"
+    ],
+    "title": {
+      "en-US": "One Hand at Opposite Elbow, Other Holding a Prop Low, Looking Aside",
+      "zh-CN": "单手扶肘、另一手低位持物侧望"
+    },
+    "unknowns": [
+      "髋部、大腿及膝部被衣物遮挡，无法确认上段双腿是否交叉或交叉位置。",
+      "单张静态图不能确认主要承重腿及左右承重分配。"
+    ],
+    "update_summary": "完成双语结构化迁移。依据原图将躯干朝向调整为近正面，明确左手扶右肘附近、右手低位持物；将旧文的脚踝交叉更正为可见双踝分开。删除泛化场景、静态发型及道具款式限定，保留落脚与实际持握条件。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:2399362c3425705c3bb0fec993f04b41c0fcec932609b2c52f391f2fbefa08b5",
+  "target_revision": 2
+}

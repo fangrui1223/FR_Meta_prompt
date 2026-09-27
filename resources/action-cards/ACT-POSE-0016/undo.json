@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and attentive, with open eyes, naturally relaxed brows and lips, and no evident smile.",
+        "zh-CN": "神情平静而专注，双眼睁开，眉部与嘴唇自然放松，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally downward without evident airborne movement. More strands fall in front of the subject's right shoulder and cover part of the right chest; on the other side, strands fall along the neck to the shoulder with less chest coverage. Neither hand touches the hair.",
+        "zh-CN": "头发自然向下垂落，无明显飘动；较多发束落在人物右肩前方并覆盖部分右侧前胸，另一侧沿颈侧垂至肩部，胸前覆盖较少；双手不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the torso toward the subject's right, on the left side of the image, and remains approximately upright. The gaze is directed off-camera on the same side without eye contact with the camera; the exact head-turn angle is unknown.",
+        "zh-CN": "头部相对躯干转向人物右侧（画面左侧），保持近直立；视线投向同侧镜外，不与镜头对视，具体转头角度未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm is on the left side of the image: the upper arm extends outward and downward, the elbow bends, and the forearm slopes downward and inward. The right hand sits low beside the right hip, below the lower garment's waistband, with the fingers pointing down along the garment's side. The left upper arm descends beside the body, the elbow bends slightly, and the forearm slopes downward and inward in front of the pelvis. The left hand is partly cropped at the bottom edge, so its complete finger positions and any contact with the lower garment are unknown. The hands are not both placed at the two sides of the waist or hips.",
+        "zh-CN": "人物右臂位于画面左侧，上臂向外下方伸展，肘部弯曲，前臂斜向下内收；右手低置于下装腰线以下的右髋侧，手指沿下装侧面朝下垂放。人物左上臂沿体侧向下，肘部微屈，前臂斜向下内收至骨盆前方；左手部分被底边裁切，完整指位及是否接触下装未知。双手并非同时置于腰胯两侧。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair falling in front of the right shoulder may obscure details on that shoulder and the right chest. The right hand is close to the top's right hem, while the left forearm passes in front of the left hem and may obscure the hem or lower body of the top. Select another card if the current product and camera view require these areas to remain clearly visible and this cannot be achieved while preserving this card's action combination.",
+        "zh-CN": "右肩前垂发可能遮挡右肩和右侧前胸细节；右手靠近上衣右侧下摆，左前臂经过左侧下摆前方，可能遮挡下摆或下部衣身。若当前商品和机位要求这些部位清楚呈现，而保持本卡动作组合无法满足，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "Sufficient space around the arms is needed for the right elbow to extend outward and the forearms to descend inward. This is a static pose, and the visible action does not depend on an external support surface, usable pockets or a handheld prop.",
+        "zh-CN": "双臂周围需有足够空间，容纳右肘外展及前臂向下内收；这是静态摆姿，可见动作不依赖外部支撑面、可用口袋或持握道具。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal with a slight turn, held approximately upright with relaxed shoulders in a static pose. The direction of pelvic shift and the distribution of weight through the legs cannot be confirmed.",
+        "zh-CN": "躯干接近正面、略带侧转，整体近直立，肩部放松，呈静态摆姿；骨盆偏移方向与腿部承重无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The frame extends from the head to below the lower garment's waistband, showing both shoulders, the torso, both arms, the right hand and part of the left hand. The left hand is cropped at the bottom edge; the legs and feet are not shown.",
+        "zh-CN": "画面从头部延伸至下装腰线以下，包含双肩、躯干、双臂、右手及部分左手；左手在底边被裁切，腿部与脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0016",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:2edc1c978273c97fb8aef57e2b30e492c8e6b4ea1f1187026f3e62023b67cf91",
+    "origin_reference": "ACT-POSE-0016@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0016"
+    ],
+    "title": {
+      "en-US": "Low hand placement with sideward gaze",
+      "zh-CN": "低手位侧望"
+    },
+    "unknowns": [
+      "腿部与脚未显示，无法确认腿部承重、双腿关系或脚步位置。",
+      "骨盆偏移方向无法可靠确认，不能确定其与头部转向的相反关系。",
+      "左手部分被底边裁切，完整指位及是否接触下装无法确认。",
+      "头部相对躯干的具体转动角度无法从单张图可靠确定。"
+    ],
+    "update_summary": "依据原图完成格式2双语结构化整理。将旧文的双手腰胯两侧定位更正为右手低置髋侧、左前臂向下内收且左手部分出框；确认头转人物右侧，将未获图像支持的髋移方向、腿部承重及左手接触保留为未知。移除泛化场景偏好和静态发型要求，补充动作空间条件与具体遮挡风险。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c28a813d11f0123105f33aa4e217750517cc95b7fee84d86a845417c26c31e78",
+  "target_revision": 2
+}

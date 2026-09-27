@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and restrained, with relaxed brows and eyes, relaxed lips, and no noticeable upward turn at the mouth corners.",
+        "zh-CN": "神情平静、克制，眉眼放松，嘴唇自然放松，嘴角无明显上扬。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally beside the neck and over the shoulders. Some strands on the subject's right fall in front of the right shoulder near the raised right hand, while those on the left fall beside the neck toward the shoulder. There is no obvious lifting or swinging; the right hand touches the shoulder fabric rather than manipulating the hair.",
+        "zh-CN": "发丝自然垂落在颈侧和肩部，人物右侧部分发束落在右肩前方，靠近抬起的右手；左侧发束沿颈侧落向肩部。未见明显飘起或甩动，右手接触肩部衣料而非拨弄头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns toward the subject's left relative to the front-facing torso, with the gaze directed the same way off-frame to image right rather than into the camera. The chin is approximately level, without pronounced upward or downward pitch.",
+        "zh-CN": "头部相对正面躯干转向人物左侧，目光同向看向画面右侧镜外，未直视镜头；下巴接近水平，无明显大幅俯仰。"
+      },
+      "limbs_contacts": {
+        "en-US": "The left hand rests at the subject's left waist or hip, with the left elbow extended outward and the forearm returning toward the hip. The thumb is visible pointing down along the front of the hip, while some fingers are obscured. The right elbow bends to raise the hand, whose fingers extend naturally with a slight curve and rest lightly on the clothing over the subject's right shoulder near the outer collarbone, without crossing the chest to touch the left shoulder. The visible thighs lie on either side of the body; foot placement is unknown.",
+        "zh-CN": "左手置于自身左侧腰胯，左肘向外展开，前臂向腰胯回收；拇指沿腰胯前侧向下可见，部分手指被遮挡。右臂屈肘抬起，右手手指自然舒展、略微弯曲，轻搭自身右肩靠近锁骨外缘的衣料，不横跨胸前触碰左肩。可见大腿分列身体两侧，脚位未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "The right hand and nearby hanging strands may obscure the right shoulder, outer collarbone area, and part of the neckline. The left hand and forearm may obscure the left waist, side of the top, and part of its hem. Select another card if the current product has details in these areas that must be shown and the required camera view cannot avoid the obstruction.",
+        "zh-CN": "右手与邻近垂落发束可能遮挡右肩、锁骨外缘及局部领口；左手和前臂可能遮挡左侧腰部、上衣侧边及局部下摆。若当前商品在这些位置有必须展示的细节，而所需机位无法避开遮挡，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Maintain a stationary pose with space for the left elbow to extend outward and the right arm to lift with a bent elbow. The right hand must be able to rest lightly on the subject's right shoulder fabric, and the left hand must be able to rest at the left waist or hip. The action requires no functional pockets, handheld object, or external weight-bearing support surface.",
+        "zh-CN": "保持定点姿态，留出左肘外展及右臂屈肘抬起的空间；右手能够轻搭自身右肩衣料，左手能够置于左侧腰胯。动作无需真实口袋、手持物或外部承重支撑面。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces approximately straight toward the camera and remains broadly upright. The shoulder line slopes slightly, with the subject's left shoulder a little higher than the right. Weight distribution between the legs is unknown.",
+        "zh-CN": "躯干基本正对镜头，上身大致直立，肩线轻微倾斜，人物左肩略高于右肩；左右腿的承重分配未知。"
+      },
+      "visible_extent": {
+        "en-US": "The top of the head, torso, both arms, both hands, and part of the thighs are visible, with the lower edge cutting through the thighs. The knees, lower legs, and feet are outside the frame; do not complete unseen parts.",
+        "zh-CN": "头顶、躯干、双臂、双手及部分大腿可见，下缘裁于大腿；双膝、小腿和双脚未显示，不补全不可见部位。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0011",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:ce66b6bf5d094b50d0fe76612bed7a62fc4091c6ab449852832d3cf52ad542fc",
+    "origin_reference": "ACT-POSE-0011@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0011"
+    ],
+    "title": {
+      "en-US": "One hand on hip, the other touching shoulder, with a side gaze",
+      "zh-CN": "单手扶胯、另一手触肩侧望"
+    },
+    "unknowns": [
+      "双膝、小腿及双脚未入镜，脚位和左右腿承重分配无法确认。",
+      "左手部分手指被遮挡，其精确接触点无法确认。",
+      "背部是否轻触背景面无法确认；没有明确的承重倚靠证据。"
+    ],
+    "update_summary": "完成格式2结构化迁移并同步双语。依据原图将景别明确为膝上、下缘裁于大腿；纠正为左手扶左腰胯、右手轻触自身右肩，头与视线转向人物左侧。发丝改为可见的颈侧及肩前自然垂落关系，删除泛化场景偏好、静态发型和绝对商品可见性限定；未将不可见脚位、腿部承重或遮挡手指细节写为已知。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:10528a62e10a0fe317f274195c50766273b43f8a8502e1700ba00f8f50e1adba",
+  "target_revision": 2
+}

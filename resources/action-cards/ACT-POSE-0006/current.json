@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The inward-slanting left leg and arm positions are visible. Infer right-leg support and a grounded left foot nearer the midline, and fix the unclear lean as light upper-back contact. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "左腿向中线斜收及双臂关系可见；补全右腿主支撑、左脚靠近中线的落地位置，并把模糊倚靠固定为上背轻触支撑。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the right leg and upper-back contact, releasing the left leg. Grip the bag only as needed while the left wrist, fingers, shoulders and neck settle.",
+      "zh-CN": "右腿和上背接触承担支撑，左腿放松；右手只维持提包握力，左腕指与肩颈自然松垂。"
+    },
+    "expression": {
+      "en-US": "The expression is gentle and neutral, with relaxed lips and no pronounced smile.",
+      "zh-CN": "表情柔和中性，嘴唇自然放松，没有明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally mainly in front of the subject's right shoulder, close to the right upper chest, while the other side falls toward the back of the shoulder. It remains mostly still, with no pronounced airborne movement, and neither hand touches it.",
+      "zh-CN": "头发主要自然垂落在人物右肩前，贴近右侧上胸，另一侧落向肩后；整体较静止，无明显飘动，双手均不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head faces nearly forward, with no pronounced turn relative to the torso and no pronounced upward, downward, or sideways tilt. The gaze is directed at the camera.",
+      "zh-CN": "头部近正面，相对躯干无明显侧转，俯仰和侧倾不明显；视线直向镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Hang the right arm with a low grip on the bag handle. Let the left arm hang beside the thigh, fingertips resting lightly on the garment without gripping.",
+      "zh-CN": "右臂下垂，右手在身侧低握包把；左臂下垂、手在左大腿外侧，指尖轻靠衣面而不抓握。"
+    },
+    "lower_body": {
+      "en-US": "Ground the right sole beneath the pelvis. Continue the visible inward left-leg line to a fully grounded foot slightly ahead of the right, with a gently soft knee. Retain that inward placement without adding a raised heel or stronger crossing.",
+      "zh-CN": "右腿在骨盆下方稳定承重，右脚全掌落地；左腿沿可见斜线向中线收拢，左脚略前于右脚并完整着地，膝部柔和放松。保持原有收腿关系，不另加抬跟或大幅交叉。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair falling in front of the right shoulder may obscure that shoulder and the upper chest. The lowered arms may obscure the garment sides, while the right hand and low-held bag may obscure the hem of a longer top. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右肩前的垂发可能遮住该侧肩部和上胸；两侧下垂手臂可能遮住衣侧，右手及低位包袋可能遮住较长上衣的下摆。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Provide a stable vertical surface for light upper-back contact, adding it coherently to the scene and fixing its position if necessary. Require a bag handle for low right-hand carrying and space for the bag to hang; no pockets are needed.",
+      "zh-CN": "需要身后稳固竖直面供上背轻靠；可在目标场景协调补入并固定接触高度与位置。需有可由右手低握的包把及包袋垂落空间，无口袋要求。"
+    },
+    "pose_summary": {
+      "en-US": "Rest lightly against a support, holding the bag low in the right hand and letting the left hand hang; retain the left leg drawn gently toward the midline.",
+      "zh-CN": "背侧轻靠支撑，右手低提包、左手垂落；左腿向中线轻收，维持安静的倚靠状态。"
+    },
+    "torso_balance": {
+      "en-US": "Give a little upper-back weight to the support and use the right leg as the main lower-body support. Preserve the small pelvic offset with settled shoulders and an uncollapsed ribcage.",
+      "zh-CN": "上背轻交重量给身后支撑，右腿承担主要下身重量，骨盆保持原有轻偏；肩部下沉而胸廓不塌缩。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": true,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0006",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:c3a7ac5346f826ffa090ddc8847497e82bab29eb6019b1de93ec2d11114b9591",
+  "origin_reference": "ACT-POSE-0006@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0006"
+  ],
+  "title": {
+    "en-US": "Leaning lightly against a support with the bag held low in the right hand",
+    "zh-CN": "轻靠支撑面、右手低位提包"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

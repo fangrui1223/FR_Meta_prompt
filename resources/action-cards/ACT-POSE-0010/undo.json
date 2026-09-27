@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and reserved, without a noticeable smile. The lips are slightly parted, and windblown strands partly obscure the mouth.",
+        "zh-CN": "表情平静、偏冷淡，没有明显笑意；嘴唇略微分开，嘴部部分被横向发丝遮挡。"
+      },
+      "hair_dynamics": {
+        "en-US": "Moderate lateral airflow carries a strand across the mouth and lower face from image left toward image right, moving from the subject's right toward her left. Outer strands on image right spread in the same direction, while other sections remain draped against the shoulders and upper chest. Neither hand touches the hair.",
+        "zh-CN": "适中的横向风动使一缕发丝从画面左侧横过嘴部及下脸，向画面右侧飘出，即由人物右侧向左侧移动。画面右侧的外围发丝同向散开，其余发束仍垂落并接触肩部及上胸；双手不触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is held approximately upright and nearly frontal relative to the torso, with both eyes looking directly at the camera. No precise head-turn angle is specified.",
+        "zh-CN": "头部基本端正，相对躯干保持近正面，双眼直视镜头，不设定精确转头角度。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both arms hang low close to the sides of the body, without pronounced elbow bends. The subject's right hand, on the left of the image, hangs beside the outer thigh with fingers pointing down and no visible grasp. The subject's left arm, on the right of the image, hangs along the body; the left hand is only partly visible, leaving its exact finger positions and contact points unknown. The visible portions of the thighs do not establish leg placement or footwork.",
+        "zh-CN": "双臂低垂并靠近身体两侧，肘部没有明显弯折。人物右手（画面左侧）垂在大腿外侧，手指朝下，未见抓握；人物左臂（画面右侧）沿体侧下垂，左手仅局部可见，精确指位及接触点未知。可见大腿局部不足以确定双腿站位或脚步关系。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Draped and windblown hair may obscure shoulder, neckline and upper-chest details, while the lowered arms may obscure the sides of the garment. Assess these risks against the current product and camera view. If essential product details cannot be shown while preserving this complete pose, select another action card.",
+        "zh-CN": "垂落及飘动的发束可能遮住肩部、领口和上胸细节，低垂的手臂可能遮住衣身侧缘。应结合当前商品及机位检查；若关键商品细节受遮挡且无法在保持这组动作关系时展示，应换用其他动作卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires room for an upright torso and arms hanging naturally at the sides, plus lateral airflow that moves the hair toward image right. It does not require stepping, leaning on external support, using pockets or holding a prop.",
+        "zh-CN": "需要容纳躯干直立和双臂在体侧自然低垂的空间，以及使发丝向画面右侧飘动的横向气流。动作不要求迈步、倚靠外部支撑、使用口袋或持握道具。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is essentially upright and faces the camera, with relaxed shoulders and nearly frontal hips. The visible upper body shows no pronounced forward or backward lean; specific leg loading and weight distribution are unknown.",
+        "zh-CN": "躯干基本直立并正对镜头，双肩自然放松，髋部近正面。可见上身没有明显前倾或后仰；具体腿部承重和重心分配未知。"
+      },
+      "visible_extent": {
+        "en-US": "The native half-body framing extends into part of the thighs, showing the top of the head, torso, both arms and hips. The subject's right hand is largely visible, while the left hand is only partly visible. The lower frame edge cuts through the thighs; the knees, lower legs and feet are not shown and must not be completed.",
+        "zh-CN": "原生半身取景延伸至部分大腿，头顶、躯干、双臂及髋部可见。人物右手较完整可见，左手仅局部可见。画面下缘截断大腿，膝部、小腿和双脚未显示，不补全这些部位。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0010",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:16e4dc42aae48e978169d7b06df1500435bfa3826ffe1a49cf5664dd726c6a6c",
+    "origin_reference": "ACT-POSE-0010@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0010"
+    ],
+    "title": {
+      "en-US": "Front-facing with lowered arms, direct gaze and windblown hair across the lips",
+      "zh-CN": "正面垂臂直视，侧风发丝拂唇"
+    },
+    "unknowns": [
+      "膝部、小腿和双脚未显示，无法确认具体腿部承重、双脚位置或步幅。",
+      "人物左手仅局部可见，精确指位及其与衣物的接触点无法确认。"
+    ],
+    "update_summary": "完成格式2结构化迁移，保留正面垂臂、直视镜头、冷静表情与侧风拂唇的完整组合。按原图明确解剖左右、实际裁切及发丝方向；删除泛化场景偏好，不将旧文的重心稳定扩展为已确认的腿部承重。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:f1fcaac926a070431608177f05ff94a60127931f91325ae85567b2f54f0eab60",
+  "target_revision": 2
+}

@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The left rear-waist contact, right-shoulder bag and small rightward head turn are visible. Infer right-leg support, a loose right hand hidden by the bag and a level forward-right gaze. A calm hidden face is a chosen state, not an observed fact. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "左后腰落手、右肩背包和轻微右转头可见；补全右腿主承重、被包遮挡的松垂右手及朝右前方的平视。隐藏面部选自然平静，不作为原图可见事实。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the right leg and carry the bag naturally on the right shoulder. Rest the left palm lightly at the rear waist and release the right wrist, fingers, shoulders and neck.",
+      "zh-CN": "右腿稳定，右肩自然承包；左掌轻贴后腰，右腕指松垂，肩颈不过度用力。"
+    },
+    "expression": {
+      "en-US": "Use a quiet relaxed face with softly closed lips, oriented away from the camera without turning back to display the expression.",
+      "zh-CN": "保持自然放松、双唇轻合的安静表情；面部朝向画外，不为展示表情回望镜头。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally, shifting slightly toward the right with the head and resting near the nape and shoulders, partly covering the upper edge of the back neckline. No clear wind-driven movement is visible, and neither hand touches the hair.",
+      "zh-CN": "发丝自然下垂，随头部略偏向右侧，贴近后颈和肩部，局部覆盖后领上缘；无明显飘动，双手均不触发。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head gently right relative to the ribcage with a natural chin and level forward-right gaze, retaining the back view without looking at the camera.",
+      "zh-CN": "头相对胸廓轻向右转，下巴自然，视线平视人物右前方画外，背面仍为主，不回望镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Open the left elbow and rest the palm lightly on the left rear waist-hip garment, fingers relaxed downward. Lower the right arm with its loose hand beside the outer bag, without an assisting grip; suspend the bag from its right shoulder strap beside the right hip.",
+      "zh-CN": "左肘向外，左掌轻贴左后腰胯衣面，手指朝下松开。右臂沿体侧下垂，右手松停在包身外侧旁、不辅助抓握；包由右肩带悬在右髋旁。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right leg while the left leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向右腿，左腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The strap crosses the right rear shoulder and right side of the back, and the bag may obscure the right hem and hip area. The left hand and bent forearm may obscure clothing at the left waist/hip, while falling hair may cover the upper edge of the back neckline. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "肩带经过右后肩和右侧后背，包体可能遮住右侧下摆及髋部附近；左手和弯曲前臂可能遮住左侧腰胯衣料，垂落发丝可能遮住后领上缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "back",
+    "physical_requirements": {
+      "en-US": "Require stable ground, space for the left elbow and room for the right-side bag to hang. The fixed-outfit bag must be supported by a right shoulder strap; the right hand adds no grip, and no pockets or lean are required.",
+      "zh-CN": "需要稳定地面、左肘外展空间和右侧包袋自然下垂空间。固定搭配包须能由右肩带承托；右手不额外持握，不需口袋或倚靠。"
+    },
+    "pose_summary": {
+      "en-US": "Stand nearly back-facing with the left hand at the rear hip, bag on the right shoulder and head gently turned right, weight settling through the right leg.",
+      "zh-CN": "近正背站立，左手扶后腰胯、右肩背包，头轻向右转，重量自然落向右腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep ribcage and pelvis facing away with their small offset. Support the body through the right leg and bag through the right shoulder without adding a waist twist.",
+      "zh-CN": "胸廓与骨盆保持背向，肩腰保留轻微侧移；右腿与右肩分别承托身体和包袋，不增加腰部扭转。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0034",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:6d360088c85dd665df0d37c58d208879d8229eccacb6a8f749f14138b3ce523b",
+  "origin_reference": "ACT-POSE-0034@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0034"
+  ],
+  "title": {
+    "en-US": "Back view with left hand at rear waist/hip and bag on right shoulder",
+    "zh-CN": "背向左手扶后腰胯、右肩背包"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

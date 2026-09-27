@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and restrained, with relaxed brows, eyes and lips and no visible smile.",
+        "zh-CN": "神情平静克制，眉眼和唇部放松，无明显笑意。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally without visible wind-driven movement, mainly over the front of the subject's right shoulder (image left), covering part of that shoulder and chest. A smaller amount rests on the opposite shoulder, and neither hand touches the hair.",
+        "zh-CN": "发丝自然下垂，无明显风吹飘动，主要落在人物右肩前（画面左侧），覆盖该侧部分肩部和前胸；另一侧少量发丝落在肩部，双手不触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the chest toward the subject's left (image right) and remains generally upright. The gaze is directed off-frame to image right rather than at the camera; the specific gaze target is unknown.",
+        "zh-CN": "头部相对胸腔转向人物左侧（画面右侧），头部基本直立，视线朝画面右侧的画外方向，不看镜头；具体注视对象未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both elbows bend outward, with the subject's right elbow (image left) slightly lower than the left. Both hands rest low along the outer hips to upper thighs, near the top's hem, with fingers generally pointing downward along the sides of the lower garment. Visible hand edges meet the clothing, but full palm contact cannot be seen.",
+        "zh-CN": "双臂屈肘向外展开，人物右肘（画面左侧）略低于左肘。双手低位放在髋侧至大腿上段外侧、靠近上衣下摆，手指大致朝下，沿下装两侧垂放；可见手缘与衣物相接，完整掌面贴合情况不可见。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair over the subject's right shoulder may obscure that shoulder, the neckline edge and the front chest. The low hands may obscure the top's side edges, hem ends or details near the waist and hips; from an oblique view, the arms may overlap the garment silhouette. Assess these risks against the actual product and camera view. Use another card if required product details cannot remain clear while preserving this action combination.",
+        "zh-CN": "人物右肩前的头发可能遮挡同侧肩部、领口边缘和前胸；低位双手可能遮挡上衣侧边、下摆两端或腰胯附近细节，偏侧机位下手臂可能与衣身轮廓重叠。需结合实际商品和机位判断；若无法在保持本动作组合的同时清楚展示必要商品细节，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Space is required on both sides of the body for the elbows to open outward. Both hands are empty and remain low against the clothing at the hip sides. The action requires no pocket insertion, held prop, external support or walking movement.",
+        "zh-CN": "身体两侧需留出双肘外展的空间。双手空手，保持低位贴近髋侧衣物的关系；动作无需插入口袋、持握道具或借助外部支撑，也不要求行走位移。"
+      },
+      "torso_balance": {
+        "en-US": "The chest faces the camera, the torso is nearly upright, and the shoulders are slightly uneven in height. An intentional sideways hip shift and the distribution of weight through the legs are unknown.",
+        "zh-CN": "胸腔正面朝向镜头，躯干近直立，肩线略有高低差。髋部是否主动侧移及腿部承重分配未知。"
+      },
+      "visible_extent": {
+        "en-US": "The head, torso, both arms and both hands are visible, with the top of the hair slightly cropped and the lower edge cutting through the lower garment below the hips. The complete leg pose is not visible; the knees, lower legs and feet are outside the frame.",
+        "zh-CN": "头部、躯干、双臂及双手可见，发顶被上缘轻微裁切，下缘裁在髋部以下的下装区域。完整腿部姿态不可见，膝部、小腿和双脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": true
+    },
+    "id": "ACT-POSE-0015",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:a8daf0447ab19176072ce78a364bdb891f5c8bdd5f699ca4768841e1f4421d86",
+    "origin_reference": "ACT-POSE-0015@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0015"
+    ],
+    "title": {
+      "en-US": "Front-facing pose with hands at hip sides and head turned aside",
+      "zh-CN": "正面双手贴髋侧、转头侧望"
+    },
+    "unknowns": [
+      "完整腿部姿态、脚步及承重分配缺少可见证据；膝部、小腿和双脚未入镜。",
+      "双手完整掌面及部分指位被遮挡，无法确认掌面贴合范围。",
+      "单张原图不能明确确认髋部是否主动侧移，也不能确定画外注视对象。"
+    ],
+    "update_summary": "完成格式2双语结构化整理，删除泛化场景偏好和静态发型要求。依据原图将手掌贴合腰线更正为双手低位沿髋侧至大腿上段外侧垂放，并明确转头方向、主要发丝垂落侧及肘部高低关系；未确认的掌面接触、髋部侧移和腿部承重记为未知。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:16a442676cccae31302686380573fc673744a617a84b5ede1e1e138c9f06dc2c",
+  "target_revision": 2
+}

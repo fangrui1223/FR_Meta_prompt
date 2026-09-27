@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The full body, nearly straight legs and grounded feet are visible. Complete only a slight left support bias and forward-away gaze with a calm face, retaining the foot placement. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "全身、近直立双腿和双脚着地可见；只补全轻微左侧承重及背向前方的视线、平静表情，不改现有脚位。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Keep both legs stable with unlocked knees and the strap resting on the left shoulder, releasing arms, wrists and fingers without bracing the back.",
+      "zh-CN": "双腿稳定不锁膝，左肩维持包带；双臂、腕指自然松落，背部不过度挺直。"
+    },
+    "expression": {
+      "en-US": "Use a quiet relaxed face with softly closed lips, oriented away from the camera without turning back to display the expression.",
+      "zh-CN": "保持自然放松、双唇轻合的安静表情；面部朝向画外，不为展示表情回望镜头。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally around the nape, partially covering it, with no obvious airborne movement; neither hand touches the hair.",
+      "zh-CN": "发丝自然垂落于后颈附近，局部遮住后颈，未见明显飘动；双手不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "Keep the head aligned with the away-facing torso, chin natural and gaze level ahead off-frame, without turning back to reveal the face.",
+      "zh-CN": "头与躯干同向背对镜头，下巴自然，视线平视人物正前方画外，不回头露脸。"
+    },
+    "limbs_contacts": {
+      "en-US": "Let both arms hang slightly clear of the body, left hand a little lower, fingers relaxed without holding the strap. Carry the strap from the left shoulder down the left back with the bag suspended behind the hips.",
+      "zh-CN": "双臂低垂、前臂略离体，左手略低于右手，手指自然松开，不握包带。包带搭左肩沿左背下落，包体悬于臀后。"
+    },
+    "lower_body": {
+      "en-US": "Keep legs nearly straight with unlocked knees and both soles grounded at the visible small spacing and near-level depth. Favor the left slightly and soften the right knee without adding a step.",
+      "zh-CN": "双腿接近伸直而不锁膝，双脚保持原图略分开、前后近齐并全掌接地；左腿略多承重、右膝自然松开，不另加迈步。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left shoulder strap obscures a narrow area of the left shoulder and left back, while the bag hangs behind the hips and overlaps part of the rear hem. Hair around the nape may obscure part of the rear collar. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "左肩带遮住左肩及左侧后背的窄条区域，包体位于臀后并与部分后下摆重叠；后颈附近发丝可能遮挡部分后领。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "back",
+    "physical_requirements": {
+      "en-US": "The pose requires ground that supports stable contact for both feet, plus the bag from the fixed outfit with a usable strap that can rest on the left shoulder and let the bag hang naturally behind the hips. There must be room beside the body for the arms to hang freely. No hand grip, functional pockets, or additional leaning support is required.",
+      "zh-CN": "需要可让双脚稳定落地的地面，以及能由左肩承托的既定搭配包袋和可用肩带，使包体自然悬于臀后。双臂两侧需有自然垂放空间；无需手部持握、真实口袋或额外倚靠支撑。"
+    },
+    "pose_summary": {
+      "en-US": "Stand naturally back-facing with arms lowered and a bag on the left shoulder, retaining the nearly upright body and small grounded foot spacing.",
+      "zh-CN": "正背自然站立，双臂低垂、左肩背包，保留近直立和双脚小间距落地。"
+    },
+    "torso_balance": {
+      "en-US": "Keep ribcage and pelvis directly back-facing and shoulders relaxed. Share support through both feet with a slight left bias, carrying the bag naturally without manufacturing opposing shoulder-hip curves.",
+      "zh-CN": "胸廓、骨盆保持正背，双肩放松；双脚共同支撑、左腿略多承重，左肩自然承包，不主动制造肩胯反向曲线。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0037",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:bcd387e888e5af49de3a8bc8eda9f21f4d7fb0869fb4eae776c506914ec1f0d1",
+  "origin_reference": "ACT-POSE-0037@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0037"
+  ],
+  "title": {
+    "en-US": "Back-facing standing pose with arms lowered and a bag on the left shoulder",
+    "zh-CN": "正背站立，双臂低垂，左肩背包"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

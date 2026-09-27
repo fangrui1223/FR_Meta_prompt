@@ -1,0 +1,68 @@
+{
+    "schema_version":  1,
+    "run_id":  "RUN-20260922-003",
+    "status":  "complete",
+    "run_mode":  "full",
+    "created_at":  "2026-09-22",
+    "prompt_reference":  "MP-ECOM-TROUSERSWAP-001@2.1.0#en-US",
+    "case_reference":  "CASE-ECOM-TROUSERSWAP-002@1.0.0",
+    "reference_evidence_status":  "linked",
+    "reasoning_model":  {
+                            "provider":  "",
+                            "model":  "gpt5.5",
+                            "settings":  {
+
+                                         }
+                        },
+    "image_generation":  {
+                             "platform":  "runninghub.cn",
+                             "model":  "banana 2",
+                             "settings":  {
+
+                                          },
+                             "seed_available":  false
+                         },
+    "prompt_artifacts":  {
+                             "complete_output":  "reasoning-output/complete-output.md",
+                             "completeness":  "full",
+                             "individual_prompt_directory":  "reasoning-output/individual-prompts"
+                         },
+    "contact_sheet":  "contact-sheet.jpg",
+    "shot_contract":  {
+                          "total_shots":  1,
+                          "planned_shots":  [
+                                                "01"
+                                            ],
+                          "selected_for_test":  [
+                                                    "01"
+                                                ],
+                          "generated_shots":  [
+                                                  "01"
+                                              ],
+                          "coverage":  {
+                                           "generated_count":  1,
+                                           "contract_total":  1,
+                                           "ratio":  1
+                                       }
+                      },
+    "shot_results":  {
+                         "01":  {
+                                    "status":  "generated",
+                                    "image":  "generated-images/01.jpg",
+                                    "prompt":  "reasoning-output/individual-prompts/prompt-01.md",
+                                    "sha256":  "44a2dca831eb0e602c35417cb3137bda20400b95d66880a247fbb4118c35fade",
+                                    "width":  1792,
+                                    "height":  2400,
+                                    "bytes":  1977499,
+                                    "notes":  ""
+                                }
+                     },
+    "evaluation":  {
+                       "evidence_status":  "full-visual-tested",
+                       "stability_status":  "not_assessed",
+                       "ai_score":  null,
+                       "human_score":  null
+                   },
+    "source_inbox":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260922-18d790a4344bebd8",
+    "notes":  "Run名称：测试批次 2026-09-22；批次变体码：V01；是否重试：否"
+}

@@ -1,0 +1,74 @@
+{
+    "$schema":  "../../schemas/yuancipu/management-annotations.schema.json",
+    "schema_version":  1,
+    "prompt_id":  "MP-ECOM-LOWERBODY-001",
+    "updated_at":  "2026-09-23T18:29:40.7253982+08:00",
+    "family":  {
+                   "display_name":  "四参考图裤子替换与人物迁移-版型参考",
+                   "notes":  "四图参考换裤换人-全能-图1原图+图2产品+图3版型+图4人物",
+                   "recommended_version":  null,
+                   "cover":  {
+                                 "mode":  "auto",
+                                 "run_id":  null,
+                                 "image_path":  null,
+                                 "updated_at":  "2026-09-23T10:29:40.4322066Z"
+                             },
+                   "tags":  [
+                                "e-commerce",
+                                "fashion",
+                                "lower-garment",
+                                "reference-editing",
+                                "person-replacement",
+                                "fit-transfer",
+                                "product-fidelity",
+                                "four-reference",
+                                "optional-detail-reference",
+                                "crop-locked",
+                                "local-hand-adaptation"
+                            ],
+                   "reference_role_templates":  [
+
+                                                ]
+               },
+    "versions":  {
+                     "1.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "用户需要一个跨批次复用的新家族：GPT-5.5等推理模型每次作为普通用户消息读取固定四图及可选商品细节图，静默分析后只输出一段同语言、厂商中立、可人工复制给 Nano Banana 2 或 GPT Image 2.5 的生成指令。用户逐项确认图片1严格锁定构图裁切、身体骨架、动作、穿搭、背景、风格和光场；图片2锁定商品结构与设计；图片3覆盖平铺廓形并以相对版型适配图片1动作；图片4只迁移实际可见身份；补充图与文字只覆盖指定商品局部。现有家族图序、版型职责或裁头行为不同，因此建立独立家族。",
+                                                             "solved_issues":  [
+                                                                                   "建立固定四图与可选补充图职责、同序共享输入和唯一同语言生成指令输出契约。",
+                                                                                   "建立图片1构图裁切、身体骨架与比例、膝盖、双脚落点、穿搭、遮挡、背景、视觉风格和光场的最高优先级锁定。",
+                                                                                   "建立图片2商品结构、材质、颜色、洗水、工艺、正背拓扑、穿着者左右和不对称设计的详细复刻与旧下装残留清除规则。",
+                                                                                   "建立图片3相对版型迁移、正面向侧背面保守外推，以及宏观版型与图片2面料微观褶皱响应的分层。",
+                                                                                   "建立图片4多视角身份提取与仅可见区域迁移，保留图片1身体、表情、视线、嘴巴、妆容、光影、遮挡和裁切。",
+                                                                                   "建立原插袋动作下的逐侧目标袋口锚点、肩关节固定、肘与手臂链联动及无可用袋口回退。",
+                                                                                   "建立自然可见性、上装与配饰优先、鞋面与背景遮挡、显露区域补全和新几何局部阴影重建规则。",
+                                                                                   "建立图片5以后补充图和用户文字的局部优先级，禁止其覆盖基础规则或强行展示隐藏细节。",
+                                                                                   "记录图3优先使用轻量净化真实上身图而非单独深度图的输入建议。",
+                                                                                   "完成中文母版、英文语义等价版、家族说明、变更记录、Manifest 和注册表登记。"
+                                                                               ],
+                                                             "remaining_issues":  [
+                                                                                      "1.0.0尚未实际调用 GPT-5.5、Nano Banana 2 或 GPT Image 2.5 运行，不能宣称视觉通过或稳定。",
+                                                                                      "需要覆盖裤装、短裤、裙装、正侧背与转身姿态、不同材质、复杂遮挡、双手或单手插袋、低清基础图和可选补充图。",
+                                                                                      "需要验证仅有正面图3时侧面与背面版型外推、目标面料动作褶皱、左右不对称结构和局部光影能否同时成立。",
+                                                                                      "纯提示词不能保证锁定区域数学意义上的像素不变；高要求生产流程可能仍需遮罩、局部编辑或生成后合成。",
+                                                                                      "图片3版型覆盖图片2平铺廓形是明确取舍，结果不保证图片2平铺比例所暗示的真实商品上身版型。",
+                                                                                      "单次成功不能证明稳定性，需要正式 Case、Run 和重复样本评估。"
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-23T10:29:40.4322066Z"
+                               }
+                 }
+}

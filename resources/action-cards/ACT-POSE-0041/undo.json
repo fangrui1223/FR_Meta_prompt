@@ -1,0 +1,80 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The face is not visible, so the expression is unknown.",
+        "zh-CN": "面部未显示，表情未知。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls mainly toward the person's left side, near the left side of the neck and shoulder edge, with no obvious airborne movement. Its course in front of the shoulder is not visible; neither hand touches the hair.",
+        "zh-CN": "发丝集中向人物左侧垂落，位于左侧颈部及肩缘附近，未见明显飘动。肩前的发丝走向不可见；双手均未触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces away from the camera, with the face and eyes out of view. Any slight turn or lateral tilt, the precise upward or downward tilt, and the gaze target cannot be confirmed.",
+        "zh-CN": "头部背向镜头，面部和双眼未显示。是否存在轻微侧转或侧倾、具体俯仰及视线目标无法确认。"
+      },
+      "limbs_contacts": {
+        "en-US": "Using the person's anatomical left and right: the left upper arm descends along the left side, the left elbow bends, and the left forearm crosses diagonally downward to the right behind the body. The left hand appears in front of the buttocks, near the right wrist, with its palm facing the camera and fingers loosely curved. The right arm hangs along the right side, with the right hand beside the rear outer right hip and thigh, lower than the left hand, and its fingers relaxed. No clasp is clearly identifiable; contact between the left fingertips and right wrist cannot be confirmed. The visible thighs are approximately alongside one another without a visible crossing.",
+        "zh-CN": "以人物解剖左右为准：左上臂沿左侧下落，左肘弯曲，左前臂向右下方斜跨身后；左手位于臀部前景、靠近右腕，掌心朝镜头，手指自然松弯。右臂沿右侧下垂，右手位于右侧臀腿后外侧，低于左手，手指放松。两手未形成可辨识的交握，左指尖是否接触右腕无法确认。可见双侧大腿大致并列，未见交叉。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "The left forearm may obscure parts of the lower back, rear hem, and left waistline; the hands and right arm may obscure the buttocks and the outer right waist, hip, and leg. Hair may obscure the left rear neckline and shoulder edge. Assess these occlusions against the areas the current product needs to show, and select another card if essential details conflict.",
+        "zh-CN": "左前臂可能遮挡下背、后下摆及左侧腰线的局部；双手及右臂可能遮挡臀部和右侧腰胯、腿部外缘。发丝可能遮挡左侧后领及肩缘。应结合当前商品所需展示部位判断遮挡，关键部位发生冲突时换卡。"
+      },
+      "orientation": "back",
+      "physical_requirements": {
+        "en-US": "Space behind the waist and hips and beside the right leg is needed for the diagonal left forearm and lowered right hand. Both hands are empty; the action does not depend on usable pockets, props, or external leaning support, and does not require walking space.",
+        "zh-CN": "身后腰胯区域及右侧腿旁需有空间容纳左前臂斜跨和右手下垂。双手空置，动作不依赖真实口袋、道具或外部倚靠支撑，也不要求行走空间。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is approximately upright with the back facing the camera, shoulders naturally open, and no obvious opposing rotation between shoulders and hips. The distribution of weight between the legs cannot be confirmed.",
+        "zh-CN": "躯干基本直立，背部正对镜头，肩部自然展开，肩胯未见明显相向扭转。左右腿承重比例无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The complete crown, back, both arms and hands, buttocks, and both thighs are visible, with the trouser legs cropped near knee level. The trousers obscure the knee contours, so the exact crop position cannot be confirmed; the feet and the posture of leg portions outside the frame are unknown.",
+        "zh-CN": "完整头顶、背部、双臂双手、臀部及双侧大腿可见，画面下缘在膝部附近截断裤腿。裤装遮住膝关节轮廓，精确裁切位置无法确认；双脚及画外腿部姿态未知。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0041",
+    "maintenance_basis": {
+      "content_hash": "sha256:ed69af30fdf244f0bd22a4d309ef90026d9a8fed90751532adbfeb6487f0aa2d",
+      "resource_format": 2,
+      "revision": 1,
+      "schema_hash": "sha256:c337585d0cc0637c63cfe753e440361c664240f7340782f05ffdb68fc5dcd5fc",
+      "specification_hash": "sha256:e1998a38ebbfac51f09ada3d193cf86f594c5a2fdbfbdc639d2ba9e1517c26f4",
+      "standard_id": "FR-RESOURCE-CARD"
+    },
+    "origin_content_hash": "sha256:51aa8d9099c09b358e4fdf95adf7bad3082336c351c84c43d4037d472944aa25",
+    "origin_reference": "ACT-POSE-0041@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0041"
+    ],
+    "title": {
+      "en-US": "Back-facing stance with left arm crossing behind and right hand lowered",
+      "zh-CN": "正背站姿，左臂斜跨身后、右手低垂"
+    },
+    "unknowns": [
+      "裤装遮住膝关节轮廓，画面下缘相对膝关节的精确位置无法确认；双脚、画外腿部姿态、脚步及左右腿承重比例未知。",
+      "左指尖与右腕是否实际接触无法确认。",
+      "头部细微转向、侧倾、俯仰、视线目标和面部表情无法确认。",
+      "发丝在肩前的具体走向不可见。"
+    ],
+    "update_summary": "依据原图完成格式2结构化迁移，将旧文模糊的半身／膝上范围明确为膝部附近裁切；补充人物左前臂斜跨身后、右手较低的可见关系。移除泛化场景适配、固定基础发型和后背完整可读的绝对保证；手部接触、腿部承重及画外脚步不作为已知事实。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c9a6213729a8758c21a2e697252e12cfcf66e6e666d2bda4761e855e1dfa0d65",
+  "target_revision": 2
+}

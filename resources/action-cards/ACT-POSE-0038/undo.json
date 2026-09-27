@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "Most of the face is turned away or obscured by hair, so the expression cannot be determined.",
+        "zh-CN": "面部大部分背向或被头发遮挡，无法确认表情。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls along the back of the neck, with the ends directed toward the back of the person's right shoulder, partly obscuring the nape and the area near the upper right shoulder and back. No pronounced hair movement is visible, and neither hand touches the hair.",
+        "zh-CN": "发丝沿后颈垂落，末端偏向人物右侧肩后，局部遮住后颈及右侧肩背上缘附近；未见明显飘动，双手均未接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head remains generally facing away and turns toward the person's left relative to the torso, revealing the left ear and a small portion of the facial profile. The eyes are not visible; the gaze target and exact head-turn angle are unknown.",
+        "zh-CN": "头部保持总体背向，并相对躯干向人物左侧转，左耳及少量侧脸轮廓可见。眼睛不可见，视线目标和精确转头角度未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both arms extend down beside the body with slightly bent elbows and both hands below the waistline. The person's right hand is at the right pocket opening of the bottoms, with part of the hand inside the pocket. The left hand is below the left hip beside the outer upper thigh and is partly obscured by the bottoms; whether it enters a pocket and its exact fingertip contacts are unknown.",
+        "zh-CN": "双臂沿身体两侧向下，肘部轻微弯曲，双手低于腰线。人物右手位于右侧下装袋口，手部部分进入口袋；左手位于左侧髋部下方、上段大腿外侧，部分被下装遮住，是否进入口袋及具体指尖接触未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair may obscure details at the back neckline and upper right shoulder and back; the lowered arms may obscure the top's side seams or sides of the hem. Assess this against the target product and camera view. Select another card if required details cannot be shown while preserving this action combination and native crop.",
+        "zh-CN": "发丝可能遮挡后领及右侧肩背上缘细节；低垂的手臂可能遮挡上衣侧缝或下摆侧边。应结合目标商品和机位检查；若必要细节无法在保持该动作组合及原生裁切时呈现，须换卡。"
+      },
+      "orientation": "back",
+      "physical_requirements": {
+        "en-US": "The bottoms must have a usable right side pocket positioned to accommodate the lowered right hand; select another card if that pocket is absent. Space beside the body must allow both arms to hang with slightly bent elbows. This action requires no leaning support, handheld prop or walking space.",
+        "zh-CN": "下装右侧必须有位置与低位右手相符、可实际容纳手部的侧袋；缺少该口袋时须换卡。身体两侧需留出双臂自然下垂和轻微屈肘的空间。此动作无需倚靠支撑物或手持道具，也不要求行走空间。"
+      },
+      "torso_balance": {
+        "en-US": "The body faces almost directly away from the camera, with the upper body approximately upright, shoulders relaxed and shoulders and hips broadly aligned. The supporting leg, foot positions and weight distribution between the feet cannot be determined.",
+        "zh-CN": "身体近正背朝向镜头，上身大致直立，双肩放松，肩胯大致对齐。无法确认承重腿、双脚位置或两脚之间的重心分配。"
+      },
+      "visible_extent": {
+        "en-US": "The top edge crops part of the head, and the bottom edge cuts through the upper thighs. The back of the neck, back, both arms, parts of both hands, waist, hips and upper thighs are visible. The knees, lower legs and feet are not shown, so their positions cannot be reconstructed from this view.",
+        "zh-CN": "画面上缘裁掉部分头顶，下缘截在上段大腿；可见后颈、背部、双臂、部分手部、腰胯及上段大腿。膝盖、小腿和双脚未显示，不能据此补全其姿态。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": true,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0038",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:497f920324bb60afb49cbe5ff68e78414e0033467dc1062e10a620cd6ccd594b",
+    "origin_reference": "ACT-POSE-0038@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0038"
+    ],
+    "title": {
+      "en-US": "Back view with a left head turn and lowered arms",
+      "zh-CN": "背向左转头、双臂低垂"
+    },
+    "unknowns": [
+      "膝盖、小腿和双脚未显示，承重腿、脚位及腿部动作无法确认。",
+      "左手局部被下装遮挡，是否入袋及具体指尖接触无法确认；右手袋内指形不可见。",
+      "眼睛及大部分面部不可见，视线目标、表情和精确转头角度无法确认。"
+    ],
+    "update_summary": "完成格式2结构化整理，保留近正背与双臂低垂的组合，明确原图下缘仅到上段大腿。依据原图补充向人物左侧转头，并将右手关系修正为部分入侧袋；左手入袋情况保持未知。发丝按实际垂落及遮挡记录，删除泛化场景、可选道具替代和完整露背的绝对要求。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c4e4a84adb98ea58604c95adf0ba62a757b2a58200e544e9515162bea47f8652",
+  "target_revision": 2
+}

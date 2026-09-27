@@ -1,0 +1,80 @@
+{
+  "previous": {
+    "creation_input": "右手掌及手指轻抚被风吹动的发丝、",
+    "facts": {
+      "expression": {
+        "en-US": "The expression is composed and serious, with a focused gaze, no upturn at the mouth corners, and relaxed lips.",
+        "zh-CN": "表情冷静严肃，目光专注，嘴角不扬，唇部放松。"
+      },
+      "hair_dynamics": {
+        "en-US": "Outer strands lift visibly away from the face toward the back of the head and image right, with some loose strands extending sideways. Other sections fall along the neck and shoulders. Hair and the head obscure the right-hand area, so contact with the hair is unknown.",
+        "zh-CN": "外层发丝从面部向头后及画面右侧明显扬起，部分散发横向伸出；其余发束沿颈侧及肩部垂落。右手所在区域被头发和头部遮挡，是否触发未知。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the torso toward the subject's right, or image left, giving the face a distinctly sideward outline while remaining approximately level. The gaze is directed out of frame to image left; the exact target and distance are unknown.",
+        "zh-CN": "头部相对躯干向人物右侧、即画面左侧转，面部呈明显侧向轮廓，头部大致保持平视。视线投向画面左侧的画外，具体目标和距离未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm, on image left, is raised and bent, with the elbow held high and outward beside the head and the forearm extending toward the back of the head. The right hand is obscured by the head and hair, so its exact contact point is unknown. The left arm extends downward along the left side of the body with a slight elbow bend, and the sleeve end reaches the left hip. The left hand is not clearly visible, so pocket insertion cannot be confirmed. The left shoulder and upper arm are close to the vertical surface on image right; actual contact and support are unknown.",
+        "zh-CN": "人物右臂位于画面左侧，上举屈肘，肘部在头部外侧高位展开，前臂向后脑方向延伸；右手被头部和头发遮住，具体接触点未知。人物左臂沿身体左侧向下，肘部略弯，袖端到达左髋旁；左手未清楚露出，无法确认是否插袋。左肩及上臂邻近画面右侧立面，实际接触与支撑关系未知。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair around the neck and shoulders may obscure neckline edges and shoulder details. The left sleeve and the hand area beside the hip may obscure the left side of the top hem or the pocket opening in the bottoms. Raising the right arm pulls the shoulder, sleeve, and underarm areas, affecting detail presentation. Use another card if key features of the current product cannot be shown clearly from the selected camera view.",
+        "zh-CN": "颈肩附近的头发可能遮挡领口边缘和肩部细节；左袖及髋旁手部所在区域可能遮挡上衣左侧下摆或下装口袋入口。右臂高举会牵拉肩袖及腋下区域，影响细节呈现。若当前商品的关键部位在所用机位无法清楚显示，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "Raising and bending the right arm requires clearance beside and behind the head. The visible half-body action does not require locomotion or holding a prop. Whether the left hand requires a usable left pocket in the bottoms, and whether the left shoulder or upper arm requires a stable support surface, both need confirmation.",
+        "zh-CN": "右臂高抬屈肘需要头侧及头后留有空间；可见半身动作不要求位移或道具持握。左手是否需要真实可用的下装左侧口袋，以及左肩或上臂是否需要稳定支撑面，均待补充确认。"
+      },
+      "torso_balance": {
+        "en-US": "The torso turns slightly toward image left, with much of the chest and abdomen facing the camera. The right shoulder is slightly higher with the raised right arm, and the upper torso leans toward image right relative to the hips. Leg weight distribution and whether the adjacent vertical surface provides support are unknown.",
+        "zh-CN": "躯干略朝画面左侧转，胸腹正面大面积可见。右肩随右臂上举而略高，躯干上部相对髋部向画面右侧倾斜；腿部承重及是否借助身旁立面支撑未知。"
+      },
+      "visible_extent": {
+        "en-US": "Native half-body framing shows the head, both shoulders, chest, abdomen, waist, top hem, and a small portion of the bottoms around the hips. Some hair at the crown is cropped by the upper edge, and an advertising banner obscures the lower area. Legs and feet are not shown; neither palm nor the fingers are clearly visible.",
+        "zh-CN": "原生半身，显示头部、双肩、胸腹、腰部、上衣下摆及髋部附近少量下装。头顶部分发丝被上边缘裁切，下部受广告条遮挡；腿脚未显示，双手掌面及手指未清楚露出。"
+      }
+    },
+    "flags": {
+      "hair_touch": null,
+      "locomotion": false,
+      "requires_pockets": null,
+      "requires_prop": false,
+      "requires_support": null,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0013",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:13e537e0dbee2107c9dd4ff5994289a7a01c1b2965ca0b303af149b8edd08db8",
+    "origin_reference": "ACT-POSE-0013@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0013"
+    ],
+    "title": {
+      "en-US": "Right arm raised and bent with a sideways gaze",
+      "zh-CN": "右臂高举屈肘、转头侧望"
+    },
+    "unknowns": [
+      "右手掌及手指被遮挡，缺少确认其是否接触头发、后脑或耳后的证据。",
+      "左手与下装口袋入口未清楚显示，无法确认插袋关系及口袋需求。",
+      "左肩及上臂邻近立面，但缺少确认实际接触和借力支撑的证据。",
+      "腿脚未显示，脚步、站姿及腿部承重未知；此项本身不阻断原生半身动作使用，不得据此补全腿脚。"
+    ],
+    "update_summary": "完成格式2字段整理，按原图明确右臂高举、左臂下垂，将躯干朝向由side更正为front_three_quarter。删除泛化场景偏好和静态发型要求，保留同一动作的侧望、表情及发丝动态。旧文所述后脑或耳后接触、另一手插袋未获清楚图像证据；支撑需求也待确认，因此标记needs_information。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:2dae711a6fb35fe6b18b8221eb864ae09d57d12f07d3a9e4fc3f69927f8024e2",
+  "target_revision": 3
+}

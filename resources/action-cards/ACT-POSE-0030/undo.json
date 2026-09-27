@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and neutral, with lips gently closed and no evident smile.",
+        "zh-CN": "表情平静中性，嘴唇自然轻合，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "A few strands beside the face and ears fall naturally close to the face, with no evident outward movement. Neither hand touches the hair.",
+        "zh-CN": "脸侧和耳侧少量发丝自然垂落，贴近脸侧，无明显向外飘动；双手均不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns slightly more frontal relative to the torso while remaining slightly directed toward image left. The chin is held naturally, with no pronounced upward, downward, or sideways tilt. The gaze is calm and directed near the camera, slightly toward image left; the exact gaze target is unknown.",
+        "zh-CN": "头部较躯干略回向正面，仍略朝画面左侧；下巴自然，未见明显俯仰或侧倾。视线平静朝镜头附近略偏画面左侧，具体注视目标未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's left arm is on the right side of the image, with the elbow bent outward and the fingers gently curved, resting lightly on the surface of the front-left waistband of the bottoms; no pocket insertion is visible. The right arm hangs naturally, with the right hand beside the right thigh. Both feet are grounded and slightly separated. The trousers conceal the knees and ankles; the precise knee posture, the front-to-back relationship between the feet, and whether either foot is placed forward and outward cannot be reliably confirmed.",
+        "zh-CN": "人物左臂位于画面右侧，肘部向外弯曲，左手手指自然微曲，轻搭左前侧下装腰头表面，未见插入口袋。右臂自然下垂，右手停在右侧大腿旁。双脚着地并略分开；裤装遮挡膝部和脚踝，具体膝部姿态、双脚前后关系及是否有单脚向前外侧停放无法可靠确认。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The left hand and bent forearm sit near the waistline. If the current top's hem extends into this area, they may cover or press against the front-left hem and waist-side details. The hanging right arm may obscure the top's right edge from some camera positions. Assess this against the current product and camera view; select another card if key details remain obscured while preserving this pose.",
+        "zh-CN": "左手及弯曲前臂位于腰线附近；当当前上装下摆延伸至此处时，可能遮挡或压住左前侧下摆及腰侧细节。自然下垂的右臂在部分机位可能遮住上装右侧边缘。应结合当前商品和机位检查，若关键结构展示受影响且保持本卡动作无法避开，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "A stable standing surface and an accessible waistband on the bottoms for the left hand to rest lightly on are required. This contact does not require a real pocket, and the pose does not depend on a support to lean against or a held prop. Select another card if no usable waistband contact position is available.",
+        "zh-CN": "需要稳定地面供双脚站立，以及左手可轻搭的下装腰头接触位置。该接触不要求真实口袋，动作不依赖倚靠支撑物或持握道具；若没有可用腰头接触位置，应换卡。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is essentially upright in a front three-quarter stance, with a slight shoulder–hip offset. The distribution of weight between the legs, including whether either leg bears most of the weight, cannot be confirmed from the reference image.",
+        "zh-CN": "躯干基本直立，身体以前侧三分之四朝向站立，肩线与髋线轻微错位。双腿的具体承重分配，以及是否由单侧主要承重，无法从原图确认。"
+      },
+      "visible_extent": {
+        "en-US": "The full figure is in frame from the top of the head to the soles of both shoes, with both arms and hands visible. The trouser-covered outlines of both legs are visible; the knees and ankles are concealed by the trousers. No limbs extend beyond the frame and require completion.",
+        "zh-CN": "头顶至双鞋鞋底完整入镜，双臂和双手可见。双腿的裤装轮廓可见，膝部和脚踝被裤装遮挡，没有画面外需要补全的肢体。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0030",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:66bc2dbcc7399199084a63d2eec2012d58f95379737fa6d0bfef279e96f3aeb6",
+    "origin_reference": "ACT-POSE-0030@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0030"
+    ],
+    "title": {
+      "en-US": "Front three-quarter stance with left hand resting lightly on waistband",
+      "zh-CN": "前侧站立，左手轻搭腰头"
+    },
+    "unknowns": [
+      "双腿的具体承重分配，以及是否存在单侧主要承重，无法从原图确认。",
+      "裤装遮挡膝部和脚踝，具体膝部姿态、双脚前后关系及是否有单脚向前外侧停放无法可靠确认。",
+      "视线略偏画面左侧，具体注视目标无法确认。"
+    ],
+    "update_summary": "删除事实字段中依赖旧文的迁移操作话语；原图不能证实单侧主要承重或单脚向前外侧停放，将这些关系本身明确为未知，不再仅将对应左右列为未知。保留全身范围及身体、双手、头部、视线、表情和发丝的原有组合，中英文同步整理。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:ea1e51ff510656274f5e79b78d75f1f4cf9f282b1360838c6f345a703bef171d",
+  "target_revision": 3
+}

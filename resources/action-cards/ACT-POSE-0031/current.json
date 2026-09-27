@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The unequal hand heights, forward left foot and rightward body lean are visible. Fix right-leg support, a soft left knee and a small rightward head tilt while retaining the existing foot placement. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "双手高低、左脚较前和身体右倾可见；固定右腿主承重、左膝微松及轻微右侧头倾，保持现有脚位。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the right leg and release the left. Use only the grip needed for the strap, letting shoulders settle with the load and keeping wrists and fingers soft.",
+      "zh-CN": "右腿稳定、左腿放松，双手仅维持包带握力；肩膀随包重下沉，腕指不绷紧。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and composed, with the lips gently closed and slightly pursed, without a distinct smile.",
+      "zh-CN": "神情平静从容，嘴唇轻合并略微前噘，没有明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair fall beside the face with some strands across the right cheek, the ends spreading slightly outward and a few fine left-side strands lifting away. Keep both hands clear of the hair.",
+      "zh-CN": "发丝沿脸侧垂落，部分掠过人物右侧脸颊；两侧发梢略向外散开，左侧少量细发飘离脸侧，双手不触发丝。"
+    },
+    "head_gaze": {
+      "en-US": "Keep the head nearly frontal with a slight rightward tilt, gaze near the camera and neck relaxed and long.",
+      "zh-CN": "头近正面并轻向人物右侧倾，目光落在镜头附近，颈部保持松长。"
+    },
+    "limbs_contacts": {
+      "en-US": "Grip the strap low in front of the right thigh with the right hand, and hold another section of the same bag strap slightly higher in front with the left. Let the bag hang outside the right thigh with remaining strap slack downward.",
+      "zh-CN": "右手在右大腿前低握包带，左手在身前略高处握同一包的另一段带；包身悬在右大腿前外侧，余带自然垂落。"
+    },
+    "lower_body": {
+      "en-US": "Keep the right foot grounded slightly behind as the main support. Retain the left foot’s visible forward and slightly outward position, with a soft knee, both feet grounded and uncrossed.",
+      "zh-CN": "右脚在后侧稳定着地并主要承重；左脚保留原有向前、略向外的落脚位置，左膝自然松开，两脚均接地、不交叉。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left forearm slopes down across the front, while both hands and the bag strap sit below the waist and may obscure the lower front of a longer top. The bag hanging on the right may cover the right hem. Strands beside the face and the hair ends may cover the neckline edge or shoulders. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "左前臂向身前斜垂，双手和包带位于腰部以下，可能遮挡较长上衣的下前片；右侧悬垂包身可能遮住右侧下摆。脸侧发丝和发梢可能覆盖领口边缘或肩部。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "A stable standing surface must allow the feet to be separated and staggered. The bag in the fixed outfit must have a strap that both hands can grip at different heights, with room for the bag to hang in front of and outside the right thigh and for the remaining strap to hang freely. The action requires neither pockets nor additional leaning support. Choose another card if the fixed outfit has no bag or its strap cannot support this grip arrangement.",
+      "zh-CN": "需要可稳定站立、允许双脚分开并前后错位的地面。当前固定搭配中的包必须有可供双手在不同高度分段持握的带子，并留有空间让包身悬垂于右大腿前外侧、余带自然下垂。动作不依赖口袋或额外倚靠支撑；固定搭配没有包或带子无法满足该持握关系时换卡。"
+    },
+    "pose_summary": {
+      "en-US": "Hold the bag with hands at different heights in a frontal view, settling the body gently rightward and retaining the forward left foot.",
+      "zh-CN": "正面双手高低持包，身体轻向右侧松落，保留左脚较前的站位。"
+    },
+    "torso_balance": {
+      "en-US": "Support the pelvis through the right leg with the ribcage gently leaning right and left shoulder slightly higher. Tilt the head softly right, retaining the relaxed reference diagonal.",
+      "zh-CN": "右腿承托骨盆，胸廓轻向右侧倾，左肩略高；头轻向右倾，整体保持原图松弛斜线。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0031",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:57a452df066a080ae8f9f54f25178a0773ec5d29ca62521970b65cc826bec734",
+  "origin_reference": "ACT-POSE-0031@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0031"
+  ],
+  "title": {
+    "en-US": "Front-facing stance holding a bag at two heights",
+    "zh-CN": "正面站立，双手高低持包"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

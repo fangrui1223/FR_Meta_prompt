@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The separate arm tasks and forward gaze are visible. Fix a light hair contact rather than a grip and infer left-leg support with quiet grounded feet. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "两条手臂的独立职责与正面直视可见；选定右手轻触而非抓发，补齐左腿主承重和安静脚位。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and use only the effort needed for the raised right arm. Avoid gripping the hair; soften the floating left wrist and fingers and keep the neck easy.",
+      "zh-CN": "左腿支撑，右臂只保留抬手所需张力；触发手不抓紧，悬停左腕与手指松弯，颈部轻松。"
+    },
+    "expression": {
+      "en-US": "The face is relaxed, with neutral mouth corners and slightly parted lips, without a pronounced smile.",
+      "zh-CN": "面部放松，嘴角自然，双唇轻启，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The right hand contacts the crown hair, where some strands are lifted. Hair falls in front of both shoulders and over the chest, while some loose strands extend outward toward the subject's right (image left), with a few passing along the side of the face.",
+      "zh-CN": "右手接触头顶发丝，局部发束抬起；发束垂落于两侧肩前及胸前，部分散发向人物右侧（画面左侧）外扬，少量发丝经过面侧。"
+    },
+    "head_gaze": {
+      "en-US": "The head is nearly frontal and broadly aligned with the torso, without pronounced pitch or side tilt. Both eyes look directly toward the camera.",
+      "zh-CN": "头部近正面，与躯干朝向基本一致，无明显俯仰或侧倾；双眼直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Raise the right elbow outward and lightly place the relaxed fingers on crown hair without gripping the roots. Bend the left elbow and lift the forearm, floating its softly curved wrist and fingers outside the chest silhouette without touching the garment.",
+      "zh-CN": "右肘向外抬起，右手轻放在头顶右侧发丝，手指松开、不抓发根。左肘弯曲，左前臂向上，左手悬在胸侧轮廓外，腕指自然微弯、不碰衣面。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Falling hair may obscure shoulder details, neckline edges and the upper chest. The raised right arm may limit visibility of the right shoulder, sleeve and underarm structure. The left hand currently hovers outside the torso silhouette without covering the top. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "垂落发束可能遮挡肩部、领口边缘及上胸细节；抬起的右臂可能限制右肩袖及腋下结构的可见范围。左手当前悬于躯干轮廓外，未覆盖上衣。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "The right hand must be able to contact the crown hair. Adequate space beside the body and around the head is required for the right arm to open outward with a bent elbow and for the left forearm to rise. This action does not require walking or displacement and does not depend on an additional leaning support, usable pockets or a handheld prop.",
+      "zh-CN": "右手须能实际触及头顶发丝；身体两侧及头部周围须有足够空间，容纳右臂外展屈肘和左前臂抬起。此动作不要求行走或位移，也不依赖额外倚靠支撑、真实口袋或手持道具。"
+    },
+    "pose_summary": {
+      "en-US": "Face the camera with the right hand lightly at the crown and left hand floating beside the chest, supported through the left leg.",
+      "zh-CN": "正面右手轻扶发顶、左手在胸侧悬停，重量自然落向左腿，直视镜头。"
+    },
+    "torso_balance": {
+      "en-US": "Let the raised right arm lift its shoulder slightly and gently lengthen that side of the frontal ribcage. Stabilize the pelvis through the left leg without counter-twisting the waist.",
+      "zh-CN": "右肩随抬臂稍高，胸廓近正面并向举臂侧轻舒展；左腿稳住骨盆，腰部不主动反拧。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0021",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:536a1eac62a66435ec8ac7848a1be0b79aff920bf51dfbb05a3f414f7d1a19db",
+  "origin_reference": "ACT-POSE-0021@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0021"
+  ],
+  "title": {
+    "en-US": "Front-facing with right hand in hair and left hand hovering beside chest",
+    "zh-CN": "正面右手扶发、左手胸侧悬停"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

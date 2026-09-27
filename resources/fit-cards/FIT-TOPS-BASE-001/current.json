@@ -1,0 +1,69 @@
+{
+  "archived": true,
+  "fit": {
+    "applicable_categories": [
+      "tops"
+    ],
+    "created_at": "2026-09-14",
+    "evidence_status": "policy_baseline_no_visual_reference",
+    "features": {
+      "body_ease": {
+        "en-US": "Retain natural wearing ease supported by the visible garment silhouette; a slender body is not a garment-tightening instruction.",
+        "zh-CN": "保持商品可见轮廓支持的自然穿着松量，不把细腰身材当作收腰指令。"
+      },
+      "hem_landmark": {
+        "en-US": "Use a natural hem landmark supported by Image 2 body proportions and front/back relations, without added length or cropping.",
+        "zh-CN": "保持图2衣身长宽及前后关系所支持的自然落点，不额外加长或缩短。"
+      },
+      "shoulder_placement": {
+        "en-US": "Preserve native shoulder/sleeve construction without an added drop amount.",
+        "zh-CN": "保留商品原生肩袖构造，不额外指定落肩量。"
+      },
+      "sleeve_endpoint": {
+        "en-US": "Resolve the natural endpoint along the arm from Image 2 sleeve-length proportions and cuff construction, without extra length, stacking, or shortening.",
+        "zh-CN": "按图2袖长比例及袖口结构确定对应手臂部位的自然落点，不额外加长、堆袖或缩袖。"
+      },
+      "sleeve_volume": {
+        "en-US": "Preserve natural mobility supported by Image 2 sleeve/body proportions, without an added oversized target.",
+        "zh-CN": "按图2袖管与衣身比例保留自然活动容量，不施加额外宽大目标。"
+      }
+    },
+    "fit_id": "FIT-TOPS-BASE-001",
+    "kind": "neutral_baseline",
+    "notes": {
+      "en-US": "Explicit native-fit/system-regression baseline only; not a loose-fit card derived from the user reference.",
+      "zh-CN": "仅用于显式选择的原生版型及系统回归；不是用户参考图提炼的宽松卡。"
+    },
+    "resource_type": "fit_card",
+    "schema_version": 1,
+    "source_assets": [],
+    "source_language": "zh-CN",
+    "status": "ready",
+    "structural_constraints": {
+      "en-US": "Preserve Image 2 sleeve type, shoulder/sleeve seams, ribbing, and closure; add no design.",
+      "zh-CN": "保持图2袖型、肩袖拼接、罗纹与开合结构；不增加设计。"
+    },
+    "synced_languages": [
+      "en-US"
+    ],
+    "title": {
+      "en-US": "Product-native baseline (not an oversized fit card)",
+      "zh-CN": "商品原生基线（非宽松版型卡）"
+    },
+    "version": "1.0.0"
+  },
+  "id": "FIT-TOPS-BASE-001",
+  "origin_content_hash": "sha256:3174b401ba0262fb5ddac4a09d118ee2b097db689e27107db3a6a64dde31aaaa",
+  "origin_reference": "FIT-TOPS-BASE-001@1.0.0",
+  "readiness": "ready",
+  "resource_type": "fit_card",
+  "revision": 1,
+  "schema_version": 2,
+  "source_asset_references": [],
+  "title": {
+    "en-US": "Product-native baseline (not an oversized fit card)",
+    "zh-CN": "商品原生基线（非宽松版型卡）"
+  },
+  "unknowns": [],
+  "update_summary": "已移入已删除，可恢复。原图与既有完整提示词保留；相关组合需处理资源引用。"
+}

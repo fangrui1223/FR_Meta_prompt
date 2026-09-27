@@ -1,0 +1,64 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260911-002",
+  "authority": "final",
+  "reviewer_type": "human",
+  "reviewer": "",
+  "reviewed_at": null,
+  "coverage_confirmed": false,
+  "initial_assessment": {
+    "schema_version": 1,
+    "status": "not_started",
+    "notes": "",
+    "created_at": null,
+    "updated_at": null
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "notes": ""
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "notes": ""
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "notes": ""
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "notes": ""
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "notes": ""
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "notes": ""
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [],
+  "final_decision": null,
+  "overrides_ai_recommendation": false,
+  "override_reason": "",
+  "summary": ""
+}

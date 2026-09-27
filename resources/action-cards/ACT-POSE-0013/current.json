@@ -1,0 +1,82 @@
+{
+  "completion_notes": {
+    "en-US": "The raised right arm, lean toward a nearby vertical surface and left cuff at the hip are visible. Infer the right hand lightly on back-of-head hair, left hand in a pocket, light left shoulder-blade support and left-leg loading; these contacts are chosen completions. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右臂高举、上身偏向身旁立面、左袖端在髋侧可见。遮挡下的右手固定轻搭脑后发丝、左手固定入袋、左肩背轻靠，配合左腿主支撑；这些接触为推演选择。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "creation_input": "右手掌及手指轻抚被风吹动的发丝、",
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and shoulder blade while retaining the effort needed to raise the right arm. Rest the right palm lightly on back-of-head hair, soften the pocketed left hand and turn the neck steadily.",
+      "zh-CN": "左腿与左肩背提供支撑，右臂保持抬举所需张力；右掌轻搭脑后发丝，左手袋内松放，颈部平稳转向。"
+    },
+    "expression": {
+      "en-US": "The expression is composed and serious, with a focused gaze, no upturn at the mouth corners, and relaxed lips.",
+      "zh-CN": "表情冷静严肃，目光专注，嘴角不扬，唇部放松。"
+    },
+    "hair_dynamics": {
+      "en-US": "The right hand lightly contacts hair behind the head, gently constraining that area while outer strands stream back and toward image right and the rest fall along neck and shoulders.",
+      "zh-CN": "右手轻搭脑后发丝，局部发束稍受接触约束；外围发丝向头后与画面右侧扬开，其余沿颈肩垂落。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head naturally right to a clear side profile, gazing level toward the same-side distance without further neck rotation behind the body.",
+      "zh-CN": "头自然转向人物右侧，形成清楚侧向轮廓，视线平视同侧画外远处，颈部不再扭向身后。"
+    },
+    "limbs_contacts": {
+      "en-US": "Raise the right upper arm with the elbow outward and fold the forearm behind the head, resting the palm lightly on the hair without gripping. Lower the left arm with a soft elbow, placing the hand naturally in the left bottom pocket and the thumb at its opening.",
+      "zh-CN": "右上臂高举、肘向外，右前臂折向脑后，右掌轻贴后脑发丝、不抓紧。左臂下伸、肘微弯，左手自然放入下装左侧袋，拇指停在袋口。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair around the neck and shoulders may obscure neckline edges and shoulder details. The left sleeve and the hand area beside the hip may obscure the left side of the top hem or the pocket opening in the bottoms. Raising the right arm pulls the shoulder, sleeve, and underarm areas, affecting detail presentation. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "颈肩附近的头发可能遮挡领口边缘和肩部细节；左袖及髋旁手部所在区域可能遮挡上衣左侧下摆或下装口袋入口。右臂高举会牵拉肩袖及腋下区域，影响细节呈现。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Provide a stable vertical surface behind the left side for light shoulder-blade support, adding and fixing it coherently if needed. Require a real left bottom pocket and room beside the right elbow and behind the head; no held prop is needed.",
+      "zh-CN": "需要左侧身后稳固竖直支撑面供左肩背轻靠，可协调补入并固定位置；下装须有真实左侧口袋。右肘及脑后留出活动空间，无手持道具要求。"
+    },
+    "pose_summary": {
+      "en-US": "Raise the right arm behind the head in a shallow front three-quarter view, left hand pocketed and left shoulder blade lightly supported, looking right with composed tension.",
+      "zh-CN": "浅前侧右臂抬至脑后，左手插袋，左肩背轻靠支撑，头向右侧望，保持安静张力。"
+    },
+    "torso_balance": {
+      "en-US": "Let the raised right arm lift its shoulder while the upper body leans gently toward the left support. Carry the pelvis through the left leg, with slight left shoulder-blade loading and length through the right side.",
+      "zh-CN": "右肩随举臂抬起，上身向左侧支撑轻倾；左腿承托骨盆，左肩背仅分担少量重量，保留右侧躯干舒展。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": true,
+    "requires_prop": false,
+    "requires_support": true,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0013",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:13e537e0dbee2107c9dd4ff5994289a7a01c1b2965ca0b303af149b8edd08db8",
+  "origin_reference": "ACT-POSE-0013@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 3,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0013"
+  ],
+  "title": {
+    "en-US": "Right arm raised and bent with a sideways gaze",
+    "zh-CN": "右臂高举屈肘、转头侧望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

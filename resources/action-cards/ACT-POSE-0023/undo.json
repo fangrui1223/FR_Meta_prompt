@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and restrained, with no evident smile and the lips naturally slightly parted.",
+        "zh-CN": "表情平静、克制，没有明显笑容，嘴唇自然微分。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair visibly streams toward the subject's left, which is the right side of the image, with the outer ends spreading apart. Some hair still falls beside the subject's right shoulder near the raised right hand. Neither eye is covered by hair, and whether the right hand touches the hair is unknown.",
+        "zh-CN": "发丝明显向人物左侧，即画面右侧飘散，外侧发梢展开；仍有部分发丝沿人物右侧肩旁垂落，靠近抬起的右手。双眼未被发丝遮住，右手是否触及发丝未知。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces nearly forward relative to the torso and is approximately level, with both eyes looking directly at the camera. There is no basis for specifying an exact head-turn angle.",
+        "zh-CN": "头部相对躯干近正向，基本平正，双眼直视镜头；没有可据以指定精确头转角度的证据。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm, on the left side of the image, is bent outward at the elbow, with the elbow below the shoulder and the forearm pointing upward. The right hand pauses just outside the right shoulder, with naturally curved fingers near the hair and garment shoulder edge; actual fingertip contact with either cannot be confirmed. The subject's left arm, on the right side of the image, hangs low beside the body, and the left hand is not fully shown. Only portions of the upper thighs are visible, so the relationship between the legs and any foot placement cannot be confirmed.",
+        "zh-CN": "人物右臂位于画面左侧，屈肘外展，肘低于肩，前臂向上；右手停在右肩外侧，手指自然弯曲，靠近发丝与衣服肩缘，指尖是否实际接触二者无法确认。人物左臂位于画面右侧，沿体侧低位下垂，左手未完整显示。仅见部分大腿上段，无法确认双腿关系或脚步。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "The right hand is close to the right shoulder, so changes in camera position may cause the hand and forearm to obscure right-shoulder or sleeve details. Hair beside the shoulders and streaming hair may cover the neckline and shoulders. Assess occlusion against the current product and camera position; switch cards if important details are obscured and cannot be cleared while preserving the combined body position, gesture, head position, gaze, expression, and hair dynamics.",
+        "zh-CN": "右手靠近右肩，机位变化时手与前臂可能遮挡右肩或袖部细节；肩旁及飘动发丝可能覆盖领口和肩部。须结合当前商品与机位检查遮挡；若关键细节受遮且无法在保持身体、手势、头部、视线、表情和发丝组合的前提下避开，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Space is required on the subject's right for the bent elbow and raised hand, along with clearance for the streaming hair and lateral airflow that carries it toward the subject's left. This half-body action does not require walking, a leaning support, functional pockets, or a handheld prop; it provides no basis for specifying off-frame foot placement or weight distribution.",
+        "zh-CN": "人物右侧须留出屈肘抬手的空间，发丝飘动方向须有展开空间，并需要使发丝向人物左侧飘动的侧向气流。该半身动作不要求行走、倚靠支撑、真实口袋或手持道具；不可据此指定画外脚步或承重。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal and essentially upright, with the subject's right shoulder slightly higher than the left alongside the raised arm. The waist and hips are visible, but leg weight distribution and the complete standing stance cannot be confirmed.",
+        "zh-CN": "躯干近正面、基本直立，人物右肩随抬臂略高于左肩。腰髋可见，但无法确认腿部承重或完整站姿。"
+      },
+      "visible_extent": {
+        "en-US": "Native half-body framing shows the head, both shoulders, torso, waist, hips, and part of the upper thighs, with the bottom edge cutting through the thighs. The subject's right hand is fully visible; the left arm extends to the bottom edge and the left hand is not fully shown. Both knees, lower legs, and feet are out of frame.",
+        "zh-CN": "原生半身，头部、双肩、躯干、腰髋及部分大腿上段可见，下缘裁切大腿。人物右手完整可见；左臂延伸至下缘，左手未完整显示。双膝、小腿及双脚不可见。"
+      }
+    },
+    "flags": {
+      "hair_touch": null,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0023",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:467c7f0cad2bcf81f4c5b925751f3556018d6b5ffb349df156cdb15200df84af",
+    "origin_reference": "ACT-POSE-0023@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0023"
+    ],
+    "title": {
+      "en-US": "Front-facing with right hand raised beside shoulder and hair swept sideways",
+      "zh-CN": "正面右手抬至肩侧、侧风扬发"
+    },
+    "unknowns": [
+      "右手指尖是否实际触及头发或衣服肩缘无法确认，hair_touch需补充接触证据。",
+      "左手未完整显示；双膝、小腿、双脚及腿部承重未知，这些裁切范围外的信息不用于补造动作。"
+    ],
+    "update_summary": "完成格式2结构化，明确人物右手抬至肩侧、左臂下垂及发丝主要向人物左侧飘动；删除泛化场景偏好、静态发型要求和绝对无遮挡表述。旧文所称轻触发梢或衣缘未获原图充分确认，保留接触未知，因hair_touch筛选标记待确认而暂未就绪。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:94d5c6cb1c5172e25644eddfbe098c0bb7cf9721ca202af500adfd857b214b82",
+  "target_revision": 2
+}

@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The reference does not show the complete legs and feet. Based on the support relationship of the resting left elbow and gently leaning torso and the user-confirmed natural weight-settling goal, fix the right leg as the main lower-body support and release the left leg gently in place with both feet grounded. This is a coherent card-creation inference, not an observed leg position. Preserve the original arm tasks, head, expression and required supports; do not target pronounced weight asymmetry or a stronger shoulder-hip curve.",
+    "zh-CN": "原图未展示完整腿脚。结合左肘倚靠与躯干轻倾的支撑关系及用户确认的自然承重目标，选定右腿为主要下身支撑、左腿原位轻微放松、双脚落地。这是制卡时固定的合理推演，不能确认为照片可见腿位。保留原有双臂、头部、表情及必要支撑；不以明显承重差或肩胯曲线为目标。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "The right leg and left elbow provide the main support. Release effort slightly through the left leg while keeping its full sole in contact with the floor. Let the left forearm, wrist and fingers drape, with the right hand lightly touching hair and the neck relaxed. Do not express ease through heel lifting, toe-only contact or stepping.",
+      "zh-CN": "右腿与左肘承担主要支撑，左腿轻微放松但脚底保持完整接地。左前臂、腕和手指顺重力下垂，右手轻触发丝，颈部放松；不要用抬跟、点脚或跨步表达松弛。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and relaxed, with relaxed eyelids, slightly parted lips, and no pronounced smile.",
+      "zh-CN": "表情平静放松，眼睑放松，嘴唇轻微分开，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The right hand gently lifts the hair at the contact area and moves it toward the subject's right. The remaining strands fall along the sides of the face, neck, and shoulders, with a few ends spreading outward. Wind direction or sustained motion cannot be confirmed from the still image.",
+      "zh-CN": "右手将接触处的局部发束轻轻托起并向人物右侧拨开；其余发丝沿脸侧、颈侧和肩部垂落，少量发梢向外散开。静态图无法确认风向或持续飘动。"
+    },
+    "head_gaze": {
+      "en-US": "The head remains nearly forward relative to the torso, tilting slightly toward the raised hand on the subject's right, with a soft gaze directed at the camera.",
+      "zh-CN": "头部相对躯干接近正向，略向人物右侧的抬手处侧倾，视线柔和直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Two separate arm tasks: her RIGHT hand (image LEFT in this front-facing view) touches the hair by her head; her right elbow stays in the air. Her LEFT elbow (image RIGHT) rests on a waist/hip-high ledge; the LEFT forearm slopes DOWN and the LEFT hand hangs near her left thigh, away from her head. Right fingertips lightly touch hair beside the right forehead; the left wrist and fingers soften with gravity. Keep the ledge below the left shoulder near the waist/hip, never at chest/shoulder height. The supported left hand does not rise to touch the head; never merge the two tasks into one arm.",
+      "zh-CN": "两条手臂职责分开：人物右手（此正向机位画面左侧）抬到头侧触碰头发，右肘悬空；人物左肘（画面右侧）压在腰髋高的支撑边缘，左前臂向下、左手垂在左大腿前，不碰头发。 右指轻搭右额头旁发丝，左腕与手指顺重力松弛微曲。支撑物低于左肩且靠左腰髋，不升到胸肩高度。不得让支撑的左手上抬摸头或让两项动作落在同一条手臂。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right support leg, with its knee extended but unlocked. Release the left leg gently in place. Keep both entire soles, including the heels, naturally grounded beneath the body with a small natural gap and similar front-back placement. Do not lift, cross or deliberately extend the left foot outward, or add a pronounced knee bend.",
+      "zh-CN": "重量自然落在右侧承重腿上，右膝舒展但不锁死；左腿留在原位轻微放松。双脚全掌自然落地，包括脚跟，位于身体下方、自然小间距、前后近齐。左脚不抬起、不交叉、不刻意向外伸，也不主动制造明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The left forearm and edge may partly hide the left hem. Contact may compress fabric locally and the raised arm may pull the shoulder and sleeve. Allow asymmetric folds, tilt and occlusion rather than moving the hand or removing support for a flat display. Preserve garment design, neckline and base ease.",
+      "zh-CN": "左前臂和支撑沿可局部遮住左侧下摆；倚靠接触处可挤压衣料，举臂侧可产生肩袖牵引。允许这些不对称褶皱、倾斜和遮挡，不把手移开或撤掉支撑来换取平整展示。商品设计、领口和基础松量仍保持。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Provide a stable edge on the anatomical left at about waist/hip height, supporting the elbow area and allowing the wrist to drape in front. A scene-compatible low wall, table edge or equivalent may be added; choose one and fix its contact height and position. Leave room for the right elbow and real foot contact. No pockets or held prop are required.",
+      "zh-CN": "人物左侧需要稳固、约腰胯高度的支撑沿，承托左肘附近并允许左腕从边缘前方垂落。可在目标场景加入协调的低墙、桌沿或等效支撑，选定一种后固定接触高度和位置；留出右肘外展空间与双脚真实接地面。不需口袋或手持物。"
+    },
+    "pose_summary": {
+      "en-US": "Two separate arm tasks: her RIGHT hand (image LEFT in this front-facing view) touches the hair by her head; her right elbow stays in the air. Her LEFT elbow (image RIGHT) rests on a waist/hip-high ledge; the LEFT forearm slopes DOWN and the LEFT hand hangs near her left thigh, away from her head. Let the body give a little weight to the left support, head tilted softly toward the raised right hand, preserving the original easy leaning pause.",
+      "zh-CN": "两条手臂职责分开：人物右手（此正向机位画面左侧）抬到头侧触碰头发，右肘悬空；人物左肘（画面右侧）压在腰髋高的支撑边缘，左前臂向下、左手垂在左大腿前，不碰头发。 身体向左侧支撑轻交重量，头向右手方向微倾，保留原有倚靠停留的松弛。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the shallow front three-quarter view. Let the right leg take most lower-body weight and the left leg ease off while remaining fully planted. Let the pelvis settle toward the right support foot without pushing the hip outward. Lean the ribcage gently toward the left support, with a little upper-body weight through the left elbow and the original small shoulder offset.",
+      "zh-CN": "保持浅前侧向，右腿承担主要下身重量，左腿轻微卸力且全掌落地；骨盆自然落向右侧承重脚，不刻意侧顶。胸廓向左侧支撑轻靠，左肘承担少量上身重量，保留原有细微肩线差。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": true,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0026",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:3736042ea595eae80ab8612743b2dfaaabad1b5c14aed3f43627e814ce8fd2b7",
+  "origin_reference": "ACT-POSE-0026@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 6,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0026"
+  ],
+  "title": {
+    "en-US": "Right hand touching hair with left elbow supported",
+    "zh-CN": "右手扶发、左肘搭靠"
+  },
+  "unknowns": [],
+  "update_summary": "用户确认采用B的自然承重逻辑：重量自然落向主要支撑侧，另一腿原位轻微放松，双脚落地；保留原图上身状态。正式措辞尚未单独生图复验。"
+}

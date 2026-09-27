@@ -1,37 +1,1293 @@
 {
-  "schema_version": 1,
-  "repository_id": "FR-META-PROMPT",
-  "updated_at": "2026-09-23",
+  "comparisons": [],
+  "compositions": [
+    {
+      "id": "CMP-1789381871457148200-32008",
+      "name": "代表卡验证方案",
+      "path": "compositions/CMP-1789381871457148200-32008.json",
+      "updated_at": "2026-09-14T10:31:11.4965439Z"
+    },
+    {
+      "id": "CMP-1789387319995275700-51908",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合",
+      "path": "compositions/CMP-1789387319995275700-51908.json",
+      "updated_at": "2026-09-15T03:28:15.7857967Z"
+    },
+    {
+      "id": "CMP-1789452308342758400-66960-0",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3",
+      "path": "compositions/CMP-1789452308342758400-66960-0.json",
+      "updated_at": "2026-09-15T06:05:08.9017198Z"
+    },
+    {
+      "id": "CMP-1789457868251561200-22792-0",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.4",
+      "path": "compositions/CMP-1789457868251561200-22792-0.json",
+      "updated_at": "2026-09-15T07:37:48.7227637Z"
+    },
+    {
+      "id": "CMP-1789462050986360800-10476-0",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5",
+      "path": "compositions/CMP-1789462050986360800-10476-0.json",
+      "updated_at": "2026-09-15T08:47:31.6824973Z"
+    },
+    {
+      "id": "CMP-1789467104904448600-71952-0",
+      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5 · 8.1.6",
+      "path": "compositions/CMP-1789467104904448600-71952-0.json",
+      "updated_at": "2026-09-15T10:11:45.5479688Z"
+    },
+    {
+      "id": "CMP-1789470936980865100-34096-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作",
+      "path": "compositions/CMP-1789470936980865100-34096-0.json",
+      "updated_at": "2026-09-15T11:28:10.1815352Z"
+    },
+    {
+      "id": "CMP-1789523564984869100-62080-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8",
+      "path": "compositions/CMP-1789523564984869100-62080-0.json",
+      "updated_at": "2026-09-16T01:52:45.6504882Z"
+    },
+    {
+      "id": "CMP-1789530345608397600-57428-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.9",
+      "path": "compositions/CMP-1789530345608397600-57428-0.json",
+      "updated_at": "2026-09-16T03:45:46.3072818Z"
+    },
+    {
+      "id": "CMP-1789533242946044600-14744-0",
+      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.10",
+      "path": "compositions/CMP-1789533242946044600-14744-0.json",
+      "updated_at": "2026-09-16T04:34:03.3502721Z"
+    },
+    {
+      "id": "CMP-1789634631801-811",
+      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿",
+      "path": "compositions/CMP-1789634631801-811.json",
+      "updated_at": "2026-09-17T08:46:08.9719728Z"
+    },
+    {
+      "id": "CMP-1789639367268301900-10200-0",
+      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12",
+      "path": "compositions/CMP-1789639367268301900-10200-0.json",
+      "updated_at": "2026-09-17T10:02:47.9777281Z"
+    },
+    {
+      "id": "CMP-1789699746662456000-25752-0",
+      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12 · 8.1.13",
+      "path": "compositions/CMP-1789699746662456000-25752-0.json",
+      "updated_at": "2026-09-18T02:49:07.6051835Z"
+    },
+    {
+      "id": "CMP-COMPLETE-POSE-PILOT-20260918",
+      "name": "完整动作卡修订3四卡试点",
+      "path": "compositions/CMP-COMPLETE-POSE-PILOT-20260918.json",
+      "updated_at": "2026-09-18T10:39:47.9287126Z"
+    },
+    {
+      "id": "CMP-1789730320977424300-42380-0",
+      "name": "完整动作卡修订3四卡试点 · 8.1.15",
+      "path": "compositions/CMP-1789730320977424300-42380-0.json",
+      "updated_at": "2026-09-18T11:18:41.3770965Z"
+    },
+    {
+      "id": "CMP-1789732759542134000-9872-0",
+      "name": "完整动作卡修订3四卡试点 · 8.1.15 · 8.1.16",
+      "path": "compositions/CMP-1789732759542134000-9872-0.json",
+      "updated_at": "2026-09-18T11:59:20.5828461Z"
+    }
+  ],
   "defaults": {
+    "evaluation_evidence_status": "untested",
+    "prompt_lifecycle_status": "draft",
     "source_language": "zh-CN",
     "synced_languages": [
       "en-US"
-    ],
-    "prompt_lifecycle_status": "draft",
-    "evaluation_evidence_status": "untested"
+    ]
   },
+  "evaluation_cases": [
+    {
+      "case_id": "CASE-ECOM-TROUSERS-001",
+      "created_at": "2026-08-18",
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "bcfb17e1404f06cb82c1bf065ae4f750c2072c87c6b36ba3c109cfa18428d08c",
+      "status": "released",
+      "title": "复古蓝喇叭裤白色影棚案例",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERS-002",
+      "created_at": "2026-08-20",
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-002/1.0.0",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-002/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "edaae23e32defe4519388cac7854d1bb1823867cb9716483c785f8fdc838581a",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERS-003",
+      "created_at": "2026-08-20",
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-003/1.0.0",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-003/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "8befc526e9fa82dda926388bcf0ee17ca570bf4b1c7621e6f84edbd623c03bed",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERS-004",
+      "created_at": "2026-08-24",
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "b56ed46f043e99c50a59b1b3667d83749cf84fe966ecebba261dcd89e3a498ea",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERS-005",
+      "created_at": "2026-08-25",
+      "path": "evaluations/cases/CASE-ECOM-TROUSERS-005/1.0.0",
+      "prompt_family": "MP-ECOM-TROUSERS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-005/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "fc9df20b83e84bdcb7b19bba30af992d25f154cd1795cd39823121b93c2ad84e",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-001",
+      "created_at": "2026-08-25",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-001/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-001/1.0.0/reference-board.jpg",
+      "reference_count": 2,
+      "reference_signature": "b110f9c5c1c2e01432ccf461118e210bb288b9d125b2630975d6767314d37b72",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-002",
+      "created_at": "2026-08-26",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-002/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-002/1.0.0/reference-board.jpg",
+      "reference_count": 2,
+      "reference_signature": "dac8faa5b9aa9a854d9090c1ee59e62712aacc309c8aec5cc7085a030c00c65c",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-003",
+      "created_at": "2026-08-26",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-003/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-003/1.0.0/reference-board.jpg",
+      "reference_count": 2,
+      "reference_signature": "fc63992da6bb2bcb720b8fd4d6233a14b61cf9a9160328eab11aba828b0a84ba",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-004",
+      "created_at": "2026-09-11",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-004/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-004/1.0.0/reference-board.jpg",
+      "reference_count": 5,
+      "reference_signature": "5d0c2e624ada011d07a9b5c9ce5a9bf82d52953028a31fb1153d14c42f6e859b",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-005",
+      "created_at": "2026-09-12",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0/reference-board.jpg",
+      "reference_count": 5,
+      "reference_signature": "f4484e682781230d4b1543221286ac58116f7be907ef4dce393081d104bcbe5a",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-006",
+      "created_at": "2026-09-14",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-006/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-006/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "5b974ae6a1b3b58665f736d694b75eaacd85170cb34f55f4ca4c7bb834cdc96c",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-007",
+      "created_at": "2026-09-15",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-007/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-007/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "e846c5cbd6583549867869a1305a4536ede14f8acafe673a8961f24e50e8eb33",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-008",
+      "created_at": "2026-09-15",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.0.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.0.0/reference-board.jpg",
+      "reference_count": 4,
+      "reference_signature": "297b8d6ef3ac70bc12497bce79fad081c62bedbedc4aa29d226e087958df6581",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPS-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPS-008",
+      "created_at": "2026-09-16",
+      "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0",
+      "prompt_family": "MP-ECOM-TOPS-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0/reference-board.jpg",
+      "reference_count": 5,
+      "reference_signature": "7f1e69f28c6fb3e71a66cadcba0494aa59ffc14a59866d625db69e7283d4d239",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "TOPS 8.1.9：同批四图加原上衣版型参考",
+      "version": "1.1.0"
+    },
+    {
+      "case_id": "CASE-ECOM-REFSWAP-001",
+      "created_at": "2026-09-16",
+      "path": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0",
+      "prompt_family": "MP-ECOM-REFSWAP-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0/reference-board.jpg",
+      "reference_count": 3,
+      "reference_signature": "2c06b0ae75d2eddfac7ceaecb3b33634ef84a13ca9b03995f6a6620d81349ca1",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-REFSWAP-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TOPFIT-001",
+      "created_at": "2026-09-16",
+      "path": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0",
+      "prompt_family": "MP-ECOM-TOPFIT-001",
+      "reference_board": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0/reference-board.jpg",
+      "reference_count": 3,
+      "reference_signature": "16d48da1ba379c27945a57915c1cd1b2c474a5ecc2a93221f9c402b1019fb2f6",
+      "reference_signature_version": 2,
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TOPFIT-001",
+      "version": "1.0.0"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERSWAP-001",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERSWAP-001",
+      "created_at": "2026-09-22",
+      "prompt_family": "MP-ECOM-TROUSERSWAP-001",
+      "reference_signature_version": 2,
+      "reference_signature": "e8b5a01031b6793558d564ef9bd056e8293c13a9eec3f58d05360f2a7c5a64ba",
+      "reference_count": 3,
+      "path": "evaluations/cases/CASE-ECOM-TROUSERSWAP-001/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERSWAP-001/1.0.0/reference-board.jpg"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERSWAP-002",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERSWAP-001",
+      "created_at": "2026-09-22",
+      "prompt_family": "MP-ECOM-TROUSERSWAP-001",
+      "reference_signature_version": 2,
+      "reference_signature": "a58048b848ce751fd36f5c528c3e512fc3f77052ee838de097b92e41ce9930e8",
+      "reference_count": 3,
+      "path": "evaluations/cases/CASE-ECOM-TROUSERSWAP-002/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERSWAP-002/1.0.0/reference-board.jpg"
+    },
+    {
+      "case_id": "CASE-ECOM-TROUSERSWAP-003",
+      "version": "1.0.0",
+      "status": "released",
+      "title": "Reference case for MP-ECOM-TROUSERSWAP-001",
+      "created_at": "2026-09-22",
+      "prompt_family": "MP-ECOM-TROUSERSWAP-001",
+      "reference_signature_version": 2,
+      "reference_signature": "a03cb79896432e9924309fba168a94dfa8038ef6c4c7b1e0cae16a6dc18c434e",
+      "reference_count": 3,
+      "path": "evaluations/cases/CASE-ECOM-TROUSERSWAP-003/1.0.0",
+      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERSWAP-003/1.0.0/reference-board.jpg"
+    }
+  ],
+  "evaluation_runs": [
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260818-001/contact-sheet.jpg",
+      "coverage": 0.4444,
+      "created_at": "2026-08-18",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04"
+      ],
+      "path": "evaluations/runs/RUN-20260818-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260818-001",
+      "run_mode": "partial",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260818-002/contact-sheet.jpg",
+      "coverage": 0.5556,
+      "created_at": "2026-08-18",
+      "generated_shots": [
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260818-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@2.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260818-002",
+      "run_mode": "partial",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-002@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260820-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-20",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260820-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@4.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260820-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260820-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-20",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260820-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@5.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260820-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260820-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-20",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260820-003",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@6.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260820-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260820-004/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-20",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260820-004",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@7.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260820-004",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260824-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-24",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260824-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@8.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260824-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260824-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-24",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260824-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@9.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260824-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TROUSERS-005@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260825-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-25",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260825-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TROUSERS-001@10.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260825-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260825-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-25",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "path": "evaluations/runs/RUN-20260825-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260825-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260825-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-25",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06"
+      ],
+      "path": "evaluations/runs/RUN-20260825-003",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260825-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-002@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260826-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-26",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260826-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@4.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260826-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-003@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260826-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-26",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260826-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@5.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260826-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-003@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260826-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-08-26",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260826-003",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@5.1.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260826-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-004@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260911-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-11",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260911-001",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260911-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-004@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260911-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-11",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260911-002",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.1.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260911-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-004@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260912-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-12",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260912-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.2.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260912-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-005@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260912-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-12",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260912-002",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.2.1#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260912-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-005@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260912-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-12",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260912-003",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.3.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260912-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-005@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260912-004/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-12",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260912-004",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@7.4.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260912-004",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-006@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260914-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-14",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260914-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@6.2.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260914-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-007@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260915-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-15",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260915-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.1#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260915-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260915-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-15",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260915-002",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.2#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260915-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260915-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-15",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260915-003",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.3#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260915-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260915-004/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-15",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260915-004",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.5#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260915-004",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260915-005/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-15",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260915-005",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.6#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260915-005",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260916-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.7#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260916-002",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.8#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-003/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-003",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-003",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-004/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-004",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-004",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-005/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-005",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.1#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-005",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPFIT-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-006/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-006",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPFIT-001@1.0.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-006",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-007/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-007",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.2#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-007",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPFIT-001@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260916-008/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-16",
+      "generated_shots": [
+        "01"
+      ],
+      "path": "evaluations/runs/RUN-20260916-008",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPFIT-001@1.1.0#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260916-008",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260917-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-17",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260917-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.10#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260917-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260917-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-17",
+      "evaluation_assessment_mode": "qualitative",
+      "evaluation_recommendation": "revise_prompt",
+      "evaluation_review": "evaluations/runs/RUN-20260917-002/evaluation/review.md",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260917-002",
+      "prompt_artifact_completeness": "full",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.11#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260917-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260918-001/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-18",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260918-001",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.12#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260918-001",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
+      "contact_sheet": "evaluations/runs/RUN-20260918-002/contact-sheet.jpg",
+      "coverage": 1,
+      "created_at": "2026-09-18",
+      "generated_shots": [
+        "01",
+        "02",
+        "03",
+        "04",
+        "05",
+        "06",
+        "07",
+        "08",
+        "09"
+      ],
+      "path": "evaluations/runs/RUN-20260918-002",
+      "prompt_artifact_completeness": "unparsed",
+      "prompt_reference": "MP-ECOM-TOPS-001@8.1.13#en-US",
+      "reference_evidence_status": "linked",
+      "run_id": "RUN-20260918-002",
+      "run_mode": "full",
+      "status": "complete"
+    },
+    {
+      "run_id": "RUN-20260922-001",
+      "created_at": "2026-09-22",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERSWAP-001@1.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERSWAP-001@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260922-001/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260922-001"
+    },
+    {
+      "run_id": "RUN-20260922-002",
+      "created_at": "2026-09-22",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERSWAP-001@2.0.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERSWAP-001@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260922-002/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260922-002"
+    },
+    {
+      "run_id": "RUN-20260922-003",
+      "created_at": "2026-09-22",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERSWAP-001@2.1.0#en-US",
+      "case_reference": "CASE-ECOM-TROUSERSWAP-002@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260922-003/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260922-003"
+    },
+    {
+      "run_id": "RUN-20260922-004",
+      "created_at": "2026-09-22",
+      "status": "complete",
+      "run_mode": "full",
+      "prompt_reference": "MP-ECOM-TROUSERSWAP-001@2.2.0#zh-CN",
+      "case_reference": "CASE-ECOM-TROUSERSWAP-003@1.0.0",
+      "reference_evidence_status": "linked",
+      "prompt_artifact_completeness": "full",
+      "generated_shots": [
+        "01"
+      ],
+      "coverage": 1,
+      "contact_sheet": "evaluations/runs/RUN-20260922-004/contact-sheet.jpg",
+      "path": "evaluations/runs/RUN-20260922-004"
+    }
+  ],
+  "fit_cards": [
+    {
+      "created_at": "2026-09-14",
+      "fit_reference": "FIT-TOPS-BASE-001@1.0.0",
+      "kind": "neutral_baseline",
+      "path": "resources/fit-cards/FIT-TOPS-BASE-001/1.0.0/manifest.json",
+      "status": "ready"
+    }
+  ],
   "prompt_families": [
     {
-      "prompt_id": "MP-ECOM-TROUSERS-001",
-      "title": {
-        "zh-CN": "四参考图九机位裤装电商元提示词",
-        "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt"
-      },
-      "path": "prompts/MP-ECOM-TROUSERS-001",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "family_status": "active",
-      "source_language": "zh-CN",
       "languages": [
         "zh-CN",
         "en-US"
       ],
-      "latest_release": "1.0.0",
-      "recommended_version": "1.0.0",
       "latest_draft": "10.0.0",
-      "current_evaluation_evidence_status": "untested",
-      "target_models": [
-        "GPT Image 2",
-        "Nano Banana 2"
-      ],
+      "latest_release": "1.0.0",
+      "path": "prompts/MP-ECOM-TROUSERS-001",
+      "prompt_id": "MP-ECOM-TROUSERS-001",
+      "recommended_version": "1.0.0",
+      "source_language": "zh-CN",
       "tags": [
         "e-commerce",
         "fashion",
@@ -40,76 +1296,84 @@
         "product-fidelity",
         "nine-shot"
       ],
+      "target_models": [
+        "GPT Image 2",
+        "Nano Banana 2"
+      ],
+      "title": {
+        "en-US": "Four-Reference Nine-Shot Trouser E-commerce Meta Prompt",
+        "zh-CN": "四参考图九机位裤装电商元提示词"
+      },
       "versions": [
         {
-          "version": "1.0.0",
-          "status": "released",
           "created_at": "2026-08-18",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/1.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/1.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/1.0.0/manifest.json"
+          "status": "released",
+          "version": "1.0.0"
         },
         {
-          "version": "2.0.0",
-          "status": "draft",
           "created_at": "2026-08-18",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/2.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/2.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/2.0.0/manifest.json"
+          "status": "draft",
+          "version": "2.0.0"
         },
         {
-          "version": "3.0.0",
-          "status": "draft",
           "created_at": "2026-08-19",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/3.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/3.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/3.0.0/manifest.json"
+          "status": "draft",
+          "version": "3.0.0"
         },
         {
-          "version": "4.0.0",
-          "status": "draft",
           "created_at": "2026-08-19",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/4.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/4.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/4.0.0/manifest.json"
+          "status": "draft",
+          "version": "4.0.0"
         },
         {
-          "version": "5.0.0",
-          "status": "draft",
           "created_at": "2026-08-20",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/5.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/5.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/5.0.0/manifest.json"
+          "status": "draft",
+          "version": "5.0.0"
         },
         {
-          "version": "6.0.0",
-          "status": "draft",
           "created_at": "2026-08-20",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/6.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/6.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/6.0.0/manifest.json"
+          "status": "draft",
+          "version": "6.0.0"
         },
         {
-          "version": "7.0.0",
-          "status": "draft",
           "created_at": "2026-08-20",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/7.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/7.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/7.0.0/manifest.json"
+          "status": "draft",
+          "version": "7.0.0"
         },
         {
-          "version": "8.0.0",
-          "status": "draft",
           "created_at": "2026-08-24",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/8.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/8.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/8.0.0/manifest.json"
+          "status": "draft",
+          "version": "8.0.0"
         },
         {
-          "version": "9.0.0",
-          "status": "draft",
           "created_at": "2026-08-24",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/9.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/9.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/9.0.0/manifest.json"
+          "status": "draft",
+          "version": "9.0.0"
         },
         {
-          "version": "10.0.0",
-          "status": "draft",
           "created_at": "2026-08-25",
+          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/10.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERS-001/versions/10.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERS-001/versions/10.0.0/manifest.json"
+          "status": "draft",
+          "version": "10.0.0"
         }
       ]
     },
@@ -179,26 +1443,18 @@
       ]
     },
     {
-      "prompt_id": "MP-ECOM-TOPS-001",
-      "title": {
-        "zh-CN": "多参考图女装上衣电商元提示词",
-        "en-US": "Multi-Reference Women's Top E-commerce Meta Prompt"
-      },
-      "path": "prompts/MP-ECOM-TOPS-001",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "family_status": "active",
-      "source_language": "zh-CN",
       "languages": [
         "zh-CN",
         "en-US"
       ],
+      "latest_draft": "8.1.16",
       "latest_release": null,
+      "path": "prompts/MP-ECOM-TOPS-001",
+      "prompt_id": "MP-ECOM-TOPS-001",
       "recommended_version": null,
-      "latest_draft": "7.5.0",
-      "current_evaluation_evidence_status": "untested",
-      "target_models": [
-        "multimodal reasoning models",
-        "reference-image-capable image-generation models"
-      ],
+      "source_language": "zh-CN",
       "tags": [
         "e-commerce",
         "fashion",
@@ -209,118 +1465,134 @@
         "product-fidelity",
         "nine-prompt"
       ],
+      "target_models": [
+        "multimodal reasoning models",
+        "reference-image-capable image-generation models"
+      ],
+      "title": {
+        "en-US": "Multi-Reference Women's Top E-commerce Meta Prompt",
+        "zh-CN": "多参考图女装上衣电商元提示词"
+      },
       "versions": [
         {
-          "version": "1.0.0",
-          "status": "draft",
           "created_at": "2026-08-25",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/1.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/1.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/1.0.0/manifest.json"
+          "status": "draft",
+          "version": "1.0.0"
         },
         {
-          "version": "2.0.0",
-          "status": "draft",
           "created_at": "2026-08-25",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/2.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/2.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/2.0.0/manifest.json"
+          "status": "draft",
+          "version": "2.0.0"
         },
         {
-          "version": "3.0.0",
-          "status": "draft",
           "created_at": "2026-08-25",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/3.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/3.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/3.0.0/manifest.json"
+          "status": "draft",
+          "version": "3.0.0"
         },
         {
-          "version": "4.0.0",
-          "status": "draft",
           "created_at": "2026-08-25",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/4.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/4.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/4.0.0/manifest.json"
+          "status": "draft",
+          "version": "4.0.0"
         },
         {
-          "version": "5.0.0",
-          "status": "draft",
           "created_at": "2026-08-26",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/5.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/5.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/5.0.0/manifest.json"
+          "status": "draft",
+          "version": "5.0.0"
         },
         {
-          "version": "5.1.0",
-          "status": "draft",
           "created_at": "2026-08-26",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/5.1.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/5.1.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/5.1.0/manifest.json"
+          "status": "draft",
+          "version": "5.1.0"
         },
         {
-          "version": "6.0.0",
-          "status": "draft",
           "created_at": "2026-08-26",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/6.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.0.0/manifest.json"
+          "status": "draft",
+          "version": "6.0.0"
         },
         {
-          "version": "6.1.0",
-          "status": "draft",
           "created_at": "2026-08-28",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.1.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/6.1.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.1.0/manifest.json"
+          "status": "draft",
+          "version": "6.1.0"
         },
         {
-          "version": "6.2.0",
-          "status": "draft",
           "created_at": "2026-08-28",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.2.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/6.2.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/6.2.0/manifest.json"
+          "status": "draft",
+          "version": "6.2.0"
         },
         {
-          "version": "7.0.0",
-          "status": "draft",
           "created_at": "2026-09-11",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.0.0/manifest.json"
+          "status": "draft",
+          "version": "7.0.0"
         },
         {
-          "version": "7.1.0",
-          "status": "draft",
           "created_at": "2026-09-11",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.1.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.1.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.1.0/manifest.json"
+          "status": "draft",
+          "version": "7.1.0"
         },
         {
-          "version": "7.2.0",
-          "status": "draft",
           "created_at": "2026-09-11",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.2.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.2.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.2.0/manifest.json"
+          "status": "draft",
+          "version": "7.2.0"
         },
         {
-          "version": "7.2.1",
-          "status": "draft",
           "created_at": "2026-09-12",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.2.1/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.2.1",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.2.1/manifest.json"
+          "status": "draft",
+          "version": "7.2.1"
         },
         {
-          "version": "7.3.0",
-          "status": "draft",
           "created_at": "2026-09-12",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.3.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.3.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.3.0/manifest.json"
+          "status": "draft",
+          "version": "7.3.0"
         },
         {
-          "version": "7.4.0",
-          "status": "draft",
           "created_at": "2026-09-12",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.4.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/7.4.0/manifest.json"
+          "status": "draft",
+          "version": "7.4.0"
         },
         {
-          "version": "8.0.0",
-          "status": "draft",
           "created_at": "2026-09-14",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPS-001/versions/8.0.0",
-          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.0.0/manifest.json"
+          "status": "draft",
+          "version": "8.0.0"
+        },
+        {
+          "composition_id": "CMP-1789381871457148200-32008",
+          "created_at": "2026-09-14",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.0/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.0",
+          "status": "draft",
+          "version": "8.1.0"
         },
         {
           "composition_id": "CMP-1789387319995275700-51908",
@@ -432,11 +1704,35 @@
           "path": "prompts/MP-ECOM-TOPS-001/versions/7.5.0",
           "status": "draft",
           "version": "7.5.0"
+        },
+        {
+          "composition_id": "CMP-COMPLETE-POSE-PILOT-20260918",
+          "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.14/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.14",
+          "status": "draft",
+          "version": "8.1.14"
+        },
+        {
+          "composition_id": "CMP-1789730320977424300-42380-0",
+          "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.15/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.15",
+          "status": "draft",
+          "version": "8.1.15"
+        },
+        {
+          "composition_id": "CMP-1789732759542134000-9872-0",
+          "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-TOPS-001/versions/8.1.16/manifest.json",
+          "path": "prompts/MP-ECOM-TOPS-001/versions/8.1.16",
+          "status": "draft",
+          "version": "8.1.16"
         }
       ]
     },
     {
-      "current_evaluation_evidence_status": "untested",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "family_status": "active",
       "languages": [
         "zh-CN",
@@ -481,18 +1777,18 @@
           "version": "1.1.0"
         },
         {
-          "version": "1.1.1",
-          "status": "draft",
           "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1/manifest.json",
           "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1",
-          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.1/manifest.json"
+          "status": "draft",
+          "version": "1.1.1"
         },
         {
-          "version": "1.1.2",
-          "status": "draft",
           "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json",
           "path": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2",
-          "manifest": "prompts/MP-ECOM-REFSWAP-001/versions/1.1.2/manifest.json"
+          "status": "draft",
+          "version": "1.1.2"
         }
       ]
     },
@@ -522,8 +1818,8 @@
         "Banana 2"
       ],
       "title": {
-        "zh-CN": "三图上衣换装与版型迁移",
-        "en-US": "Three-Image Top Try-On and Fit Transfer"
+        "en-US": "Three-Image Top Try-On and Fit Transfer",
+        "zh-CN": "三图上衣换装与版型迁移"
       },
       "versions": [
         {
@@ -534,18 +1830,18 @@
           "version": "1.0.0"
         },
         {
-          "version": "1.1.0",
-          "status": "draft",
           "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0",
-          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.1.0/manifest.json"
+          "status": "draft",
+          "version": "1.1.0"
         },
         {
-          "version": "1.2.0",
-          "status": "draft",
           "created_at": "2026-09-16",
+          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.2.0/manifest.json",
           "path": "prompts/MP-ECOM-TOPFIT-001/versions/1.2.0",
-          "manifest": "prompts/MP-ECOM-TOPFIT-001/versions/1.2.0/manifest.json"
+          "status": "draft",
+          "version": "1.2.0"
         }
       ]
     },
@@ -616,11 +1912,11 @@
           "version": "1.4.0"
         },
         {
-          "version": "1.5.0",
-          "status": "draft",
           "created_at": "2026-09-18",
+          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.5.0/manifest.json",
           "path": "prompts/MP-ECOM-MENSHOOT-001/versions/1.5.0",
-          "manifest": "prompts/MP-ECOM-MENSHOOT-001/versions/1.5.0/manifest.json"
+          "status": "draft",
+          "version": "1.5.0"
         },
         {
           "version": "1.6.0",
@@ -667,7 +1963,7 @@
       ]
     },
     {
-      "current_evaluation_evidence_status": "untested",
+      "current_evaluation_evidence_status": "full-visual-tested",
       "family_status": "active",
       "languages": [
         "zh-CN",
@@ -731,28 +2027,18 @@
       ]
     },
     {
-      "prompt_id": "MP-ECOM-TROUSERSWAP-002",
-      "title": {
-        "zh-CN": "两图保轮廓换裤",
-        "en-US": "Two-Image Contour-Locked Trouser Replacement"
-      },
-      "path": "prompts/MP-ECOM-TROUSERSWAP-002",
+      "current_evaluation_evidence_status": "untested",
       "family_status": "active",
-      "source_language": "zh-CN",
       "languages": [
         "zh-CN",
         "en-US"
       ],
-      "latest_release": null,
-      "recommended_version": null,
       "latest_draft": "1.0.0",
-      "current_evaluation_evidence_status": "untested",
-      "target_models": [
-        "multimodal reasoning models",
-        "GPT-5.5",
-        "Banana 2",
-        "GPT Image 2.5"
-      ],
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-TROUSERSWAP-002",
+      "prompt_id": "MP-ECOM-TROUSERSWAP-002",
+      "recommended_version": null,
+      "source_language": "zh-CN",
       "tags": [
         "e-commerce",
         "fashion",
@@ -764,562 +2050,117 @@
         "two-reference",
         "local-hand-adaptation"
       ],
+      "target_models": [
+        "multimodal reasoning models",
+        "GPT-5.5",
+        "Banana 2",
+        "GPT Image 2.5"
+      ],
+      "title": {
+        "en-US": "Two-Image Contour-Locked Trouser Replacement",
+        "zh-CN": "两图保轮廓换裤"
+      },
       "versions": [
         {
-          "version": "1.0.0",
-          "status": "draft",
           "created_at": "2026-09-22",
+          "manifest": "prompts/MP-ECOM-TROUSERSWAP-002/versions/1.0.0/manifest.json",
           "path": "prompts/MP-ECOM-TROUSERSWAP-002/versions/1.0.0",
-          "manifest": "prompts/MP-ECOM-TROUSERSWAP-002/versions/1.0.0/manifest.json"
+          "status": "draft",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "current_evaluation_evidence_status": "untested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "1.0.0",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-LOWERBODY-001",
+      "prompt_id": "MP-ECOM-LOWERBODY-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "lower-garment",
+        "reference-editing",
+        "person-replacement",
+        "fit-transfer",
+        "product-fidelity",
+        "four-reference",
+        "optional-detail-reference",
+        "crop-locked",
+        "local-hand-adaptation"
+      ],
+      "target_models": [
+        "multimodal reasoning models",
+        "GPT-5.5",
+        "Nano Banana 2",
+        "GPT Image 2.5"
+      ],
+      "title": {
+        "en-US": "Multi-Reference Lower-Garment Replacement and Identity Transfer",
+        "zh-CN": "多参考图下装替换与人物身份迁移"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-23",
+          "manifest": "prompts/MP-ECOM-LOWERBODY-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-LOWERBODY-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "current_evaluation_evidence_status": "untested",
+      "family_status": "active",
+      "languages": [
+        "zh-CN",
+        "en-US"
+      ],
+      "latest_draft": "1.0.0",
+      "latest_release": null,
+      "path": "prompts/MP-ECOM-TROUSERS-STORYBOARD-001",
+      "prompt_id": "MP-ECOM-TROUSERS-STORYBOARD-001",
+      "recommended_version": null,
+      "source_language": "zh-CN",
+      "tags": [
+        "e-commerce",
+        "fashion",
+        "trousers",
+        "brand-campaign",
+        "storyboard",
+        "nine-shot",
+        "stateless-generation",
+        "product-fidelity",
+        "identity-consistency",
+        "optional-detail-reference"
+      ],
+      "target_models": [
+        "multimodal reasoning models",
+        "Nano Banana 2"
+      ],
+      "title": {
+        "en-US": "Four-Reference Trouser Campaign Storyboard and Stateless Final Renders",
+        "zh-CN": "四图裤装品牌九宫格分镜与独立定稿"
+      },
+      "versions": [
+        {
+          "created_at": "2026-09-24",
+          "manifest": "prompts/MP-ECOM-TROUSERS-STORYBOARD-001/versions/1.0.0/manifest.json",
+          "path": "prompts/MP-ECOM-TROUSERS-STORYBOARD-001/versions/1.0.0",
+          "status": "draft",
+          "version": "1.0.0"
         }
       ]
     }
   ],
-  "evaluation_cases": [
-    {
-      "case_id": "CASE-ECOM-TROUSERS-001",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "复古蓝喇叭裤白色影棚案例",
-      "created_at": "2026-08-18",
-      "prompt_family": "MP-ECOM-TROUSERS-001",
-      "reference_signature": "bcfb17e1404f06cb82c1bf065ae4f750c2072c87c6b36ba3c109cfa18428d08c",
-      "reference_count": 4,
-      "path": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-001/1.0.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-TROUSERS-002",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TROUSERS-001",
-      "created_at": "2026-08-20",
-      "prompt_family": "MP-ECOM-TROUSERS-001",
-      "reference_signature": "edaae23e32defe4519388cac7854d1bb1823867cb9716483c785f8fdc838581a",
-      "reference_count": 4,
-      "path": "evaluations/cases/CASE-ECOM-TROUSERS-002/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-002/1.0.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-TROUSERS-003",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TROUSERS-001",
-      "created_at": "2026-08-20",
-      "prompt_family": "MP-ECOM-TROUSERS-001",
-      "reference_signature": "8befc526e9fa82dda926388bcf0ee17ca570bf4b1c7621e6f84edbd623c03bed",
-      "reference_count": 4,
-      "path": "evaluations/cases/CASE-ECOM-TROUSERS-003/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-003/1.0.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-TROUSERS-004",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TROUSERS-001",
-      "created_at": "2026-08-24",
-      "prompt_family": "MP-ECOM-TROUSERS-001",
-      "reference_signature": "b56ed46f043e99c50a59b1b3667d83749cf84fe966ecebba261dcd89e3a498ea",
-      "reference_count": 4,
-      "path": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TROUSERS-004/1.0.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-TOPS-005",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TOPS-001",
-      "created_at": "2026-09-12",
-      "prompt_family": "MP-ECOM-TOPS-001",
-      "reference_signature_version": 2,
-      "reference_signature": "f4484e682781230d4b1543221286ac58116f7be907ef4dce393081d104bcbe5a",
-      "reference_count": 5,
-      "path": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-005/1.0.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-TOPS-008",
-      "created_at": "2026-09-15",
-      "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.0.0",
-      "prompt_family": "MP-ECOM-TOPS-001",
-      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.0.0/reference-board.jpg",
-      "reference_count": 4,
-      "reference_signature": "297b8d6ef3ac70bc12497bce79fad081c62bedbedc4aa29d226e087958df6581",
-      "reference_signature_version": 2,
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TOPS-001",
-      "version": "1.0.0"
-    },
-    {
-      "case_id": "CASE-ECOM-TOPS-008",
-      "version": "1.1.0",
-      "status": "released",
-      "title": "TOPS 8.1.9：同批四图加原上衣版型参考",
-      "created_at": "2026-09-16",
-      "prompt_family": "MP-ECOM-TOPS-001",
-      "reference_signature_version": 2,
-      "reference_signature": "7f1e69f28c6fb3e71a66cadcba0494aa59ffc14a59866d625db69e7283d4d239",
-      "reference_count": 5,
-      "path": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TOPS-008/1.1.0/reference-board.jpg"
-    },
-    {
-      "case_id": "CASE-ECOM-REFSWAP-001",
-      "created_at": "2026-09-16",
-      "path": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0",
-      "prompt_family": "MP-ECOM-REFSWAP-001",
-      "reference_board": "evaluations/cases/CASE-ECOM-REFSWAP-001/1.0.0/reference-board.jpg",
-      "reference_count": 3,
-      "reference_signature": "2c06b0ae75d2eddfac7ceaecb3b33634ef84a13ca9b03995f6a6620d81349ca1",
-      "reference_signature_version": 2,
-      "status": "released",
-      "title": "Reference case for MP-ECOM-REFSWAP-001",
-      "version": "1.0.0"
-    },
-    {
-      "case_id": "CASE-ECOM-TOPFIT-001",
-      "version": "1.0.0",
-      "status": "released",
-      "title": "Reference case for MP-ECOM-TOPFIT-001",
-      "created_at": "2026-09-16",
-      "prompt_family": "MP-ECOM-TOPFIT-001",
-      "reference_signature_version": 2,
-      "reference_signature": "16d48da1ba379c27945a57915c1cd1b2c474a5ecc2a93221f9c402b1019fb2f6",
-      "reference_count": 3,
-      "path": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0",
-      "reference_board": "evaluations/cases/CASE-ECOM-TOPFIT-001/1.0.0/reference-board.jpg"
-    }
-  ],
-  "evaluation_runs": [
-    {
-      "run_id": "RUN-20260818-001",
-      "created_at": "2026-08-18",
-      "status": "complete",
-      "run_mode": "partial",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@1.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04"
-      ],
-      "coverage": 0.4444,
-      "contact_sheet": "evaluations/runs/RUN-20260818-001/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260818-001"
-    },
-    {
-      "run_id": "RUN-20260818-002",
-      "created_at": "2026-08-18",
-      "status": "complete",
-      "run_mode": "partial",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@2.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-001@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 0.5556,
-      "contact_sheet": "evaluations/runs/RUN-20260818-002/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260818-002"
-    },
-    {
-      "run_id": "RUN-20260820-001",
-      "created_at": "2026-08-20",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@4.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-002@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260820-001/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260820-001"
-    },
-    {
-      "run_id": "RUN-20260820-002",
-      "created_at": "2026-08-20",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@5.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260820-002/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260820-002"
-    },
-    {
-      "run_id": "RUN-20260820-003",
-      "created_at": "2026-08-20",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@6.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260820-003/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260820-003"
-    },
-    {
-      "run_id": "RUN-20260820-004",
-      "created_at": "2026-08-20",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@7.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-003@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260820-004/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260820-004"
-    },
-    {
-      "run_id": "RUN-20260824-001",
-      "created_at": "2026-08-24",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@8.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260824-001/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260824-001"
-    },
-    {
-      "run_id": "RUN-20260824-002",
-      "created_at": "2026-08-24",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TROUSERS-001@9.0.0#en-US",
-      "case_reference": "CASE-ECOM-TROUSERS-004@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260824-002/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260824-002"
-    },
-    {
-      "run_id": "RUN-20260912-002",
-      "created_at": "2026-09-12",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TOPS-001@7.2.1#en-US",
-      "case_reference": "CASE-ECOM-TOPS-005@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "unparsed",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260912-002/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260912-002"
-    },
-    {
-      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
-      "contact_sheet": "evaluations/runs/RUN-20260915-002/contact-sheet.jpg",
-      "coverage": 1,
-      "created_at": "2026-09-15",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "path": "evaluations/runs/RUN-20260915-002",
-      "prompt_artifact_completeness": "unparsed",
-      "prompt_reference": "MP-ECOM-TOPS-001@8.1.2#en-US",
-      "reference_evidence_status": "linked",
-      "run_id": "RUN-20260915-002",
-      "run_mode": "full",
-      "status": "complete"
-    },
-    {
-      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
-      "contact_sheet": "evaluations/runs/RUN-20260915-003/contact-sheet.jpg",
-      "coverage": 1,
-      "created_at": "2026-09-15",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "path": "evaluations/runs/RUN-20260915-003",
-      "prompt_artifact_completeness": "unparsed",
-      "prompt_reference": "MP-ECOM-TOPS-001@8.1.3#en-US",
-      "reference_evidence_status": "linked",
-      "run_id": "RUN-20260915-003",
-      "run_mode": "full",
-      "status": "complete"
-    },
-    {
-      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
-      "contact_sheet": "evaluations/runs/RUN-20260916-003/contact-sheet.jpg",
-      "coverage": 1,
-      "created_at": "2026-09-16",
-      "generated_shots": [
-        "01"
-      ],
-      "path": "evaluations/runs/RUN-20260916-003",
-      "prompt_artifact_completeness": "full",
-      "prompt_reference": "MP-ECOM-REFSWAP-001@1.0.0#en-US",
-      "reference_evidence_status": "linked",
-      "run_id": "RUN-20260916-003",
-      "run_mode": "full",
-      "status": "complete"
-    },
-    {
-      "run_id": "RUN-20260916-004",
-      "created_at": "2026-09-16",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.0#en-US",
-      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260916-004/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260916-004"
-    },
-    {
-      "run_id": "RUN-20260916-005",
-      "created_at": "2026-09-16",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-REFSWAP-001@1.1.1#en-US",
-      "case_reference": "CASE-ECOM-REFSWAP-001@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260916-005/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260916-005"
-    },
-    {
-      "run_id": "RUN-20260916-008",
-      "created_at": "2026-09-16",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TOPFIT-001@1.1.0#en-US",
-      "case_reference": "CASE-ECOM-TOPFIT-001@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260916-008/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260916-008"
-    },
-    {
-      "run_id": "RUN-20260917-002",
-      "created_at": "2026-09-17",
-      "status": "complete",
-      "run_mode": "full",
-      "prompt_reference": "MP-ECOM-TOPS-001@8.1.11#en-US",
-      "case_reference": "CASE-ECOM-TOPS-008@1.0.0",
-      "reference_evidence_status": "linked",
-      "prompt_artifact_completeness": "full",
-      "generated_shots": [
-        "01",
-        "02",
-        "03",
-        "04",
-        "05",
-        "06",
-        "07",
-        "08",
-        "09"
-      ],
-      "coverage": 1,
-      "contact_sheet": "evaluations/runs/RUN-20260917-002/contact-sheet.jpg",
-      "path": "evaluations/runs/RUN-20260917-002",
-      "evaluation_recommendation": "revise_prompt",
-      "evaluation_review": "evaluations/runs/RUN-20260917-002/evaluation/review.md",
-      "evaluation_assessment_mode": "qualitative"
-    }
-  ],
-  "comparisons": [],
-  "fit_cards": [
-    {
-      "fit_reference": "FIT-TOPS-BASE-001@1.0.0",
-      "path": "resources/fit-cards/FIT-TOPS-BASE-001/1.0.0/manifest.json",
-      "status": "ready",
-      "kind": "neutral_baseline",
-      "created_at": "2026-09-14"
-    }
-  ],
-  "compositions": [
-    {
-      "id": "CMP-1789387319995275700-51908",
-      "name": "卫衣 ins 宽松慵懒感 V1 验收组合",
-      "path": "compositions/CMP-1789387319995275700-51908.json",
-      "updated_at": "2026-09-15T03:28:15.7857967Z"
-    },
-    {
-      "id": "CMP-1789452308342758400-66960-0",
-      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3",
-      "path": "compositions/CMP-1789452308342758400-66960-0.json",
-      "updated_at": "2026-09-15T06:05:08.9017198Z"
-    },
-    {
-      "id": "CMP-1789457868251561200-22792-0",
-      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.4",
-      "path": "compositions/CMP-1789457868251561200-22792-0.json",
-      "updated_at": "2026-09-15T07:37:48.7227637Z"
-    },
-    {
-      "id": "CMP-1789462050986360800-10476-0",
-      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5",
-      "path": "compositions/CMP-1789462050986360800-10476-0.json",
-      "updated_at": "2026-09-15T08:47:31.6824973Z"
-    },
-    {
-      "id": "CMP-1789467104904448600-71952-0",
-      "name": "卫衣 ins 宽松慵懒感 V1 验收组合 · 8.1.3 · 8.1.5 · 8.1.6",
-      "path": "compositions/CMP-1789467104904448600-71952-0.json",
-      "updated_at": "2026-09-15T10:11:45.5479688Z"
-    },
-    {
-      "id": "CMP-1789470936980865100-34096-0",
-      "name": "四图九机位 8.1.7：固定场景光场与无依托动作",
-      "path": "compositions/CMP-1789470936980865100-34096-0.json",
-      "updated_at": "2026-09-15T11:28:10.1815352Z"
-    },
-    {
-      "id": "CMP-1789523564984869100-62080-0",
-      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8",
-      "path": "compositions/CMP-1789523564984869100-62080-0.json",
-      "updated_at": "2026-09-16T01:52:45.6504882Z"
-    },
-    {
-      "id": "CMP-1789530345608397600-57428-0",
-      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.9",
-      "path": "compositions/CMP-1789530345608397600-57428-0.json",
-      "updated_at": "2026-09-16T03:45:46.3072818Z"
-    },
-    {
-      "id": "CMP-1789533242946044600-14744-0",
-      "name": "四图九机位 8.1.7：固定场景光场与无依托动作 · 8.1.8 · 8.1.10",
-      "path": "compositions/CMP-1789533242946044600-14744-0.json",
-      "updated_at": "2026-09-16T04:34:03.3502721Z"
-    },
-    {
-      "id": "CMP-1789634631801-811",
-      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿",
-      "path": "compositions/CMP-1789634631801-811.json",
-      "updated_at": "2026-09-17T08:46:08.9719728Z"
-    },
-    {
-      "id": "CMP-1789639367268301900-10200-0",
-      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12",
-      "path": "compositions/CMP-1789639367268301900-10200-0.json",
-      "updated_at": "2026-09-17T10:02:47.9777281Z"
-    },
-    {
-      "id": "CMP-1789699746662456000-25752-0",
-      "name": "四图九机位 8.1.11：FIT-CARD-0002 与细腰长腿 · 8.1.12 · 8.1.13",
-      "path": "compositions/CMP-1789699746662456000-25752-0.json",
-      "updated_at": "2026-09-18T02:49:07.6051835Z"
-    }
-  ]
+  "repository_id": "FR-META-PROMPT",
+  "schema_version": 1,
+  "updated_at": "2026-09-24"
 }

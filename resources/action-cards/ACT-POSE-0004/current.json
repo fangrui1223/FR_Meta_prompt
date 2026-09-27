@@ -1,0 +1,82 @@
+{
+  "completion_notes": {
+    "en-US": "The walking presentation, partial thigh overlap, right-hand bag and outward left arm are visible. Resolve the hidden stride as left-leg forward loading and right-leg trailing release; this is an inferred fixed walking instant. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "前侧行走、局部大腿交叠、右手持包和左臂外展可见；把未确认的步态固定为左腿前接重、右腿后离地的一瞬，属于连贯推演。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "creation_input": "这是行走摆拍，保留原图的低位持包、侧向转头和扬发关系。看不到的腿脚与承重关系继续保持未知。",
+  "facts": {
+    "body_tension": {
+      "en-US": "Let the front left leg receive weight and the trailing right leg release. Use only the grip needed for the bag and soften the left wrist, fingers, shoulders and neck.",
+      "zh-CN": "前侧左腿稳定接重，后侧右腿随步态释放；提包手保持必要握力，左腕指与肩颈自然松弛。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and focused, with no evident smile and the lips slightly parted.",
+      "zh-CN": "表情冷静、专注，无明显笑容，嘴唇轻微分开。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair lift outward to both sides away from the head and neck, with some strands falling along the outer shoulders. Retain the spread during the walking head turn without adding eye coverage.",
+      "zh-CN": "发束向画面两侧横向扬开，离开头颈轮廓，部分发丝沿肩外缘落下，保持行走转头中的散开形态，不额外遮住双眼。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head right relative to the ribcage and look right off-frame with a near-level chin and no added large lateral tilt.",
+      "zh-CN": "头相对胸廓向人物右侧转，视线看向右侧画外，下巴近水平，不伴随额外大幅侧倾。"
+    },
+    "limbs_contacts": {
+      "en-US": "Lower the right arm and grip the bag handle beside the thigh. Let the left arm extend down, outward and slightly back with an almost straight elbow and relaxed fingers; neither arm touches hair or waist.",
+      "zh-CN": "右臂低垂，右手在大腿外侧握住包提带。左臂向侧下方略向后展开，肘近伸直，手指松弯；双臂不触发、不扶腰。"
+    },
+    "lower_body": {
+      "en-US": "Place the left leg forward along the travel direction and receive weight through its grounded sole. Leave the right leg trailing with a soft knee, lifted heel and toes just leaving the ground. Keep the visible narrow stride and partial thigh overlap without exaggerating a crossover step.",
+      "zh-CN": "左腿沿行进方向迈至身前，左脚全掌接地接住重心；右腿自然留在后方，右膝微松、右脚跟抬起且脚尖刚离地。保持原有窄步幅与局部大腿交叠，不扩大成交叉表演步。"
+    },
+    "occlusion_risks": {
+      "en-US": "Lifted or falling strands may obscure the shoulder line and outer collar edges. The low gripping hand, straps and bag body may enter the side-hem area as the action or viewpoint changes. The extended left arm lies mainly outside the torso in the reference, but other viewpoints may create overlap. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "扬起或回落的发丝可能遮住肩线及领口外缘；低位持握的手、提带和包身在动作或机位变化时可能进入侧下摆区域。外展左臂在原图中主要位于躯干外侧，但其他机位可能产生重叠。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "The walking pose requires stable, traversable ground and a continuous unobstructed path, with room for body movement, the outward-extending left arm and the low-hanging bag. The bag in the fixed outfit must have straps or another grip point that the subject can hold low in the right hand; its body may remain outside the frame. The action does not depend on pockets or a leaning support. Select another card if the outfit has no bag that satisfies the grip requirement.",
+      "zh-CN": "行走摆拍需要稳定可通行的地面和连续无障碍的移动路径，并为身体活动、左臂外展及包袋低位悬垂留出空间。固定搭配中的包必须具有可由人物右手低位握持的提带或提握部位，包身可在画外。此动作不依赖口袋或倚靠支撑物；若搭配中没有满足持握条件的包，应换卡。"
+    },
+    "pose_summary": {
+      "en-US": "Take an easy forward step in a front three-quarter view, carrying the bag low in the right hand, releasing the left arm down and out, and turning the head right as hair lifts.",
+      "zh-CN": "以前侧向轻快迈步，右手低提包、左臂向侧下方松展，头转右侧，发丝随动作扬开。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the torso nearly upright with small walking counter-rotation. Receive weight on the forward left leg while the right leg finishes its trailing release, without adding a waist twist to the head turn.",
+      "zh-CN": "躯干近直立，肩胯随步态小幅错转；左腿在前接住重量，右腿在后完成离地过渡，头转不带出额外拧腰。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": true,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0004",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:95cb650ba3c0142da03f278e5fcc9154d176c71930185898f7b9bd9d14852425",
+  "origin_reference": "ACT-POSE-0004@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 5,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0004"
+  ],
+  "title": {
+    "en-US": "Walking pose with low bag carry, sideways head turn and lifted hair",
+    "zh-CN": "行走摆拍、低位持包与侧向转头扬发"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

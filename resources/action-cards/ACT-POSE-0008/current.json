@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The closed-eye upward head pose, ribcage extension and prop grip are visible. Infer left-leg support and a relaxed right leg, fixing the left hand as lightly resting on the garment. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "仰头闭眼、胸廓后展和持物可见；补齐左腿支撑与右腿原位放松，左手接触选为轻贴衣面。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support steadily through the left leg with a gentle chest opening and light right-hand grip. Release the left arm, wrist, fingers and face, maintaining a connected neck extension.",
+      "zh-CN": "左腿提供稳定支撑，胸前轻舒展，右手保持轻握；左臂、腕指与面部松弛，颈部后展连贯。"
+    },
+    "expression": {
+      "en-US": "Both eyes are gently closed, the brows and mouth are relaxed, and there is no pronounced smile; the expression is quiet and calm.",
+      "zh-CN": "双眼自然闭合，眉部舒展，口部放松，无明显笑容，表情安静平和。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls behind the shoulders and along the back, with some strands and ends lifting gently toward image right, away from the face. Neither hand touches the hair, and strands do not substantially obscure the face.",
+      "zh-CN": "头发沿肩后和背部垂落，部分发丝与发梢向画面右侧、远离面部轻轻扬起；双手不接触头发，面部未被发丝明显遮挡。"
+    },
+    "head_gaze": {
+      "en-US": "Relative to the torso, the head turns toward the figure's anatomical right, toward image left, and tilts clearly backward with the chin raised. Both eyes are closed, with no camera eye contact or specified visual target.",
+      "zh-CN": "头部相对躯干转向人物右侧，即画面左侧，并明显后仰、抬起下巴；双眼闭合，不建立镜头眼神接触，也不指定实际视线目标。"
+    },
+    "limbs_contacts": {
+      "en-US": "Lower the right arm and hold the available prop by its edge beside the right thigh, letting it hang. Relax the left arm with the hand lightly against the outer thigh garment and softly curved fingers, without pinching.",
+      "zh-CN": "右臂向下，右手在右大腿外侧握住实际道具边缘，任道具下垂。左臂沿身侧放松，左手轻贴大腿外侧衣面，指尖松弯、不捏拉。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair behind the shoulders and along the back may obscure the shoulders, rear neckline and back from side or rear views. The left upper arm close to the torso may obscure the top's underarm, side seam and side waist. The prop held low in the right hand may obscure the side edge of a longer top's hem. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "肩后与背侧的头发在侧后机位可能遮挡肩部、后领和背部；贴近体侧的左上臂可能遮挡上衣腋下、侧缝与侧腰。右手低持的道具可能遮挡较长上衣的下摆侧缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "A stable standing surface is required; no leaning support, usable pockets or walking space is needed. A compatible prop with an edge that the right hand can grip and suspend low is required, along with sufficient holding space beside the right thigh. If no compatible prop is available at runtime, select another card rather than omit the holding relationship.",
+      "zh-CN": "需要稳定站立面，无需倚靠支撑、可用口袋或行走空间。必须有可由右手抓握边缘并低位悬垂的道具，以及右大腿外侧足够的持握空间；若运行时没有相容道具，应换卡，不能省略持握关系。"
+    },
+    "pose_summary": {
+      "en-US": "Stand in a shallow front three-quarter view, eyes closed and head raised to the right, holding a prop low in the right hand while settling weight through the left leg.",
+      "zh-CN": "浅前侧站立，闭眼抬头向右后方舒展，右手低持物，重量稳稳落在左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Let the ribcage open upward in its soft extension while the pelvis stays supported through the left leg. Settle the shoulders without turning the extension into a lumbar collapse.",
+      "zh-CN": "胸廓向上舒展，保留柔和后展弧线；骨盆稳定在左腿支撑上，肩部自然下沉，后展不扩大到折腰。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0008",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:2cd8d03da66fedd73eabd77e8058e574b0a3b1a0f938cd1773874984ed805474",
+  "origin_reference": "ACT-POSE-0008@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0008"
+  ],
+  "title": {
+    "en-US": "Eyes closed, head tilted back, chest lifted, right hand holding a prop low",
+    "zh-CN": "闭眼仰头展胸、右手低位持物"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

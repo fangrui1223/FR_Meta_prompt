@@ -1,0 +1,26 @@
+{
+  "action_card_ids": [
+    "ACT-POSE-0003",
+    "ACT-POSE-0026",
+    "ACT-POSE-0029",
+    "ACT-POSE-0007",
+    "ACT-POSE-0012",
+    "ACT-POSE-0025",
+    "ACT-POSE-0030",
+    "ACT-POSE-0036",
+    "ACT-POSE-0037"
+  ],
+  "action_set_ids": [],
+  "base_prompt_id": "MP-ECOM-TOPS-001",
+  "base_version": "8.1.15",
+  "fit_card_id": "FIT-CARD-0003",
+  "id": "CMP-1789732759542134000-9872-0",
+  "name": "完整动作卡修订3四卡试点 · 8.1.15 · 8.1.16",
+  "notes": "",
+  "output_target": "portable_prompt",
+  "resource_type": "resource_composition",
+  "schema_version": 1,
+  "selection_mode": "replace_candidate_pool",
+  "styling_card_ids": [],
+  "variation_code": "V01"
+}

@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm, with naturally relaxed, slightly parted lips, maintained together with the arm hold and sideward gaze.",
+        "zh-CN": "神情平静，嘴唇自然放松并微微分开，与扶臂侧望动作保持一致。"
+      },
+      "hair_dynamics": {
+        "en-US": "Noticeable side wind scatters the hair, with several strands crossing the face extending mainly toward frame right, brushing across the cheeks and near the corner of the mouth while both eyes remain clearly visible. Other sections of hair partly fall over the shoulders and near the neckline.",
+        "zh-CN": "明显侧风使发丝飘散，横过脸部的几缕发丝主要朝画面右侧延伸，掠过面颊及嘴角附近，双眼仍清晰可见；其余发束部分垂落在肩部和领口附近。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the torso toward the subject's left (frame right), with the gaze directed into the distance beyond that side of the frame rather than at the camera. Do not specify an exact turn angle or unconfirmed amounts of head pitch or tilt.",
+        "zh-CN": "头部相对躯干转向人物左侧（画面右侧），目光投向同侧画外远处，不看镜头；不指定精确转角或无法确认的俯仰、侧倾幅度。"
+      },
+      "limbs_contacts": {
+        "en-US": "Left and right refer to the subject's anatomical sides. The right arm hangs naturally along the right side, with the right hand unseen. The left upper arm stays close to the side, with the elbow drawn toward the side rear; the left hand emerges at the right side of the waist and lightly holds the right arm near the elbow. Most of the left forearm is hidden by the torso and clothing, so its complete path cannot be confirmed or specified as crossing in front of the waist.",
+        "zh-CN": "左右均按人物解剖左右描述。右臂沿身体右侧自然下垂，右手未显示。左上臂贴近体侧，肘部向侧后方收拢；左手从身体右腰侧露出，轻扶右臂肘部附近。左前臂大部分被躯干及衣物遮挡，不能确认其完整路径，也不能确定为横过腰前。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Falling and windblown hair may obscure neckline, shoulder, and upper-chest details. The left hand at the right waist and the right arm close to the body may affect visibility of the top's right-side outline or side seam. Assess this against the current product and camera view; switch cards if essential product structure is obscured and the obstruction cannot be avoided while preserving this action.",
+        "zh-CN": "垂落及飘动的发丝可能遮住领口、肩部和上胸细节；右腰侧的左手及贴近身体的右臂可能影响上衣右侧轮廓或侧缝的可见性。结合当前商品与机位判断；若关键商品结构被遮挡且保留本动作无法避免，则换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "Airflow is needed to produce noticeable sideways hair movement, with room for the right arm to hang, the left elbow to draw back, and the left hand to hold the right arm. The action requires no external support surface, usable pockets, or held prop. No body contact with the railing in the reference is confirmed, so it is not a support requirement.",
+        "zh-CN": "需有使发丝明显侧向飘动的气流，并为右臂下垂、左肘回收及左手扶右臂留出活动空间。动作不需要外部支撑面、真实口袋或持握道具；参考图中的栏杆没有可确认的身体接触，不作为支撑条件。"
+      },
+      "torso_balance": {
+        "en-US": "The torso turns slightly from frontal, with a gently sloping shoulder line: the subject's left shoulder (frame right) is higher than the right, and the shoulders and waist are slightly offset sideways. The lower limbs are unseen; do not specify a weight-bearing side or supporting leg.",
+        "zh-CN": "躯干近正面轻侧转，肩线略倾斜，人物左肩（画面右侧）高于右肩，肩腰略有侧向错位。下肢不可见，不指定承重侧或支撑腿。"
+      },
+      "visible_extent": {
+        "en-US": "Native half-body framing shows the head, shoulders, chest, waist, abdomen, and part of the hips and trouser waistband. The right arm extends to the lower frame edge, with the right hand unseen; the left hand's contact with the arm is visible, while most of the left forearm is hidden. Legs and feet are not shown and must not be completed.",
+        "zh-CN": "原生半身，显示头部、肩胸、腰腹及部分髋部和裤腰。右臂延伸至画面下缘，右手未显示；左手扶臂处可见，左前臂大部分被遮挡。腿脚未显示，不补全。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0002",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:721d9fe3bf6554ee1375bc558f41d24c4635024c57b5cafd4fc945f28c1650f7",
+    "origin_reference": "ACT-POSE-0002@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0002"
+    ],
+    "title": {
+      "en-US": "Sideward gaze with an arm hold and windblown hair",
+      "zh-CN": "扶臂侧望，发丝飘动"
+    },
+    "unknowns": [
+      "左前臂大部分被遮挡，无法确认其完整路径；可确认左手扶右臂肘部附近的接触关系。",
+      "右手及腿脚未显示，其具体姿态、站位和下肢承重未知；不影响原生半身动作使用，不得补全。"
+    ],
+    "update_summary": "完成格式2结构化迁移，移除泛化场景偏好、静态发型与旧派生字段。依据原图明确左手扶右臂、右臂下垂及向画面右侧侧望；将旧文无法从原图确认的‘前臂横过腰前’改为遮挡与路径未知说明。保留半身范围及扶臂、侧望、放松嘴唇和侧风发丝的同一动作组合。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:9b38481a392a7b338d81c1696ac393d5facef4e68b9c8ce412ea1e4cd87972cd",
+  "target_revision": 2
+}

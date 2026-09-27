@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The bag grip, hand heights and raised tilted head are visible. Infer left-leg support and a released right leg, fix one handle per hand, and set the gaze just above the camera. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "双手持包、高低手位及抬头侧倾可见；补全左腿主承重和原位放松的右腿，固定各手各持一根提手及望向镜头上方的视线。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and release the right; grip the handles only enough to hold them, allowing the wrists to settle with the bag and the neck to lengthen.",
+      "zh-CN": "左腿支撑，右腿轻松；双手只握稳提手，腕部随包重自然下垂，颈部舒展。"
+    },
+    "expression": {
+      "en-US": "The expression is relaxed, with slightly narrowed eyelids and gently parted lips, without a clear smile.",
+      "zh-CN": "神情放松，眼睑略收，双唇微启，无明显笑意。"
+    },
+    "hair_dynamics": {
+      "en-US": "Hair falls around the sides of the face and shoulders and lifts gently in the wind, with some strands drifting outward on image right (the subject's left). Some strands rest on the shoulders and outer upper arms. Neither hand touches the hair.",
+      "zh-CN": "发丝在脸侧和肩侧散落并受风轻扬，画面右侧（人物左侧）的部分发丝向外飘开；部分发丝搭在肩部和上臂外侧。双手不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "Raise the chin slightly and gently tilt the head right while facing mostly forward, gazing just above the camera without added backward extension.",
+      "zh-CN": "头略抬并轻向人物右侧倾，面部基本朝前，视线越过镜头上方，不额外后仰。"
+    },
+    "limbs_contacts": {
+      "en-US": "Extend both arms down and slightly forward, elbows near the sides. Hold the two handles of one bag in front of the pelvis, right hand slightly lower and left slightly higher, with softly curved fingers.",
+      "zh-CN": "双臂向前下方伸，肘靠近体侧；双手在骨盆前分别握住同一包袋的两根提手，右手略低、左手略高，指节松弯而不紧攥。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair may obscure the shoulders and outer neckline edges. The forearms, hands and handles may obscure the lower product front, waist area or hem, and the bag may cover the lower edge depending on garment length and framing. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "发丝可能遮住肩部和领口外缘；前臂、双手及提手可能遮住商品前身下部、腰部或下摆，包袋也可能随商品长度和取景遮住下缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "The pose requires stable ground for standing and space below and in front of the body for both hands and the bag to hang naturally. The same bag must have two handles suitable for a low two-hand grip. No leaning support or pockets are required. If the bag in the fixed outfit is absent or cannot support this grip, select another card; do not remove the holding relationship or replace the specified bag.",
+      "zh-CN": "需要稳固的站立地面，以及身体前下方供双手和包袋自然下垂的空间。同一包袋必须有可供双手低位持握的两根提手；不需要倚靠支撑或口袋。固定搭配中的包袋缺失或不满足持握条件时须换卡，不能删除持握关系或替换指定包袋。"
+    },
+    "pose_summary": {
+      "en-US": "Pause facing forward with both hands carrying the bag low, head slightly raised and tilted right, and weight settling through the left leg.",
+      "zh-CN": "正面双手低位持包，略抬头向右轻倾，身体自然落向左腿，安静停留。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage frontal with its soft depth curve and relaxed shoulders. Support the pelvis through the left leg while hands and bag hang without lifting the shoulders.",
+      "zh-CN": "胸廓近正面，保留柔和前后曲线，肩部放松；左腿承托骨盆，双手和包袋自然向下，不让持包动作耸起肩膀。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": true,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0007",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:033a07fdc994c1ad0124235f0e5e0f137079646efca3ba96152738b217c70e27",
+  "origin_reference": "ACT-POSE-0007@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0007"
+  ],
+  "title": {
+    "en-US": "Front-facing low two-hand bag hold with a slight head lift and tilt",
+    "zh-CN": "正面双手低位持包，略抬头侧倾"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

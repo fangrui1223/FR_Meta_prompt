@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The face is relaxed, with neutral mouth corners and slightly parted lips, without a pronounced smile.",
+        "zh-CN": "面部放松，嘴角自然，双唇轻启，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The right hand contacts the crown hair, where some strands are lifted. Hair falls in front of both shoulders and over the chest, while some loose strands extend outward toward the subject's right (image left), with a few passing along the side of the face.",
+        "zh-CN": "右手接触头顶发丝，局部发束抬起；发束垂落于两侧肩前及胸前，部分散发向人物右侧（画面左侧）外扬，少量发丝经过面侧。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal and broadly aligned with the torso, without pronounced pitch or side tilt. Both eyes look directly toward the camera.",
+        "zh-CN": "头部近正面，与躯干朝向基本一致，无明显俯仰或侧倾；双眼直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right upper arm lifts upward and outward, with the right elbow bent and opened to the side and the right forearm angled toward the crown. The right hand contacts the hair on the right side of the crown, with some fingertips hidden by hair. The left upper arm stays beside the left side of the torso, with the elbow bent and forearm raised. The left hand hovers outside the chest, fingers loosely curved, without contacting the top. Neither hand holds a prop; leg and foot relationships are not visible.",
+        "zh-CN": "人物右上臂向侧上方抬起，右肘弯曲并向外展开，右前臂斜向头顶；右手接触头顶右侧发丝，部分指尖被头发遮挡。左上臂位于躯干左侧，左肘弯曲、前臂向上抬起，左手在胸侧外缘悬停，手指自然松弯，未接触上衣。双手均未持道具；腿脚关系不可见。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Falling hair may obscure shoulder details, neckline edges and the upper chest. The raised right arm may limit visibility of the right shoulder, sleeve and underarm structure. The left hand currently hovers outside the torso silhouette without covering the top. Assess occlusion against the current product and camera view; use another card if preserving this action combination would hide required product details.",
+        "zh-CN": "垂落发束可能遮挡肩部、领口边缘及上胸细节；抬起的右臂可能限制右肩袖及腋下结构的可见范围。左手当前悬于躯干轮廓外，未覆盖上衣。须结合当前商品与机位判断遮挡；若保持此动作组合会遮住必须展示的商品细节，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The right hand must be able to contact the crown hair. Adequate space beside the body and around the head is required for the right arm to open outward with a bent elbow and for the left forearm to rise. This half-body action does not require walking or displacement and does not depend on an additional leaning support, usable pockets or a handheld prop.",
+        "zh-CN": "右手须能实际触及头顶发丝；身体两侧及头部周围须有足够空间，容纳右臂外展屈肘和左前臂抬起。此半身动作不要求行走或位移，也不依赖额外倚靠支撑、真实口袋或手持道具。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly front-facing and broadly upright, with a slightly uneven shoulder line while the right arm is raised. Only part of the hip area is visible, so full shoulder-to-hip alignment and lower-limb weight bearing cannot be confirmed.",
+        "zh-CN": "躯干近正面、基本直立，右臂抬起时肩线略不对称；髋部仅局部可见，完整肩胯关系及下肢承重无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The head, torso, both arms and both hands are in frame, with portions of the waist, abdomen and upper bottom garment visible. Text overlays obscure part of the garment over the abdomen and the lower image edge. Legs, knees and feet are not shown.",
+        "zh-CN": "头部、躯干、双臂及双手入镜，腰腹及下装上部局部可见；图中文字叠层遮挡部分腹前衣身及画面下缘。腿、膝和脚均未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": true,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0021",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:536a1eac62a66435ec8ac7848a1be0b79aff920bf51dfbb05a3f414f7d1a19db",
+    "origin_reference": "ACT-POSE-0021@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0021"
+    ],
+    "title": {
+      "en-US": "Front-facing with right hand in hair and left hand hovering beside chest",
+      "zh-CN": "正面右手扶发、左手胸侧悬停"
+    },
+    "unknowns": [
+      "腿、膝和脚未显示，具体下肢姿势及承重未知；髋部仅局部可见，完整肩胯关系无法确认。",
+      "右手部分指尖被发丝遮挡，无法确认具体插入深度、是否握住发根及握持力度。",
+      "单张原图可确认散发外扬形态，不能确认实际风向、风力或连续运动过程。"
+    ],
+    "update_summary": "完成格式2结构化迁移，按原图明确人物右手接触头顶发丝、左手胸侧悬停及原生半身可见范围；将旧文中无法确认的轻握发根收窄为可见接触事实，保留同一卡的身体、手势、头部、视线、表情及发丝组合，删除泛化场景偏好、静态发型与绝对商品可见性表述，并同步中英文。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:f2d669d840fb53c7e96469cd5feb9f8d2cd2eb5920847208af82724b96a0cb22",
+  "target_revision": 2
+}

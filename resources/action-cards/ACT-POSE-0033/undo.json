@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "creation_input": "拇指的接触点扣住腰头假装轻提腰头，",
+    "facts": {
+      "expression": {
+        "en-US": "The lips are naturally closed without a visible smile; the expression is calm and serious, with a focused gaze.",
+        "zh-CN": "嘴唇自然闭合，无明显笑意，神情平静、认真，目光专注。"
+      },
+      "hair_dynamics": {
+        "en-US": "The visible hair is essentially still, with a few strands falling naturally beside the face and no noticeable outward motion. Neither hand touches the hair.",
+        "zh-CN": "可见发丝基本静止，脸侧少量发丝自然垂落，没有明显向外飘动；双手不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal, broadly aligned with the torso and held almost upright, with the gaze directed toward the camera.",
+        "zh-CN": "头部近正面，朝向与躯干基本一致，姿态接近直立，视线看向镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both elbows are bent and open outward, with the subject's left elbow (image right) extending farther outward. Each hand is positioned at one side of the waistband near a front pocket opening, with both thumbs hooked onto the waistband in a light-lifting gesture. The other visible fingers hang relaxed outside the fabric. The legs are separated and uncrossed; the fabric obscures whether the knees are bent or straight.",
+        "zh-CN": "双臂屈肘向外展开，人物左肘（画面右侧）更外展。双手分别位于腰头两侧、邻近前袋口，双拇指勾扣腰头，形成轻提的手势；可见的其余手指放松向下，位于裤料外侧。双腿分开、不交叉，膝部屈伸状态被裤料遮住。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The hands occupy both sides of the waistband and the adjacent pocket-opening areas. When the top's hem covers the waistline, the hands and forearms may obscure the hem, side waist, and nearby details. Use another card if the current product or camera view requires these areas to remain clearly visible and the obstruction cannot be avoided.",
+        "zh-CN": "双手占据腰头两侧及邻近袋口区域；当上衣下摆覆盖腰线时，手和前臂可能遮挡下摆、侧腰及附近细节。若当前商品或机位要求清楚展示这些部位，而遮挡无法避免，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires stable ground for standing, room for both elbows to extend outward, and an actual waistband that both thumbs can reach and hook onto at the sides. The light-lifting gesture uses the waistband as its contact point and does not require functional pockets. No additional leaning support or handheld prop is required.",
+        "zh-CN": "需要可稳定站立的地面、供双肘向外展开的空间，以及两侧可触及并供拇指勾扣的实际腰头。轻提手势以腰头为接触对象，不要求真实可用口袋；无需额外倚靠支撑或持握道具。"
+      },
+      "torso_balance": {
+        "en-US": "The body faces the camera with the torso nearly upright. The shoulder line is slightly sloped, with the subject's left shoulder (image right) higher. Both feet are placed apart on the ground; the actual weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "身体正面朝向镜头，躯干近直立；肩线略倾斜，人物左肩（画面右侧）较高。双脚分开着地，左右腿的实际承重分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The full figure is in frame from the top of the head to the bottom edges of both shoes. Both arms, hands, and trouser legs are visible; the fabric conceals the precise contours of the knees and legs.",
+        "zh-CN": "头顶至双脚鞋底边缘完整入镜。双臂、双手及两条裤腿可见；裤料遮住膝部和腿部的具体轮廓。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": true
+    },
+    "id": "ACT-POSE-0033",
+    "maintenance_basis": {
+      "content_hash": "sha256:ed69af30fdf244f0bd22a4d309ef90026d9a8fed90751532adbfeb6487f0aa2d",
+      "resource_format": 2,
+      "revision": 1,
+      "schema_hash": "sha256:c337585d0cc0637c63cfe753e440361c664240f7340782f05ffdb68fc5dcd5fc",
+      "specification_hash": "sha256:e1998a38ebbfac51f09ada3d193cf86f594c5a2fdbfbdc639d2ba9e1517c26f4",
+      "standard_id": "FR-RESOURCE-CARD"
+    },
+    "origin_content_hash": "sha256:a85393b009a40584b6ade7365c34e0873ee607678e2f262762f85e8bccd1ee06",
+    "origin_reference": "ACT-POSE-0033@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 3,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0033"
+    ],
+    "title": {
+      "en-US": "Front-facing stance with both thumbs hooked onto the waistband in a light-lifting gesture",
+      "zh-CN": "正面站立，双拇指扣腰头作轻提状"
+    },
+    "unknowns": [
+      "原图遮住拇指与腰头的具体扣合细节，无法判断扣合深度或腰头是否实际被提起。",
+      "裤料遮住膝部屈伸状态；左右腿承重比例及鞋底完整接触范围无法从原图确认。"
+    ],
+    "update_summary": "依据创建说明明确的接触方式，将双手动作整理为双拇指勾扣腰头、作轻提状，并补充可触及腰头的必要条件。原图支持双手位置及其余手指外露，但未直接显示拇指扣合细节，不推定腰头实际抬升。口袋不是该手势的必要条件，requires_pockets改为false，readiness调整为ready；保留原有身体、双肘、头部、视线、表情和发丝组合，以及腿部承重等未知事项。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:60d49d4c987439454bd4afd699437d38790e749544f0c45efba52b58d5ebee6b",
+  "target_revision": 4
+}

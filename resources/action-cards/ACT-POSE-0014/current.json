@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The inward right forearm, hidden rear left arm and higher right shoulder are visible. Fix the concealed contacts as a pocketed right hand and left hand at the rear thigh, with left-leg support; pocket details are inferred, not confirmed in the photo. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "右臂向髋侧内收、左臂远端在身后及右肩略高可见。固定隐藏接触为右手入袋、左手贴后侧大腿，再补齐左腿主支撑；不是确认原图袋内细节。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the left leg and release the right in place. Keep the right wrist soft and the left shoulder and withdrawn arm relaxed, with a calm face.",
+      "zh-CN": "左腿稳定，右腿原位放松；右腕不绷紧，左肩与后收手臂自然松开，面部保持平静。"
+    },
+    "expression": {
+      "en-US": "The expression is calm, neutral, and restrained, with relaxed brows, eyes, and lips and no evident smile.",
+      "zh-CN": "表情平静、中性而克制，眉眼与唇部自然放松，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair fall naturally around both shoulders, with some strands in front of the right shoulder. Keep it quiet without adding directional windblown motion.",
+      "zh-CN": "发丝自然垂落于两侧肩部，人物右侧部分发束落在肩前；整体安静，不添加定向扬发。"
+    },
+    "head_gaze": {
+      "en-US": "The head is nearly frontal and naturally close to upright, broadly aligned with the torso, with the gaze directed into the camera.",
+      "zh-CN": "头部近正面、自然近直立，与躯干朝向接近，视线直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Let the right elbow open slightly and the forearm angle down-in, resting the right hand in the right bottom pocket with thumb at the opening. Draw the left arm behind the side and rest its fingertips downward against the rear-left upper thigh without gripping fabric.",
+      "zh-CN": "右肘轻向外，右前臂向内下方，右手松放下装右侧口袋，拇指留袋口。左臂沿体侧向后收，左手贴左后侧上段大腿，指尖朝下，不抓衣料。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair resting in front of a shoulder may cover that shoulder or the neckline edge. Arms close to the torso sides may obscure sleeve sides, side seams, or hem edges depending on the product and viewpoint. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "肩前垂发可能遮住对应肩部或领口边缘；两臂靠近躯干侧缘，随商品和机位变化可能遮住袖侧、侧缝或下摆边缘。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Require stable ground, a real right bottom pocket and space for the left hand behind the body. The left thigh contact needs no left pocket, external support or prop.",
+      "zh-CN": "需要稳定站立面、真实下装右侧口袋与左手后收空间。左手贴大腿不需左侧口袋；不需要外部倚靠或持物。"
+    },
+    "pose_summary": {
+      "en-US": "Look calmly forward with the right hand pocketed and the left arm drawn behind the body, retaining the low asymmetric arms and settling through the left leg.",
+      "zh-CN": "近正面安静直视，右手插袋、左臂收于身后，保留不对称低臂姿态，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Retain the slightly higher right shoulder and nearly frontal ribcage over left-leg support, without adding a large lean.",
+      "zh-CN": "右肩略高，胸廓近正面，骨盆由左腿自然承托；保持细微错位，不增加大幅侧倾。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": true,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0014",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:2bfc5fbff49eacb60414bde26092ab0d86ab8c53ec58070d090c107651eac848",
+  "origin_reference": "ACT-POSE-0014@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0014"
+  ],
+  "title": {
+    "en-US": "Near-frontal pose with asymmetric arms and direct gaze",
+    "zh-CN": "近正面不对称臂位直视"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

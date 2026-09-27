@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-ECOM-TOPS-001",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "Reference case for MP-ECOM-TOPS-001",
+  "created_at": "2026-08-25",
+  "prompt_family": "MP-ECOM-TOPS-001",
+  "domain": "ecom",
+  "subject": "tops",
+  "reference_signature": "b110f9c5c1c2e01432ccf461118e210bb288b9d125b2630975d6767314d37b72",
+  "required_reference_roles": [
+    "identity",
+    "product"
+  ],
+  "reference_roles": {
+    "identity": [
+      {
+        "path": "references/identity/01-identity.png",
+        "file_name": "01-identity.png",
+        "width": 1536,
+        "height": 2048,
+        "bytes": 4259050,
+        "sha256": "3afffc3bbbad31aedb85094362bd06704a3e8ecc3b9ad2a9ba1fdc22d43d2170"
+      }
+    ],
+    "product": [
+      {
+        "path": "references/product/02-product.jpg",
+        "file_name": "02-product.jpg",
+        "width": 4500,
+        "height": 3000,
+        "bytes": 7734442,
+        "sha256": "2bf2541b496da54aeed5a24227e4f30514d6d9cffc616321e4337c685eaabdf9"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\女装上衣-en-v1.0.0-001\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/01-identity.png": "sha256:3afffc3bbbad31aedb85094362bd06704a3e8ecc3b9ad2a9ba1fdc22d43d2170",
+    "references/product/02-product.jpg": "sha256:2bf2541b496da54aeed5a24227e4f30514d6d9cffc616321e4337c685eaabdf9"
+  }
+}

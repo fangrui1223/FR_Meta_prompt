@@ -1,0 +1,78 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260825-003",
+  "authority": "advisory",
+  "reviewer_type": "AI",
+  "reviewed_at": null,
+  "scope": "full",
+  "coverage": {
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "generated_count": 6,
+    "contract_total": 6,
+    "ratio": 1.0
+  },
+  "hard_gates": {
+    "critical_product_mismatch": false,
+    "severe_identity_drift": false,
+    "visible_text_or_watermark": false,
+    "invalid_or_missing_evidence": false
+  },
+  "categories": {
+    "product_fidelity": {
+      "score": null,
+      "max_score": 40,
+      "applicable": true,
+      "evidence": ""
+    },
+    "identity_and_body": {
+      "score": null,
+      "max_score": 20,
+      "applicable": true,
+      "evidence": ""
+    },
+    "styling_consistency": {
+      "score": null,
+      "max_score": 15,
+      "applicable": true,
+      "evidence": ""
+    },
+    "cross_image_consistency": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": ""
+    },
+    "pose_coverage_and_visibility": {
+      "score": null,
+      "max_score": 10,
+      "applicable": true,
+      "evidence": ""
+    },
+    "photographic_style": {
+      "score": null,
+      "max_score": 5,
+      "applicable": true,
+      "evidence": ""
+    }
+  },
+  "totals": {
+    "raw_score": null,
+    "applicable_max_score": null,
+    "normalized_score_100": null
+  },
+  "issue_tags": [],
+  "per_shot_notes": {},
+  "stability": {
+    "status": "not_assessed",
+    "reason": "Single run"
+  },
+  "recommendation": null,
+  "summary": ""
+}

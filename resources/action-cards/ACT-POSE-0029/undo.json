@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The lips are gently closed and the face is relaxed, with a calm, restrained expression and no evident smile.",
+        "zh-CN": "双唇轻合，面部放松，表情平静克制，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair is largely settled, with a few strands falling naturally beside and close to the cheeks and a few ends splaying outward behind the head. There is no evident directional blowing, and neither hand touches the hair.",
+        "zh-CN": "发丝整体安定，少量脸侧发丝自然垂落并贴近面颊，脑后少量发梢向外散开；未见明显定向飘动，双手均不接触头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces nearly forward with a slight tilt toward the person's right (image left), and the gaze meets the camera. There is no pronounced upward or downward head pitch.",
+        "zh-CN": "头部近正面，略向人物右侧（画面左侧）侧倾，视线直视镜头；未见明显仰头或低头。"
+      },
+      "limbs_contacts": {
+        "en-US": "Each hand is inserted into the corresponding trouser pocket, with the thumbs visible near the openings and some fingers concealed. Both arms descend beside the torso with slightly bent elbows, and part of the right upper arm is hidden behind the torso. The right leg is approximately upright, while the left leg extends diagonally toward the person's left (image right). The left foot points toe-down with the heel raised, forming a light offset-step pose; whether the left forefoot touches the floor is unknown.",
+        "zh-CN": "人物左右手分别插入下装同侧口袋，拇指露在袋口附近，部分手指不可见；双臂沿躯干两侧下垂并轻微屈肘，右上臂部分藏在躯干后。右腿大致直立，左腿向人物左侧（画面右侧）斜伸，左脚脚尖朝下、脚跟抬高，形成轻错步姿态；左脚前掌是否触地未知。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "Both hands sit at the trouser pocket openings, with wrists and forearms close to the waist sides, potentially obscuring the top's side hems, side seams, or low-positioned details. Pocket insertion may also displace a hem covering the openings. Assess this against the actual product and camera view; switch cards if keeping both hands in pockets would hide essential details or require substantial pulling of the top to reach the pockets.",
+        "zh-CN": "双手位于下装袋口，腕部和前臂靠近腰侧，可能遮挡上衣两侧下摆、侧缝或低位细节；插袋动作也可能牵动覆盖袋口的衣摆。须结合实际商品和机位检查，若维持双手插袋会遮住需展示的关键细节，或必须明显拉扯上衣才能触及口袋，则换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The pose requires firm footing and enough movement space for a small diagonal offset step. The bottoms must have accessible, usable pockets on both sides that genuinely allow hand insertion; switch cards if either required pocket is absent. No leaning support or handheld prop is required.",
+        "zh-CN": "需要稳固的可站立地面及容纳小幅斜向错步的移动空间。下装左右两侧均须有位置可及、允许真实插手的口袋；缺少任一所需口袋时换卡。动作不需要倚靠支撑物或手持道具。"
+      },
+      "torso_balance": {
+        "en-US": "The body faces nearly forward, with the torso almost upright and shifted slightly toward the person's right (image left). The left shoulder is slightly higher than the right, with a subtle offset between shoulders and hips. The right shoe rests relatively flat on the floor; the actual weight distribution between the legs is unknown.",
+        "zh-CN": "身体近正面，上身接近直立并轻微向人物右侧（画面左侧）偏移；人物左肩略高于右肩，肩胯轻微错位。右脚鞋底较平地贴地，双腿的实际承重比例未知。"
+      },
+      "visible_extent": {
+        "en-US": "The full body is visible from the top of the head to both feet, with both arms and legs within the frame. Part of the anatomical right upper arm is obscured by the torso, inserted fingers are hidden by the pocket openings, and the knee contours are concealed by the trousers.",
+        "zh-CN": "从头顶到双脚完整可见，双臂及双腿均在画面内；人物右上臂局部被躯干遮挡，插袋手指被袋口遮挡，膝部轮廓被裤腿遮住。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": true,
+      "requires_pockets": true,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0029",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:76fffbadf2704b43f9ecbbb02c23f69450fad7fd5dcc793edfc531d988685e14",
+    "origin_reference": "ACT-POSE-0029@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0029"
+    ],
+    "title": {
+      "en-US": "Diagonal offset step with both hands in pockets",
+      "zh-CN": "双手插袋斜向错步"
+    },
+    "unknowns": [
+      "左脚前掌是否已经触地无法明确确认。",
+      "单张图不能确定双腿的实际承重比例或脚步的前后移动方向；宽松裤腿遮住了膝关节的精确屈伸。"
+    ],
+    "update_summary": "完成格式2结构化迁移。依据原图将单手插袋更正为双手分别插入下装侧袋，明确人物右脚较平地落地、左腿斜向外伸且脚跟抬高；不保留无法确认的前后脚关系及承重断言。删除泛化场景偏好和静态发型要求，保留同一动作的头部、视线、表情及发丝动态组合。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:80914c0c1e8c0fa2f409e695bc35ed92dcbe8c0ea438e9e9b43322e2e8977c19",
+  "target_revision": 2
+}

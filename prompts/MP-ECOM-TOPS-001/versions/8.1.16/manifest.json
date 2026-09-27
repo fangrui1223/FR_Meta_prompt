@@ -1,0 +1,272 @@
+{
+  "camera_contract": {
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "head_enlargement_allowed": false,
+    "shots_01_05_equivalent_focal_length_mm": "45-70"
+  },
+  "change_summary": "Adopt natural primary weight bearing for inferred standing legs, with the other leg gently released in place and both feet grounded; retain each reference pose and avoid exaggerated asymmetry.",
+  "consistency_contract": {
+    "action_bound_hair_state_may_vary": true,
+    "approximate_height_cm": 172,
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "natural adult torso and limb proportions; no fixed 4:6",
+    "fit_card_resolved_once": true,
+    "head_to_body_ratio": "natural adult proportions; no mandatory head count",
+    "natural_adult_shoulders_ribcage_torso_required": true,
+    "planning_instructions_repeated": false,
+    "resolved_facts_repeated": true,
+    "same_adult_model_across_all_prompts": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "slender_waist_long_legs_and_natural_head_scale_required": false
+  },
+  "content_hashes": {
+    "prompt.en-US.md": "sha256:254791bdea7361a85dd43ab186f696df540c8d8b736094c58b4008ec22aea687",
+    "prompt.zh-CN.md": "sha256:7a8d81d1890905b796dc2764b83c1e9e694a6e03706e42b126887960f1effbee"
+  },
+  "controlled_action_contract": {
+    "B_native_framing_preserved": true,
+    "H_completion_below_knees_or_feet_allowed": false,
+    "H_limited_completion_to_knee_up_allowed": false,
+    "action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0007",
+      "ACT-POSE-0012",
+      "ACT-POSE-0025",
+      "ACT-POSE-0030",
+      "ACT-POSE-0036",
+      "ACT-POSE-0037"
+    ],
+    "action_set_ids": [],
+    "back_head_yaw_limit_scope": "format2_only",
+    "back_head_yaw_max_degrees": 45,
+    "card_creation_inference_allowed": true,
+    "complete_pose_policy": "fixed_at_card_creation_v1",
+    "completed_action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0036"
+    ],
+    "deterministic_conditions": true,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "hair_touch_actions_max_per_batch": 2,
+    "head_yaw_reference": "thorax",
+    "legacy_limits_scope": "format2_only; unseen_limb_completion_allowed=false refers to runtime invention, not the fixed format3 pose",
+    "native_framing_limits_scope": "format2_only",
+    "pocket_may_be_added_to_fit_action": false,
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "pose_performance_priority": "format3_only_preserve_product_design_and_base_fit",
+    "real_bottom_pocket_filter_required": true,
+    "resource_schema_version": 3,
+    "runtime_new_pose_inference_allowed": false,
+    "scene_compatible_required_support_allowed": true,
+    "selection_mode": "replace_candidate_pool",
+    "short_skirt_default_pocket_state": "no_confirmed_usable_functional_pocket",
+    "shoulder_thorax_follow_allowed": true,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "unseen_limb_completion_allowed": false,
+    "unseen_standing_legs_default": "natural_primary_support_other_leg_relaxed_in_place_v1"
+  },
+  "created_at": "2026-09-18",
+  "files": {
+    "en-US": "prompt.en-US.md",
+    "zh-CN": "prompt.zh-CN.md"
+  },
+  "fit_card_contract": {
+    "companion_trousers_enabled": false,
+    "companion_trousers_scope": [],
+    "kind": "current_stable_id_revision",
+    "neutral_baseline_explicitly_labeled": true,
+    "pose_changes_local_folds_not_fit_intensity": true,
+    "reference_based_card_status": "selected_current_reference_fit",
+    "reference_fit_intensity_preserved": true,
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "selected_fit_id": "FIT-CARD-0003",
+    "selected_fit_kind": "reference_fit"
+  },
+  "fixed_visual_master_contract": {
+    "abc_scene_groups_removed": true,
+    "airflow_equipment_visible": false,
+    "background_replacement_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "horizontal_light_mirroring_allowed": false,
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true
+  },
+  "fusion": {
+    "base_prompt_reference": "MP-ECOM-TOPS-001@8.1.15#zh-CN",
+    "base_prompt_references": [
+      "MP-ECOM-TOPS-001@8.1.15#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.15#en-US"
+    ],
+    "composition_id": "CMP-1789732759542134000-9872-0",
+    "dependency_fingerprint": "sha256:d43c4fb4199234fedca6934fe02967658916cdc271c3afa1f5cc3493a2157a7f",
+    "previous_artifact_reference": "MP-ECOM-TOPS-001@8.1.16#zh-CN",
+    "previous_artifact_references": [
+      "MP-ECOM-TOPS-001@8.1.16#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.16#en-US"
+    ]
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "input_contract": {
+    "all_references_visible_to_both_models": true,
+    "embedded_batch_configuration_required": true,
+    "embedded_fit_card_required": true,
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "reference_count": 4
+  },
+  "iteration_record": {
+    "adoption_record": "workbench/drafts/natural-weight-adoption-20260918/adoption.json",
+    "compatibility": "父版本8.1.15；格式3结构、四图职责、九机位、9张动作ID与顺序及FIT-CARD-0003保持。ACT-POSE-0029可见腿部动作和旧版成品保留。",
+    "decision_record": "docs/ACTION_CARD_NATURAL_WEIGHT_ADOPTION.md",
+    "pilot_evidence": "workbench/drafts/planted-b-pilot-20260918/experiment.json",
+    "reason": "用户对A/B预览更偏好B，明确目标是身体自然把重量放下来，并确认采用收敛后的自然承重方案。",
+    "remaining_issues": [
+      "用户偏好来自此前三张B直接动作文本预览；本次收敛后的正式文字尚未另行生图，也未完成四图生产运行或重复稳定性评估。",
+      "其他动作卡未批量迁移；可见腿部动作、坐姿、倚靠和动态继续按各卡实际支撑处理。"
+    ],
+    "solved_issues": [
+      "独立规范修订5与软件整理指令改为自然主要承重、另一腿原位轻微放松、双脚自然落地，取消A版仅轻微重心差的默认限制。",
+      "ACT-POSE-0003、ACT-POSE-0026、ACT-POSE-0036采用B的承重关系，并将明显承重、明确重心差等措辞收敛为自然落重，保留原有上身状态与双臂职责。",
+      "新草稿同步编译当前三张卡，双语兼容、输出和自检规则传递完整松紧关系，区分自然松膝与新增明显屈膝。"
+    ]
+  },
+  "output_contract": {
+    "aspect_ratio_instruction": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "cross_prompt_references_allowed": false,
+    "english_word_soft_range": [
+      500,
+      700
+    ],
+    "fixed_canvas_orientation_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "required_execution_anchors": [
+      "visible_fit_intensity_and_geometry",
+      "natural_adult_shoulders_ribcage_torso",
+      "visible_resolved_closure_and_slider_attachment"
+    ],
+    "resolution_instruction": false,
+    "response_mode": "selected_prompt_blocks_only",
+    "shot_map": {
+      "01-05": "crop fixed format-3 complete poses at half-body/knee-up; preserve format-2 native crop",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "single_image_per_prompt": true,
+    "single_paragraph_per_prompt": true,
+    "standalone_prompt_count": 9
+  },
+  "parent_version": "8.1.15",
+  "product_and_look_contract": {
+    "abc_look_groups_removed": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "distinct_complete_looks": 1,
+    "hero_top_state_may_vary_nondestructively": true,
+    "image_2_is_only_product_authority": true,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "separating_two_way_zipper_sliders_same_retained_half": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "realism_contract": {
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "photorealistic_commercial_fashion_photography": true
+  },
+  "resource_selection": {
+    "action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0007",
+      "ACT-POSE-0012",
+      "ACT-POSE-0025",
+      "ACT-POSE-0030",
+      "ACT-POSE-0036",
+      "ACT-POSE-0037"
+    ],
+    "action_set_ids": [],
+    "base_prompt_id": "MP-ECOM-TOPS-001",
+    "base_version": "8.1.15",
+    "fit_card_id": "FIT-CARD-0003",
+    "id": "CMP-1789732759542134000-9872-0",
+    "name": "完整动作卡修订3四卡试点 · 8.1.15 · 8.1.16",
+    "notes": "",
+    "output_target": "portable_prompt",
+    "resource_type": "resource_composition",
+    "schema_version": 1,
+    "selection_mode": "replace_candidate_pool",
+    "styling_card_ids": [],
+    "variation_code": "V01"
+  },
+  "resource_standard": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD",
+    "title": "通用资源卡维护规范"
+  },
+  "schema_version": 1,
+  "source_architecture_contract": {
+    "architecture": "fusion_current_v1",
+    "builder": "yuancipu::composition::build_composition",
+    "complete_prompt_authority": "structured_current_resources_and_selected_base_rules",
+    "composition_id": "CMP-1789732759542134000-9872-0",
+    "direct_user_edits_enter_pending_change_set": false,
+    "iteration_protocol": "current_resources_v1",
+    "modular_state": "canonical",
+    "resource_interface_reference": {
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_schema_version": 3,
+      "version": "8.0.0"
+    },
+    "resource_lock": "source/resource-lock.json"
+  },
+  "source_language": "zh-CN",
+  "status": "draft",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "title": {
+    "en-US": "Complete-pose pilot · Natural weight and in-place release",
+    "zh-CN": "完整动作卡试点 · 自然承重与原位放松"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "candidate_order_only",
+    "pool_lengths": "resolved_at_build",
+    "pseudo_random_fallback_allowed": false,
+    "selection_basis": "complete_selected_pool_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "version": "8.1.16"
+}

@@ -332,6 +332,18 @@
   },
   "initial_evaluation_evidence_status": "untested",
   "change_summary": "Based on user qualitative review of RUN-20260912-003: add a generic two-layer Image 2 product-structure fidelity system with parent-child topology, tiered details, and per-shot visible projection; add Image 3 attached-accessory anchoring with conservative omission; preserve fit, skin, action pools, shot map, closure allocation, Image 4 visual master, and V01-V28 rotation.",
+  "iteration_record": {
+    "reason": "根据用户对 RUN-20260912-003 的定性复核，7.3.0 已改善图5版型，但图2内领口等商品结构仍会在部分机位丢失，图3附着在牛仔裤上的小挂扣也会错误迁移到包袋；因此需要通用于不同商品的结构关系与配饰锚点约束。",
+    "solved_issues": [
+      "为图2建立两层商品结构保真体系，记录部件父子拓扑、相邻边界、细节等级和逐机位可见结构投影。",
+      "为图3附着型配饰固定唯一载体、真实侧别、锚点位置、连接方式和重力关系；证据含糊时允许省略，但禁止跨商品迁移。",
+      "保留7.3.0既有版型与皮肤约束、动作池、九机位映射、开合状态分配、图4视觉母版和V01—V28轮换行为。"
+    ],
+    "remaining_issues": [
+      "7.4.0 尚未完成新一轮视觉 Run，复杂领口、拉链子部件及不同遮挡条件下的稳定性仍待实际生成验证。"
+    ],
+    "compatibility": "非破坏性行为增强；输入职责、九图输出、版型、皮肤、动作与场景契约保持兼容。"
+  },
   "content_hashes": {
     "prompt.zh-CN.md": "sha256:974162a88f53f9614cfcaf4d3f338d4474d92c02a3e6dfc19f29383b84a5ce96",
     "prompt.en-US.md": "sha256:c80d61ea25b1bd66167915e539fc9a4927f238808c2b388db00a61114fa8a8de"

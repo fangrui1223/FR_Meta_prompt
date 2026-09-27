@@ -1,0 +1,273 @@
+{
+  "camera_contract": {
+    "back_full_body_equivalent_focal_length_mm": "35-50",
+    "back_half_or_knee_up_equivalent_focal_length_mm": "50-85",
+    "controlled_wide_angle_leg_enhancement_allowed": true,
+    "front_full_body_equivalent_focal_length_mm": "28-50",
+    "head_enlargement_allowed": false,
+    "shots_01_05_equivalent_focal_length_mm": "45-70"
+  },
+  "change_summary": "Format-3 cards remove source crop fields, fix inferred full-body poses at creation, and prioritize pose performance while preserving product design/base fit. Four-card pilot only; format 2 and historical prompts retain their semantics.",
+  "consistency_contract": {
+    "action_bound_hair_state_may_vary": true,
+    "approximate_height_cm": 172,
+    "crown_to_crotch_vs_crotch_to_soles_ratio": "natural adult torso and limb proportions; no fixed 4:6",
+    "fit_card_resolved_once": true,
+    "head_to_body_ratio": "natural adult proportions; no mandatory head count",
+    "natural_adult_shoulders_ribcage_torso_required": true,
+    "planning_instructions_repeated": false,
+    "resolved_facts_repeated": true,
+    "same_adult_model_across_all_prompts": true,
+    "same_base_hairstyle_across_nine_images": true,
+    "slender_waist_long_legs_and_natural_head_scale_required": false
+  },
+  "content_hashes": {
+    "prompt.en-US.md": "sha256:292d2249575725b348ec61667d3e1ec3f7e6a029d45de39ca13f55c9e71ea86f",
+    "prompt.zh-CN.md": "sha256:d3606a198952e4a4ca457206d4dab77d8bd6fdc9eeb16c9b67e8a97187ae032f"
+  },
+  "controlled_action_contract": {
+    "B_native_framing_preserved": true,
+    "H_completion_below_knees_or_feet_allowed": false,
+    "H_limited_completion_to_knee_up_allowed": false,
+    "action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0007",
+      "ACT-POSE-0012",
+      "ACT-POSE-0025",
+      "ACT-POSE-0030",
+      "ACT-POSE-0036",
+      "ACT-POSE-0037"
+    ],
+    "action_set_ids": [],
+    "back_head_yaw_limit_scope": "format2_only",
+    "back_head_yaw_max_degrees": 45,
+    "card_creation_inference_allowed": true,
+    "complete_pose_policy": "fixed_at_card_creation_v1",
+    "completed_action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0036"
+    ],
+    "deterministic_conditions": true,
+    "explicit_locomotion_actions_max_per_batch": 1,
+    "hair_touch_actions_max_per_batch": 2,
+    "head_yaw_reference": "thorax",
+    "legacy_limits_scope": "format2_only; unseen_limb_completion_allowed=false refers to runtime invention, not the fixed format3 pose",
+    "native_framing_limits_scope": "format2_only",
+    "pocket_may_be_added_to_fit_action": false,
+    "pose_expression_gaze_and_hair_state_bound_per_card": true,
+    "pose_performance_priority": "format3_only_preserve_product_design_and_base_fit",
+    "real_bottom_pocket_filter_required": true,
+    "resource_schema_version": 3,
+    "runtime_new_pose_inference_allowed": false,
+    "scene_compatible_required_support_allowed": true,
+    "selection_mode": "replace_candidate_pool",
+    "short_skirt_default_pocket_state": "no_confirmed_usable_functional_pocket",
+    "shoulder_thorax_follow_allowed": true,
+    "two_hand_waist_or_hip_support_max_per_batch": 2,
+    "unseen_limb_completion_allowed": false
+  },
+  "created_at": "2026-09-18",
+  "files": {
+    "en-US": "prompt.en-US.md",
+    "zh-CN": "prompt.zh-CN.md"
+  },
+  "fit_card_contract": {
+    "companion_trousers_enabled": false,
+    "companion_trousers_scope": [],
+    "kind": "current_stable_id_revision",
+    "neutral_baseline_explicitly_labeled": true,
+    "pose_changes_local_folds_not_fit_intensity": true,
+    "reference_based_card_status": "selected_current_reference_fit",
+    "reference_fit_intensity_preserved": true,
+    "scope": [
+      "hem_landmark",
+      "shoulder_placement",
+      "sleeve_volume",
+      "sleeve_endpoint",
+      "body_ease"
+    ],
+    "selected_fit_id": "FIT-CARD-0003",
+    "selected_fit_kind": "reference_fit"
+  },
+  "fixed_visual_master_contract": {
+    "abc_scene_groups_removed": true,
+    "airflow_equipment_visible": false,
+    "background_replacement_allowed": false,
+    "gentle_airflow_or_off_frame_hair_dryer_allowed": true,
+    "horizontal_light_mirroring_allowed": false,
+    "image_4_master_shared_across_all_nine": true,
+    "same_environment_light_direction_color_response_and_lens_signature": true,
+    "subject_position_framing_distance_and_camera_height_may_vary": true
+  },
+  "fusion": {
+    "base_prompt_reference": "MP-ECOM-TOPS-001@8.0.0#zh-CN",
+    "base_prompt_references": [
+      "MP-ECOM-TOPS-001@8.0.0#zh-CN",
+      "MP-ECOM-TOPS-001@8.0.0#en-US"
+    ],
+    "composition_id": "CMP-COMPLETE-POSE-PILOT-20260918",
+    "dependency_fingerprint": "sha256:302ba2d8ebc4210fd37c3792d8e8a83930745f7da39270c07fb93e9580ea571c",
+    "previous_artifact_reference": "MP-ECOM-TOPS-001@8.1.14#zh-CN",
+    "previous_artifact_references": [
+      "MP-ECOM-TOPS-001@8.1.14#zh-CN",
+      "MP-ECOM-TOPS-001@8.1.14#en-US"
+    ]
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "input_contract": {
+    "all_references_visible_to_both_models": true,
+    "embedded_batch_configuration_required": true,
+    "embedded_fit_card_required": true,
+    "embedded_text_is_instructional": false,
+    "external_reference_paths_required_at_runtime": false,
+    "image_roles": {
+      "image_1": "identity_only",
+      "image_2": "hero_top_product_only",
+      "image_3": "complete_outfit_only",
+      "image_4": "fixed_visual_master_only"
+    },
+    "missing_or_invalid_input_behavior": "one_short_error_sentence_and_stop",
+    "reference_count": 4
+  },
+  "iteration_record": {
+    "compatibility": "混用格式3和格式2时按卡分别执行。九机位数量、配额、商品结构、双语输出和不输出尺寸规则保留；历史7.5.0原样保留。",
+    "decision_record": "docs/ACTION_CARD_COMPLETE_POSE_PILOT.md",
+    "pilot_evidence": "workbench/drafts/complete-pose-pilot-20260918/experiment.json",
+    "reason": "用户确认删除新动作卡原生景别与可见范围，允许依据整图姿态和表现状态补全并固定动作；先改规范、软件和四卡试点，再决定是否批量迁移。",
+    "remaining_issues": [
+      "12张直接动作文本试图已生成，出现抬臂卡全身承重左右互换、脚部前后与角度偏差；效果待用户验收。",
+      "未完成四张参考图的生产流程实测、未锁定随机种子或像素级同一人物；重复稳定性未评估。",
+      "其余动作卡未迁移；试点验收前不能把ready解释为视觉通过。"
+    ],
+    "selected_fit_revision": 2,
+    "solved_issues": [
+      "独立规范修订3、格式3结构、编辑、整理、撤销、双语渲染和跨景别候选池已接通。",
+      "新卡记录整体姿态、固定下半身、身体松紧与补全依据；生图正文执行固定动作，不再次随机猜测。",
+      "新草稿消除动作低优先级、衣服必须平整和不能新增必要支撑的冲突，保留商品设计与基础版型。",
+      "四张试点已逐张复核原图并保存新旧快照；倚靠卡首轮左右臂职责合并后已强化描述并重测。"
+    ]
+  },
+  "output_contract": {
+    "aspect_ratio_instruction": false,
+    "canvas_settings_authority": "image_generation_ui",
+    "cross_prompt_references_allowed": false,
+    "english_word_soft_range": [
+      500,
+      700
+    ],
+    "fixed_canvas_orientation_instruction": false,
+    "pixel_dimensions_instruction": false,
+    "required_execution_anchors": [
+      "visible_fit_intensity_and_geometry",
+      "natural_adult_shoulders_ribcage_torso",
+      "visible_resolved_closure_and_slider_attachment"
+    ],
+    "resolution_instruction": false,
+    "response_mode": "selected_prompt_blocks_only",
+    "shot_map": {
+      "01-05": "crop fixed format-3 complete poses at half-body/knee-up; preserve format-2 native crop",
+      "06-07": "native B actions; at least one back knee-up or half-length product detail",
+      "08-09": "complete crown to soles, front-readable F actions"
+    },
+    "single_image_per_prompt": true,
+    "single_paragraph_per_prompt": true,
+    "standalone_prompt_count": 9
+  },
+  "parent_version": "8.0.0",
+  "product_and_look_contract": {
+    "abc_look_groups_removed": true,
+    "asymmetric_details_may_be_mirrored": false,
+    "bag_may_leave_frame_but_may_not_be_replaced": true,
+    "distinct_complete_looks": 1,
+    "hero_top_state_may_vary_nondestructively": true,
+    "image_2_is_only_product_authority": true,
+    "image_3_complete_outfit_shared_across_all_nine": true,
+    "inner_bottom_footwear_and_wearable_accessories_fixed": true,
+    "product_color_material_pattern_cut_and_details_locked": true,
+    "separating_two_way_zipper_sliders_same_retained_half": true,
+    "truthful_closed_partly_open_open_states_cover_front_visible_shots": true
+  },
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "realism_contract": {
+    "beauty_filter_or_skin_smoothing_allowed": false,
+    "natural_skin_microtexture_and_minor_imperfections_required": true,
+    "photorealistic_commercial_fashion_photography": true
+  },
+  "resource_selection": {
+    "action_card_ids": [
+      "ACT-POSE-0003",
+      "ACT-POSE-0026",
+      "ACT-POSE-0029",
+      "ACT-POSE-0007",
+      "ACT-POSE-0012",
+      "ACT-POSE-0025",
+      "ACT-POSE-0030",
+      "ACT-POSE-0036",
+      "ACT-POSE-0037"
+    ],
+    "action_set_ids": [],
+    "base_prompt_id": "MP-ECOM-TOPS-001",
+    "base_version": "8.0.0",
+    "fit_card_id": "FIT-CARD-0003",
+    "id": "CMP-COMPLETE-POSE-PILOT-20260918",
+    "name": "完整动作卡修订3四卡试点",
+    "notes": "",
+    "output_target": "portable_prompt",
+    "resource_type": "resource_composition",
+    "schema_version": 1,
+    "selection_mode": "replace_candidate_pool",
+    "styling_card_ids": [],
+    "variation_code": "V01"
+  },
+  "resource_standard": {
+    "content_hash": "sha256:d455eff6ecf8ab06435b18d6e7b35ba7bab882f51e8bb3388caf36781f6d9ab5",
+    "resource_format": 3,
+    "revision": 3,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:625d5a50092c97140f8317bbb63a2d36aa684dc2df9287ea7026d5efc236cd35",
+    "standard_id": "FR-RESOURCE-CARD",
+    "title": "通用资源卡维护规范"
+  },
+  "schema_version": 1,
+  "source_architecture_contract": {
+    "architecture": "fusion_current_v1",
+    "builder": "yuancipu::composition::build_composition",
+    "complete_prompt_authority": "structured_current_resources_and_selected_base_rules",
+    "composition_id": "CMP-COMPLETE-POSE-PILOT-20260918",
+    "direct_user_edits_enter_pending_change_set": false,
+    "iteration_protocol": "current_resources_v1",
+    "modular_state": "canonical",
+    "resource_interface_reference": {
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_schema_version": 3,
+      "version": "8.0.0"
+    },
+    "resource_lock": "source/resource-lock.json"
+  },
+  "source_language": "zh-CN",
+  "status": "draft",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "reference-image-capable image-generation models"
+  ],
+  "title": {
+    "en-US": "Four-card complete-pose pilot · Fixed pose and performance priority",
+    "zh-CN": "完整动作卡四卡试点 · 固定姿态与表现力优先"
+  },
+  "variation_rotation_contract": {
+    "allowed_codes": "V01-V28",
+    "deterministic_and_reproducible": "candidate_order_only",
+    "pool_lengths": "resolved_at_build",
+    "pseudo_random_fallback_allowed": false,
+    "selection_basis": "complete_selected_pool_queues_and_actual_selected_card_successors",
+    "visual_judgment_stability": "not_assessed"
+  },
+  "version": "8.1.14"
+}

@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is gentle and relaxed, with slightly parted lips and no teeth showing.",
+        "zh-CN": "神情柔和放松，嘴唇略微分开，未露齿。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls naturally over both shoulders and their fronts, partly covering the garment at the shoulders, with no visible wind-driven movement. Hair in front of the right shoulder lies next to the upper edge of the raised right hand; actual contact is unclear.",
+        "zh-CN": "发丝自然垂落在双肩及肩前，部分覆盖肩部衣面，无明显风吹飘动。右肩前发丝与抬起的右手上缘相邻，是否实际触碰不清。"
+      },
+      "head_gaze": {
+        "en-US": "The head is broadly aligned with the torso, with the face nearly square to the camera, no pronounced upward, downward, or sideways tilt, and both eyes looking directly at the camera.",
+        "zh-CN": "头部与躯干基本同向，面部近正对镜头，无明显俯仰或侧倾，双眼直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right hand appears on the left of the image, resting lightly on the garment at the front of the same-side shoulder near the outer collarbone. The fingers are extended and slightly separated, with the back of the hand facing the camera; the right elbow is bent and gently opened to the side. The left arm hangs naturally beside the body. The left hand is close to the side of the lower garment, with some fingers bent and cropped by the bottom edge; whether it pinches the fabric is unclear.",
+        "zh-CN": "人物右手位于画面左侧，轻搭同侧肩前衣面及锁骨外缘附近，手指伸展并稍分开，手背朝向镜头；右肘屈曲并向身侧柔和打开。左臂沿身侧自然下垂，左手靠近下装侧面，部分手指弯曲并被下缘裁切，是否捏住衣料不清。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "The right hand and hair in front of the shoulder may obscure parts of the right shoulder, outer neckline, and upper chest. The bent right arm may obscure the same-side sleeve or side edge of the top. The lowered left arm may overlap the side edge of the top. If key details of the current product lie in these areas and the intended camera view cannot avoid the obstruction, select another action card.",
+        "zh-CN": "右手及肩前发丝可能遮挡右肩、外侧领口和上胸局部；屈起的右臂可能遮住同侧袖部或衣身侧缘。下垂的左臂可能与衣身侧缘重叠。若当前商品的关键细节位于这些区域，且目标机位无法避开遮挡，应换用其他动作卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Space is needed in front of the right shoulder and beside the right side of the body to raise the hand, bend the elbow, and open the arm slightly outward. The confirmed action does not depend on pockets, a leaning support surface, or a separate handheld prop.",
+        "zh-CN": "右肩前与身体右侧须留有抬手、屈肘和轻微外展的空间。可确认的动作不依赖口袋、倚靠支撑面或独立手持道具。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal and upright, with relaxed shoulders and the right arm raised. Lower-body weight distribution is not visible.",
+        "zh-CN": "躯干近正面、基本直立，肩部放松，右侧手臂抬起。下肢承重分配不可见。"
+      },
+      "visible_extent": {
+        "en-US": "The frame includes the top of the head, both shoulders, torso, waist, hips, and part of the lower garment below the hips. The right hand is fully visible; the left hand is partially cropped at the lower-right edge. Leg posture, knees, and feet are not shown.",
+        "zh-CN": "头顶、双肩、躯干、腰胯及髋部以下的部分下装入镜。右手完整可见，左手在画面右下缘部分被裁切；腿部姿态、膝和双脚未展示。"
+      }
+    },
+    "flags": {
+      "hair_touch": null,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0024",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:463c47b4644db3da44f8d1e5c4453f419d58152dcef9a338c4bc1bd2dcfd4f02",
+    "origin_reference": "ACT-POSE-0024@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0024"
+    ],
+    "title": {
+      "en-US": "Front-facing with right hand resting lightly at the same-side shoulder",
+      "zh-CN": "正面右手轻搭同侧肩前"
+    },
+    "unknowns": [
+      "右手上缘与右肩前垂落发丝相邻，局部接触边界不清；需要更清楚的接触证据才能确定 hair_touch。",
+      "左手在画面下缘部分被裁切，指尖是否捏住下装无法确认。",
+      "腿部姿态、膝足位置及下肢承重未展示；这些未知不要求补全原生半身画面。"
+    ],
+    "update_summary": "完成双语结构化迁移，依据原图将抬手侧明确为人物右侧，记录左手局部裁切；删除泛化场景偏好和静态发型描述，将商品遮挡改为具体风险。右手是否接触发丝尚不能确定，筛选标记待补证。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:bf3596f42021c86b36f6b5e34373722e8e58e0147652a83a67622bd972159d11",
+  "target_revision": 2
+}

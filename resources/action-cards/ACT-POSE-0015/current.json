@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The low hip contacts, elbow heights and sideways gaze are visible. Fix light palm-edge contact and infer right-leg support with the left released in place. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "双手低贴髋侧、肘高低和侧望可见；固定掌缘接触，补全右腿主支撑与原位放松的左腿。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the right leg and soften the left; rest the hands without pressing into the waist or hips, keeping wrists, fingers and neck relaxed.",
+      "zh-CN": "右腿稳定、左腿松开；双手轻贴而不向腰胯用力挤压，腕指与颈部放松。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and restrained, with relaxed brows, eyes and lips and no visible smile.",
+      "zh-CN": "神情平静克制，眉眼和唇部放松，无明显笑意。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally without visible wind-driven movement, mainly over the front of the subject's right shoulder (image left), covering part of that shoulder and chest. A smaller amount rests on the opposite shoulder, and neither hand touches the hair.",
+      "zh-CN": "发丝自然下垂，无明显风吹飘动，主要落在人物右肩前（画面左侧），覆盖该侧部分肩部和前胸；另一侧少量发丝落在肩部，双手不触发。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head left relative to the ribcage with a near-level chin and gaze forward-left off-frame, not at the camera.",
+      "zh-CN": "头相对胸廓转向人物左侧，下巴近水平，目光落在左前方画外，不看镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Open both elbows, right slightly lower. Place each hand low against its hip-to-upper-thigh side with light palm-edge contact and relaxed downward fingers, outside pockets.",
+      "zh-CN": "双肘向外，右肘略低；双手低贴各自髋侧至大腿上段外侧，掌缘轻接触衣物，手指朝下松放，不插袋。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right leg while the left leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向右腿，左腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair over the subject's right shoulder may obscure that shoulder, the neckline edge and the front chest. The low hands may obscure the top's side edges, hem ends or details near the waist and hips; from an oblique view, the arms may overlap the garment silhouette. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "人物右肩前的头发可能遮挡同侧肩部、领口边缘和前胸；低位双手可能遮挡上衣侧边、下摆两端或腰胯附近细节，偏侧机位下手臂可能与衣身轮廓重叠。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Space is required on both sides of the body for the elbows to open outward. Both hands are empty and remain low against the clothing at the hip sides. The action requires no pocket insertion, held prop, external support or walking movement.",
+      "zh-CN": "身体两侧需留出双肘外展的空间。双手空手，保持低位贴近髋侧衣物的关系；动作无需插入口袋、持握道具或借助外部支撑，也不要求行走位移。"
+    },
+    "pose_summary": {
+      "en-US": "Stand frontally with both hands low at the hips, looking left and settling weight through the right leg in a composed pause.",
+      "zh-CN": "正面双手低贴髋侧，头转左侧望，重量自然落向右腿，保留从容静止状态。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the ribcage frontal and retain the small shoulder-height difference over right-leg support. Allow a small response to the head turn without turning open elbows into a rigid chest or waist.",
+      "zh-CN": "胸廓近正面，肩线轻有高低差；右腿承托骨盆，头转只带来小幅肩胸响应，不把双肘外展变为挺胸绷腰。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": true
+  },
+  "id": "ACT-POSE-0015",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:a8daf0447ab19176072ce78a364bdb891f5c8bdd5f699ca4768841e1f4421d86",
+  "origin_reference": "ACT-POSE-0015@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0015"
+  ],
+  "title": {
+    "en-US": "Front-facing pose with hands at hip sides and head turned aside",
+    "zh-CN": "正面双手贴髋侧、转头侧望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

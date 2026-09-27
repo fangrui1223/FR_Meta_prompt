@@ -1,0 +1,62 @@
+{
+    "schema_version":  2,
+    "case_id":  "CASE-ECOM-TROUSERSWAP-002",
+    "version":  "1.0.0",
+    "status":  "released",
+    "title":  "Reference case for MP-ECOM-TROUSERSWAP-001",
+    "created_at":  "2026-09-22",
+    "prompt_family":  "MP-ECOM-TROUSERSWAP-001",
+    "domain":  "ecom",
+    "subject":  "trouserswap",
+    "reference_signature_version":  2,
+    "reference_signature":  "a58048b848ce751fd36f5c528c3e512fc3f77052ee838de097b92e41ce9930e8",
+    "required_reference_roles":  [
+                                     "other"
+                                 ],
+    "reference_roles":  {
+                            "other":  [
+                                          {
+                                              "sequence":  1,
+                                              "path":  "references/other/0001-01LS4105___.jpg",
+                                              "file_name":  "0001-01LS4105___.jpg",
+                                              "width":  4000,
+                                              "height":  4000,
+                                              "bytes":  11333624,
+                                              "sha256":  "e91894aa4cdb3ba6e140dc22839d26d62b9ed661b1f731ecd0f5cae86854203a"
+                                          },
+                                          {
+                                              "sequence":  2,
+                                              "path":  "references/other/0002-1_1___2.jpg",
+                                              "file_name":  "0002-1_1___2.jpg",
+                                              "width":  1440,
+                                              "height":  1440,
+                                              "bytes":  412690,
+                                              "sha256":  "cbb71c49b63e0eb7d3aab3048634dbd7227244db9d78a8cc4b857bc328d0dfe2"
+                                          },
+                                          {
+                                              "sequence":  3,
+                                              "path":  "references/other/0003-____61___1_.jpg",
+                                              "file_name":  "0003-____61___1_.jpg",
+                                              "width":  1792,
+                                              "height":  2400,
+                                              "bytes":  2011738,
+                                              "sha256":  "849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0"
+                                          }
+                                      ]
+                        },
+    "reference_board":  "reference-board.jpg",
+    "source_references":  "D:\\FR_AI\\FR_Meta_prompt\\inbox\\yuancipu-20260922-18d790a4344bebd8\\references",
+    "notes":  "Imported from a unified inbox package; original source files were copied and not deleted.",
+    "content_hashes":  {
+                           "references/other/0001-01LS4105___.jpg":  "sha256:e91894aa4cdb3ba6e140dc22839d26d62b9ed661b1f731ecd0f5cae86854203a",
+                           "references/other/0002-1_1___2.jpg":  "sha256:cbb71c49b63e0eb7d3aab3048634dbd7227244db9d78a8cc4b857bc328d0dfe2",
+                           "references/other/0003-____61___1_.jpg":  "sha256:849839b00a98a01f4159349b39226b113cf9163909ccc4e7eb1a38e52220eef0"
+                       },
+    "reference_role_definitions":  {
+                                       "other":  {
+                                                     "display_name":  "其他参考",
+                                                     "description":  "",
+                                                     "required":  true
+                                                 }
+                                   }
+}

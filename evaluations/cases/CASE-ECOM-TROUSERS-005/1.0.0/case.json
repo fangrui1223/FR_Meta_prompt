@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "case_id": "CASE-ECOM-TROUSERS-005",
+  "version": "1.0.0",
+  "status": "released",
+  "title": "Reference case for MP-ECOM-TROUSERS-001",
+  "created_at": "2026-08-25",
+  "prompt_family": "MP-ECOM-TROUSERS-001",
+  "domain": "ecom",
+  "subject": "trousers",
+  "reference_signature": "fc9df20b83e84bdcb7b19bba30af992d25f154cd1795cd39823121b93c2ad84e",
+  "reference_roles": {
+    "identity": [
+      {
+        "path": "references/identity/01-identity.png",
+        "file_name": "01-identity.png",
+        "width": 2666,
+        "height": 1152,
+        "bytes": 3034892,
+        "sha256": "3544554c267bb78f63c22eab66a1c5024eab74d3d214a7492a4dc3b23c85890e"
+      }
+    ],
+    "product": [
+      {
+        "path": "references/product/02-product.jpg",
+        "file_name": "02-product.jpg",
+        "width": 1365,
+        "height": 1365,
+        "bytes": 984577,
+        "sha256": "122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975"
+      }
+    ],
+    "styling": [
+      {
+        "path": "references/styling/03-styling.png",
+        "file_name": "03-styling.png",
+        "width": 1581,
+        "height": 1348,
+        "bytes": 1452482,
+        "sha256": "908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126"
+      }
+    ],
+    "style": [
+      {
+        "path": "references/style/04-style.jpg",
+        "file_name": "04-style.jpg",
+        "width": 1280,
+        "height": 1920,
+        "bytes": 406778,
+        "sha256": "3dfe79c2005322a49d6ec6f44133235118d2503893e7df250703432b25e578bc"
+      }
+    ]
+  },
+  "reference_board": "reference-board.jpg",
+  "source_references": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\test-en-v1.0.0-010\\references",
+  "notes": "Imported from a unified inbox package; original source files were copied and not deleted.",
+  "content_hashes": {
+    "references/identity/01-identity.png": "sha256:3544554c267bb78f63c22eab66a1c5024eab74d3d214a7492a4dc3b23c85890e",
+    "references/product/02-product.jpg": "sha256:122fcea4dab175bd71339ab7e191a6f949152f540251a1f531a57a02a506f975",
+    "references/styling/03-styling.png": "sha256:908aee803ea21fc5b6eaf1c8c0867e4ae2beae4a3fe5f6bc98709544bafa1126",
+    "references/style/04-style.jpg": "sha256:3dfe79c2005322a49d6ec6f44133235118d2503893e7df250703432b25e578bc"
+  }
+}

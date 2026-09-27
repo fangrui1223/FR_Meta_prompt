@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The reference does not show the complete legs and feet. Based on the overall relationship between the raised left arm and the released right side and the user-confirmed natural weight-settling goal, fix the right leg as the main lower-body support and release the left leg gently in place with both feet grounded. This is a coherent card-creation inference, not an observed leg position. Preserve the original arm tasks, head, expression and required supports; do not target pronounced weight asymmetry or a stronger shoulder-hip curve.",
+    "zh-CN": "原图未展示完整腿脚。结合左臂上举与右侧垂落的整体趋势及用户确认的自然承重目标，选定右腿为主要下身支撑、左腿原位轻微放松、双脚落地。这是制卡时固定的合理推演，不能确认为照片可见腿位。保留原有双臂、头部、表情及必要支撑；不以明显承重差或肩胯曲线为目标。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "The right leg provides the main support with a long, unlocked knee. Reduce effort through the left leg, letting its knee soften just slightly while its entire sole stays grounded. Rest the left hand lightly on the crown, soften the right shoulder, wrist and fingers, and keep the neck easy.",
+      "zh-CN": "右腿提供主要支撑，膝部舒展但不锁死；左腿减少用力，膝部仅自然松开，脚仍全掌落地。左手轻搭发顶，右肩、腕和手指松垂，头颈轻松。"
+    },
+    "expression": {
+      "en-US": "The expression is quiet and relaxed, with naturally relaxed lips and no evident smile.",
+      "zh-CN": "表情安静松弛，嘴唇自然放松，未见明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls mainly over the subject's right shoulder and chest (image left), with a few strands extending loosely outward and no evident directional blowing. The left hand contacts the hair toward the rear of the crown.",
+      "zh-CN": "头发主要沿人物右侧（画面左侧）肩胸垂落，少量发丝松散外逸，未见明显定向飘动；左手接触发顶偏后处的头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head is slightly lowered relative to the torso and tilts gently toward the subject's right (image left, the lowered-arm side), with the face generally forward. Both eyes are softly closed, without camera eye contact; a specific gaze target cannot be determined.",
+      "zh-CN": "头部相对躯干微低，并向人物右侧（画面左侧、垂臂侧）轻倾，面部大体朝前。双眼轻闭，不与镜头对视；具体视线目标不可判定。"
+    },
+    "limbs_contacts": {
+      "en-US": "Raise the anatomical left upper arm outward and upward with the elbow bent; rest the left palm lightly behind the crown and spread relaxed fingers through the hair. Drop the right arm with an unlocked elbow and soft wrist, fingers gently curled beside the outer right thigh. Neither hand braces the waist or grips clothing.",
+      "zh-CN": "人物左上臂向外上方抬起、肘部弯曲，左手掌轻搭发顶偏后，手指松开顺着发丝。右上臂自然下垂，右肘不锁死，右腕放松，手指微屈垂在右大腿外侧；双手均不扶腰或抓衣。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right support leg, with its knee extended but unlocked. Release the left leg gently in place. Keep both entire soles, including the heels, naturally grounded beneath the body with a small natural gap and similar front-back placement. Do not lift, cross or deliberately extend the left foot outward, or add a pronounced knee bend.",
+      "zh-CN": "重量自然落在右侧承重腿上，右膝舒展但不锁死；左腿留在原位轻微放松。双脚全掌自然落地，包括脚跟，位于身体下方、自然小间距、前后近齐。左脚不抬起、不交叉、不刻意向外伸，也不主动制造明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair may cover part of the right neckline and shoulder. The left shoulder, underarm and side of the garment may lift with the arm, while the right waist and hem develop asymmetric folds. Allow these local responses and occlusion while preserving garment design and base ease; do not lower the arm or level the body to flatten clothing.",
+      "zh-CN": "右侧垂发会遮住局部领肩；左肩、腋下和同侧衣身可随举臂提起，右侧腰身与下摆随偏重心形成不对称褶皱。允许这些真实变化和局部遮挡，保持商品设计及基础松量，不为拉平衣服放下手臂或扶正肩胯。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Sufficient clearance above the head and outside the left elbow is required for the raised-arm pose, and the left hand must be able to reach toward the rear of the crown. No additional leaning support, pockets, handheld prop, or walking space is required.",
+      "zh-CN": "头顶及左肘外侧需有足够空间容纳抬臂动作，左手须能触及发顶偏后处。无额外倚靠支撑、口袋、手持道具或行走空间要求。"
+    },
+    "pose_summary": {
+      "en-US": "Stand facing forward with weight settling naturally through the anatomical right leg, the left leg gently released in place, and both soles fully grounded. Arc the left arm behind the crown and let the right arm hang. Let the ribcage extend gently with the arm; lower and gently tilt the head toward the hanging arm, eyes closed in a quiet pause.",
+      "zh-CN": "正面站立，重量自然落在人物右腿，左腿在原位轻微放松，双脚全掌落地。左臂弧形举至发顶后侧，右臂垂落；胸廓随抬臂轻舒展，头微低向垂臂侧轻倾，闭眼安静停留。"
+    },
+    "torso_balance": {
+      "en-US": "Let the pelvis settle naturally over the right support leg, allowing the weight to settle steadily without a deliberate hip jut. Let the ribcage extend gently up-left with the raised arm, the left shoulder rising while the right settles; do not add a stronger upper-body curve.",
+      "zh-CN": "骨盆自然落在右侧承重腿上方，让重量稳定落下，不刻意顶胯。胸廓随左臂轻向左上方舒展，左肩随举臂上提、右肩自然下沉；上身柔和弧线不再额外放大。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0003",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:15b87b8e8fab1d709451e19bdde74ca60e1a48fbab7572a3783fcc8125068db2",
+  "origin_reference": "ACT-POSE-0003@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 4,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0003"
+  ],
+  "title": {
+    "en-US": "Left hand on crown, head lowered and eyes closed",
+    "zh-CN": "左手触发顶、低头闭眼"
+  },
+  "unknowns": [],
+  "update_summary": "用户确认采用B的自然承重逻辑：重量自然落向主要支撑侧，另一腿原位轻微放松，双脚落地；保留原图上身状态。正式措辞尚未单独生图复验。"
+}

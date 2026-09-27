@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The lips are gently closed with the corners slightly raised in a soft, natural smile; the face is relaxed.",
+        "zh-CN": "嘴唇轻合，嘴角略微上扬，呈轻柔自然的浅笑，面部放松。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls naturally along the sides of the neck and the shoulders, with a few loose strands crossing the lower face and front of the neck and lifting lightly toward image right.",
+        "zh-CN": "发丝在颈侧及肩部自然垂落，少量散发横过下脸和颈前，并向画面右侧轻扬。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the torso toward the subject's left, or image right, with the chin slightly lowered. The gaze is directed off-camera toward image right and slightly downward, away from the lens.",
+        "zh-CN": "头相对躯干转向人物左侧，即画面右侧，下巴微收；视线看向画面右侧略低的画外方向，不看镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm is on image left with the elbow bent. The right forearm runs diagonally upward from the lower left toward the torso midline, placing the right hand before the garment at the junction of the lower chest and upper abdomen, with gently curved fingers. Whether the fingertips touch or pinch the fabric cannot be confirmed. The subject's left arm hangs low along image right; the left hand is outside the frame, so its contacts are unknown.",
+        "zh-CN": "人物右臂位于画面左侧并屈肘，右前臂由左下方斜向躯干中线，右手停在胸部下方至上腹交界的衣身前，手指自然微曲。指尖是否贴触或捏住衣料无法确认。人物左臂沿画面右侧低位下垂，左手在画外，接触情况未知。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "The right hand and diagonally positioned right forearm partially obscure the lower chest and upper abdomen, while loose hair may cross the neckline edge. If key graphics, the front opening or other product details occupy these areas and cannot be shown clearly from the selected camera view, choose another card.",
+        "zh-CN": "右手和斜跨衣身的右前臂局部遮挡胸部下方至上腹区域，散发可能掠过领口边缘。若当前商品的关键图案、门襟或其他细节位于这些区域，且所选机位无法清楚展示，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "Space in front of the torso is needed for the bent right elbow, diagonally raised right forearm and held right hand. The visible half-body action requires no leaning support, functional pockets or handheld prop, and includes no walking or stepping requirement.",
+        "zh-CN": "躯干前方需留出右肘屈曲、右前臂斜向抬起及右手停留的空间。可见半身动作不需要倚靠支撑面、真实口袋或手持道具，也不包含行走或跨步要求。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is almost frontal with a slight turn. The shoulder on image right is slightly higher than the one on image left, and the waist is displaced slightly toward image right relative to the midpoint of the shoulders. The visible upper body holds a relaxed, paused pose; lower-body weight distribution cannot be confirmed.",
+        "zh-CN": "躯干近正面轻转，画面右侧肩略高于左侧，腰部相对肩部中点略向画面右侧偏移。可见上身呈放松停驻姿态，下肢承重无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The native half-body frame extends from the complete head to the upper portion of the bottom garment below the hips. The torso, both upper arms, right elbow, right forearm and right hand are visible; the left forearm extends to the lower frame edge, with the left hand out of view. Leg positioning cannot be determined, and the knees and feet are not shown.",
+        "zh-CN": "原生半身画面，从完整头部延伸至髋部下方的下装上部。躯干、双上臂、右肘、右前臂及右手可见；左前臂延伸至画面下边界，左手未入镜。腿部姿态不可辨，膝部和双脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0028",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:91938a92af009af09d01f9afee46e585633351c269e07f2f9449ebfc6f51dfdb",
+    "origin_reference": "ACT-POSE-0028@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0028"
+    ],
+    "title": {
+      "en-US": "Right hand before the lower chest and upper abdomen, sideward gaze and subtle smile",
+      "zh-CN": "右手停于胸腹前，侧望浅笑"
+    },
+    "unknowns": [
+      "腿部姿态、脚步及下肢承重不可确认；保持原生半身范围，不补造腿脚。",
+      "人物左手未入镜，其手指形态及接触情况未知。",
+      "右手指尖是否贴触或捏住衣料无法从原图确认。"
+    ],
+    "update_summary": "完成格式2结构化迁移。依据原图将旧文的锁骨附近手位更正为人物右手停于胸部下方至上腹交界，并明确左手未入镜；保留躯干、手臂、侧向视线、浅笑及轻扬发丝的同一动作组合。移除泛化场景偏好、静态发型、发带搭配要求及绝对无遮挡表述。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:2bae5bd3261f9f8312473bff85a04c44c19cefa68bb96df1c68e097b386789e2",
+  "target_revision": 2
+}

@@ -1,0 +1,80 @@
+{
+  "previous": {
+    "creation_input": "这是行走摆拍，保留原图的低位持包、侧向转头和扬发关系。看不到的腿脚与承重关系继续保持未知。",
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and focused, with no evident smile and the lips slightly parted.",
+        "zh-CN": "表情冷静、专注，无明显笑容，嘴唇轻微分开。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair lifts noticeably outward toward both sides of the image, away from the head and neck outline, while some strands fall along the outer shoulder edges. The main facial area is not substantially obscured. A single wind direction and the respective contributions of body movement and wind to the lifted hair cannot be confirmed.",
+        "zh-CN": "发束明显向画面左右两侧横向扬开，离开头颈轮廓，部分发丝沿肩外缘垂落；脸部主体未被明显遮挡。唯一风向及身体运动与风对扬发的各自贡献无法确认。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns relative to the thorax toward the subject's right, which is image left. The eyes look off-frame to image left, away from the camera. There is no pronounced upward or downward pitch or sideways tilt; the exact head-turn angle is unknown.",
+        "zh-CN": "头部相对胸廓转向人物右侧，即画面左侧；眼睛看向画面左侧画外，不看镜头。未见明显的大幅俯仰或侧倾，具体转头角度未知。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm is on image left, hanging low beside the body, with the right hand gripping the bag straps low beside the outer thigh. The left arm is on image right, extending outward and diagonally downward with the elbow nearly straight and the relaxed hand partly outside the frame. Neither hand touches the hair, enters a pocket, rests on the waist or hip, or contacts an external support. The visible portions of the thighs overlap, but which anatomical leg is in front cannot be confirmed. The left arm's forward or backward swing trajectory is unknown.",
+        "zh-CN": "人物右臂位于画面左侧，沿身体外侧低垂，右手在大腿外侧低位握住包的提带。左臂位于画面右侧，向身体外侧斜下方舒展，肘部近伸直，左手放松且局部出画。两手均未触碰头发、插袋、扶腰胯或接触外部支撑物。可见大腿局部交叠，无法确认左右腿的前后对应关系；左臂的前后摆动轨迹未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Lifted or falling strands may obscure the shoulder line and outer collar edges. The low gripping hand, straps and bag body may enter the side-hem area as the action or viewpoint changes. The extended left arm lies mainly outside the torso in the reference, but other viewpoints may create overlap. Assess these risks against the current product and viewpoint. If important construction details are obscured and this cannot be avoided while preserving the complete action and fixed outfit, select another card rather than removing the grip relationship or replacing the bag.",
+        "zh-CN": "扬起或回落的发丝可能遮住肩线及领口外缘；低位持握的手、提带和包身在动作或机位变化时可能进入侧下摆区域。外展左臂在原图中主要位于躯干外侧，但其他机位可能产生重叠。应结合当前商品与机位检查；若重要结构被遮挡且无法在保留整套动作及固定搭配的前提下避免，应换卡，不删除持握关系或替换包袋。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "The walking pose requires stable, traversable ground and a continuous unobstructed path, with room for body movement, the outward-extending left arm and the low-hanging bag. The bag in the fixed outfit must have straps or another grip point that the subject can hold low in the right hand; its body may remain outside the frame. The action does not depend on pockets or a leaning support. Select another card if the outfit has no bag that satisfies the grip requirement.",
+        "zh-CN": "行走摆拍需要稳定可通行的地面和连续无障碍的移动路径，并为身体活动、左臂外展及包袋低位悬垂留出空间。固定搭配中的包必须具有可由人物右手低位握持的提带或提握部位，包身可在画外。此动作不依赖口袋或倚靠支撑物；若搭配中没有满足持握条件的包，应换卡。"
+      },
+      "torso_balance": {
+        "en-US": "In this walking pose, the torso is nearly upright in a front three-quarter orientation, with a slight rotational offset between the shoulders and hips. The visible portions of the thighs overlap diagonally. The weight-bearing leg, foot placement, specific phase of the step and whether a turn accompanies the walking pose cannot be confirmed.",
+        "zh-CN": "行走摆拍时躯干近直立，呈前侧三分之四朝向，肩胯略有错转。可见大腿局部斜向交叠；承重腿、脚位、具体迈步阶段及是否伴随转身无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The head, torso, both arms, most of both hands and portions of the thighs are visible, with the lower edge cutting through the thighs. The knees, lower legs and feet are not shown. Part of the subject's left hand is cropped by the right edge. The straps gripped in the right hand are visible; the bag body is outside the frame.",
+        "zh-CN": "头部、躯干、双臂、双手大部及部分大腿可见，下边界截于大腿；膝、小腿和脚未显示。人物左手局部被画面右缘裁切。右手持握的提带可见，包身在画外。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": true,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0004",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:95cb650ba3c0142da03f278e5fcc9154d176c71930185898f7b9bd9d14852425",
+    "origin_reference": "ACT-POSE-0004@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 4,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0004"
+    ],
+    "title": {
+      "en-US": "Walking pose with low bag carry, sideways head turn and lifted hair",
+      "zh-CN": "行走摆拍、低位持包与侧向转头扬发"
+    },
+    "unknowns": [
+      "具体迈步阶段、实际行进方向以及是否伴随转身无法由单帧确认。",
+      "膝、小腿、脚及着地点未显示，承重腿、脚位和完整步态未知；可见大腿的解剖左右与前后对应关系未确认。",
+      "人物左手局部出画，未显示的指尖位置未知；包身在画外，其与腿部的接触关系未知。",
+      "左臂的前后摆动轨迹、唯一风向，以及身体运动与风对扬发的各自贡献无法由单帧确认。"
+    ],
+    "update_summary": "依据创建说明明确的行走摆拍意图，保留 locomotion=true，同步名称、躯干描述及必需移动空间，修正未知项和原更新摘要中声称 locomotion 未知的矛盾，将 readiness 整理为 ready。原图支持人物右手低位持包、左臂斜下外展、向人物右侧转头及双侧扬发的组合；未将行走意图扩展为不可见脚位、承重或具体迈步阶段的证据。保留原生大腿处裁切及局部未知，中英事实逐字段同步，未验证生图效果。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:e53f294c2bc7584ac63f7091480c506702ccddc369321ae4cf56944552237607",
+  "target_revision": 5
+}

@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The lips are slightly parted, the mouth corners are relaxed, and the expression is calm without a visible smile.",
+        "zh-CN": "嘴唇微启，嘴角放松，无明显笑意，表情平静。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls near both shoulders. On the subject's right (image left), the ends spread loosely outward, with some strands lying over the right shoulder and the edge of the upper chest. Neither hand touches the hair; actual motion and wind direction are unknown.",
+        "zh-CN": "发束垂落于两侧肩部附近；人物右侧（画面左侧）的发梢向外松散展开，部分发束覆在右肩及上胸边缘。双手均未触碰头发，实际飘动与风向未知。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns slightly toward the subject's left (image right) relative to the torso, with the chin gently raised and the head tilted toward the subject's right shoulder (image left). The gaze is directed toward a high point outside the upper-right area of the frame.",
+        "zh-CN": "头相对躯干略向人物左侧（画面右侧）转，轻抬下巴，同时向人物右肩（画面左侧）侧倾；视线看向画面右上方的画外高处。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right hand (image left) grips the bag handles low beside the outer right thigh, with the right arm hanging nearly straight. The left arm (image right) hangs naturally, with the fingers pointing down beside the outer left thigh; fingertip contact with the clothing is unclear. The visible left leg draws inward with a slight bend at the knee and lies in front of the right leg, creating a partial overlap. The right leg is partly obscured, and neither foot placement is visible.",
+        "zh-CN": "人物右手（画面左侧）在右大腿外侧低位握住包提带，右臂近乎伸直下垂；左臂（画面右侧）自然下垂，左手指朝下停于左大腿外侧，指尖是否接触衣料不明确。可见左腿向内收拢、膝部略屈并位于右腿前方，两腿局部交叠；右腿局部受遮挡，双脚落点不可见。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair on the subject's right may obscure the right shoulder, the neckline area and the edge of the upper chest. The lowered arms, bag handles held in the right hand and bag body may obscure garment sides or a longer hem. Assess this against the actual garment length and camera view; select another card if key product details cannot be shown while preserving the complete pose.",
+        "zh-CN": "人物右侧发束可能遮挡右肩、领口附近及上胸边缘；下垂的双臂、右手持握的包提带和包体可能遮挡商品侧缘或较长下摆。需结合实际商品衣长与机位判断；若保持整套动作时无法呈现关键商品细节，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "A stable vertical surface is required for the light backward lean. The subject's right hand requires actual bag handles that can be gripped with one hand, with enough space beside the outer right thigh for the bag to hang naturally; part of the bag may extend out of frame. Select another card if the support is unavailable or the bag in the fixed outfit cannot accommodate this grip.",
+        "zh-CN": "背侧需要可稳定轻倚的竖直支撑面。人物右手需要真实存在且可单手握持的包提带，并在右大腿外侧留出包自然下垂的空间；包可部分出画。若缺少支撑面，或固定穿搭中的包无法满足该持握条件，应换卡。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces mostly forward with a slight oblique turn and remains nearly upright while leaning lightly backward against a support. The shoulders are relaxed, with the subject's left shoulder (image right) slightly higher, and the hips sit approximately beneath the torso. The actual weight distribution between the legs is unknown.",
+        "zh-CN": "躯干近正面略斜，接近竖直并轻向后倚靠支撑面。双肩放松，人物左肩（画面右侧）略高，髋部大致位于躯干下方；实际左右腿承重分配未知。"
+      },
+      "visible_extent": {
+        "en-US": "The crown, torso, both arms and both hands are visible, along with portions of the thighs, knees and upper calves. The lower frame cuts below the knees, leaving both feet unseen. The subject's right leg is partly obscured by the bag and the foreground leg, and the lower part of the bag extends out of frame.",
+        "zh-CN": "头顶、躯干、双臂和双手可见，下方显示部分大腿、膝部及上段小腿。画面下缘在膝下裁断，双脚不可见；人物右腿局部被包及前侧腿遮挡，包的下部出画。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": true,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0022",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:402cd8bf4170bd44c134de4dc9b46b354a93a850545bf5eff7a5313cbfad34cc",
+    "origin_reference": "ACT-POSE-0022@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0022"
+    ],
+    "title": {
+      "en-US": "Light backward lean with crossed legs, a low one-hand bag hold, and a tilted upward gaze",
+      "zh-CN": "轻倚支撑面交叠腿，单手低位持包并侧倾仰望"
+    },
+    "unknowns": [
+      "双脚及完整小腿未入画，无法确认脚底接触、脚步位置或左右腿实际承重分配。",
+      "背侧具体接触点不可见，无法确认是否由单侧肩胛接触或承压。",
+      "左手指尖与衣料是否接触无法明确确认。",
+      "静帧无法确认发丝是否正在飘动，也无法判定风向或风力。"
+    ],
+    "update_summary": "已完成格式2双语结构化迁移。依据原图明确右手低位持包、左臂下垂、左腿在前交叠，以及头向右肩侧倾、视线朝画面右上方的组合；景别归为knee_up，并明确膝下裁切范围。保留倚靠支撑与持包条件，移除泛化场景偏好、静态发型和包款要求；旧文中的单侧承重、单侧肩胛接触及风向未作为已确认事实。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:8a5a2887b87c4ca061cbb7cc3490e2fe9a0bcbf4f13a8ca1d5d7f9ddda488606",
+  "target_revision": 2
+}

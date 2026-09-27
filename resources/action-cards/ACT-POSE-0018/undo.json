@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "creation_input": "左髋侧袋口及多数手指被衣物遮挡左手手指进入真实下装口袋；",
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and restrained, with naturally closed lips and no pronounced smile.",
+        "zh-CN": "表情平静、克制，嘴唇自然闭合，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls naturally without noticeable wind-driven movement. On the subject's right, it falls in front of the shoulder and covers part of the upper chest; on the left, it falls beside the face and neck toward the back of the shoulder. Neither hand touches the hair.",
+        "zh-CN": "发丝自然下垂，无明显风吹飘动；人物右侧发丝落在肩前并覆盖部分上胸，左侧发丝沿脸侧、颈侧落向肩部后方。双手未触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal and broadly aligned with the torso, without pronounced upward or downward pitch or sideways tilt. The gaze is directed toward the camera.",
+        "zh-CN": "头部近正面，与躯干大致同向，无明显俯仰或侧倾；视线朝向镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's left elbow is bent, with the left hand at the left hip and the thumb visible in front of the clothing. The other fingers are partly obscured by clothing, so insertion into a bottom-garment pocket cannot be confirmed. The right arm hangs naturally along the right side, with only part of the right hand visible. The bag strap rests on the right shoulder, and the bag sits close to the right waist and hip. The relationship between the legs is not visible.",
+        "zh-CN": "人物左肘屈曲，左手位于左髋侧，拇指露在衣物前方，其余手指区域部分被衣物遮挡，无法确认是否进入下装口袋。右臂沿身体右侧自然下垂，右手仅局部可见。包带搭在右肩，包身贴近右侧腰髋；双腿关系不可见。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair may obscure the subject's right neckline, shoulder line, and upper chest. The right shoulder strap and bag may obscure the right shoulder, side of the top, and hem. The left hand and bent forearm may obscure the hem near the left waist and hip, as well as the cuff. Use another card if these occlusions make key details of the current product unreadable in the intended view.",
+        "zh-CN": "发丝可能遮住人物右侧领口、肩线及上胸；右肩包带和包身可能遮住右侧肩部、衣身侧面及衣摆。左手和屈曲前臂可能遮住左侧腰髋附近的衣摆与袖口。若这些遮挡使当前商品在目标机位的关键细节无法辨认，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The right shoulder must support a bag already present in the outfit, with the bag able to rest close to the right waist and hip. The action does not depend on an external leaning surface and includes no walking or additional movement-space requirement. Whether the left hand requires a real bottom-garment pocket remains unconfirmed; if it is a pocket-insertion action, an accessible pocket at the left hip is required.",
+        "zh-CN": "右肩需承托搭配中已有的包，包身能够贴近右侧腰髋。动作不依赖外部倚靠面，也不包含行走或额外移动空间要求。左手是否需要真实下装口袋尚待确认；若为插袋动作，必须有位于左髋侧且可实际插入的口袋。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal and essentially upright, with relaxed shoulders and a slight lateral offset between the upper body and the clothed hip outline. Weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "躯干近正面、基本直立，双肩放松，上身与髋部衣物轮廓有轻微横向错位。无法确认腿部承重分配。"
+      },
+      "visible_extent": {
+        "en-US": "The frame extends from the head to the hips and clothing over the upper thighs, with the top of the hat crown slightly cropped. The face, shoulders, torso, and both arms are visible. Only a small part of the subject's right hand appears at the lower edge, where an advertisement obscures part of the image. The knees, lower legs, and feet are not visible.",
+        "zh-CN": "画面从头部延伸至髋部及大腿上段衣物，帽冠顶部略被裁切。头面、双肩、躯干和双臂可见；人物右手在下沿仅局部显露，底部广告遮挡部分画面。膝盖、小腿和双脚不可见。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": null,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0018",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:6c34255c28aba2743f48b2e21ceebf942be18a03305316acb270f8f1d1540c43",
+    "origin_reference": "ACT-POSE-0018@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0018"
+    ],
+    "title": {
+      "en-US": "Front-facing shoulder bag carry with one hand at the hip",
+      "zh-CN": "正面肩背包、单手置于髋侧"
+    },
+    "unknowns": [
+      "左髋侧袋口及多数手指被衣物遮挡，无法确认左手是否进入真实下装口袋；需要能显示袋口与手指进入关系的证据。",
+      "膝盖及以下未显示，腿部关系、承重分配和脚位未知；不得补造这些部位。",
+      "右手在画面下沿仅局部显露，完整指形未知。"
+    ],
+    "update_summary": "完成格式2结构化，删除泛化场景、静态发型、道具款式与头饰替换要求。依据原图将旧七分／膝上景别纠正为半身，明确人物左手置于左髋侧、右肩背包及朝镜头视线。保留身体、手臂、头部、表情与发丝组合；左手插袋关系证据不足，口袋标记保持未知。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:94e5c60f68395bde092eb1658b7e7c2edaa5c6a7388791d109ff061546e76991",
+  "target_revision": 3
+}

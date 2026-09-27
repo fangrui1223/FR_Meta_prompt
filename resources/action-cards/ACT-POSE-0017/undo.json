@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The face is relaxed and the lips are at rest, without a distinct smile, giving a calm, slightly detached expression.",
+        "zh-CN": "面部放松，唇部自然，无明显笑容，整体表情平静、略显疏离。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls naturally along the sides of the head and neck, with some strands resting near the shoulders and a few ends spreading slightly outward. No pronounced lifting is visible; actual wind-driven movement and its direction cannot be confirmed.",
+        "zh-CN": "发丝沿头侧和颈侧自然垂落，部分搭在肩部附近，少量发梢轻微向外散开；未见明显大幅飘起，实际风动及其方向无法确认。"
+      },
+      "head_gaze": {
+        "en-US": "The neck is extended naturally, with the head turned relative to the torso toward the subject's left (image right) and the chin slightly raised. The gaze is directed off-frame on the same side, away from the camera.",
+        "zh-CN": "头颈舒展，头部相对躯干向人物左侧（画面右侧）转动，下巴略抬；视线朝同侧画外，不直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "Both arms hang naturally beside the body with slightly bent elbows. The subject's right hand (image left) is beside the front outer area of the right thigh, and the left hand (image right) is beside the outer left thigh, with relaxed fingers pointing downward. Neither hand holds an object, enters a pocket, touches the hair or rests on the waist; actual fingertip contact with the fabric cannot be confirmed.",
+        "zh-CN": "双臂沿身体两侧自然低垂，肘部略有弯曲。人物右手（画面左侧）位于同侧大腿前外侧，人物左手（画面右侧）位于同侧大腿外侧；手指放松朝下。双手未持物、插袋、触发或扶腰，手指是否实际接触衣料无法确认。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "The lowered hands and forearms lie close to the hips and outer thighs and may partly obscure the hem or side details of a longer top. Hair near the neck and shoulders may cover parts of the neckline or shoulders. Assess these risks against the actual product and camera view; choose another card if key details cannot be shown clearly while preserving this action.",
+        "zh-CN": "低位双手和前臂靠近髋部及大腿外侧，可能局部遮挡较长上衣的下摆或侧边细节；颈肩附近的垂发可能遮挡局部领口或肩部。须结合实际商品和机位判断，若关键细节无法在保持本动作关系时清楚展示，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "There must be enough room beside the body for both arms to hang naturally and both hands to remain low. The action requires no displacement and does not depend on an additional leaning support, pockets or a handheld prop.",
+        "zh-CN": "身体两侧须有足够空间让双臂自然下垂、双手低放；动作不要求位移，也不依赖额外倚靠支撑、口袋或手持道具。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal, turned slightly toward the subject's left (image right), and held mostly upright with relaxed shoulders and no visible pronounced bending or leaning against a support. Leg weight distribution is unknown.",
+        "zh-CN": "躯干接近正面，略向人物左侧（画面右侧）侧转，身体基本直立，双肩放松，未见明显弯腰或倚靠。腿部承重关系未知。"
+      },
+      "visible_extent": {
+        "en-US": "The head, neck, shoulders, torso, hips, both arms and both hands are visible, with the lower frame cutting through the garment covering the thighs. The dress obscures the leg relationship; the knees, lower legs and feet are not shown.",
+        "zh-CN": "头部、颈肩、躯干、髋部、双臂和双手可见，下缘裁切在覆盖大腿的衣物处。腿部关系受裙装遮挡，膝部、小腿与脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0017",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:c35ce29a24060169c4ee84414a41a461ec062d7f162351f143a9520a6bc37e85",
+    "origin_reference": "ACT-POSE-0017@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0017"
+    ],
+    "title": {
+      "en-US": "Arms lowered at sides, head turned with chin slightly raised, looking off-frame",
+      "zh-CN": "双臂低垂，侧转微抬头望向画外"
+    },
+    "unknowns": [
+      "腿部被裙装遮挡，膝部及以下未显示，腿部站位与承重侧无法确认。 / The dress obscures the legs, and the knees and everything below are outside the frame; leg placement and the weight-bearing side cannot be confirmed.",
+      "双手贴近衣物，但手指是否实际接触衣料无法确认。 / Both hands are close to the garment, but actual fingertip contact with the fabric cannot be confirmed.",
+      "确切头部转动角度、画外注视目标及发梢是否受风无法确认。 / The exact head-turn angle, off-frame gaze target and whether wind is moving the hair ends cannot be confirmed."
+    ],
+    "update_summary": "已完成格式2结构化整理并同步双语；依据原图将模糊景别明确为膝上裁切，明确人物左右与可见手位。删除泛化场景、静态发型及帽款要求；将发梢风动和手部接触保留为未知。 / Completed format-2 structuring with aligned bilingual fields. The image resolves the ambiguous framing to a knee-up crop and establishes anatomical sides and visible hand positions. Removed generic setting, static hairstyle and hat-style requirements; wind-driven hair movement and hand contact remain unconfirmed."
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:db5be0eedd6a9ae29dff6389a120933ca4214f276586be725aac77591199a5e5",
+  "target_revision": 2
+}

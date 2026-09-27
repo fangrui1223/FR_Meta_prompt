@@ -1,0 +1,280 @@
+{
+    "$schema":  "../../schemas/yuancipu/management-annotations.schema.json",
+    "schema_version":  1,
+    "prompt_id":  "MP-ECOM-TROUSERS-001",
+    "updated_at":  "2026-09-15T10:15:52.9312254+08:00",
+    "family":  {
+                   "display_name":  "女装裤子-四图参考（搭配与场景）-九图",
+                   "notes":  "",
+                   "recommended_version":  "1.0.0",
+                   "cover":  {
+                                 "mode":  "auto",
+                                 "run_id":  null,
+                                 "image_path":  null,
+                                 "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                             },
+                   "tags":  [
+                                "e-commerce",
+                                "fashion",
+                                "trousers",
+                                "identity-consistency",
+                                "product-fidelity",
+                                "nine-shot"
+                            ],
+                   "reference_role_templates":  [
+
+                                                ]
+               },
+    "versions":  {
+                     "1.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "Initial bilingual release",
+                                                             "solved_issues":  [
+                                                                                   "Initial bilingual release"
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "passed"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "10.0.0":  {
+                                    "content_type":  "prompt",
+                                    "display_name":  "",
+                                    "notes":  "",
+                                    "satisfaction_grade":  null,
+                                    "iteration_summary":  {
+                                                              "reason":  "",
+                                                              "solved_issues":  [
+
+                                                                                ],
+                                                              "remaining_issues":  [
+
+                                                                                   ]
+                                                          },
+                                    "representative_run":  null,
+                                    "visibility":  "visible",
+                                    "language_workflow":  {
+                                                              "master_language":  "zh-CN",
+                                                              "secondary_languages":  {
+                                                                                          "en-US":  "synced"
+                                                                                      },
+                                                              "semantic_review":  "pending"
+                                                          },
+                                    "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                },
+                     "2.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "3.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "4.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "5.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "6.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "7.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "8.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               },
+                     "9.0.0":  {
+                                   "content_type":  "prompt",
+                                   "display_name":  "",
+                                   "notes":  "",
+                                   "satisfaction_grade":  null,
+                                   "iteration_summary":  {
+                                                             "reason":  "",
+                                                             "solved_issues":  [
+
+                                                                               ],
+                                                             "remaining_issues":  [
+
+                                                                                  ]
+                                                         },
+                                   "representative_run":  null,
+                                   "visibility":  "visible",
+                                   "language_workflow":  {
+                                                             "master_language":  "zh-CN",
+                                                             "secondary_languages":  {
+                                                                                         "en-US":  "synced"
+                                                                                     },
+                                                             "semantic_review":  "pending"
+                                                         },
+                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                               }
+                 }
+}

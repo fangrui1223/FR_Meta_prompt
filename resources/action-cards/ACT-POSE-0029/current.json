@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The full-body reference shows the right shoe relatively flat, the left leg diagonal and its heel raised. Resolve the ambiguous instant as right-leg support with the left toe hovering near the floor, and infer a slight knee bend beneath the trousers. This loading/contact choice is a single evidence-informed inference.",
+    "zh-CN": "原图展示全身，右脚较平落地、左腿斜伸且脚跟抬高可见；本卡将不明确的瞬时承重确定为右腿承重、左脚尖近地悬停，并补足被裤管遮挡的轻微膝屈。该负重与接地状态是有依据的单一推演。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Maintain a stable support line from the right foot to the pelvis. The left leg is free and easy, without a forced pointed foot or high lift. Drop both shoulders and elbows; rest the hands in the pocket openings without pulling the waistband up. Keep the neck and mouth relaxed.",
+      "zh-CN": "右脚到骨盆构成稳定承重链，左腿是轻松的游离腿，不刻意绷脚或高抬。双肩放松，双肘松垂，双手利用袋口自然停放，不用手向上提裤腰；头颈和嘴角放松。"
+    },
+    "expression": {
+      "en-US": "The lips are gently closed and the face is relaxed, with a calm, restrained expression and no evident smile.",
+      "zh-CN": "双唇轻合，面部放松，表情平静克制，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair is largely settled, with a few strands falling naturally beside and close to the cheeks and a few ends splaying outward behind the head. There is no evident directional blowing, and neither hand touches the hair.",
+      "zh-CN": "发丝整体安定，少量脸侧发丝自然垂落并贴近面颊，脑后少量发梢向外散开；未见明显定向飘动，双手均不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head faces nearly forward with a slight tilt toward the person's right (image left), and the gaze meets the camera. There is no pronounced upward or downward head pitch.",
+      "zh-CN": "头部近正面，略向人物右侧（画面左侧）侧倾，视线直视镜头；未见明显仰头或低头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Place each hand in its corresponding bottom pocket, thumbs naturally near the openings and remaining fingers loosely curled inside. Let the arms descend with slightly bent elbows. The right upper arm may be partly hidden by the torso; preserve unequal perspective instead of flaring both elbows for symmetry.",
+      "zh-CN": "左右手各插入同侧下装口袋，拇指自然留在袋口附近，其余手指松曲在袋内；双臂沿身体两侧自然下垂、肘部轻弯。右上臂可以被躯干局部遮住，保持两侧不同的透视，不为对称展示把双肘同时外撑。"
+    },
+    "lower_body": {
+      "en-US": "Use the right leg as the main support, knee softly extended without hyperextension, entire right sole on the floor. Extend the left leg outward and slightly forward from the hip with a relaxed slight knee bend rather than a stiff kick. Point the left toe downward with the heel raised, stopping just above the floor; the left foot bears no weight at this instant.",
+      "zh-CN": "右腿主要承重，右膝自然伸展但不反张，右脚全掌贴地。左腿自髋部向左侧并略向前斜伸，左膝轻松弯曲而非僵直外踢，左脚脚尖朝下，脚跟抬高，脚尖停在地面上方很近处；这一瞬间左脚不承担重量。"
+    },
+    "occlusion_risks": {
+      "en-US": "Wrists and arms by the pockets may partly cover the side hems, with pocket insertion producing local waist folds and slight hem tilt. Permit real contact and fabric response while preserving design and base fit. Pockets must actually exist; do not add them to accommodate the pose.",
+      "zh-CN": "袋口附近的腕臂可以遮挡上衣两侧局部，插袋可带来腰侧褶皱和下摆轻微倾斜。允许真实的手臂接触与衣料变形，保持商品设计和基础版型；口袋需实际存在，不为了动作新增结构。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "The pose requires firm footing and enough movement space for a small diagonal offset step. The bottoms must have accessible, usable pockets on both sides that genuinely allow hand insertion; switch cards if either required pocket is absent. No leaning support or handheld prop is required.",
+      "zh-CN": "需要稳固的可站立地面及容纳小幅斜向错步的移动空间。下装左右两侧均须有位置可及、允许真实插手的口袋；缺少任一所需口袋时换卡。动作不需要倚靠支撑物或手持道具。"
+    },
+    "pose_summary": {
+      "en-US": "Face nearly forward with both hands in the bottom pockets. Settle weight into the right leg while the left leg extends gently diagonally forward-sideways, its toe pointing down just above the floor. Keep the subtle shoulder-pelvis offset and the easy pause of a step not yet landed.",
+      "zh-CN": "近正面双手插入下装侧袋，身体重量落到右腿，左腿轻轻向侧前方斜伸，左脚脚尖向下停在离地很近的位置；肩胯轻错位，带着一步尚未落下的轻松停顿。"
+    },
+    "torso_balance": {
+      "en-US": "Settle the pelvis and body weight over the anatomical right foot. Keep the ribcage nearly upright without lifting the chest deliberately. The left shoulder sits a little higher and the head tips gently right in counterbalance. Do not level the shoulders/pelvis or shift weight to the midpoint between both legs.",
+      "zh-CN": "骨盆与身体重量偏向人物右侧、落在右脚上方，胸廓保持近直立但不主动提胸。左肩略高、右肩略低，头向右侧轻倾形成反向平衡；不将肩胯扶平，不把重心移回两腿中央。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": true,
+    "requires_pockets": true,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0029",
+  "maintenance_basis": {
+    "content_hash": "sha256:d455eff6ecf8ab06435b18d6e7b35ba7bab882f51e8bb3388caf36781f6d9ab5",
+    "resource_format": 3,
+    "revision": 3,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:625d5a50092c97140f8317bbb63a2d36aa684dc2df9287ea7026d5efc236cd35",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:76fffbadf2704b43f9ecbbb02c23f69450fad7fd5dcc793edfc531d988685e14",
+  "origin_reference": "ACT-POSE-0029@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0029"
+  ],
+  "title": {
+    "en-US": "Diagonal offset step with both hands in pockets",
+    "zh-CN": "双手插袋斜向错步"
+  },
+  "unknowns": [],
+  "update_summary": "按用户确认的独立规范修订3对照原图重做：保留本卡表现状态，固定完整承重与腿脚，区分推演依据；视觉改善待对照验证。"
+}

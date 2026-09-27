@@ -1,0 +1,79 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The face is not visible, so the expression is unknown.",
+        "zh-CN": "面部不可见，表情未知。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair gathers toward the right side of the neck and shoulder, where the right hand touches it, with some ends hanging near the inside of the right upper arm. No obvious wind-driven movement is visible. The distribution of hair in front of the shoulder, the direction of any sweep, and the stage of the hair-adjustment action cannot be confirmed.",
+        "zh-CN": "发丝聚向右侧颈肩，右手接触该处发丝，部分发尾垂在右上臂内侧附近；未见明显风吹飞扬。肩前发量分布、发丝拨动方向及整理所处阶段无法确认。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces away from the camera without a face-revealing look back. The face and eyes are not visible; the head's exact turn direction and angle relative to the torso, pitch, tilt, and gaze target cannot be confirmed.",
+        "zh-CN": "头部背向镜头，不形成露脸回望。面部和眼睛不可见；头部相对躯干的具体偏转方向、角度、俯仰、侧倾及视线目标无法确认。"
+      },
+      "limbs_contacts": {
+        "en-US": "The right elbow is below the shoulder line and extends outward to the subject's right. The right forearm bends upward, and the right hand touches the hair near the right side of the neck and shoulder, with visible fingers naturally separated and slightly curved. Exact finger-pad contact points, thumb assistance, grip force, and whether the right hand bears the hair's weight cannot be confirmed. The left arm hangs naturally, with the left hand beside the outer left thigh; contact with the thigh cannot be confirmed. The visible legs extend downward almost parallel, while precise knee flexion and foot placement are unknown.",
+        "zh-CN": "右肘位于肩线以下并向身体右侧打开，右前臂弯曲向上，右手接触右侧颈肩附近的发丝，可见手指自然分开、微曲。具体指腹接触点、拇指辅助程度、抓握力度及右手是否承担发束重量无法确认。左臂自然下垂，左手位于左大腿外侧旁，是否贴触大腿无法确认。可见双腿近乎平行向下，具体膝部屈伸与脚位未知。"
+      },
+      "native_framing": "seven_eighths",
+      "occlusion_risks": {
+        "en-US": "Hair at the right side of the neck and shoulder, the right hand, and the raised forearm may obscure parts of the right back neckline, right shoulder line, or right sleeve. Assess occlusion against the current product and camera view. If key details remain obscured and cannot be cleared while preserving the complete action, select another card.",
+        "zh-CN": "右侧颈肩发丝、右手及抬起的前臂可能遮挡后领右侧、右肩线或右袖局部。须结合当前商品和机位判断遮挡；若关键细节受遮挡且无法在保持整套动作关系的情况下避开，应换卡。"
+      },
+      "orientation": "back",
+      "physical_requirements": {
+        "en-US": "The pose requires stable footing and room for the right elbow to extend outward and the right forearm to rise. Hair near the right side of the neck and shoulder must be reachable by the right hand. No leaning support, pockets, or handheld prop is required. If no reachable strands are available, select another card instead of removing the hand-to-hair contact.",
+        "zh-CN": "需要可稳定站立的地面及容纳右肘外展、右前臂抬起的空间；右侧颈肩附近须有右手能够触及的发丝。无需倚靠支撑、口袋或手持道具；若没有可触及的发丝，应换卡，不能删除触发丝的接触关系。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly upright and faces almost directly away from the camera, with relaxed shoulders and neck in a standing posture. The feet and ground contact are not visible, so left-right weight distribution is unknown.",
+        "zh-CN": "躯干近直立、近正背向镜头，肩颈自然放松，呈站立姿态。双脚及接地情况不可见，左右承重分配未知。"
+      },
+      "visible_extent": {
+        "en-US": "The complete head, neck, shoulders, torso, both arms and hands, hips, and trouser-covered legs are visible. The lower frame edge cuts through the lower legs; ankles and feet are not shown and must not be completed beyond the native framing.",
+        "zh-CN": "完整头部、颈肩、躯干、双臂双手、髋部及裤装覆盖的双腿可见；画面下缘裁在小腿段，脚踝与双脚未显示，不补全画外部位。"
+      }
+    },
+    "flags": {
+      "hair_touch": true,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0040",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:cb64bfcb30ffbd8da80e4e91cf5ef59da9f9a209692b5e97f08132b864aff239",
+    "origin_reference": "ACT-POSE-0040@1.1.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0040"
+    ],
+    "title": {
+      "en-US": "Back view with the right hand touching hair",
+      "zh-CN": "背向右手触碰发丝"
+    },
+    "unknowns": [
+      "脚踝、双脚及接地情况未显示，具体脚位、膝部屈伸和左右承重分配未知。",
+      "面部与眼睛不可见，表情、具体视线目标及头部相对躯干的准确偏转方向、角度、俯仰和侧倾无法确认。",
+      "右手具体指腹接触点、拇指辅助程度、抓握力度及是否承担发束重量无法确认；左手是否贴触大腿也无法确认。",
+      "静态背面图无法确认肩前发量分布、发丝拨动方向或动作是否处于整理收尾阶段。"
+    ],
+    "update_summary": "清除结构字段中依赖旧卡正文的迁移话语，改为可独立编译的双语动作事实。保留背向、右手接触发丝、左臂下垂的可见组合，维持seven_eighths景别与现有左右判定。旧描述中的收尾时序、肩前发量分布、具体指腹分工及受力缺乏原图确认，改记未知，名称同步去除收尾阶段断言。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:e79e08d6194be243848dd36b04902d2fcff02d9bc7d8261f38842e30d2592801",
+  "target_revision": 3
+}

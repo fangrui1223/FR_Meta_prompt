@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and neutral, without a distinct smile; the lips are relaxed and slightly parted.",
+        "zh-CN": "表情平静中性，无明显笑意；嘴唇放松、轻微分开。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair visibly lifts toward the subject's left (image right) and spreads behind the shoulders; some strands on the subject's right (image left) still fall in front of the shoulder. Both arms remain low without touching the hair.",
+        "zh-CN": "发丝明显向人物左侧（画面右侧）扬起，并向肩后展开；人物右侧（画面左侧）仍有部分发丝垂落至肩前。双臂保持低位，不触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal and approximately aligned with the torso, with both eyes looking directly into the camera. The chin is relaxed, without pronounced upward or downward pitch.",
+        "zh-CN": "头部近正面，与躯干朝向基本一致，双眼直视镜头；下巴姿态自然，未见明显大幅仰俯。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm is on image left and the left arm on image right; both extend downward along the body, without pronounced elbow bends. Neither arm is raised toward the hair or arranged in a two-hand waist or hip pose; the visible arm paths do not form a pocket-insertion action. The palms and fingers are not fully in frame, so exact hand gestures, grips and support contacts are unknown.",
+        "zh-CN": "人物右臂位于画面左侧、左臂位于画面右侧，均沿身体两侧向下延伸，肘部无明显大幅弯曲。双臂未抬向头发，也未形成双手扶腰或扶胯姿势；可见手臂走向不呈插袋动作。双手掌指未完整入镜，具体手势、持握及支撑接触未知。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Moving and falling strands may cross the neckline, shoulders and sides of the face; the lowered arms may obscure details along the sides of the top. Hand-related occlusion at the lower frame edge cannot be fully assessed. Switch cards if essential neckline, shoulder or side details are obscured for the actual product and camera view; do not invent contacts while grip or support requirements remain unconfirmed.",
+        "zh-CN": "飘动及垂落的发丝可能掠过领口、肩部和脸侧；低垂双臂可能遮住上衣侧边局部细节。画面下缘的手部遮挡无法完整评估。实际商品和机位下若关键领口、肩部或侧边细节被遮挡，应换卡；持握或支撑条件未确认前不补造接触关系。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "Sideways airflow and space for the hair to spread toward image right and behind the shoulders are required. The visible half-body action does not require locomotion or pockets. Because the hands are not fully shown, any requirement for a low-held object or hand support remains unconfirmed.",
+        "zh-CN": "需有侧向气流及发丝向画面右侧、肩后展开的空间。可见半身动作不要求位移或使用口袋。双手未完整显示，是否需要低位持握物或手部支撑待确认。"
+      },
+      "torso_balance": {
+        "en-US": "The torso faces the camera approximately frontally. The shoulder line tilts slightly, with the subject's left shoulder (image right) a little higher; the waist shifts slightly toward image left relative to the upper torso. Leg loading and lower-body weight distribution cannot be confirmed.",
+        "zh-CN": "躯干基本正对镜头，肩线轻微倾斜，人物左肩（画面右侧）略高；腰部相对上身略向画面左侧偏移。腿部承重与下肢重心分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "Native half-body framing shows the head, shoulders, torso, waist, hips and uppermost thighs; some hair is cropped at the top. Both arms extend to the lower frame edge, with the palms and fingers not fully shown. The knees, lower legs and feet are not visible.",
+        "zh-CN": "原生半身，显示头部、肩部、躯干、腰胯及大腿上端；顶部少量发丝被裁切。双臂延伸至画面下缘，双手掌指未完整显示；膝部、小腿和双脚不可见。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": null,
+      "requires_support": null,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0020",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:762dac8df17fcc59f2037930d91cf53b90ebc4eb1a0f204ab0e6f16d4169bf74",
+    "origin_reference": "ACT-POSE-0020@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0020"
+    ],
+    "title": {
+      "en-US": "Front-facing low arms with sideways windblown hair",
+      "zh-CN": "正面低臂侧向扬发"
+    },
+    "unknowns": [
+      "双手掌指未完整入镜，具体手势、是否持物及是否接触支撑无法确认；需同一动作中能显示双手及接触对象的证据，以确定 requires_prop 和 requires_support。",
+      "膝部、小腿和双脚不可见，承重腿与脚位未知；保持原生半身，不补全下肢。"
+    ],
+    "update_summary": "完成格式2结构化整理，删除泛化场景偏好及静态发型描述；依据原图明确扬发方向、肩线轻微倾斜和双手未完整入镜。保留正面低臂、直视镜头、中性表情及侧向扬发的组合；持握与手部支撑条件待确认。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:23501cc6640d8b151423483e9a4155b096bf92ffa6209d2203c70114241df33f",
+  "target_revision": 2
+}

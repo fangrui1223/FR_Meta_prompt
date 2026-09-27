@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm and composed, with slightly parted lips and no pronounced smile.",
+        "zh-CN": "神情平静从容，嘴唇微张，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls naturally along both sides of the shoulders, with the ends and a few loose strands drifting gently outward, more noticeably on the image-right side. Some strands lie over the shoulder area, and neither hand touches the hair.",
+        "zh-CN": "发丝沿肩部两侧自然垂落，发梢及少量散发轻微向外飘起，画面右侧外扬较明显；部分发丝覆在肩部附近，双手均不触发。"
+      },
+      "head_gaze": {
+        "en-US": "The head faces nearly forward relative to the torso, with no pronounced pitch or sideways tilt. The gaze is level and directed forward toward the camera, without specifying an exact rotation angle.",
+        "zh-CN": "头部相对躯干近正向，无明显俯仰或侧倾，视线平视前方、朝镜头方向；不设定精确转角。"
+      },
+      "limbs_contacts": {
+        "en-US": "Left and right refer to the subject's anatomical sides. The left hand is inserted into the left pocket of the bottoms, with its palm and fingers hidden and the left elbow slightly outward. The right arm hangs naturally, with the right hand beside the outer thigh and its fingers relaxed and slightly curved, without gripping the bag strap. The strap rests on the right shoulder, and the bag hangs close to the right waist and hip between the right arm and torso. Both feet rest naturally apart on the ground, with the right foot turned outward more than the left.",
+        "zh-CN": "左右均以人物自身为准。左手插入下装左侧口袋，手掌与手指不可见，左肘略向外；右臂自然下垂，右手位于大腿外侧，手指放松微曲，未握住包带。包带搭在右肩，包身贴近右侧腰胯，位于右臂与躯干之间。双脚自然分开着地，右脚较左脚更向外撇。"
+      },
+      "native_framing": "full_body",
+      "occlusion_risks": {
+        "en-US": "The right shoulder strap may obscure the top's right shoulder and right front panel, while the bag may cover the right waist, hem, and side seam. The left forearm and cuff may obscure the left waist and hem edge, and hair may cover shoulder and neckline edges. Assess these risks against the current product and camera view; select another card if required key details cannot be shown clearly while preserving this pose and the fixed outfit.",
+        "zh-CN": "右肩包带可能遮挡上衣右肩及右侧前片，包身可能遮挡右侧腰部、下摆和侧缝；左前臂与袖口可能遮挡左腰及下摆边缘，发丝可能遮挡肩部和领口边缘。结合当前商品与机位判断；若保留本卡动作及固定搭配时无法清楚展示所需关键细节，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "A stable standing surface is required. The bottoms must have a real, usable left-side pocket into which the left hand can be inserted. The bag in the fixed outfit must be supportable by its strap on the right shoulder and hang naturally close to the right waist and hip, with room beside it for the right arm to hang freely. Select another card if the required pocket or shoulder-carrying prop conditions are unavailable.",
+        "zh-CN": "需要可稳定站立的地面；下装左侧必须有可供左手插入的真实可用口袋。固定搭配中的包袋须能以肩带挂在右肩，并贴近右侧腰胯自然悬垂，右臂旁须有自然下垂空间。缺少所需口袋或肩背道具条件时换卡。"
+      },
+      "torso_balance": {
+        "en-US": "Stand still facing forward with the torso nearly upright, a slight offset between shoulders and hips, and both feet apart on the ground. The image does not reliably establish whether weight shifts toward one side, whether one leg bears most of the weight, or which leg would be the main supporting leg.",
+        "zh-CN": "正面静立，躯干近直立，肩胯轻微错位，双脚分开着地。原图不足以可靠确认重心是否偏向一侧、是否由单腿主要承重或主要承重腿的左右侧别。"
+      },
+      "visible_extent": {
+        "en-US": "The entire figure is framed from the top of the head through both feet, with no limbs cropped by the image edges. The left palm and fingers are hidden by the pocket and cuff, while the bottoms obscure detailed leg-joint contours.",
+        "zh-CN": "头顶至双脚完整入画，四肢未被画面边界裁切；左手掌与手指被口袋及袖口遮住，腿部具体关节轮廓受下装遮挡。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": true,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0005",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:de336a85ea5a9acb74b4c5810cad8b65fcb857ff1b2b9d46364b033592481337",
+    "origin_reference": "ACT-POSE-0005@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 2,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0005"
+    ],
+    "title": {
+      "en-US": "Frontal standing pose with left hand in pocket and bag on right shoulder",
+      "zh-CN": "正面站立，左手插袋、右肩挂包"
+    },
+    "unknowns": [
+      "原图不足以可靠确认重心是否偏向一侧、是否由单腿主要承重或主要承重腿的左右侧别。",
+      "左手在口袋内的具体指形和插入深度不可见。"
+    ],
+    "update_summary": "删除承重字段中的迁移操作话语，并撤除仅依据旧描述保留的重心偏向一侧、单腿主要承重断言，将承重分配及侧别明确记为未知。插袋条件调整为真实可用左侧口袋，不要求原图无法确认的整手容纳深度。保留同一卡的全身正面站姿、左手插袋、右肩挂包及头部、视线、表情、发丝动态组合，中英文同步整理。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c6fc996837f4ad2da5c3968f2ff95167c85ca100d20e0294f1a68a8a059d0ad9",
+  "target_revision": 3
+}

@@ -1,0 +1,129 @@
+{
+  "schema_version": 1,
+  "run_id": "RUN-20260825-002",
+  "status": "complete",
+  "run_mode": "full",
+  "created_at": "2026-08-25",
+  "prompt_reference": "MP-ECOM-TOPS-001@1.0.0#en-US",
+  "case_reference": "CASE-ECOM-TOPS-001@1.0.0",
+  "reference_evidence_status": "linked",
+  "reasoning_model": {
+    "provider": "",
+    "model": "gpt5.5",
+    "settings": {}
+  },
+  "image_generation": {
+    "platform": "runninghub.cn",
+    "model": "gpt image 2",
+    "settings": {},
+    "seed_available": false
+  },
+  "prompt_artifacts": {
+    "complete_output": "reasoning-output/complete-output.md",
+    "completeness": "full",
+    "individual_prompt_directory": "reasoning-output/individual-prompts"
+  },
+  "contact_sheet": "contact-sheet.jpg",
+  "shot_contract": {
+    "total_shots": 6,
+    "planned_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "selected_for_test": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "generated_shots": [
+      "01",
+      "02",
+      "03",
+      "04",
+      "05",
+      "06"
+    ],
+    "coverage": {
+      "generated_count": 6,
+      "contract_total": 6,
+      "ratio": 1.0
+    }
+  },
+  "shot_results": {
+    "01": {
+      "status": "generated",
+      "image": "generated-images/01.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-01.md",
+      "sha256": "067e3767e469ad50d7078d9f82fa5b98a9c65fd254855cad25e14ba9bf415b7d",
+      "width": 1776,
+      "height": 2368,
+      "bytes": 4908418,
+      "notes": ""
+    },
+    "02": {
+      "status": "generated",
+      "image": "generated-images/02.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-02.md",
+      "sha256": "a732e5a8fbd69ccffb80c253c59d241ea87d248dc82808d1b84b58c9bb7d2aa6",
+      "width": 1776,
+      "height": 2368,
+      "bytes": 5459110,
+      "notes": ""
+    },
+    "03": {
+      "status": "generated",
+      "image": "generated-images/03.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-03.md",
+      "sha256": "9c99789e19dbb47f3797913646022c615fb4980e0f65a6c42cf89b857df7d6aa",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 3973902,
+      "notes": ""
+    },
+    "04": {
+      "status": "generated",
+      "image": "generated-images/04.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-04.md",
+      "sha256": "15787a92ba79a46bcae5ab44467cfe4d085ee214d267b1b446531548a490ec62",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 4287005,
+      "notes": ""
+    },
+    "05": {
+      "status": "generated",
+      "image": "generated-images/05.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-05.md",
+      "sha256": "4315a0774c46c0ada3003a5fa7aedf8ddeadb79a8fac632b765dfb284e1602e2",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 4008901,
+      "notes": ""
+    },
+    "06": {
+      "status": "generated",
+      "image": "generated-images/06.png",
+      "prompt": "reasoning-output/individual-prompts/prompt-06.md",
+      "sha256": "91ffa896a253b46929352565e3f458e20a679ad3b1595993f8dffecfd0a4484a",
+      "width": 1536,
+      "height": 2048,
+      "bytes": 4479800,
+      "notes": ""
+    }
+  },
+  "evaluation": {
+    "evidence_status": "full-visual-tested",
+    "stability_status": "not_assessed",
+    "ai_score": null,
+    "human_score": null
+  },
+  "source_inbox": "D:\\FR_AI\\FR_Meta_prompt\\inbox\\女装上衣-en-v1.0.0-001",
+  "notes": "Quick-intake metadata warnings: info.txt 备注 mentions prompt/image total(s) '9' but resolved Prompt contract is 6; source evidence is preserved and intake uses the manifest contract."
+}

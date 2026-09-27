@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The lowered arms and slightly raised leftward head turn are visible. Infer left-leg support and light fingertip contact with clothing, without extra leg gestures. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "双臂低垂和向左微抬头可见；遮挡下固定左腿主支撑和轻触衣面的双手，腿脚无额外表演。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the left leg, release the right and let the arms, wrists and fingers relax with gravity; lengthen the neck without bracing it.",
+      "zh-CN": "左腿稳定、右腿轻松，双臂和腕指顺重力放松；颈部舒展但不绷直。"
+    },
+    "expression": {
+      "en-US": "The face is relaxed and the lips are at rest, without a distinct smile, giving a calm, slightly detached expression.",
+      "zh-CN": "面部放松，唇部自然，无明显笑容，整体表情平静、略显疏离。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let hair fall naturally along the head and neck and rest near the shoulders, with a few ends loosely spread outward and no added large lift.",
+      "zh-CN": "发丝沿头侧与颈侧自然垂落，部分搭在肩部，少量发梢向外松散展开；不添加大幅扬起。"
+    },
+    "head_gaze": {
+      "en-US": "The neck is extended naturally, with the head turned relative to the torso toward the subject's left (image right) and the chin slightly raised. The gaze is directed off-frame on the same side, away from the camera.",
+      "zh-CN": "头颈舒展，头部相对躯干向人物左侧（画面右侧）转动，下巴略抬；视线朝同侧画外，不直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Lower both arms with soft elbows, right hand at the front-outside of the right thigh and left hand beside the left thigh. Let fingertips lightly meet the garment with relaxed downward fingers and no grip.",
+      "zh-CN": "双臂低垂、肘微松，右手在右大腿前外侧、左手在左大腿外侧；指尖轻靠衣面，手指朝下自然松弯，无抓握。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The lowered hands and forearms lie close to the hips and outer thighs and may partly obscure the hem or side details of a longer top. Hair near the neck and shoulders may cover parts of the neckline or shoulders. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "低位双手和前臂靠近髋部及大腿外侧，可能局部遮挡较长上衣的下摆或侧边细节；颈肩附近的垂发可能遮挡局部领口或肩部。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "There must be enough room beside the body for both arms to hang naturally and both hands to remain low. The action requires no displacement and does not depend on an additional leaning support, pockets or a handheld prop.",
+      "zh-CN": "身体两侧须有足够空间让双臂自然下垂、双手低放；动作不要求位移，也不依赖额外倚靠支撑、口袋或手持道具。"
+    },
+    "pose_summary": {
+      "en-US": "Pause in a shallow front three-quarter view with arms lowered, head slightly raised and turned left, and weight settling through the left leg with a quiet distant expression.",
+      "zh-CN": "浅前侧双臂低垂，头向左微转并略抬，重量自然落向左腿，保持平静疏离的停留。"
+    },
+    "torso_balance": {
+      "en-US": "Let the ribcage follow the head slightly left as the shoulders settle. Support the pelvis through the left leg without adding backward extension or a hip jut.",
+      "zh-CN": "胸廓随头轻向左转，双肩自然下沉；左腿承托骨盆，不为仰望额外后仰或顶胯。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0017",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:c35ce29a24060169c4ee84414a41a461ec062d7f162351f143a9520a6bc37e85",
+  "origin_reference": "ACT-POSE-0017@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0017"
+  ],
+  "title": {
+    "en-US": "Arms lowered at sides, head turned with chin slightly raised, looking off-frame",
+    "zh-CN": "双臂低垂，侧转微抬头望向画外"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

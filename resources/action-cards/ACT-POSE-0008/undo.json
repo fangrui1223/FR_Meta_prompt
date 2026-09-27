@@ -1,0 +1,77 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "Both eyes are gently closed, the brows and mouth are relaxed, and there is no pronounced smile; the expression is quiet and calm.",
+        "zh-CN": "双眼自然闭合，眉部舒展，口部放松，无明显笑容，表情安静平和。"
+      },
+      "hair_dynamics": {
+        "en-US": "The hair falls behind the shoulders and along the back, with some strands and ends lifting gently toward image right, away from the face. Neither hand touches the hair, and strands do not substantially obscure the face.",
+        "zh-CN": "头发沿肩后和背部垂落，部分发丝与发梢向画面右侧、远离面部轻轻扬起；双手不接触头发，面部未被发丝明显遮挡。"
+      },
+      "head_gaze": {
+        "en-US": "Relative to the torso, the head turns toward the figure's anatomical right, toward image left, and tilts clearly backward with the chin raised. Both eyes are closed, with no camera eye contact or specified visual target.",
+        "zh-CN": "头部相对躯干转向人物右侧，即画面左侧，并明显后仰、抬起下巴；双眼闭合，不建立镜头眼神接触，也不指定实际视线目标。"
+      },
+      "limbs_contacts": {
+        "en-US": "The anatomical right arm is on the left of the image and extends downward; the right hand grips the edge of a prop low beside the right thigh, with the prop hanging below. The left arm is on the right of the image and hangs relaxed beside the body, with the left hand below the hip and its fingers relaxed. Whether the left hand touches the clothing is unclear. Neither hand touches the hair or enters a pocket. The visible thighs are adjacent; foot placement is unknown.",
+        "zh-CN": "人物右臂位于画面左侧，向下伸展，右手在右大腿外侧附近低位抓握道具边缘，道具向下悬垂；左臂位于画面右侧，沿体侧放松下垂，左手低于髋部，手指自然放松。左手是否接触衣料不清楚。双手均未触发或插袋；可见大腿相邻，脚位未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair behind the shoulders and along the back may obscure the shoulders, rear neckline and back from side or rear views. The left upper arm close to the torso may obscure the top's underarm, side seam and side waist. The prop held low in the right hand may obscure the side edge of a longer top's hem. Select another card if key product features are obscured for the current product and camera view.",
+        "zh-CN": "肩后与背侧的头发在侧后机位可能遮挡肩部、后领和背部；贴近体侧的左上臂可能遮挡上衣腋下、侧缝与侧腰。右手低持的道具可能遮挡较长上衣的下摆侧缘。若当前商品与机位下关键结构被遮挡，应换卡。"
+      },
+      "orientation": "front_three_quarter",
+      "physical_requirements": {
+        "en-US": "A stable standing surface is required; no leaning support, usable pockets or walking space is needed. A compatible prop with an edge that the right hand can grip and suspend low is required, along with sufficient holding space beside the right thigh. If no compatible prop is available at runtime, select another card rather than omit the holding relationship.",
+        "zh-CN": "需要稳定站立面，无需倚靠支撑、可用口袋或行走空间。必须有可由右手抓握边缘并低位悬垂的道具，以及右大腿外侧足够的持握空间；若运行时没有相容道具，应换卡，不能省略持握关系。"
+      },
+      "torso_balance": {
+        "en-US": "The figure stands with the torso in a front three-quarter orientation toward the camera, the chest lifted, the upper body gently arched backward and the shoulders relaxed. Weight distribution between the legs cannot be confirmed.",
+        "zh-CN": "身体站立，躯干以前侧斜向朝向镜头，胸廓向上展开，上身呈柔和的后展弧线，双肩放松。双腿承重分配无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The frame extends from the complete top of the head to the thighs, showing the torso, both arms and both hands. The lower edge cuts above the knees; the knees, lower legs and feet are unseen and must not be completed.",
+        "zh-CN": "画面从完整头顶延伸至大腿，可见躯干、双臂和双手；下缘裁于膝部上方，膝、小腿与脚均未显示，不补全不可见部分。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": true,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0008",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:2cd8d03da66fedd73eabd77e8058e574b0a3b1a0f938cd1773874984ed805474",
+    "origin_reference": "ACT-POSE-0008@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0008"
+    ],
+    "title": {
+      "en-US": "Eyes closed, head tilted back, chest lifted, right hand holding a prop low",
+      "zh-CN": "闭眼仰头展胸、右手低位持物"
+    },
+    "unknowns": [
+      "膝、小腿与脚未入画，无法确认脚位和双腿承重分配。",
+      "左手是否接触衣料，以及右手抓握处各手指的具体接触位置，无法从原图完全确认。"
+    ],
+    "update_summary": "完成格式2结构化迁移。依据原图将躯干朝向由side更正为front_three_quarter，将景别明确为knee_up，并确认人物右手低位持物、左臂下垂。保留展胸、闭眼仰头与发丝后扬的组合；删除场景偏好、静态发型和道具款式限定，保留持握条件，未补写不可见腿脚或承重。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:ffd481f5e0098e42146e7f8badf461ac1e3a6c1013fdaf64fbcd297ef025ab74",
+  "target_revision": 2
+}

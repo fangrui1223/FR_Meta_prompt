@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The full body, arm-crossing order and foot placement are visible. Complete only soft knees beneath the trousers, a slight left weight bias and the hidden right-palm contact, without adding a posed curve. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "全身、抱臂顺序和双脚站位可见；仅补全裤内松膝、轻微左侧承重和被遮挡右掌接触，不添加站姿曲线。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Keep the legs stable with unlocked knees and crossed arms resting rather than clamping the chest. Relax shoulders and neck without squeezing the upper arms.",
+      "zh-CN": "双腿稳定但膝不锁死，抱臂轻搭而不夹紧胸部；肩颈放松，手指不抓挤上臂。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and composed, with naturally relaxed lips and no pronounced smile.",
+      "zh-CN": "神情平静、沉着，嘴唇自然放松，未见明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "A few strands fall naturally beside the face without covering the eyes. No pronounced lifting or sideways movement is visible, and neither hand touches the hair.",
+      "zh-CN": "脸侧少量发丝自然垂落，未遮住双眼；未见明显扬起或横向飘动，双手未触碰头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head is approximately upright and faces forward with the torso, without a pronounced sideways turn. The gaze is directed at the camera.",
+      "zh-CN": "头部大致直立，并随躯干朝向正前方，未见明显侧转；目光直视镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Cross the left forearm above the right at lower-chest to upper-abdominal height. Rest left fingers near the right elbow and right hand softly on the outer left upper arm, with both elbows down near the body.",
+      "zh-CN": "左前臂在上、右前臂在下，于下胸至上腹前交叉；左指轻搭右上臂近肘处，右手松贴左上臂外侧，双肘朝下靠近身体。"
+    },
+    "lower_body": {
+      "en-US": "Retain the visible natural spacing and mostly forward toes with both soles grounded. Let the left leg carry slightly more weight and soften the right knee, keeping both legs nearly upright without moving the feet.",
+      "zh-CN": "双脚保持可见的自然间距与大致朝前的脚尖，双脚全掌落地；左腿略多承重，右膝自然松开，两腿近直立、不移脚。"
+    },
+    "occlusion_risks": {
+      "en-US": "The crossed forearms obscure the front of the top across the lower chest and upper abdomen. The hands contact the opposite upper arms and may obscure parts of the sleeves when a sleeved top is worn. Use another action card if product graphics, the front opening, or other required details fall within these areas and must be visible in the current shot. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "交叉前臂遮挡上衣下胸至上腹的前片；双手接触对侧上臂，穿有袖上衣时可能遮挡部分袖部。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "The pose requires a stable standing surface and enough space in front of the body to cross the arms. No additional leaning support, usable pockets, or handheld prop is required.",
+      "zh-CN": "需要稳定的站立面，以及身体前方供双臂交叉的空间；无需额外倚靠物、可用口袋或持握道具。"
+    },
+    "pose_summary": {
+      "en-US": "Stand steadily facing forward with arms softly crossed at the lower chest and a calm direct gaze, retaining naturally separated feet.",
+      "zh-CN": "正面稳定站立，双臂在下胸前松交叉，平静直视镜头，保留自然展开的双脚。"
+    },
+    "torso_balance": {
+      "en-US": "Keep ribcage and pelvis frontal, right shoulder slightly higher and pelvis nearly level. Share support between both feet with a slight left bias, without adding a lean or hip jut.",
+      "zh-CN": "胸廓与骨盆近正面，右肩略高、骨盆近水平；双脚共同支撑、左侧略多受力，不额外做侧倾或顶胯。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0032",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:6ab05ff5698d0dbb8985e6dac024147e8a5916e685c5e119a48baf31f46ce817",
+  "origin_reference": "ACT-POSE-0032@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0032"
+  ],
+  "title": {
+    "en-US": "Front-facing standing pose with crossed arms",
+    "zh-CN": "正面站立交叉抱臂"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

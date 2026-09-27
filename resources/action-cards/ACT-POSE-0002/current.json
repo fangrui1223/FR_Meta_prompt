@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The hand at the right waist, withdrawn left elbow and shoulder line are visible. Fix the hidden forearm behind the waist and complete the right hand and feet for the stationary pose. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "左手在右腰侧扶臂、左肘后收和肩线可见；隐藏前臂固定走腰后，右手与腿脚按整体静止状态补齐。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Use the left leg for support and only light effort in the supporting forearm. Let the right shoulder, arm, wrist and fingers release with gravity, keeping the turned neck easy.",
+      "zh-CN": "左腿支撑，左前臂只维持轻扶；右肩、右臂、腕指顺重力放松，头颈转向不绷紧。"
+    },
+    "expression": {
+      "en-US": "The expression is calm, with naturally relaxed, slightly parted lips, maintained together with the arm hold and sideward gaze.",
+      "zh-CN": "神情平静，嘴唇自然放松并微微分开，与扶臂侧望动作保持一致。"
+    },
+    "hair_dynamics": {
+      "en-US": "Noticeable side wind scatters the hair, with several strands crossing the face extending mainly toward frame right, brushing across the cheeks and near the corner of the mouth while both eyes remain clearly visible. Other sections of hair partly fall over the shoulders and near the neckline.",
+      "zh-CN": "明显侧风使发丝飘散，横过脸部的几缕发丝主要朝画面右侧延伸，掠过面颊及嘴角附近，双眼仍清晰可见；其余发束部分垂落在肩部和领口附近。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head naturally left relative to the ribcage, chin near level and gaze toward the distant forward-left space, away from the camera.",
+      "zh-CN": "头相对胸廓自然向左转，下巴近水平，视线平视人物左前方远处，离开镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Let the right arm hang with an open relaxed hand beside the right thigh. Draw the left elbow back and pass the left forearm behind the waist, lightly resting the left hand just below the right elbow without intersecting the torso or gripping fabric.",
+      "zh-CN": "右臂自然下垂，右手在右大腿外侧松开。左肘向后回收，左前臂经腰后绕向右侧，左手轻扶右肘下方；不穿过躯干、不抓紧衣料。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Falling and windblown hair may obscure neckline, shoulder, and upper-chest details. The left hand at the right waist and the right arm close to the body may affect visibility of the top's right-side outline or side seam. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "垂落及飘动的发丝可能遮住领口、肩部和上胸细节；右腰侧的左手及贴近身体的右臂可能影响上衣右侧轮廓或侧缝的可见性。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Airflow is needed to produce noticeable sideways hair movement, with room for the right arm to hang, the left elbow to draw back, and the left hand to hold the right arm. The action requires no external support surface, usable pockets, or held prop. No body contact with the railing in the reference is confirmed, so it is not a support requirement.",
+      "zh-CN": "需有使发丝明显侧向飘动的气流，并为右臂下垂、左肘回收及左手扶右臂留出活动空间。动作不需要外部支撑面、真实口袋或持握道具；参考图中的栏杆没有可确认的身体接触，不作为支撑条件。"
+    },
+    "pose_summary": {
+      "en-US": "Stand in a shallow front three-quarter view, the left hand reaching behind the waist to hold the lowered right arm, looking left as hair moves sideways; settle through the left leg.",
+      "zh-CN": "浅前侧站立，左手从腰后扶住低垂的右臂，头转左侧望，发丝侧扬；重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Retain the slightly higher left shoulder, released right shoulder and small shoulder-waist offset. Support the pelvis through the left leg with a slight leftward ribcage turn and calm pause.",
+      "zh-CN": "左肩略高、右肩松垂，肩腰保留轻微错位；左腿承托骨盆，胸廓轻转向左，保持平静的侧望停留。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0002",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:721d9fe3bf6554ee1375bc558f41d24c4635024c57b5cafd4fc945f28c1650f7",
+  "origin_reference": "ACT-POSE-0002@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0002"
+  ],
+  "title": {
+    "en-US": "Sideward gaze with an arm hold and windblown hair",
+    "zh-CN": "扶臂侧望，发丝飘动"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

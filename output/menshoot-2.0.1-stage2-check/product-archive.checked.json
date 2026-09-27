@@ -1,0 +1,238 @@
+{
+  "schema_version": 1,
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@2.0.1#zh-CN",
+  "product_revision": 1,
+  "generation_settings": {
+    "image_backend": "Nano Banana 2",
+    "output_language": "zh-CN",
+    "target_count": 8,
+    "anchor_counts_as_deliverable": true,
+    "candidates_per_shot": 1
+  },
+  "source_images": [
+    {
+      "index": 1,
+      "filename": null,
+      "role": "model_identity",
+      "detail_region": null
+    },
+    {
+      "index": 2,
+      "filename": null,
+      "role": "product_front_back",
+      "detail_region": null
+    },
+    {
+      "index": 3,
+      "filename": null,
+      "role": "styling",
+      "detail_region": null
+    },
+    {
+      "index": 4,
+      "filename": null,
+      "role": "scene_light",
+      "detail_region": null
+    },
+    {
+      "index": 5,
+      "filename": null,
+      "role": "product_detail",
+      "detail_region": "领口细节：折叠边缘和不规则局部层次设计"
+    },
+    {
+      "index": 6,
+      "filename": null,
+      "role": "product_detail",
+      "detail_region": "下摆细节：形状及与衣身的连接"
+    },
+    {
+      "index": 7,
+      "filename": null,
+      "role": "product_detail",
+      "detail_region": "面料细节：可见纹理和颜色表现"
+    }
+  ],
+  "product_observations": [
+    {
+      "observation_id": "obs_001",
+      "source_indices": [
+        2
+      ],
+      "location": "整衣正面与背面",
+      "visible_geometry": "浅灰色长袖针织上衣，整体为套头式廓形；衣身较直，肩线位置偏低，袖身宽松；正面和背面均可见高领结构、长袖、下摆罗纹和袖口罗纹；背面没有可见开襟、纽扣或大面积图案。",
+      "surface_appearance": "浅中灰混色针织表面，整体低饱和，细密针织纹理，可见轻微绒毛感。",
+      "visibility": "clear",
+      "cross_view_check": "正背面均显示同一灰色针织材质、同一高领和罗纹边结构；正面局部有不规则叠层领口，背面更接近完整高领轮廓。"
+    },
+    {
+      "observation_id": "obs_002",
+      "source_indices": [
+        2,
+        5
+      ],
+      "location": "领口",
+      "visible_geometry": "高领/半高领罗纹结构，领口为立起的环形罗纹筒状边；正面可见一段向外翻折或叠压的宽罗纹边，形成不规则局部层次，前领处有斜向重叠边缘，画面侧可见折叠边沿和上下层错位；不是普通平整圆领。",
+      "surface_appearance": "领口罗纹比衣身更明显，竖向筋条密集，灰色混纱，边缘有厚度和柔软针织卷折感。",
+      "visibility": "clear",
+      "cross_view_check": "图2正面显示不规则叠层领口，图5近景确认罗纹立领、外翻叠压边缘和局部不对称层次；背面显示领筒后部较连续。"
+    },
+    {
+      "observation_id": "obs_003",
+      "source_indices": [
+        2
+      ],
+      "location": "肩部与袖窿",
+      "visible_geometry": "肩线下落，袖子与衣身连接处形成斜向接缝或转折线；袖身宽松，袖口收成罗纹窄口。",
+      "surface_appearance": "肩袖与衣身同色同针织，接缝附近因厚度和方向变化产生较深阴影。",
+      "visibility": "partial",
+      "cross_view_check": "正背面均可见下落肩和宽松袖形，但部分袖窿结构被衣物平铺透视遮挡。"
+    },
+    {
+      "observation_id": "obs_004",
+      "source_indices": [
+        2,
+        6
+      ],
+      "location": "下摆",
+      "visible_geometry": "下摆为宽罗纹收边，与上方平针衣身直接连接；边缘整体近水平但因平铺和针织柔软性略有自然波动；图6显示下摆外缘处有叠层厚度，罗纹边下方可见折叠阴影，局部角度呈柔软弧线而非硬挺直线。",
+      "surface_appearance": "下摆罗纹竖向筋条清晰，比衣身纹理更凸；灰色混纱，边缘厚实柔软。",
+      "visibility": "clear",
+      "cross_view_check": "图2显示整衣下摆宽罗纹，图6近景确认罗纹与衣身的连接、厚度和折叠边缘。"
+    },
+    {
+      "observation_id": "obs_005",
+      "source_indices": [
+        2
+      ],
+      "location": "袖口",
+      "visible_geometry": "袖口为宽罗纹收口，袖口边缘较窄于袖身，长袖自然收束。",
+      "surface_appearance": "袖口罗纹竖向筋条明显，颜色与衣身一致。",
+      "visibility": "partial",
+      "cross_view_check": "正背合图两侧袖口均可见罗纹收口，但未提供袖口独立近景。"
+    },
+    {
+      "observation_id": "obs_006",
+      "source_indices": [
+        7
+      ],
+      "location": "主体面料",
+      "visible_geometry": "近景显示细密针织线圈，布面有柔软起伏和自然褶皱；没有可见印花、刺绣、拉链或扣件。",
+      "surface_appearance": "浅灰至中灰混纱，细密平针质感，带轻微毛羽和柔软绒感，受光处偏浅灰，阴影处偏深灰。",
+      "visibility": "clear",
+      "cross_view_check": "与图2整衣的灰色针织外观一致；图7只证明可见面料范围，不证明具体纤维成分。"
+    }
+  ],
+  "product_signature": [
+    {
+      "feature_id": "feat_001",
+      "location": "整衣",
+      "visible_geometry": "浅灰色套头针织长袖上衣，宽松直身廓形，下落肩，整体无明显图案和无可见前开襟。",
+      "observation_ids": [
+        "obs_001",
+        "obs_003",
+        "obs_006"
+      ],
+      "source_indices": [
+        2,
+        7
+      ],
+      "evidence_status": "confirmed"
+    },
+    {
+      "feature_id": "feat_002",
+      "location": "领口",
+      "visible_geometry": "高领/半高领罗纹领筒，前领有外翻或叠压的宽罗纹边，形成不规则局部层次和斜向重叠边缘，不是普通圆领。",
+      "observation_ids": [
+        "obs_002"
+      ],
+      "source_indices": [
+        2,
+        5
+      ],
+      "evidence_status": "confirmed"
+    },
+    {
+      "feature_id": "feat_003",
+      "location": "下摆",
+      "visible_geometry": "宽罗纹下摆与平针衣身直接连接，边缘有柔软厚度和轻微自然波动。",
+      "observation_ids": [
+        "obs_004"
+      ],
+      "source_indices": [
+        2,
+        6
+      ],
+      "evidence_status": "confirmed"
+    },
+    {
+      "feature_id": "feat_004",
+      "location": "袖口",
+      "visible_geometry": "长袖袖口为宽罗纹收口，与袖身同色，袖身宽松。",
+      "observation_ids": [
+        "obs_005"
+      ],
+      "source_indices": [
+        2
+      ],
+      "evidence_status": "confirmed"
+    },
+    {
+      "feature_id": "feat_005",
+      "location": "面料表面",
+      "visible_geometry": "浅灰混纱针织，细密线圈、轻微毛羽和柔软褶皱；无可见印花、刺绣、拉链、纽扣。",
+      "observation_ids": [
+        "obs_001",
+        "obs_006"
+      ],
+      "source_indices": [
+        2,
+        7
+      ],
+      "evidence_status": "confirmed"
+    },
+    {
+      "feature_id": "feat_006",
+      "location": "隐藏结构与成分",
+      "visible_geometry": "纤维成分、内侧缝制工艺、尺码、精确长度和不可见内层结构未由图片明确证明。",
+      "observation_ids": [
+        "obs_006"
+      ],
+      "source_indices": [
+        7
+      ],
+      "evidence_status": "unknown"
+    }
+  ],
+  "must_preserve_feature_ids": [
+    "feat_001",
+    "feat_002",
+    "feat_003",
+    "feat_004",
+    "feat_005"
+  ],
+  "wearing_constraints": [
+    {
+      "description": "上衣应作为外层单穿展示，不要改成开衫、衬衫、圆领T恤或连帽衫；领口需要保持高领罗纹筒和前侧不规则叠压层次。",
+      "source_indices": [
+        2,
+        5
+      ]
+    },
+    {
+      "description": "下摆和袖口均应保持同色罗纹收边；下摆与衣身连续自然垂落，不要把下摆画成独立布条或断开层。",
+      "source_indices": [
+        2,
+        6
+      ]
+    },
+    {
+      "description": "面料保持浅灰混纱针织质感和轻微毛羽；不要加入无证据的印花、logo、拉链、纽扣或口袋。",
+      "source_indices": [
+        2,
+        7
+      ]
+    }
+  ],
+  "product_fact_changes": []
+}

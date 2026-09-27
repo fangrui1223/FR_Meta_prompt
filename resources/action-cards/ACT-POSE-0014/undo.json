@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The expression is calm, neutral, and restrained, with relaxed brows, eyes, and lips and no evident smile.",
+        "zh-CN": "表情平静、中性而克制，眉眼与唇部自然放松，无明显笑容。"
+      },
+      "hair_dynamics": {
+        "en-US": "Hair falls naturally around both shoulders, with some strands resting in front of the subject's right shoulder, on image left. No clear directional movement is visible; airflow strength cannot be confirmed from the still image.",
+        "zh-CN": "发丝自然垂落在两侧肩部附近，人物右侧（画面左侧）有发束落在肩前。未见明确的定向飘动，静态图无法确认空气流动的强弱。"
+      },
+      "head_gaze": {
+        "en-US": "The head is nearly frontal and naturally close to upright, broadly aligned with the torso, with the gaze directed into the camera.",
+        "zh-CN": "头部近正面、自然近直立，与躯干朝向接近，视线直视镜头。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right arm, on image left, hangs down with a gently bent elbow held slightly outward. Its forearm angles inward and downward toward the hip, with the hand obscured near the top's hem and the side of the bottoms. The left upper arm, on image right, runs downward alongside the torso, with the distal arm obscured by the body and clothing. Arm placement is asymmetric; pocket insertion, waist or hip contact, and exact contact points cannot be confirmed for either hand.",
+        "zh-CN": "人物右臂（画面左侧）下垂后轻屈肘，肘部略向外，前臂斜向内下方靠近髋侧，手在衣摆与下装侧缘附近被遮挡。人物左上臂（画面右侧）沿躯干侧缘向下，手臂远端被身体与衣物遮住。两侧臂位不对称；双手是否入袋、是否接触腰髋及具体接触点无法确认。"
+      },
+      "native_framing": "half_body",
+      "occlusion_risks": {
+        "en-US": "Hair resting in front of a shoulder may cover that shoulder or the neckline edge. Arms close to the torso sides may obscure sleeve sides, side seams, or hem edges depending on the product and viewpoint. Switch cards if required product details are obscured and the obstruction cannot be removed while preserving this pose's relationships.",
+        "zh-CN": "肩前垂发可能遮住对应肩部或领口边缘；两臂靠近躯干侧缘，随商品和机位变化可能遮住袖侧、侧缝或下摆边缘。若遮挡当前商品必须展示的部位且无法在保持本动作关系的条件下消除，应换卡。"
+      },
+      "orientation": "front",
+      "physical_requirements": {
+        "en-US": "The visible upper-body pose requires no external leaning support, prop grip, or travel space. Hand-contact requirements need clarification. If both hands are confirmed to be pocketed, two real, usable pockets in the bottoms, one on each side, are required; decorative pocket openings or resting the hands against the waist or hips cannot substitute for pocket insertion.",
+        "zh-CN": "可见上身姿态无外部倚靠、道具持握或行进空间需求。双手接触条件待补充；若确认双手插袋，必须具备左右两个真实可用的下装口袋，不能用假袋口或贴靠腰髋替代入袋接触。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is nearly frontal and relaxed, with a slightly sloping shoulder line; the subject's right shoulder, on image left, is slightly higher. Clothing and cropping limit assessment of the hips, so leg loading and any one-sided weight shift cannot be confirmed.",
+        "zh-CN": "躯干近正面，肩线轻微倾斜，人物右肩（画面左侧）略高，身体保持放松。衣物与裁切限制了髋部关系的判断，无法确认腿部承重或重心是否落在一侧。"
+      },
+      "visible_extent": {
+        "en-US": "Native half-body framing extends from the complete top of the head to the clothing-covered upper thighs. The shoulders, torso, and both arms are visible, but neither hand is clearly exposed. The knees, lower legs, and feet are outside the frame; do not complete unseen limbs.",
+        "zh-CN": "原生半身构图，从完整头顶至下装覆盖的大腿上段；肩部、躯干及两侧手臂可见，双手未清晰显露。膝部、小腿和脚不在画面内，不补全画外肢体。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": null,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": null
+    },
+    "id": "ACT-POSE-0014",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:e1c7c939752a27654bcafe63cc1486866e6f03fc8b91c805c0d62509bb9419d2",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:2bfc5fbff49eacb60414bde26092ab0d86ab8c53ec58070d090c107651eac848",
+    "origin_reference": "ACT-POSE-0014@1.0.0",
+    "readiness": "needs_information",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0014"
+    ],
+    "title": {
+      "en-US": "Near-frontal pose with asymmetric arms and direct gaze",
+      "zh-CN": "近正面不对称臂位直视"
+    },
+    "unknowns": [
+      "双手及袋口被遮挡，无法确认双手分别进入下装口袋，也无法确认双手腰髋接触；需补充能显示双手接触点与袋口的证据。",
+      "原生半身裁切未显示膝部、小腿和脚，腿部承重、支撑脚及脚步关系未知；这些不可见部分不构成本卡待补信息的原因。",
+      "单张静态图无法确认旧文所述极轻微空气流动。"
+    ],
+    "update_summary": "完成逐字段双语结构化，删除泛化场景偏好与静态发型限制。依据原图明确人物左右和实际可见范围，保留近正面身体、不对称臂位、直视、克制表情及肩旁垂发的组合。旧文所述单侧承重、双手入袋和极轻气流均未升级为已知事实；关键手部接触与真实口袋条件尚待确认。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:68bcce2763047a14a3f8f1378d3563a53d72e96108bd00eadd52804166c86bb2",
+  "target_revision": 2
+}

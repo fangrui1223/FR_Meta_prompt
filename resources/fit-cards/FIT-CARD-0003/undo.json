@@ -1,0 +1,64 @@
+{
+  "previous": {
+    "creation_input": "这个是宽松版型的卫衣，手自然垂下时袖口可以遮盖住手，当袖口在手腕处时会应该太长形成堆积的自然褶皱。下摆也是自然堆积褶皱，",
+    "fit": {
+      "applicability": {
+        "en-US": "Unknown; specify the applicable garment range.",
+        "zh-CN": "未知，待填写适用服装范围。"
+      },
+      "applicable_categories": [
+        "tops"
+      ],
+      "evidence_scope": {
+        "en-US": "Unknown; document visible evidence and limitations from references or user facts.",
+        "zh-CN": "未知，待依据参考图或用户事实补充可见范围和遮挡限制。"
+      },
+      "features": {
+        "body_ease": {
+          "en-US": "Unknown; requires review of references or facts supplied by the user.",
+          "zh-CN": "未知；待依据参考图或用户提供的事实整理。"
+        },
+        "hem_landmark": {
+          "en-US": "Unknown; requires review of references or facts supplied by the user.",
+          "zh-CN": "未知；待依据参考图或用户提供的事实整理。"
+        },
+        "shoulder_placement": {
+          "en-US": "Unknown; requires review of references or facts supplied by the user.",
+          "zh-CN": "未知；待依据参考图或用户提供的事实整理。"
+        },
+        "sleeve_endpoint": {
+          "en-US": "Unknown; requires review of references or facts supplied by the user.",
+          "zh-CN": "未知；待依据参考图或用户提供的事实整理。"
+        },
+        "sleeve_volume": {
+          "en-US": "Unknown; requires review of references or facts supplied by the user.",
+          "zh-CN": "未知；待依据参考图或用户提供的事实整理。"
+        }
+      },
+      "structural_constraints": {
+        "en-US": "Image 2 product structure takes precedence. Control wearing fit only; do not copy the reference neckline, zipper, pockets, seams, colors, outfit, or pose.",
+        "zh-CN": "图2商品结构优先。只调整穿着版型；不得复制参考图的领口、拉链、口袋、拼接、颜色、穿搭或动作。"
+      }
+    },
+    "id": "FIT-CARD-0003",
+    "origin_reference": null,
+    "readiness": "needs_information",
+    "resource_type": "fit_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-FIT-0004"
+    ],
+    "title": {
+      "en-US": "Fit card awaiting bilingual review",
+      "zh-CN": "卫衣ins 宽松慵懒感V1"
+    },
+    "unknowns": [
+      "新建卡片尚未整理；请填写结构字段或按所选规范更新。"
+    ],
+    "update_summary": "已创建卡片，尚未完成事实提炼与双语整理。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:720e3d62b2c8764b46803c2df63178cff7446d8a2b2fa6fab958db62b132055e",
+  "target_revision": 2
+}

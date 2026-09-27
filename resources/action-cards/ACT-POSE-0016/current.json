@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The right hip contact, diagonal left forearm and sideways gaze are visible. Complete a loosely hanging left hand and right-leg support while retaining the upper-body relationship. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "右髋落手、左前臂斜向身前及侧望可见；补全左手松悬与右腿主承重，保留原有上身关系。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Use the right leg for support and light right-hand contact; let the left wrist and fingers release with gravity and keep the sideways neck turn easy.",
+      "zh-CN": "右腿必要承重，右手轻搭；左腕与手指顺重力松落，头颈侧望不紧绷。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and attentive, with open eyes, naturally relaxed brows and lips, and no evident smile.",
+      "zh-CN": "神情平静而专注，双眼睁开，眉部与嘴唇自然放松，无明显笑容。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally downward without evident airborne movement. More strands fall in front of the subject's right shoulder and cover part of the right chest; on the other side, strands fall along the neck to the shoulder with less chest coverage. Neither hand touches the hair.",
+      "zh-CN": "头发自然向下垂落，无明显飘动；较多发束落在人物右肩前方并覆盖部分右侧前胸，另一侧沿颈侧垂至肩部，胸前覆盖较少；双手不接触头发。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head right relative to the ribcage, neck nearly upright and gaze level forward-right off-frame, away from the camera.",
+      "zh-CN": "头相对胸廓转向人物右侧，颈部近直立，视线平视右前方画外，不看镜头。"
+    },
+    "limbs_contacts": {
+      "en-US": "Bend the right elbow outward and place the right hand low against the right hip with fingers downward. Soften the left elbow and angle the forearm toward the pelvis, letting its hand hang in front of the left thigh without gripping the bottom garment.",
+      "zh-CN": "右肘外展屈曲，右手低贴右髋侧，手指向下。左肘微弯，左前臂斜向骨盆前，左手自然悬在左大腿前、指尖松弯，不抓下装。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the right leg while the left leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向右腿，左腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "Hair falling in front of the right shoulder may obscure details on that shoulder and the right chest. The right hand is close to the top's right hem, while the left forearm passes in front of the left hem and may obscure the hem or lower body of the top. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右肩前垂发可能遮挡右肩和右侧前胸细节；右手靠近上衣右侧下摆，左前臂经过左侧下摆前方，可能遮挡下摆或下部衣身。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front_three_quarter",
+    "physical_requirements": {
+      "en-US": "Sufficient space around the arms is needed for the right elbow to extend outward and the forearms to descend inward. This is a static pose, and the visible action does not depend on an external support surface, usable pockets or a handheld prop.",
+      "zh-CN": "双臂周围需有足够空间，容纳右肘外展及前臂向下内收；这是静态摆姿，可见动作不依赖外部支撑面、可用口袋或持握道具。"
+    },
+    "pose_summary": {
+      "en-US": "Pause in a shallow front three-quarter view looking right, the right hand low at the hip and the left loosely lowered in front, with right-leg support.",
+      "zh-CN": "浅前侧静立向右望，右手低贴右髋、左手松垂身前，重量自然落向右腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the small ribcage turn, pelvis supported over the right leg and shoulders relaxed, retaining the subtle reference curve without an added counter-twist.",
+      "zh-CN": "胸廓轻侧转，骨盆稳定在右腿上方，肩部自然放松；保持原图细微曲线，不增加骨盆反向扭转。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0016",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:2edc1c978273c97fb8aef57e2b30e492c8e6b4ea1f1187026f3e62023b67cf91",
+  "origin_reference": "ACT-POSE-0016@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0016"
+  ],
+  "title": {
+    "en-US": "Low hand placement with sideward gaze",
+    "zh-CN": "低手位侧望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

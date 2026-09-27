@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The hip and shoulder contacts and higher left shoulder are visible. Infer left-leg support, in-place right-leg release and the left palm contact, without relying on the background wall. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution.",
+    "zh-CN": "扶胯、触肩及左肩略高可见；补全左腿主支撑、右腿原位放松及左掌的包覆接触，不依赖背景墙。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Stabilize through the left leg with light left-hand contact; soften the raised wrist and fingers and keep the turned neck easy.",
+      "zh-CN": "左腿与左掌轻接触维持稳定，右手轻放、腕指柔软，肩颈转向不僵硬。"
+    },
+    "expression": {
+      "en-US": "The expression is calm and restrained, with relaxed brows and eyes, relaxed lips, and no noticeable upward turn at the mouth corners.",
+      "zh-CN": "神情平静、克制，眉眼放松，嘴唇自然放松，嘴角无明显上扬。"
+    },
+    "hair_dynamics": {
+      "en-US": "The hair falls naturally beside the neck and over the shoulders. Some strands on the subject's right fall in front of the right shoulder near the raised right hand, while those on the left fall beside the neck toward the shoulder. There is no obvious lifting or swinging; the right hand touches the shoulder fabric rather than manipulating the hair.",
+      "zh-CN": "发丝自然垂落在颈侧和肩部，人物右侧部分发束落在右肩前方，靠近抬起的右手；左侧发束沿颈侧落向肩部。未见明显飘起或甩动，右手接触肩部衣料而非拨弄头发。"
+    },
+    "head_gaze": {
+      "en-US": "The head turns toward the subject's left relative to the front-facing torso, with the gaze directed the same way off-frame to image right rather than into the camera. The chin is approximately level, without pronounced upward or downward pitch.",
+      "zh-CN": "头部相对正面躯干转向人物左侧，目光同向看向画面右侧镜外，未直视镜头；下巴接近水平，无明显大幅俯仰。"
+    },
+    "limbs_contacts": {
+      "en-US": "Place the left palm on the left hip, thumb forward and fingers loosely around the rear side, elbow outward. Bend the right elbow and lightly rest the fingers on the same-side shoulder fabric near the outer clavicle, clear of the hair.",
+      "zh-CN": "左掌贴左腰胯，拇指朝前、其余手指顺后侧松放，左肘外展。右肘弯曲，右指轻搭同侧肩前衣料、靠近锁骨外缘，不触发丝。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The right hand and nearby hanging strands may obscure the right shoulder, outer collarbone area, and part of the neckline. The left hand and forearm may obscure the left waist, side of the top, and part of its hem. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "右手与邻近垂落发束可能遮挡右肩、锁骨外缘及局部领口；左手和前臂可能遮挡左侧腰部、上衣侧边及局部下摆。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "front",
+    "physical_requirements": {
+      "en-US": "Maintain a stationary pose with space for the left elbow to extend outward and the right arm to lift with a bent elbow. The right hand must be able to rest lightly on the subject's right shoulder fabric, and the left hand must be able to rest at the left waist or hip. The action requires no functional pockets, handheld object, or external weight-bearing support surface.",
+      "zh-CN": "保持定点姿态，留出左肘外展及右臂屈肘抬起的空间；右手能够轻搭自身右肩衣料，左手能够置于左侧腰胯。动作无需真实口袋、手持物或外部承重支撑面。"
+    },
+    "pose_summary": {
+      "en-US": "Stand frontally looking left, left hand at the hip and right hand lightly on the right shoulder, with weight settled through the left leg.",
+      "zh-CN": "正面站立向左侧望，左手扶胯、右手轻触右肩，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Keep the left shoulder slightly higher and ribcage nearly upright over left-leg support, retaining the small shoulder offset without exaggerating the waist-hip curve.",
+      "zh-CN": "左肩略高，胸廓近直立，左腿承托骨盆；保留轻微肩线差，不主动扩大腰胯曲线。"
+    }
+  },
+  "flags": {
+    "hair_touch": false,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0011",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:ce66b6bf5d094b50d0fe76612bed7a62fc4091c6ab449852832d3cf52ad542fc",
+  "origin_reference": "ACT-POSE-0011@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0011"
+  ],
+  "title": {
+    "en-US": "One hand on hip, the other touching shoulder, with a side gaze",
+    "zh-CN": "单手扶胯、另一手触肩侧望"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}

@@ -1,0 +1,78 @@
+{
+  "previous": {
+    "facts": {
+      "expression": {
+        "en-US": "The visible profile has a calm, relaxed expression without an evident smile.",
+        "zh-CN": "可见侧脸表情平静放松，无明显笑意。"
+      },
+      "hair_dynamics": {
+        "en-US": "With the head turned left, the hair falls naturally from the back of the head over the upper to middle back, favoring the subject's right side. No pronounced lifting is visible, and neither hand touches the hair.",
+        "zh-CN": "头部左转时，发丝从头后自然垂落，覆盖上背至背部中段并偏向人物右侧；未见明显扬起，双手均未触碰头发。"
+      },
+      "head_gaze": {
+        "en-US": "The head turns to the subject's left relative to the torso, presenting a profile toward image left. The gaze is directed off-frame to image left rather than toward the camera. The exact turn angle and subtle amounts of pitch or lateral tilt cannot be reliably measured.",
+        "zh-CN": "头部相对躯干向人物左侧转，形成朝画面左侧的侧脸轮廓，视线朝画面左侧场外，不看镜头。确切转角及细微俯仰、侧倾幅度无法可靠量定。"
+      },
+      "limbs_contacts": {
+        "en-US": "The subject's right elbow opens toward image right, with the right forearm folded back and the right hand resting over the clothing at the right rear waist to posterior hip, fingers extending naturally downward. The left arm hangs naturally along the left side, with the left hand near the side of the skirt hem; contact between that hand and the clothing cannot be confirmed. The visible left thigh extends toward the lower left of the image, while the right thigh is closer to vertical. Their front-to-back relationship and foot placement are unknown.",
+        "zh-CN": "人物右肘向画面右侧展开，右前臂折回，右手隔着衣物贴放于右后腰至后侧髋部，手指自然向下展开。左臂沿身体左侧自然下垂，左手位于裙摆侧边附近；左手是否接触衣物无法确认。可见左侧大腿向画面左下延伸，右侧大腿较接近竖直；双腿前后关系与脚位未知。"
+      },
+      "native_framing": "knee_up",
+      "occlusion_risks": {
+        "en-US": "Hair covers parts of the rear neckline, shoulder-back area, and middle back. The right hand and forearm obscure the right rear waist area, where the fabric forms local folds. Select another card if these occlusions prevent inspection of details required for the current product and camera view.",
+        "zh-CN": "发丝覆盖部分后领、肩背及背部中段；右手与右前臂遮挡右后腰附近，局部衣料形成褶皱。若当前商品及机位要求核验这些被遮部位而无法满足，应换卡。"
+      },
+      "orientation": "back_three_quarter",
+      "physical_requirements": {
+        "en-US": "The stationary standing pose requires stable ground and room for the right elbow to open outward and the right forearm to fold back toward the rear waist. Clothing must allow the right hand to rest at the rear waist and the left arm to hang naturally. No additional leaning support, functional pockets, held prop, or walking space is required.",
+        "zh-CN": "原地站姿需稳定地面，并为右肘外展、右前臂折回后腰留出空间；衣物须允许右手贴放后腰及左臂自然下垂。无需额外倚靠物、真实口袋或持握道具，不要求行走空间。"
+      },
+      "torso_balance": {
+        "en-US": "The torso is approximately upright in a predominantly rear-facing three-quarter orientation, with slight offset between the shoulder and waist lines. Leg loading and any pelvic shift toward a supporting leg cannot be confirmed.",
+        "zh-CN": "躯干大致直立，呈以背面为主的背侧三分之四朝向，肩腰线略有错位。腿部承重及骨盆是否向承重腿偏移无法确认。"
+      },
+      "visible_extent": {
+        "en-US": "The top of the head, torso, both arms and hands, waist, hips, and portions of both thighs are visible. The bottom edge cuts through the thighs; the knees, lower legs, and feet are not shown.",
+        "zh-CN": "头顶、躯干、双臂、双手、腰胯及部分双侧大腿可见；画面底边裁切大腿，双膝、小腿和双脚未显示。"
+      }
+    },
+    "flags": {
+      "hair_touch": false,
+      "locomotion": false,
+      "requires_pockets": false,
+      "requires_prop": false,
+      "requires_support": false,
+      "two_hand_waist_or_hip": false
+    },
+    "id": "ACT-POSE-0035",
+    "maintenance_basis": {
+      "manifest_hash": "sha256:56ecf6d9d713dba46b0e0f32866ac03d600005ca3d72ebe796c99f52031841a8",
+      "prompt_id": "MP-ECOM-TOPS-001",
+      "resource_format": 2,
+      "specification_hash": "sha256:6c4dbe6f72306056b11f9596c0121f4fd947fd8bdc2b2316f955c8154ff0086f",
+      "version": "8.0.0"
+    },
+    "origin_content_hash": "sha256:a88aed3e80409e3329082ef5ef9b6ca6324f32de5907fa970d052331c59dd35a",
+    "origin_reference": "ACT-POSE-0035@1.0.0",
+    "readiness": "ready",
+    "resource_type": "action_card",
+    "revision": 1,
+    "schema_version": 2,
+    "source_asset_references": [
+      "SRC-POSE-0035"
+    ],
+    "title": {
+      "en-US": "Back three-quarter pose with head turned left and right hand at rear waist",
+      "zh-CN": "背侧三分之四左转头、右手贴后腰"
+    },
+    "unknowns": [
+      "双膝、小腿及双脚未显示；具体脚位、双腿前后关系和承重分配无法确认，不能确认一侧大腿向前或骨盆向承重腿偏移。",
+      "左手位于衣物边缘附近，但其与衣物的实际接触无法确认。",
+      "头部相对胸廓的确切转角及细微俯仰、侧倾幅度无法从单张图可靠量定。"
+    ],
+    "update_summary": "完成格式2结构化整理，保留原生膝上裁切及完整动作组合；依据原图明确右手贴后腰、左臂下垂和头向人物左侧转。将旧文所述发丝远离商品后背更正为自然垂落并覆盖部分后背；未获图像确认的承重、骨盆偏移及大腿前移记为未知，移除泛化场景和静态发型要求。"
+  },
+  "schema_version": 1,
+  "target_hash": "sha256:c8a00d2f7d7bbfc96ed1634652373cd292f470bd9c2253d66e5d7ed07bc0edc4",
+  "target_revision": 2
+}

@@ -1,0 +1,296 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-LOWERBODY-001",
+  "version": "1.0.0",
+  "status": "draft",
+  "created_at": "2026-09-23",
+  "parent_version": null,
+  "title": {
+    "zh-CN": "多参考图下装替换与人物身份迁移",
+    "en-US": "Multi-Reference Lower-Garment Replacement and Identity Transfer"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "GPT-5.5",
+    "Nano Banana 2",
+    "GPT Image 2.5"
+  ],
+  "model_configuration": {
+    "reasoning_stage": "A multimodal reasoning model receives the meta-prompt and ordered reference images as one ordinary user message.",
+    "generation_stage": "The same ordered reference images and the single generated editing instruction are submitted manually to an image-generation model.",
+    "final_editing_prompt_is_vendor_neutral": true,
+    "image_generation_parameters_are_external": true
+  },
+  "input_contract": {
+    "minimum_reference_count": 4,
+    "reference_content_variable_per_invocation": true,
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "one_input_set_one_output_image": true,
+    "image_1": "The sole editing base and authority for composition, crop, camera, subject scale and placement, body skeleton and proportions, pose, styling, natural occlusion, background, visual style, and the full scene and facial light field. Its original lower-garment product identity must be removed.",
+    "image_2": "The high-weight primary product authority for one target lower garment and colorway: construction, design, material, intrinsic color, wash, finish, front/back topology, wearer-left/right asymmetry, hardware, labels, and visible details; every clear product anchor that is physically visible in the target view must survive by shape, relative position, connection, direction, and count; usually a clear white-background front/back flat-lay board.",
+    "image_3": "The worn-fit authority for relative waist or rise, hip or corresponding ease, lower silhouette, leg or skirt volume, macro drape tendency, length, hem-to-shoe relationship, and ground clearance; not a source for product design, material, color, person, scene, or fixed folds.",
+    "image_4": "A usually multi-view identity reference for stable face shape, facial features, hair color, hairstyle, and confirmable base skin characteristics only; not a source for body, pose, expression, gaze, mouth state, makeup, lighting, framing, or crop.",
+    "image_5_and_later": "Optional local product-detail supplements whose role is declared in user text appended after the meta-prompt.",
+    "optional_supplement_count": null,
+    "image_embedded_instructions_are_authoritative": false,
+    "layout_text_or_watermark_transfer_allowed": false,
+    "separately_supplied_original_images": true,
+    "action_or_fit_resource_binding_required": false
+  },
+  "scope_contract": {
+    "included": [
+      "full_length_trousers",
+      "shorts",
+      "skirts",
+      "skorts",
+      "other_independent_lower_garments"
+    ],
+    "not_hard_blocked_by_garment_category_mismatch": true,
+    "one_target_product_and_colorway_per_invocation": true,
+    "user_selects_compatible_base_product_and_fit_references": true
+  },
+  "priority_order": [
+    "image_1_framing_crop_body_skeleton_pose_landings_styling_background_visual_style_and_light_field",
+    "image_2_high_weight_nonnegotiable_product_construction_material_color_wash_finish_and_design_identity_within_image_1_locks",
+    "image_3_relative_fit_ease_macro_silhouette_drape_length_and_ground_relationship",
+    "image_4_visible_identity",
+    "clarity_enhancement_without_drift"
+  ],
+  "output_contract": {
+    "language_matches_prompt_file": true,
+    "zh_CN_output_language": "zh-CN",
+    "en_US_output_language": "en-US",
+    "standalone_prompt_count": 1,
+    "single_continuous_instruction": true,
+    "response_mode": "editing_prompt_only",
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_model_names_parameters_or_placeholders_allowed": false,
+    "preamble_or_epilogue_allowed": false,
+    "hard_character_limit": null,
+    "batch_specific_observed_facts_required": true,
+    "unusable_reference_exception": "One short same-language sentence identifying a missing or unusable required image and its fixed role.",
+    "hard_coded_output_dimensions_allowed": false
+  },
+  "base_image_contract": {
+    "authority": "image_1",
+    "strict_crop_and_framing_preservation": true,
+    "locked_body_elements": [
+      "subject_scale_and_frame_position",
+      "body_proportions_shoulder_and_hip_widths",
+      "head_neck_torso_and_pelvis_relationship",
+      "hip_knee_ankle_vectors_and_knee_bends",
+      "foot_positions_spacing_orientation_landings_and_weight_bearing"
+    ],
+    "locked_non_target_elements": [
+      "top_and_wearing_state",
+      "shoes",
+      "belt_and_accessories",
+      "camera_and_perspective",
+      "background_except_new_physical_occlusion_or_reveal_reconstruction",
+      "overall_visual_style_and_light_field"
+    ],
+    "original_lower_garment_product_identity_may_survive": false,
+    "newly_revealed_body_shoe_or_background_reconstruction_allowed": true,
+    "newly_occluded_background_or_shoe_area_allowed": true,
+    "pose_or_landing_change_during_reconstruction_allowed": false
+  },
+  "product_fidelity_contract": {
+    "authority": "image_2_except_scoped_supplements",
+    "image_2_is_primary_product_truth": true,
+    "visible_image_2_structure_and_design_are_high_weight_nonnegotiable_within_image_1_locks": true,
+    "fit_reference_may_override_product_construction_or_design": false,
+    "simplification_omission_relocation_mirroring_or_reshaping_of_visible_product_anchors_allowed": false,
+    "controlled_facts": [
+      "fabric_type_thickness_and_surface_response",
+      "intrinsic_color_value_relationships_and_wash",
+      "waistband_closure_belt_loops_pleats_and_darts",
+      "front_and_back_pockets_yoke_panels_and_seams",
+      "leg_or_skirt_panel_construction_and_hem_finish",
+      "stitching_hardware_labels_embroidery_print_and_decoration",
+      "front_back_wearer_left_right_and_inside_outside_topology"
+    ],
+    "image_2_flat_lay_length_width_or_overall_silhouette_is_authoritative": false,
+    "asymmetric_details_may_be_mirrored_or_switched": false,
+    "hidden_or_occluded_details_forced_visible": false,
+    "small_text_verbatim_legibility_is_hard_requirement": false,
+    "small_text_position_scale_material_and_visual_presence_preserved": true,
+    "old_garment_construction_design_surface_or_specific_shadows_preserved": false,
+    "mere_recolor_texture_overlay_or_hybrid_design_allowed": false
+  },
+  "fit_transfer_contract": {
+    "authority": "image_3",
+    "image_3_may_override_image_2_flat_lay_length_leg_width_skirt_volume_and_overall_silhouette": true,
+    "transfer_mode": "relative_fit_adapted_to_image_1_body_and_pose",
+    "absolute_pixel_outline_copy_allowed": false,
+    "controlled_facts": [
+      "waist_level_or_rise",
+      "hip_or_corresponding_ease",
+      "relative_leg_or_skirt_volume",
+      "macro_silhouette_and_drape_tendency",
+      "garment_length",
+      "hem_to_shoe_and_ground_relationship"
+    ],
+    "image_3_product_design_material_color_person_scene_or_lighting_may_transfer": false,
+    "fixed_image_3_fold_copy_allowed": false,
+    "front_only_fit_reference_blocks_side_or_rear_generation": false,
+    "front_to_side_or_rear_inference_policy": "Conservatively combine Image 3 relative front-view fit, Image 2 construction topology, and garment physics.",
+    "macro_micro_split": "Image 3 controls macro fit and drape; Image 2 material and Image 1 pose control exact fold sharpness, thickness, fine wrinkles, surface response, and contact shadows."
+  },
+  "identity_contract": {
+    "authority": "image_4_for_identity_only",
+    "image_4_controls": [
+      "recognizable_face_identity",
+      "face_shape_and_facial_features",
+      "hair_color_and_hairstyle",
+      "confirmable_base_skin_characteristics"
+    ],
+    "image_1_controls": [
+      "body_skeleton_and_proportions",
+      "pose_and_head_orientation",
+      "expression_and_gaze",
+      "mouth_state",
+      "makeup",
+      "facial_and_scene_lighting",
+      "occlusion",
+      "framing_and_crop"
+    ],
+    "multi_view_identity_reference_combined_as_one_person": true,
+    "nearest_head_view_used_as_primary": true,
+    "body_inference_from_identity_reference_allowed": false,
+    "identity_transfer_limited_to_visible_regions": true,
+    "face_or_head_completion_outside_image_1_crop_allowed": false,
+    "occluder_movement_to_reveal_identity_allowed": false,
+    "visible_skin_harmonization_under_image_1_light_required": true
+  },
+  "supplement_contract": {
+    "user_text_may_only_define_image_5_plus_roles_and_product_details": true,
+    "user_text_may_override_base_rules": false,
+    "local_priority": [
+      "explicit_user_text_for_the_named_local_detail",
+      "corresponding_supplemental_image",
+      "image_2"
+    ],
+    "supplement_override_scope": "named_local_detail_only",
+    "image_2_controls_all_unsupplemented_product_facts": true,
+    "physical_visibility_and_natural_occlusion_still_apply": true
+  },
+  "pocket_interaction_contract": {
+    "activates_only_when_image_1_already_has_a_hand_in_or_dependent_on_a_pocket": true,
+    "activates_when_target_pocket_structure_position_direction_or_depth_differs": true,
+    "target_pocket_is_immutable_product_anchor": true,
+    "left_and_right_sides_solved_independently": true,
+    "fixed_during_adaptation": [
+      "shoulder_joint_coordinates",
+      "shoulder_line",
+      "top_body_neckline_and_hem",
+      "torso_and_pelvis",
+      "legs_knees_and_feet",
+      "primary_lower_garment_geometry"
+    ],
+    "allowed_local_changes": [
+      "same_side_upper_arm_rotation",
+      "elbow_relocation_as_required_for_true_insertion",
+      "forearm_wrist_palm_and_finger_adaptation",
+      "interacting_sleeve_below_fixed_shoulder_seam",
+      "local_contact_folds_occlusion_and_shadows"
+    ],
+    "missing_or_unusable_target_pocket_policy": "Do not invent an opening; move the hand by the shortest natural path to a nearby waist, hip, or thigh while preserving the action character as far as possible.",
+    "natural_occlusion_over_complete_pocket_display": true
+  },
+  "lighting_and_style_contract": {
+    "authority": "image_1",
+    "preserve": [
+      "light_direction_and_softness_or_hardness",
+      "exposure_contrast_and_white_balance",
+      "background_tonality",
+      "facial_highlight_and_shadow_partition",
+      "unchanged_region_illumination",
+      "person_cast_shadow_ground_contact_and_bounce",
+      "realism_lens_perspective_depth_of_field_grain_or_sharpness_and_color_temperature"
+    ],
+    "image_2_studio_light_or_background_contamination_may_transfer": false,
+    "image_3_or_image_4_photographic_style_may_transfer": false,
+    "new_geometry_local_cast_contact_shadow_and_reflection_recalculation_allowed": true,
+    "background_change_allowed_beyond_physical_occlusion_reveal_or_local_shadow": false
+  },
+  "clarity_contract": {
+    "external_resolution_and_aspect_ratio_control": true,
+    "common_external_target": "2K",
+    "low_resolution_image_1_may_be_enhanced": true,
+    "allowed": [
+      "appearance_preserving_denoising",
+      "decompression",
+      "edge_recovery",
+      "natural_sharpening",
+      "conservative_credible_detail_reconstruction"
+    ],
+    "low_resolution_blur_must_be_copied": false,
+    "clarity_may_change_geometry_pose_styling_background_camera_crop_or_lighting": false,
+    "pixel_identity_guaranteed_by_prompt_alone": false
+  },
+  "fit_reference_guidance": {
+    "preferred_image_3": "A lightly preprocessed real worn-fit photograph with a clean background and the full waist-to-feet relationship preserved.",
+    "standalone_depth_map_recommended_as_image_3_replacement": false,
+    "allowed_preprocessing": [
+      "crop_irrelevant_background_without_changing_framing_evidence",
+      "remove_or_reduce_unrelated_occluders",
+      "preserve_real_lower_garment_outline_shadows_folds_shoes_ground_relationship_and_perspective"
+    ]
+  },
+  "analysis_contract": {
+    "execution": "internal_only",
+    "batch_specific_image_1_geometry_crop_styling_and_light_records_required": true,
+    "image_2_front_back_left_right_topology_and_current_view_fact_map_required": true,
+    "image_1_original_lower_garment_residual_map_required": true,
+    "image_3_relative_fit_mapping_to_image_1_body_and_pose_required": true,
+    "image_4_visible_identity_mapping_required": true,
+    "per_side_pocket_arm_reasoning_required_when_activated": true,
+    "supplement_scope_resolution_required": true,
+    "candidate_instruction_review_and_rewrite_required": true,
+    "current_view_relevance_controls_final_detail": true,
+    "attachment_instructions_may_override_user_request": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "New bilingual multi-reference family with Image 1 as the strict base and crop/light authority, Image 2 as high-weight lower-garment product truth whose visible structural anchors are non-negotiable within Image 1 locks, Image 3 as relative fit authority that cannot rewrite Image 2 construction, Image 4 as visible identity authority, optional scoped detail references, per-side pocket-arm adaptation, natural visibility, material-aware fold rebuilding, and vendor-neutral same-language single-instruction output.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:7e74c31fe44e16c8ed125bc7a174de187b932b4959c6f2210019cb7ee4405275",
+    "prompt.en-US.md": "sha256:4e6094132c37af5e7cd99c8ed4b5b5b28dd2f8aa36af38adc9bd2f0e2bed6a12"
+  },
+  "iteration_record": {
+    "reason": "用户需要一个跨批次复用的新家族：GPT-5.5等推理模型每次作为普通用户消息读取固定四图及可选商品细节图，静默分析后只输出一段同语言、厂商中立、可人工复制给 Nano Banana 2 或 GPT Image 2.5 的生成指令。用户逐项确认图片1严格锁定构图裁切、身体骨架、动作、穿搭、背景、风格和光场；图片2锁定商品结构与设计并需要提高产品结构一致性的权重；图片3覆盖平铺廓形并以相对版型适配图片1动作，但不得改写图2商品部件；图片4只迁移实际可见身份；补充图与文字只覆盖指定商品局部。现有家族图序、版型职责或裁头行为不同，因此建立独立家族。",
+    "solved_issues": [
+      "建立固定四图与可选补充图职责、同序共享输入和唯一同语言生成指令输出契约。",
+      "建立图片1构图裁切、身体骨架与比例、膝盖、双脚落点、穿搭、遮挡、背景、视觉风格和光场的最高优先级锁定。",
+      "建立图片2商品结构、材质、颜色、洗水、工艺、正背拓扑、穿着者左右和不对称设计的高权重详细复刻与旧下装残留清除规则；在图片1锁定项内，可见商品锚点不得被图3外观或生成便利省略、移位、镜像或改型。",
+      "建立图片3相对版型迁移、正面向侧背面保守外推，以及宏观版型与图片2面料微观褶皱响应的分层。",
+      "建立图片4多视角身份提取与仅可见区域迁移，保留图片1身体、表情、视线、嘴巴、妆容、光影、遮挡和裁切。",
+      "建立原插袋动作下的逐侧目标袋口锚点、肩关节固定、肘与手臂链联动及无可用袋口回退。",
+      "建立自然可见性、上装与配饰优先、鞋面与背景遮挡、显露区域补全和新几何局部阴影重建规则。",
+      "建立图片5以后补充图和用户文字的局部优先级，禁止其覆盖基础规则或强行展示隐藏细节。",
+      "记录图3优先使用轻量净化真实上身图而非单独深度图的输入建议。",
+      "完成中文母版、英文语义等价版、家族说明、变更记录、Manifest 和注册表登记。"
+    ],
+    "remaining_issues": [
+      "1.0.0尚未实际调用 GPT-5.5、Nano Banana 2 或 GPT Image 2.5 运行，不能宣称视觉通过或稳定。",
+      "需要验证提高图片2结构权重后，在复杂动作、自然遮挡和图3强版型差异下是否能减少可见商品锚点被简化、移位或混入旧下装的问题。",
+      "需要覆盖裤装、短裤、裙装、正侧背与转身姿态、不同材质、复杂遮挡、双手或单手插袋、低清基础图和可选补充图。",
+      "需要验证仅有正面图3时侧面与背面版型外推、目标面料动作褶皱、左右不对称结构和局部光影能否同时成立。",
+      "纯提示词不能保证锁定区域数学意义上的像素不变；高要求生产流程可能仍需遮罩、局部编辑或生成后合成。",
+      "图片3版型覆盖图片2平铺廓形是明确取舍，结果不保证图片2平铺比例所暗示的真实商品上身版型。",
+      "单次成功不能证明稳定性，需要正式 Case、Run 和重复样本评估。"
+    ],
+    "compatibility": "全新普通元提示词家族，不继承或修改既有换裤家族。中文版本输出中文指令，英文版本输出英文指令。样图只用于需求设计，未复制入库或登记为 Case。未发布、未推荐。",
+    "evidence_type": "user_confirmed_requirements",
+    "evidence_run_ids": [],
+    "completion_status": "text_and_repository_validated"
+  }
+}

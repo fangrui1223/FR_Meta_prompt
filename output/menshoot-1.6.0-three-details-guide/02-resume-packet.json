@@ -1,0 +1,745 @@
+{
+  "protocol": "MENSHOOT-RESUME/1",
+  "prompt_reference": "MP-ECOM-MENSHOOT-001@1.6.0#zh-CN",
+  "batch_id": "BATCH-MENSHOOT-001",
+  "revision": 1,
+  "state_seq": 1,
+  "config": {
+    "output_language": "zh-CN",
+    "target_count": 8,
+    "image_backend": "Nano Banana 2",
+    "backend_basis": "user_confirmed_config",
+    "user_requirements": ""
+  },
+  "reference_inventory": [
+    {
+      "index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ]
+    },
+    {
+      "index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ]
+    },
+    {
+      "index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ]
+    },
+    {
+      "index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light"
+      ]
+    },
+    {
+      "index": 5,
+      "filename": "05_D01_领口细节.jpg",
+      "asset_ids": [
+        "D01"
+      ],
+      "roles": [
+        "product_detail"
+      ]
+    },
+    {
+      "index": 6,
+      "filename": "06_D02_下摆细节.jpg",
+      "asset_ids": [
+        "D02"
+      ],
+      "roles": [
+        "product_detail"
+      ]
+    },
+    {
+      "index": 7,
+      "filename": "07_D03_面料细节.jpg",
+      "asset_ids": [
+        "D03"
+      ],
+      "roles": [
+        "product_detail"
+      ]
+    }
+  ],
+  "detail_reference_notes": "图5：领口细节，请结合图2核对实际领口可见折叠边缘和不规则局部层次设计。\n图6：下摆细节，请结合图2核对形状及与衣身的连接。\n图7：面料细节，请核对实际可见纹理和颜色表现。",
+  "batch_lock": {
+    "product_observations": [
+      {
+        "observation_id": "OBS-PF-PB-01",
+        "source_asset_ids": [
+          "PF",
+          "PB"
+        ],
+        "location": "全件正背整体",
+        "shape_and_edges": "浅灰色宽松针织上衣，衣身较直，肩部自然下落，长袖；下摆和袖口均为竖向罗纹边，正面下摆基本水平但有轻微自然波动，背面平整。",
+        "layering_and_connections": "领口、衣身、袖子、袖口、下摆为同色针织连接；正面领口可见外翻层叠，背面领口为较整齐的高领边。",
+        "surface_appearance": "浅灰混色针织，整体细密纹理，罗纹部位纵向纹理更强。",
+        "visibility": "clear",
+        "cross_view_check": "与图5领口、图6下摆、图7面料细节一致；具体纤维成分unknown。"
+      },
+      {
+        "observation_id": "OBS-D01-NECK-01",
+        "source_asset_ids": [
+          "D01"
+        ],
+        "location": "领口",
+        "shape_and_edges": "高领/堆叠领部为竖向罗纹，前侧外翻形成较宽折叠边，折叠边缘不完全规则；一侧领片斜向覆盖到衣身，形成局部层次。",
+        "layering_and_connections": "领部与肩颈处衣身相连，外翻折叠覆盖在领根和衣身上方；可见层叠边，但隐藏内侧结构unknown。",
+        "surface_appearance": "罗纹针织密集，灰色混纱，边缘厚实柔软。",
+        "visibility": "clear",
+        "cross_view_check": "与图2正面领部不规则外翻层次相互印证。"
+      },
+      {
+        "observation_id": "OBS-D02-HEM-01",
+        "source_asset_ids": [
+          "D02"
+        ],
+        "location": "下摆",
+        "shape_and_edges": "下摆是较宽竖向罗纹边，底边略厚并有轻微起伏，局部前后层叠边缘可见。",
+        "layering_and_connections": "罗纹下摆直接连接针织衣身，边界清楚但不断开；下摆边缘厚度和阴影显示柔软叠层。",
+        "surface_appearance": "下摆罗纹更立体，衣身为较平细密针织。",
+        "visibility": "clear",
+        "cross_view_check": "与图2正面和背面的罗纹下摆位置、形态一致。"
+      },
+      {
+        "observation_id": "OBS-D03-FABRIC-01",
+        "source_asset_ids": [
+          "D03"
+        ],
+        "location": "面料表面",
+        "shape_and_edges": "局部褶皱呈柔软波峰，针织线圈随褶皱方向变化。",
+        "layering_and_connections": "not_applicable",
+        "surface_appearance": "浅灰混纱、细密针织线圈，轻微绒毛和纱线杂色，颜色不是纯平灰。",
+        "visibility": "clear",
+        "cross_view_check": "与图2、图5、图6的浅灰针织质感一致。"
+      }
+    ],
+    "product_signature": [
+      {
+        "feature_id": "F01",
+        "location": "全件颜色与材质外观",
+        "visible_geometry": "浅灰混色针织上衣，细密线圈纹理，带轻微绒毛和深浅杂色纱线表现。",
+        "observation_ids": [
+          "OBS-PF-PB-01",
+          "OBS-D03-FABRIC-01"
+        ],
+        "source_asset_ids": [
+          "PF",
+          "PB",
+          "D03"
+        ],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "F02",
+        "location": "领口",
+        "visible_geometry": "高领/堆叠罗纹领，竖向罗纹；前侧有外翻折叠边和不规则局部层叠，一侧领片斜向覆盖到衣身上方。",
+        "observation_ids": [
+          "OBS-PF-PB-01",
+          "OBS-D01-NECK-01"
+        ],
+        "source_asset_ids": [
+          "PF",
+          "PB",
+          "D01"
+        ],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "F03",
+        "location": "衣身版型",
+        "visible_geometry": "宽松直身针织上衣，长袖，肩部自然下落，衣身平整但可有自然垂坠褶皱。",
+        "observation_ids": [
+          "OBS-PF-PB-01"
+        ],
+        "source_asset_ids": [
+          "PF",
+          "PB"
+        ],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "F04",
+        "location": "下摆与袖口",
+        "visible_geometry": "较宽竖向罗纹下摆与袖口，下摆直接连接衣身，底边略厚并轻微起伏。",
+        "observation_ids": [
+          "OBS-PF-PB-01",
+          "OBS-D02-HEM-01"
+        ],
+        "source_asset_ids": [
+          "PF",
+          "PB",
+          "D02"
+        ],
+        "evidence_status": "confirmed"
+      },
+      {
+        "feature_id": "F05",
+        "location": "隐藏内侧结构与纤维成分",
+        "visible_geometry": "未在参考图中明确显示或无法仅凭图像确认。",
+        "observation_ids": [
+          "OBS-D01-NECK-01",
+          "OBS-D03-FABRIC-01"
+        ],
+        "source_asset_ids": [
+          "D01",
+          "D03"
+        ],
+        "evidence_status": "unknown"
+      }
+    ],
+    "product_fact_changes": [],
+    "model": {
+      "identity": "年轻男模，深棕黑蓬松中长发，蓝灰色眼睛，浅肤色，面部轮廓清晰；主样片前不锁定精确身高体重。",
+      "body_baseline": "unknown_until_anchor",
+      "notes": "保持图1人物身份和发型气质，不复制图1中灰色圆领T。"
+    },
+    "styling": {
+      "bottom": "黑色宽腿西裤，腰部可被上衣下摆部分遮挡。",
+      "shoes": "棕色鞋垫、黑色夹脚拖鞋。",
+      "accessories": "银色细链水滴吊坠项链；因商品高领，项链可在领口上方或前胸部分可见，但不得破坏高领结构。",
+      "wearing_arrangement": "商品作为外穿上衣单穿，搭配图3的裤子、拖鞋与项链。"
+    },
+    "fit_baseline": {
+      "status": "suggested_before_anchor",
+      "description": "建议宽松自然男装店铺版型，肩部略自然下落，衣身直而不贴身，领口堆叠外翻保持清晰，下摆自然落在腰胯上方或附近；主样片批准后锁定实际版型。"
+    },
+    "scene_light": {
+      "environment": "户外现代庭院，草地、树干、石墙和建筑玻璃/窗框元素，属于同一地点同一时段。",
+      "lighting": "自然日光，树叶形成斑驳光影，曝光明亮但不遮挡商品关键部位，整体松弛生活方式男装电商摄影。",
+      "avoid": "不复制场景参考中的人物、原服装、文字水印。"
+    },
+    "allowed_variations": [
+      "小幅改变站姿、头部朝向、手的位置和与树/墙/草地的关系。",
+      "镜头景别可从头至大腿、全身、半身、上半身近景变化。",
+      "自然褶皱、光影和垂坠可随动作变化，但不得改变领口层叠、罗纹下摆袖口、灰色针织质感。"
+    ]
+  },
+  "approvals": {
+    "anchor": null,
+    "validation": null
+  },
+  "approval_history": [],
+  "sample_bindings": {
+    "A01": null,
+    "V01": null
+  },
+  "shot_plan": [
+    {
+      "shot_id": "01",
+      "purpose": "主样片，建立商品穿着版型、人物体态、场景光影与摄影风格基准。",
+      "composition": "头顶至大腿附近，商品上衣完整可读，领口、胸前衣身和下摆可见。",
+      "model_orientation": "正面略微转身，头部自然看向镜头或轻微偏向一侧。",
+      "camera": "自然透视，约50mm语言，胸腹至眼平之间。",
+      "action": "轻松站立，一手自然垂放或轻触裤袋，姿势小幅松弛。",
+      "wearing": "商品单穿，搭配黑色宽腿西裤、夹脚拖鞋、银色细链水滴吊坠项链；高领保持外翻层叠。",
+      "scene_position": "庭院树旁或石墙/草地附近，斑驳日光落在人物和背景上。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "图2全件正背",
+        "图5领口",
+        "图6下摆",
+        "图7面料"
+      ],
+      "risks": [
+        "高领外翻层次被简化成普通圆领或普通高领",
+        "下摆罗纹被裤腰遮挡过多",
+        "灰色针织变成平滑卫衣面料"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "02",
+      "purpose": "扩展验证全身图，检查A01风格延续、全身比例、搭配鞋裤关系。",
+      "composition": "全身，保留完整鞋、裤与上衣。",
+      "model_orientation": "正面或轻微三分之二侧身。",
+      "camera": "35-50mm自然透视，胸腹高度。",
+      "action": "自然站立，重心轻微偏移。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "同一庭院，树与草地更完整。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "A01",
+        "原始图1-7"
+      ],
+      "risks": [
+        "全身镜头中领口细节变小导致层次不清"
+      ],
+      "evidence_status": "limited"
+    },
+    {
+      "shot_id": "03",
+      "purpose": "另一全身，提供不同朝向与环境关系。",
+      "composition": "全身或近全身，留出庭院空间。",
+      "model_orientation": "轻微侧身或三分之二角度。",
+      "camera": "35-50mm自然透视。",
+      "action": "一手轻放裤袋，另一手自然下垂。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "石墙或建筑窗边，保持同一光影语言。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "A01",
+        "原始图1-7"
+      ],
+      "risks": [
+        "侧身时下摆连续性与领口折叠易漂移"
+      ],
+      "evidence_status": "limited"
+    },
+    {
+      "shot_id": "04",
+      "purpose": "三分之二身，强化上衣主体、领口和搭配项链关系。",
+      "composition": "头至膝上或大腿中部。",
+      "model_orientation": "正面略偏。",
+      "camera": "50mm左右自然透视。",
+      "action": "放松站姿，手部不遮挡领口和下摆。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "树影下，背景稍虚。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "A01",
+        "图5",
+        "图6"
+      ],
+      "risks": [
+        "项链与高领关系不自然"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "05",
+      "purpose": "半身图，突出领口层次、肩部和衣身针织质感。",
+      "composition": "头至腰部或胯部上方。",
+      "model_orientation": "正面或轻微侧向。",
+      "camera": "50-85mm半身语言。",
+      "action": "自然看向画面外，肩颈放松。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "庭院背景，斑驳光不过度遮挡领口。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03"
+      ],
+      "required_evidence": [
+        "A01",
+        "图5",
+        "图7"
+      ],
+      "risks": [
+        "领口折叠边缘被模型规整化"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "06",
+      "purpose": "上半身近景，展示领口、面料纹理和自然褶皱。",
+      "composition": "头部至胸腹部，领口为视觉重点。",
+      "model_orientation": "轻微三分之二角度。",
+      "camera": "70-85mm近景语言。",
+      "action": "安静站立，表情自然。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "背景柔和，保留户外光影气氛。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02"
+      ],
+      "required_evidence": [
+        "图5",
+        "图7",
+        "A01"
+      ],
+      "risks": [
+        "近景过度虚化导致针织纹理不可读"
+      ],
+      "evidence_status": "sufficient"
+    },
+    {
+      "shot_id": "07",
+      "purpose": "环境互动，增加整组生活方式差异。",
+      "composition": "全身或三分之二身，人物与树干/石墙有关系。",
+      "model_orientation": "倚近树旁但不强行高难动作。",
+      "camera": "35-50mm自然透视。",
+      "action": "轻靠或站在树旁，双手自然，避免遮挡商品关键部位。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "树干与草地明显，斑驳光影。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F02",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "A01",
+        "图4"
+      ],
+      "risks": [
+        "树影过重遮住领口或下摆"
+      ],
+      "evidence_status": "limited"
+    },
+    {
+      "shot_id": "08",
+      "purpose": "补充商品信息，偏上衣下摆与袖口可读的三分之二身。",
+      "composition": "肩部至大腿或膝上，手臂自然露出袖口，下摆完整。",
+      "model_orientation": "正面略低头或看向侧方。",
+      "camera": "50mm左右。",
+      "action": "双手轻松下垂或一手轻触裤袋，确保下摆连续。",
+      "wearing": "继承主样片穿法。",
+      "scene_position": "同一庭院，光线均匀一些。",
+      "must_preserve_feature_ids": [
+        "F01",
+        "F03",
+        "F04"
+      ],
+      "required_evidence": [
+        "图6",
+        "图7",
+        "A01"
+      ],
+      "risks": [
+        "下摆被裤腰完全遮挡或变成卫衣松紧边"
+      ],
+      "evidence_status": "sufficient"
+    }
+  ],
+  "candidate_ledger": [
+    {
+      "candidate_id": "R1-01-1",
+      "display_id": "01-1",
+      "task_id": "T01-S01-A",
+      "shot_id": "01",
+      "revision": 1,
+      "template_id": "TPL-R1-S01-MAIN",
+      "repeat_of_task_id": null,
+      "result_filename": null,
+      "generation_status": "not_generated",
+      "human_decision": "pending",
+      "deliverable": true,
+      "needs_recheck": false,
+      "backend": "Nano Banana 2"
+    },
+    {
+      "candidate_id": "R1-01-2",
+      "display_id": "01-2",
+      "task_id": "T01-S01-B",
+      "shot_id": "01",
+      "revision": 1,
+      "template_id": "TPL-R1-S01-MAIN",
+      "repeat_of_task_id": "T01-S01-A",
+      "result_filename": null,
+      "generation_status": "not_generated",
+      "human_decision": "pending",
+      "deliverable": true,
+      "needs_recheck": false,
+      "backend": "Nano Banana 2"
+    }
+  ],
+  "accepted_shot_ids": [],
+  "generation_templates": [
+    {
+      "template_id": "TPL-R1-S01-MAIN",
+      "prompt": "图1是模特身份参考：保持年轻男模的深棕黑色蓬松中长发、浅肤色、蓝灰色眼睛和清晰五官气质，不复制图1中的圆领T恤。图2是本次商品正背合图，是商品整体结构权威：浅灰色宽松针织高领上衣，长袖，直身衣身，罗纹袖口和罗纹下摆，正面领口有外翻和层叠。图3是搭配参考：黑色宽腿西裤、银色细链水滴吊坠项链、棕色鞋垫黑色夹脚拖鞋。图4是场景和光影参考：户外现代庭院，草地、树干、石墙、建筑窗框，自然日光和树叶斑驳光影；不要复制参考图里的文字、水印、其他人物或原服装。图5是领口细节：结合图2，领口保持高领/堆叠罗纹结构，竖向罗纹，前侧有外翻折叠边和不规则局部层叠，一侧领片斜向覆盖到衣身上方。图6是下摆细节：下摆和袖口是较宽竖向罗纹边，下摆直接连接针织衣身，底边略厚且有轻微自然起伏，衣身与下摆连续不断开。图7是面料细节：商品上衣必须是浅灰混色针织，细密线圈纹理，带轻微绒毛和深浅杂色纱线感，不要做成光滑卫衣布、纯平灰或厚重硬挺面料。\n\n生成一张男装电商生活方式主样片，单张真实摄影，不要拼贴，不要多图网格，不要文字。人物穿图2商品作为外穿上衣，搭配图3黑色宽腿西裤、银色细链水滴吊坠项链和夹脚拖鞋。项链按常规佩戴在颈部，允许被高领部分遮挡，但不要破坏高领外翻层叠结构。上衣版型为宽松自然男装店铺版型：肩部自然下落，衣身直而不贴身，长袖自然垂落，领口堆叠外翻清晰，下摆落在腰胯附近并可读，裤腰可被上衣下摆部分遮挡但衣身要连续。\n\n构图为头顶到大腿附近的三分之二身主样片，商品上衣完整可读，重点看清领口、胸前针织衣身、袖部和下摆罗纹。模特正面略微转身，头部自然看向镜头或轻微偏向一侧，表情放松，一手自然垂放或轻触裤袋，另一手自然放松，避免遮挡领口和下摆。相机使用自然男装店铺摄影透视，约50mm语言，胸腹到眼平之间，头脚和衣身比例真实，不拉长衣身。\n\n场景在图4同类户外现代庭院：树干、草地、石墙和现代建筑元素形成背景，自然日光带少量树叶斑驳光影，光影有氛围但不要遮住商品关键部位。整体风格松弛、干净、自然，像高端男装电商成片。保持商品浅灰针织颜色和纹理真实，保留领口不规则折叠层次、罗纹下摆袖口与宽松针织垂坠；不要增加拉链、纽扣、口袋、印花、帽子或额外结构。",
+      "input_images": [
+        {
+          "index": 1,
+          "filename": "01_M01_模特.jpg",
+          "asset_ids": [
+            "M01"
+          ],
+          "roles": [
+            "model_identity"
+          ]
+        },
+        {
+          "index": 2,
+          "filename": "02_PF-PB_产品正背.jpg",
+          "asset_ids": [
+            "PF",
+            "PB"
+          ],
+          "roles": [
+            "product_front",
+            "product_back"
+          ]
+        },
+        {
+          "index": 3,
+          "filename": "03_O01_搭配.png",
+          "asset_ids": [
+            "O01"
+          ],
+          "roles": [
+            "styling"
+          ]
+        },
+        {
+          "index": 4,
+          "filename": "04_S01_场景.jpg",
+          "asset_ids": [
+            "S01"
+          ],
+          "roles": [
+            "scene_light"
+          ]
+        },
+        {
+          "index": 5,
+          "filename": "05_D01_领口细节.jpg",
+          "asset_ids": [
+            "D01"
+          ],
+          "roles": [
+            "product_detail"
+          ]
+        },
+        {
+          "index": 6,
+          "filename": "06_D02_下摆细节.jpg",
+          "asset_ids": [
+            "D02"
+          ],
+          "roles": [
+            "product_detail"
+          ]
+        },
+        {
+          "index": 7,
+          "filename": "07_D03_面料细节.jpg",
+          "asset_ids": [
+            "D03"
+          ],
+          "roles": [
+            "product_detail"
+          ]
+        }
+      ],
+      "parameters": {
+        "backend": "Nano Banana 2",
+        "outputs_per_call": 1
+      },
+      "shot_id": "01",
+      "candidate_mode": "repeat",
+      "variation_note": null,
+      "source_image_recheck": {
+        "status": "pass",
+        "checked_asset_ids": [
+          "M01",
+          "PF",
+          "PB",
+          "O01",
+          "S01",
+          "D01",
+          "D02",
+          "D03"
+        ],
+        "findings": "模板用于主样片01，输入为原始图1-7。"
+      },
+      "feature_checks": [
+        {
+          "feature_id": "F01",
+          "reference_indices": [
+            2,
+            7
+          ],
+          "prompt_excerpt": "商品上衣必须是浅灰混色针织，细密线圈纹理，带轻微绒毛和深浅杂色纱线感，不要做成光滑卫衣布或纯平灰色。",
+          "status": "pass"
+        },
+        {
+          "feature_id": "F02",
+          "reference_indices": [
+            2,
+            5
+          ],
+          "prompt_excerpt": "领口保持图2和图5的高领/堆叠罗纹结构：竖向罗纹，前侧有外翻折叠边和不规则局部层叠，一侧领片斜向覆盖到衣身上方。",
+          "status": "pass"
+        },
+        {
+          "feature_id": "F03",
+          "reference_indices": [
+            2
+          ],
+          "prompt_excerpt": "版型为宽松直身针织上衣，长袖，肩部自然下落，衣身平整但有柔软自然垂坠。",
+          "status": "pass"
+        },
+        {
+          "feature_id": "F04",
+          "reference_indices": [
+            2,
+            6
+          ],
+          "prompt_excerpt": "下摆和袖口是较宽竖向罗纹边，下摆直接连接衣身，底边略厚且轻微起伏，不能断开或变成另一块布。",
+          "status": "pass"
+        },
+        {
+          "feature_id": "F05",
+          "reference_indices": [
+            5,
+            7
+          ],
+          "prompt_excerpt": null,
+          "status": "uncertain"
+        }
+      ]
+    }
+  ],
+  "pending_task_ids": [
+    "T01-S01-A",
+    "T01-S01-B"
+  ],
+  "workflow": {
+    "stage": "PLAN",
+    "mode": null,
+    "phase_status": "awaiting_anchor_approval",
+    "operation_log": [
+      {
+        "input_state_seq": 0,
+        "operation_text": "开始新批次",
+        "action": "created_new_batch_and_output_anchor_candidates",
+        "affected_candidate_ids": [
+          "R1-01-1",
+          "R1-01-2"
+        ],
+        "result_state_seq": 1
+      }
+    ]
+  },
+  "asset_register": [
+    {
+      "reasoning_attachment_index": 1,
+      "generation_reference_index": 1,
+      "filename": "01_M01_模特.jpg",
+      "asset_ids": [
+        "M01"
+      ],
+      "roles": [
+        "model_identity"
+      ],
+      "visible_content": "年轻男模，浅肤色，深棕黑色蓬松中长发，蓝灰色眼睛，面部五官清晰；参考图主要为头颈与肩部，身高和全身体态不可由此精确判断。",
+      "limitations": "不是全身身份资料；当前穿着的圆领灰T不作为商品事实。"
+    },
+    {
+      "reasoning_attachment_index": 2,
+      "generation_reference_index": 2,
+      "filename": "02_PF-PB_产品正背.jpg",
+      "asset_ids": [
+        "PF",
+        "PB"
+      ],
+      "roles": [
+        "product_front",
+        "product_back"
+      ],
+      "visible_content": "浅灰色针织高领上衣正背合图；正面可见高领、外翻/层叠的不规则领口边缘、宽松衣身、长袖、袖口和下摆罗纹；背面显示同色高领与背部平整衣身。",
+      "limitations": "产品图为平铺/半身区域，人体穿着后的具体垂坠需由主样片确认；隐藏内侧结构和精确成分未知。"
+    },
+    {
+      "reasoning_attachment_index": 3,
+      "generation_reference_index": 3,
+      "filename": "03_O01_搭配.png",
+      "asset_ids": [
+        "O01"
+      ],
+      "roles": [
+        "styling"
+      ],
+      "visible_content": "搭配包括黑色宽腿西裤、银色细链水滴吊坠项链、棕色鞋垫黑色夹脚拖鞋。",
+      "limitations": "搭配图不证明商品结构；项链佩戴方式按常规在颈部佩戴，可能部分被高领遮挡。"
+    },
+    {
+      "reasoning_attachment_index": 4,
+      "generation_reference_index": 4,
+      "filename": "04_S01_场景.jpg",
+      "asset_ids": [
+        "S01"
+      ],
+      "roles": [
+        "scene_light"
+      ],
+      "visible_content": "户外庭院场景，树干、草地、石墙、现代建筑窗框；自然日光，有树叶斑驳光影，整体偏夏日生活方式男装氛围。",
+      "limitations": "场景参考中的人物、原服装、文字水印不复制；只取环境类别、材质、色调与光影语言。"
+    },
+    {
+      "reasoning_attachment_index": 5,
+      "generation_reference_index": 5,
+      "filename": "05_D01_领口细节.jpg",
+      "asset_ids": [
+        "D01"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "领口近景：浅灰色针织高领/罗纹领，竖向罗纹密集；领口边缘有明显外翻卷折和局部不规则层叠，前侧形成一条横向折叠边，右侧可见领片斜向重叠到衣身。",
+      "limitations": "只显示领口局部，不能单独证明全件长度或袖型。"
+    },
+    {
+      "reasoning_attachment_index": 6,
+      "generation_reference_index": 6,
+      "filename": "06_D02_下摆细节.jpg",
+      "asset_ids": [
+        "D02"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "下摆近景：浅灰针织主体与下摆竖向罗纹边相连，罗纹边较宽；下缘有轻微波动与厚度，局部可见前后层叠/阴影，衣身针织纹理与罗纹边连续连接。",
+      "limitations": "只显示下摆和局部衣身；实际穿着下摆高度与遮挡由人体姿态决定。"
+    },
+    {
+      "reasoning_attachment_index": 7,
+      "generation_reference_index": 7,
+      "filename": "07_D03_面料细节.jpg",
+      "asset_ids": [
+        "D03"
+      ],
+      "roles": [
+        "product_detail"
+      ],
+      "visible_content": "面料近景：浅灰混色针织，细密线圈纹理，微绒毛感，表面有自然起伏褶皱，灰色中带深浅杂色纱线效果。",
+      "limitations": "不能据此断言具体纤维成分；只能作为可见针织纹理、颜色和表面毛感依据。"
+    }
+  ]
+}

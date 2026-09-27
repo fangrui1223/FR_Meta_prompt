@@ -1,0 +1,111 @@
+{
+  "$schema": "../../schemas/yuancipu/management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-STORYBOARD-001",
+  "updated_at": "2026-09-24T00:00:00+08:00",
+  "family": {
+    "display_name": "四图裤装品牌九宫格分镜与独立定稿",
+    "notes": "四张固定职责参考图与可选局部图；先规划并审核3×3分镜，再把每格作为弱几何参考进行九次无上下文独立定稿。",
+    "recommended_version": null,
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-09-24T00:00:00+08:00"
+    },
+    "tags": [
+      "e-commerce",
+      "fashion",
+      "trousers",
+      "brand-campaign",
+      "storyboard",
+      "nine-shot",
+      "stateless-generation",
+      "product-fidelity",
+      "identity-consistency",
+      "optional-detail-reference"
+    ],
+    "reference_role_templates": [
+      {
+        "id": "visual-master",
+        "display_name": "视觉母版",
+        "description": "控制背景、光场、阴影、摄影语言、身体比例和宏观上身廓形。",
+        "required_by_default": true,
+        "sort_order": 10
+      },
+      {
+        "id": "identity-board",
+        "display_name": "人物身份板",
+        "description": "控制脸型、五官、发色发型和可确认肤色。",
+        "required_by_default": true,
+        "sort_order": 20
+      },
+      {
+        "id": "trouser-product",
+        "display_name": "裤子商品图",
+        "description": "控制裤子正背结构、材质、颜色、洗水、工艺、皮牌和五金。",
+        "required_by_default": true,
+        "sort_order": 30
+      },
+      {
+        "id": "outfit-assets",
+        "display_name": "固定搭配资产",
+        "description": "提供可使用或删减的固定搭配单品，不允许换款。",
+        "required_by_default": true,
+        "sort_order": 40
+      },
+      {
+        "id": "product-detail",
+        "display_name": "可选商品细节",
+        "description": "只覆盖用户声明的裤子局部，并可派生相应功能与动作限制。",
+        "required_by_default": false,
+        "sort_order": 50
+      },
+      {
+        "id": "storyboard-crop",
+        "display_name": "当前分镜裁片",
+        "description": "最终独立生成时固定放在最后，只控制动作、机位、景别和构图。",
+        "required_by_default": false,
+        "sort_order": 60
+      }
+    ]
+  },
+  "versions": {
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "四图九宫格分镜与无上下文独立定稿首版",
+      "notes": "依据2026-09-23至2026-09-24的需求澄清创建；尚未视觉测试。",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户确认建立一个可跨裤款、模特和固定搭配复用的新家族：四张主参考和可选局部图先由多模态推理模型规划九个品牌镜头，Nano Banana 2生成可人工审核的3×3分镜板；分镜拆分后，在无跨调用上下文的条件下，每张重新接入完整原图、当前分镜裁片和独立提示词完成高清定稿。裤子要求SKU级结构保真，人物要求同一身份，搭配只能使用或删减已提供单品。现有家族的图序、样板阶段、数量或用途均不等价。",
+        "solved_issues": [
+          "建立图片1视觉母版、图片2人物身份、图片3裤子商品和图片4固定搭配的明确分域职责。",
+          "建立可选局部细节图与用户说明的局部覆盖规则，并把结构说明转成动作限制。",
+          "把九宫格降级为动作与构图分镜，禁止其覆盖原始人物、商品、搭配和光场事实。",
+          "建立九镜头差异指纹、3×3分镜总提示词和九条自包含定稿提示词的输出契约。",
+          "建立原图1—N顺序不变、当前分镜裁片固定置于最后N+1的无上下文生图附件协议。",
+          "允许动作物理变化与自然遮挡，同时锁定裤子结构、设计、颜色、洗水、车线、皮牌和五金。",
+          "建立品牌简报可选、缺失时从图像保守推断的工作方式。",
+          "明确人工审核是唯一最终放行权，失败时只重跑对应镜头。",
+          "完成双语提示词、家族元数据和注册表登记。"
+        ],
+        "remaining_issues": [
+          "1.0.0尚未执行正式推理与Nano Banana 2视觉Run，不能宣称已稳定。",
+          "需要验证九宫格落位、动作实质去重、分镜裁片弱引用和可选细节图局部覆盖。",
+          "需要验证不同裤型、复杂动作、搭配删减和低质量身份参考下的人物与SKU一致性。",
+          "纯生成流程不能保证像素级商品锁定，直接商业发布仍依赖人工逐张验收。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "passed"
+      },
+      "updated_at": "2026-09-24T00:00:00+08:00"
+    }
+  }
+}

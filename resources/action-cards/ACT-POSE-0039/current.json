@@ -1,0 +1,81 @@
+{
+  "completion_notes": {
+    "en-US": "The left nape contact, higher right shoulder and rightward head turn are visible. Complete the hidden left-forearm path, right fingertips and left-leg support, fixing gaze and hidden face to the quiet back-side pose. This user-authorized completion fixes one coherent pose. Choices for unseen parts are inferences, not asserted photo facts, and are not re-invented during execution. Retain the visible hair shape without carrying uncertain wind causation into execution text.",
+    "zh-CN": "左手触后颈、右肩略高与头向右转可见；补全隐藏左前臂路径、右指尖与左腿主支撑，视线和面部按背侧安静状态固定。 本次按用户授权采用一套固定补全；不可见部位的选择属于推演，不冒称照片事实，执行时不重新猜测。 发丝仅保留图中形态，不把无法确认的风动成因写入执行正文。"
+  },
+  "facts": {
+    "body_tension": {
+      "en-US": "Support through the left leg and touch the hair edge only lightly with left fingertips. Release the right shoulder, arm, wrist and fingers without straining the turned neck.",
+      "zh-CN": "左腿支撑，左手指只轻触发丝边缘；右肩臂、腕指松落，头颈转动不过度牵紧。"
+    },
+    "expression": {
+      "en-US": "Use a quiet relaxed face with softly closed lips, oriented away from the camera without turning back to display the expression.",
+      "zh-CN": "保持自然放松、双唇轻合的安静表情；面部朝向画外，不为展示表情回望镜头。"
+    },
+    "hair_dynamics": {
+      "en-US": "Let the left fingertips lightly meet the lower nape hair edge, with a few loose strands spreading nearby and some hair beside the right ear and facial profile. Hold the light contact without adding a directional hair sweep.",
+      "zh-CN": "左指尖轻触后颈发丝下缘，附近少量散发向外松开，右侧少量发丝垂于耳侧和侧脸旁；保持轻触停留，不新增拨发方向。"
+    },
+    "head_gaze": {
+      "en-US": "Turn the head gently right relative to the ribcage, retaining the right ear and slight side face, with a level forward-right gaze and natural chin without seeking to show the face.",
+      "zh-CN": "头相对胸廓轻向右转，保留右耳与少量侧脸，视线平视人物右前方画外，下巴自然，不追求露脸。"
+    },
+    "limbs_contacts": {
+      "en-US": "Keep the left upper arm near the side, bend its elbow and raise the forearm along the rear-left side so fingertips lightly touch the left nape hair edge. Let the right arm and open relaxed hand hang beside the right thigh.",
+      "zh-CN": "左上臂贴近体侧、肘屈曲，左前臂沿左侧后方抬起，左指尖轻触后颈左侧发丝下缘。右臂垂落，右手在右大腿旁松开，指尖朝下。"
+    },
+    "lower_body": {
+      "en-US": "Let the weight settle naturally through the left leg while the right leg releases gently in place. Keep both entire soles naturally grounded beneath the body at a small spacing and similar front-back placement. Leave the knees unlocked without added heel lifts, crossing, leg extension or pronounced bending.",
+      "zh-CN": "重量自然落向左腿，右腿留在原位轻微放松；双脚全掌自然落地，保持身体下方的小间距与接近的前后位置。膝部不锁死，不另加抬跟、交叉、外伸或明显屈膝。"
+    },
+    "occlusion_risks": {
+      "en-US": "The raised left hand and nape hair may obscure the left rear neckline or details near the nape. The right arm lies close to the body and may obscure the right side seam or hem edge. The arms do not cover the center of the back in this pose. Allow local compression, natural folds, hem tilt and moderate occlusion from these contacts while preserving garment design and base fit; do not change the core pose for a flat display.",
+      "zh-CN": "抬起的左手和后颈发丝可能遮住后领左侧或后颈附近细节；右臂贴近身侧，可能遮住右侧缝或下摆边缘。背部中央在此姿势下未被手臂覆盖。允许接触带来的局部压缩、自然褶皱、下摆倾斜与适量遮挡，保留商品设计和基础版型；不为平整展示改变核心姿态。"
+    },
+    "orientation": "back_three_quarter",
+    "physical_requirements": {
+      "en-US": "The left hand must be able to reach the hair at the nape, with room around the left elbow for flexion and room for the right arm to hang naturally. The action does not depend on a leaning surface, usable pockets, or a handheld prop, and it does not require walking space. If the established hairstyle cannot support touching hair at the nape, select another card.",
+      "zh-CN": "左手需能触及后颈处发丝，左肘周围需有屈肘空间，右臂需有自然下垂的空间。动作不依赖倚靠面、可用口袋或手持道具，也不要求行走空间；若既定发型无法支持后颈触发关系，应换卡。"
+    },
+    "pose_summary": {
+      "en-US": "Stand in a back three-quarter view with the left fingertips at nape hair and right arm hanging, head turned right and weight settled through the left leg.",
+      "zh-CN": "背侧站立，左手轻触后颈发丝、右臂垂落，头向右转，重量自然落向左腿。"
+    },
+    "torso_balance": {
+      "en-US": "Retain the higher right shoulder and small opposing shoulder-waist relationship, supporting the pelvis over the left leg with a gentle ribcage response to the head turn and no stronger side bend.",
+      "zh-CN": "右肩略高，肩腰保留原有轻微反向关系；骨盆自然落在左腿上，胸廓随头轻转，不放大侧弯。"
+    }
+  },
+  "flags": {
+    "hair_touch": true,
+    "locomotion": false,
+    "requires_pockets": false,
+    "requires_prop": false,
+    "requires_support": false,
+    "two_hand_waist_or_hip": false
+  },
+  "id": "ACT-POSE-0039",
+  "maintenance_basis": {
+    "content_hash": "sha256:d908b8732bd571c99ade7b61907b970c435d731df6253ce62d55b6cddbb6b3f9",
+    "resource_format": 3,
+    "revision": 5,
+    "schema_hash": "sha256:9a3802c7c369338d06514994e9c0c5ec6fd8c453cb5efe5ab007f6f0d77256b5",
+    "specification_hash": "sha256:76571fab1515fb2424ab500d534f524ed082e6457409e8637d65a98423e226ba",
+    "standard_id": "FR-RESOURCE-CARD"
+  },
+  "origin_content_hash": "sha256:db629c3218a88695c6335147967f6e1cb18a2fa39fac0d76bdbddcf224c015b0",
+  "origin_reference": "ACT-POSE-0039@1.0.0",
+  "readiness": "ready",
+  "resource_type": "action_card",
+  "revision": 2,
+  "schema_version": 3,
+  "source_asset_references": [
+    "SRC-POSE-0039"
+  ],
+  "title": {
+    "en-US": "Back three-quarter pose with left hand touching nape hair and right arm lowered",
+    "zh-CN": "背侧左手触后颈发丝、右臂低垂"
+  },
+  "unknowns": [],
+  "update_summary": "逐张复核来源图后迁移至规范5/格式3；保留可见动作，固定整体承重、腿脚和遮挡接触，双语同步。仅完成来源审阅与文本校验，未新增生图。"
+}
