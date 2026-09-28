@@ -175,7 +175,7 @@ type LocalUiState = {
   repository_id: string;
   updated_at: string;
   navigation: { last_family: string | null; last_version: string | null; last_view: string; last_run: string | null };
-  preferences: { theme: string; prompt_language: string; copy_action: string; tree_mode: string };
+  preferences: { theme: string; prompt_language: string; copy_action: "prompt-zh-CN" | "prompt-en-US" | "skill-master" | "exact-reference"; tree_mode: string };
   tree_layouts: Record<string, {
     scale: number;
     offset: { x: number; y: number };
@@ -471,7 +471,8 @@ function App() {
       invoke("save_local_ui_state", {
         repositoryPath: repository.path,
         state: nextState,
-      }).catch((error: unknown) => setLocalStateWarning(`界面偏好暂未保存：${normalizeError(error)}`));
+      }).then(() => setLocalStateWarning(null))
+        .catch((error: unknown) => setLocalStateWarning(`界面偏好暂未保存：${normalizeError(error)}`));
     }, 350);
     return () => window.clearTimeout(timer);
   }, [activeView, isTauri, localUiState, repository, selectedFamilyId, selectedVersionId, treeMode, treeNodeAppearances, treeOffset, treePositions, treeScale]);
@@ -743,7 +744,7 @@ function App() {
                   promptLanguage={localUiState?.preferences.prompt_language === "en-US" ? "en-US" : "zh-CN"}
                   onPromptLanguageChange={(language) => setLocalUiState((current) => current ? ({
                     ...current,
-                    preferences: { ...current.preferences, prompt_language: language, copy_action: `prompt.${language}` },
+                    preferences: { ...current.preferences, prompt_language: language, copy_action: `prompt-${language}` },
                   }) : current)}
                   onOpenDetails={(runId) => setDetailTarget({ family: selectedFamily, version: selectedVersion, runId })}
                   onEditManagement={() => setManagementTarget({ family: selectedFamily, version: selectedVersion })}

@@ -7,6 +7,7 @@ import { Button } from "@fluentui/react-components";
 import { ArrowDownRegular, ArrowUpRegular, CheckmarkCircleRegular, DocumentArrowUpRegular, DismissRegular, FolderOpenRegular, ShieldCheckmarkRegular, WarningRegular } from "@fluentui/react-icons";
 import type { FamilyIndex } from "../App";
 import type { IntakeSourceItem } from "./IntakeWorkspace";
+import { explicitIntakeShot, initialIntakeTotal, intakeShotProblems, intakeShots, reconcileIntakeAssignments, reconcileIntakePlan } from "../intakePlan";
 
 export type IntakeDefaults = { reasoningModel: string; imagePlatform: string; imageModel: string };
 type RoleAssignment = { roleId: string; displayName: string; saveAsDefault: boolean };
@@ -38,13 +39,14 @@ type Props = {
   defaults: IntakeDefaults;
   onDefaultsChange: (defaults: IntakeDefaults) => void;
   onStartNext: () => void;
+  onImportBusyChange: (busy: boolean) => void;
 };
 
 const defaultRoleOptions = [
   ["identity", "人物身份"], ["product", "商品"], ["styling", "造型"], ["style", "摄影风格"], ["other", "其他参考"], ["custom", "临时新职责…"],
 ] as const;
 
-export function IntakeConfirmationPanel({ family, versionId, referenceItems, generatedItems, repositoryPath, isTauri, promptLanguage, defaults, onDefaultsChange, onStartNext }: Props) {
+export function IntakeConfirmationPanel({ family, versionId, referenceItems, generatedItems, repositoryPath, isTauri, promptLanguage, defaults, onDefaultsChange, onStartNext, onImportBusyChange }: Props) {
   const [persistentRoles, setPersistentRoles] = useState<Array<{ id: string; label: string }>>([]);
   const roleOptions = useMemo(() => {
     const values = new Map<string, string>(defaultRoleOptions.filter(([id]) => id !== "custom"));
@@ -63,9 +65,9 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   }, [family.promptId, isTauri, repositoryPath]);
   const version = family.versions.find((item) => item.version === versionId);
   const configuredOutputTotal = Number.isInteger(version?.outputCount) && Number(version?.outputCount) >= 1 ? Number(version?.outputCount) : null;
-  const [outputTotal, setOutputTotal] = useState(() => configuredOutputTotal != null && configuredOutputTotal <= 60 ? configuredOutputTotal : Math.max(1, generatedItems.length));
+  const [outputTotal, setOutputTotal] = useState(() => initialIntakeTotal(configuredOutputTotal, generatedItems.length));
   const outputPlanValid = Number.isInteger(outputTotal) && outputTotal >= 1 && outputTotal <= 60;
-  const shots = useMemo(() => outputPlanValid ? Array.from({ length: outputTotal }, (_, index) => String(index + 1).padStart(2, "0")) : [], [outputPlanValid, outputTotal]);
+  const shots = useMemo(() => intakeShots(outputTotal), [outputTotal]);
   const singleOutput = shots.length === 1;
   const referenceCount = version?.referenceCount;
   const referenceCountDiffers = referenceCount != null && referenceItems.length !== referenceCount;
@@ -73,6 +75,11 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   const [roles, setRoles] = useState<Record<string, RoleAssignment>>({});
   const [shotAssignments, setShotAssignments] = useState<Record<string, string>>({});
   const [plannedShots, setPlannedShots] = useState(shots);
+  const manualShotIds = useRef(new Set<string>());
+  const previousShots = useRef(shots);
+  const targetKey = `${family.promptId}@${versionId}`;
+  const previousTarget = useRef(targetKey);
+  const [planNotice, setPlanNotice] = useState("");
   const [runName, setRunName] = useState(`测试批次 ${localDate()}`);
   const [generationDate, setGenerationDate] = useState(localDate());
   const [batchCode, setBatchCode] = useState("V01");
@@ -88,6 +95,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   const [caseMatch, setCaseMatch] = useState<CaseMatchResult | null>(null);
   const [caseMatchBusy, setCaseMatchBusy] = useState(false);
   const [caseChoice, setCaseChoice] = useState("");
+  const [matchedCaseTarget, setMatchedCaseTarget] = useState("");
   const [caseMatchError, setCaseMatchError] = useState<string | null>(null);
   const [visualMatch, setVisualMatch] = useState<VisualCaseMatchResult | null>(null);
   const [visualMatchBusy, setVisualMatchBusy] = useState(false);
@@ -98,20 +106,40 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   const promptFileInput = useRef<HTMLInputElement | null>(null);
   const promptFolderInput = useRef<HTMLInputElement | null>(null);
   const promptDropZone = useRef<HTMLElement | null>(null);
+  const generatedSection = useRef<HTMLElement | null>(null);
+  const referenceSection = useRef<HTMLElement | null>(null);
+  const metadataSection = useRef<HTMLElement | null>(null);
+  const caseSection = useRef<HTMLElement | null>(null);
+  const caseRequest = useRef(0);
 
   useEffect(() => {
-    setPlannedShots(shots);
-    setImportError(null);
-  }, [shots]);
+    if (previousTarget.current !== targetKey) {
+      previousTarget.current = targetKey;
+      const total = initialIntakeTotal(configuredOutputTotal, generatedItems.length);
+      const nextShots = intakeShots(total);
+      previousShots.current = nextShots;
+      setOutputTotal(total); setPlannedShots(nextShots);
+      setImportResult(null); setImportError(null);
+      setPlanNotice(`已切换到 ${targetKey}，按当前版本重新初始化本次计划；图片、提示词和批次信息已保留，请核对关联。`);
+      return;
+    }
+    // Clearing a number input temporarily produces an invalid range; keep the user's plan intact.
+    if (!shots.length) return;
+    const range = previousShots.current;
+    setPlannedShots((current) => reconcileIntakePlan(range, current, shots));
+    previousShots.current = shots;
+  }, [targetKey, configuredOutputTotal, generatedItems.length, shots]);
   useEffect(() => {
-    if (configuredOutputTotal == null && generatedItems.length > outputTotal && generatedItems.length <= 60) setOutputTotal(generatedItems.length);
-  }, [configuredOutputTotal, generatedItems.length, outputTotal]);
+    // Expand only when adding material; an explicit smaller total remains visible for correction.
+    if (generatedItems.length <= 60) setOutputTotal((current) => Math.max(current, generatedItems.length));
+  }, [generatedItems.length]);
   useEffect(() => {
     setRoles((current) => Object.fromEntries(referenceItems.map((item) => [item.id, current[item.id] ?? suggestRole(item)])));
   }, [referenceItems]);
   useEffect(() => {
-    setShotAssignments((current) => Object.fromEntries(generatedItems.map((item, index) => [item.id, singleOutput ? "01" : current[item.id] ?? suggestShot(item.name, index, shots)])));
-  }, [generatedItems, shots, singleOutput]);
+    if (!shots.length) return;
+    setShotAssignments((current) => reconcileIntakeAssignments(generatedItems, shots, current, manualShotIds.current));
+  }, [generatedItems, shots]);
   useEffect(() => setLanguage(promptLanguage), [promptLanguage]);
   useEffect(() => {
     if (!isTauri || !repositoryPath) return;
@@ -131,11 +159,14 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
     return () => { active = false; dispose?.(); };
   }, [isTauri, repositoryPath, singleOutput]);
   useEffect(() => {
+    caseRequest.current++;
+    setCaseMatch(null); setCaseChoice(""); setCaseMatchError(null); setVisualMatch(null); setVisualMatchError(null);
     if (!referenceItems.length || !rolesCompleteForMatch(referenceItems, roles)) {
-      setCaseMatch(null); setCaseChoice(""); setCaseMatchError(null); setVisualMatch(null); setVisualMatchError(null); return;
+      setCaseMatchBusy(false); setVisualMatchBusy(false); return;
     }
+    setCaseMatchBusy(true); setVisualMatchBusy(false);
     const timer = window.setTimeout(() => { void refreshCaseMatch(); }, 280);
-    return () => window.clearTimeout(timer);
+    return () => { window.clearTimeout(timer); caseRequest.current++; };
   }, [family.promptId, isTauri, referenceItems, repositoryPath, roles]);
 
   const duplicateShots = useMemo(() => {
@@ -149,16 +180,38 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   const coverage = shots.length ? Math.round(generatedPlannedShots.length / shots.length * 100) : 0;
   const fullRun = outputPlanValid && generatedPlannedShots.length === shots.length;
   const invalidPromptShots = promptItems.filter((item) => item.shot && !shots.includes(item.shot));
-  const assignedPromptShots = promptItems.map((item) => singleOutput ? "01" : item.shot).filter(Boolean);
+  const assignedPromptShots = promptItems.map((item) => item.shot || (singleOutput ? "01" : "")).filter(Boolean);
   const promptsComplete = promptConflicts.length === 0 && invalidPromptShots.length === 0 && new Set(assignedPromptShots).size === assignedPromptShots.length;
   const rolesComplete = referenceItems.every((item) => {
     const role = roles[item.id];
     return role && role.displayName.trim();
   });
-  const shotsComplete = outputPlanValid && plannedShots.length > 0 && plannedShots.every((shot) => shots.includes(shot)) && generatedItems.length > 0 && generatedItems.length <= shots.length && generatedItems.every((item) => shots.includes(shotAssignments[item.id])) && duplicateShots.length === 0 && unplannedGeneratedShots.length === 0;
+  const shotProblems = intakeShotProblems(generatedItems, outputTotal, shotAssignments, plannedShots);
+  const shotsComplete = shotProblems.length === 0;
   const metadataComplete = Boolean(runName.trim() && generationDate);
-  const caseDecisionComplete = referenceItems.length === 0 || (!caseMatchBusy && !visualMatchBusy && Boolean(caseChoice));
-  const ready = rolesComplete && shotsComplete && promptsComplete && metadataComplete && caseDecisionComplete;
+  const caseTarget = `${repositoryPath}:${family.promptId}:${JSON.stringify(buildCaseReferences(referenceItems, roles))}`;
+  const caseDecisionComplete = referenceItems.length === 0 || (matchedCaseTarget === caseTarget && !caseMatchBusy && !visualMatchBusy && Boolean(caseChoice));
+  const ready = previousTarget.current === targetKey && rolesComplete && shotsComplete && promptsComplete && metadataComplete && caseDecisionComplete;
+  const blockers = [
+    ...shotProblems.map((message) => ({ message, section: generatedSection })),
+    ...(!rolesComplete ? [{ message: "请为参考图填写职责名称。", section: referenceSection }] : []),
+    ...(!promptsComplete ? [{ message: singleOutput && promptItems.length > 1 ? "单张结果请保留一份最终使用的提示词。" : "请检查提示词的同名冲突、重复关联或超范围编号。", section: promptDropZone }] : []),
+    ...(!metadataComplete ? [{ message: "请填写 Run 名称和生成日期。", section: metadataSection }] : []),
+    ...(!caseDecisionComplete ? [{ message: caseMatchBusy || visualMatchBusy ? "参考图正在匹配 Case，请稍候。" : "请完成 Case 匹配并选择复用或新建。", section: caseSection }] : []),
+  ];
+
+  function focusSection(section: HTMLElement | null) {
+    section?.scrollIntoView({ behavior: "smooth", block: "center" });
+    section?.querySelector<HTMLElement>('input:not([type="hidden"]),button,[role="combobox"],textarea')?.focus({ preventScroll: true });
+  }
+
+  function renumberImages() {
+    manualShotIds.current.clear();
+    const total = initialIntakeTotal(outputPlanValid ? outputTotal : null, generatedItems.length);
+    setOutputTotal(total);
+    setShotAssignments(Object.fromEntries(generatedItems.map((item, index) => [item.id, intakeShots(total)[index] ?? ""])));
+    setPlanNotice("已按导入顺序重排生成图编号；请核对提示词对应关系。提示词关联没有改动。");
+  }
 
   function updateRole(itemId: string, roleId: string) {
     const option = roleOptions.find(([id]) => id === roleId);
@@ -170,6 +223,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
   }
 
   async function refreshCaseMatch() {
+    const requestId = ++caseRequest.current;
     const references = buildCaseReferences(referenceItems, roles);
     if (!references.length) return;
     setCaseMatchBusy(true); setCaseMatchError(null); setVisualMatch(null); setVisualMatchError(null); setVisualMatchBusy(false);
@@ -178,22 +232,27 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       result = isTauri && repositoryPath
         ? await invoke<CaseMatchResult>("match_intake_cases", { repositoryPath, promptId: family.promptId, references })
         : simulateCaseMatch(family, referenceItems, references);
+      if (requestId !== caseRequest.current) return;
       setCaseMatch(result);
+      setMatchedCaseTarget(`${repositoryPath}:${family.promptId}:${JSON.stringify(references)}`);
       setCaseChoice(result.exactMatches.length ? `reuse:${result.exactMatches[0].caseReference}` : "new");
     } catch (error) {
+      if (requestId !== caseRequest.current) return;
       setCaseMatch(null); setCaseChoice(""); setCaseMatchError(normalizeError(error));
       return;
-    } finally { setCaseMatchBusy(false); }
+    } finally { if (requestId === caseRequest.current) setCaseMatchBusy(false); }
     if (result.exactMatches.length) return;
     setVisualMatchBusy(true);
     try {
       const visual = isTauri && repositoryPath
         ? await invoke<VisualCaseMatchResult>("find_visually_similar_cases", { repositoryPath, promptId: family.promptId, references })
         : simulateVisualMatch(family, referenceItems, references);
+      if (requestId !== caseRequest.current) return;
       setVisualMatch(visual);
     } catch (error) {
+      if (requestId !== caseRequest.current) return;
       setVisualMatch(null); setVisualMatchError(normalizeError(error));
-    } finally { setVisualMatchBusy(false); }
+    } finally { if (requestId === caseRequest.current) setVisualMatchBusy(false); }
   }
 
   async function executeIntake() {
@@ -205,7 +264,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       caseReference: selectedCase,
       references: buildImportReferences(referenceItems, roles),
       generated: generatedItems.map((item) => ({ sourcePath: item.sourcePath, shot: shotAssignments[item.id] })),
-      prompts: promptItems.map((item) => ({ name: item.name, content: item.content, shot: singleOutput ? "01" : item.shot || null })),
+      prompts: promptItems.map((item) => ({ name: item.name, content: item.content, shot: item.shot || (singleOutput ? "01" : null) })),
       outputTotal,
       plannedShots,
       runName: runName.trim(),
@@ -218,7 +277,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       notes: notes.trim(),
       managementUpdatedAt: family.managementUpdatedAt,
     };
-    setImportBusy(true); setImportError(null);
+    setImportBusy(true); onImportBusyChange(true); setImportError(null);
     try {
       const result = isTauri && repositoryPath
         ? await invoke<QuickIntakeResult>("execute_quick_intake", { repositoryPath, request })
@@ -226,7 +285,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       setImportResult(result);
     } catch (error) {
       setImportError(normalizeError(error));
-    } finally { setImportBusy(false); }
+    } finally { setImportBusy(false); onImportBusyChange(false); }
   }
 
   async function choosePromptSources(directory: boolean) {
@@ -275,7 +334,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       if (file.size > 2 * 1024 * 1024) { failures.push({ name: file.name, sourcePath: relativePath, reason: "单个提示词文件超过 2 MB。" }); continue; }
       try {
         const content = await file.text();
-        const suggestedShot = detectPromptShot(file.name);
+        const suggestedShot = explicitIntakeShot(file.name);
         next.push({ id: `browser-prompt-${relativePath}-${file.size}-${file.lastModified}`, name: file.name, sourcePath: relativePath, content, suggestedShot, shot: suggestedShot ?? "" });
       } catch { failures.push({ name: file.name, sourcePath: relativePath, reason: "无法读取文本。" }); }
     }
@@ -289,7 +348,8 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
     const nextItems = [...promptItems];
     const conflicts: IntakePromptConflict[] = [];
     let collapsed = 0;
-    for (const candidate of items.map((item) => ({ ...item, shot: singleOutput ? "01" : item.shot ?? item.suggestedShot ?? "" }))) {
+    // Use the same conservative filename parser for native and browser imports.
+    for (const candidate of items.map((item) => ({ ...item, shot: singleOutput ? "01" : explicitIntakeShot(item.name) ?? "" }))) {
       if (nextItems.some((item) => item.id === candidate.id)) { collapsed++; continue; }
       const existing = nextItems.find((item) => item.name.toLocaleLowerCase() === candidate.name.toLocaleLowerCase());
       if (!existing) { nextItems.push(candidate); continue; }
@@ -326,22 +386,24 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
     <header className="confirmation-head"><div><span>03 · 导入前确认</span><h2>参考职责、生成结果与批次信息</h2><p>所有内容先保存在当前界面草稿中；只有点击下方正式收件后才复制进仓库。</p></div><strong className={ready ? "ready" : "pending"}>{ready ? <CheckmarkCircleRegular /> : <WarningRegular />}{ready ? "基础信息已齐" : "仍有待确认项"}</strong></header>
 
     <div className="confirmation-columns">
-      <section className="confirmation-list"><header><div><h3>参考图职责</h3><span>{referenceItems.length} 张</span></div><p>{referenceCount == null ? "参考图数量不限；有图时逐张确认职责，也可以先收件为未关联 Case 的 Run。" : `家族配置建议 ${referenceCount} 张，仅作提示；本次可按实际素材增减。`}</p></header>
+      <section ref={referenceSection} className="confirmation-list"><header><div><h3>参考图职责</h3><span>{referenceItems.length} 张</span></div><p>{referenceCount == null ? "参考图数量不限；有图时逐张确认职责，也可以先收件为未关联 Case 的 Run。" : `家族配置建议 ${referenceCount} 张，仅作提示；本次可按实际素材增减。`}</p></header>
         {referenceCountDiffers && <p className="intake-contract-advisory">当前加入 {referenceItems.length} 张，与家族建议的 {referenceCount} 张不同；仍可收件，差异会写入提示。</p>}
         {referenceItems.length ? <div className="role-list">{referenceItems.map((item) => { const role = roles[item.id] ?? suggestRole(item); return <div key={item.id} className="assignment-row"><img src={item.previewDataUrl} alt="" /><div><b>{item.name}</b><UnifiedSelect aria-label={`${item.name} 参考职责`} value={role.roleId} onChange={(event) => updateRole(item.id, event.target.value)}>{roleOptions.map(([id, label]) => <option key={id} value={id}>{label}</option>)}</UnifiedSelect>{role.roleId === "custom" && <><input aria-label={`${item.name} 新职责名称`} value={role.displayName} placeholder="输入职责名称" onChange={(event) => setRoles((current) => ({ ...current, [item.id]: { ...role, displayName: event.target.value } }))} /><label className="save-role"><input type="checkbox" checked={role.saveAsDefault} onChange={(event) => setRoles((current) => ({ ...current, [item.id]: { ...role, saveAsDefault: event.target.checked } }))} />保存为该家族今后的默认职责</label></>}</div></div>; })}</div> : <p className="confirmation-empty">本次没有参考图；将创建未关联 Case 的 Run，之后仍可补建或关联 Case。</p>}
       </section>
 
-      <section className="confirmation-list"><header><div><h3>{singleOutput ? "生成结果" : "生成图编号"}</h3><label className="intake-output-total"><span>本次总数</span><input aria-label="本次输出总数" type="number" min="1" max="60" value={outputTotal} onChange={(event) => setOutputTotal(Number(event.target.value))} /></label></div><p>{singleOutput ? "本次计划一张成片，自动关联唯一结果。" : "输出编号由本次 Run 决定；家族配置只提供默认值，同一 Run 不允许重复编号。"}</p></header>
+      <section ref={generatedSection} className="confirmation-list"><header><div><h3>{singleOutput ? "生成结果" : "生成图编号"}</h3><label className="intake-output-total"><span>本次总数</span><input aria-label="本次输出总数" type="number" min="1" max="60" value={outputTotal || ""} onChange={(event) => setOutputTotal(Number(event.target.value))} /></label></div><p>{singleOutput ? "本次计划一张成片，自动关联唯一结果。" : "普通文件按空闲编号分配；只有明确的开头编号会作为提示，不从日期猜编号。同一 Run 不允许重复编号。"}</p></header>
         {!outputPlanValid && <p className="case-match-error">本次输出总数必须是 1—60 的整数。</p>}
         {outputCountDiffers && <p className="intake-contract-advisory">本次采用 {outputTotal} 个输出，与家族配置的 {configuredOutputTotal} 个不同；仍可收件，Run 将保存本次实际计划。</p>}
-        {!singleOutput && <div className="planned-shots" role="group" aria-label="计划测试机位">{shots.map((shot) => <button key={shot} type="button" aria-pressed={plannedShots.includes(shot)} onClick={() => setPlannedShots((current) => current.includes(shot) ? current.filter((value) => value !== shot) : [...current, shot].sort())}>{shot}</button>)}</div>}
-        {generatedItems.length ? <div className="shot-assignment-grid">{generatedItems.map((item) => <label key={item.id}><img src={item.previewDataUrl} alt="" /><span><b>{item.name}</b>{singleOutput ? <small>唯一生成结果 · 01</small> : <UnifiedSelect aria-label={item.name + " 生成机位"} value={shotAssignments[item.id] ?? ""} onChange={(event) => setShotAssignments((current) => ({ ...current, [item.id]: event.target.value }))}><option value="">未指定</option>{shots.map((shot) => <option key={shot} value={shot}>{shot}</option>)}</UnifiedSelect>}</span></label>)}</div> : <p className="confirmation-empty">至少加入一张生成图后才能建立 Run。</p>}
-        {singleOutput && generatedItems.length > 1 && <p className="case-match-error">本次输出总数为一张，请只保留一张；也可以调整上方“本次总数”。</p>}
+        <div className="planned-shots" role="group" aria-label="计划测试机位">{shots.map((shot) => <button key={shot} type="button" aria-pressed={plannedShots.includes(shot)} onClick={() => setPlannedShots((current) => current.includes(shot) ? current.filter((value) => value !== shot) : [...current, shot].sort())}>{shot}</button>)}</div>
+        {generatedItems.length ? <div className="shot-assignment-grid">{generatedItems.map((item) => <label key={item.id}><img src={item.previewDataUrl} alt="" /><span><b>{item.name}</b>{singleOutput && shotAssignments[item.id] === "01" ? <small>唯一生成结果 · 01</small> : <UnifiedSelect aria-label={item.name + " 生成机位"} value={shotAssignments[item.id] ?? ""} onChange={(event) => { manualShotIds.current.add(item.id); setShotAssignments((current) => ({ ...current, [item.id]: event.target.value })); }}><option value="">未指定</option>{shotAssignments[item.id] && !shots.includes(shotAssignments[item.id]) && <option value={shotAssignments[item.id]}>{shotAssignments[item.id]}（超出范围）</option>}{shots.map((shot) => <option key={shot} value={shot}>{shot}</option>)}</UnifiedSelect>}</span></label>)}</div> : <p className="confirmation-empty">至少加入一张生成图后才能建立 Run。</p>}
+        {generatedItems.length > 0 && <div><Button size="small" appearance="subtle" onClick={renumberImages}>按导入顺序重新编号</Button>{(unplannedGeneratedShots.length > 0 || plannedShots.length === 0) && <Button size="small" appearance="subtle" disabled={!outputPlanValid} onClick={() => setPlannedShots((current) => [...new Set([...current, ...Object.values(shotAssignments).filter((shot) => shots.includes(shot))])].sort())}>把已生成编号加入计划</Button>}</div>}
+        {planNotice && <p className="intake-contract-advisory" role="status">{planNotice}</p>}
+        {shotProblems.length > 0 && <div className="case-match-error" role="status">{shotProblems.map((problem) => <p key={problem}>{problem}</p>)}</div>}
         <div className={"coverage-summary" + (!shotsComplete ? " warning" : "")}><b>覆盖率 {coverage}% · {fullRun && shotsComplete ? "完整测试" : "部分测试"}</b><span>收件总数 {shots.length} · 本次计划 {plannedShots.length} · 已生成 {generatedPlannedShots.length}{duplicateShots.length ? " · 重复编号 " + duplicateShots.join("、") : ""}{unplannedGeneratedShots.length ? " · 生成图未列入计划 " + unplannedGeneratedShots.join("、") : ""}</span></div>
       </section>
     </div>
 
-    <section className={`case-match-panel${caseMatch?.exactMatches.length ? " exact" : ""}`} aria-label="Case 精确复用建议">
+    <section ref={caseSection} className={`case-match-panel${caseMatch?.exactMatches.length ? " exact" : ""}`} aria-label="Case 精确复用建议">
       <header>
         <div><h3>Case 精确复用</h3><p>只比较同一家族、相同签名版本与图片内容指纹；不按文件名猜测。</p></div>
         <Button appearance="subtle" size="small" disabled={caseMatchBusy || visualMatchBusy || !referenceItems.length || !rolesComplete} onClick={() => refreshCaseMatch()}>{caseMatchBusy || visualMatchBusy ? "匹配中…" : "重新匹配"}</Button>
@@ -382,7 +444,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
     ><header><div><DocumentArrowUpRegular /><span><b>思考模型输出</b><small>把单个、多份 TXT/MD 或文件夹拖到这里；正式收件前只在界面暂存</small></span></div><div><Button size="small" disabled={promptBusy} onClick={() => choosePromptSources(false)}>选择 TXT/MD</Button><Button size="small" appearance="subtle" icon={<FolderOpenRegular />} disabled={promptBusy} onClick={() => choosePromptSources(true)}>选择文件夹</Button></div></header>
       {promptItems.length === 0 && !promptBusy && <div className="prompt-drop-empty"><DocumentArrowUpRegular /><b>拖入思考模型输出</b><span>{singleOutput ? "上传一份单段提示词，自动关联唯一成片；无需增加标题或编号" : "支持整组文件或逐机位文件；编号范围跟随本次输出总数"}；单文件最多 2 MB，每次最多 20 个</span></div>}
       {promptItems.length > 0 && <div className="prompt-source-list">{promptItems.map((item, index) => <article key={item.id}>
-        <div className="prompt-source-summary"><span><b>{item.name}</b><small>{index + 1}. {item.sourcePath} · {item.content.length.toLocaleString("zh-CN")} 字符</small></span><UnifiedSelect disabled={singleOutput} aria-label={`${item.name} 对应机位`} value={singleOutput ? "01" : item.shot ?? ""} onChange={(event) => setPromptItems((current) => current.map((candidate) => candidate.id === item.id ? ({ ...candidate, shot: event.target.value }) : candidate))}>{!singleOutput && <option value="">整组/待拆分</option>}{shots.map((shot) => <option key={shot} value={shot}>{shot}</option>)}</UnifiedSelect><div className="prompt-source-actions"><Button appearance="subtle" size="small" icon={<ArrowUpRegular />} disabled={index === 0} aria-label={`上移提示词 ${item.name}`} onClick={() => movePromptItem(item.id, -1)} /><Button appearance="subtle" size="small" icon={<ArrowDownRegular />} disabled={index === promptItems.length - 1} aria-label={`下移提示词 ${item.name}`} onClick={() => movePromptItem(item.id, 1)} /><Button appearance="subtle" size="small" icon={<DismissRegular />} aria-label={`移除提示词 ${item.name}`} onClick={() => setPromptItems((current) => current.filter((candidate) => candidate.id !== item.id))} /></div></div>
+        <div className="prompt-source-summary"><span><b>{item.name}</b><small>{index + 1}. {item.sourcePath} · {item.content.length.toLocaleString("zh-CN")} 字符</small></span><UnifiedSelect disabled={singleOutput && (!item.shot || item.shot === "01")} aria-label={`${item.name} 对应机位`} value={item.shot || (singleOutput ? "01" : "")} onChange={(event) => setPromptItems((current) => current.map((candidate) => candidate.id === item.id ? ({ ...candidate, shot: event.target.value }) : candidate))}>{!singleOutput && <option value="">整组/待拆分</option>}{item.shot && !shots.includes(item.shot) && <option value={item.shot}>{item.shot}（超出范围）</option>}{shots.map((shot) => <option key={shot} value={shot}>{shot}</option>)}</UnifiedSelect><div className="prompt-source-actions"><Button appearance="subtle" size="small" icon={<ArrowUpRegular />} disabled={index === 0} aria-label={`上移提示词 ${item.name}`} onClick={() => movePromptItem(item.id, -1)} /><Button appearance="subtle" size="small" icon={<ArrowDownRegular />} disabled={index === promptItems.length - 1} aria-label={`下移提示词 ${item.name}`} onClick={() => movePromptItem(item.id, 1)} /><Button appearance="subtle" size="small" icon={<DismissRegular />} aria-label={`移除提示词 ${item.name}`} onClick={() => setPromptItems((current) => current.filter((candidate) => candidate.id !== item.id))} /></div></div>
         <details><summary>预览内容</summary><pre>{item.content}</pre></details>
       </article>)}</div>}
       {promptConflicts.length > 0 && <section className="prompt-conflict-list" aria-label="同名提示词冲突">{promptConflicts.map((conflict) => <article key={conflict.id}><div><WarningRegular /><span><b>{conflict.incoming.name} 内容不同</b><small>已存在同名文件。不会自动覆盖，请选择处理方式。</small></span></div><div><Button size="small" appearance="primary" onClick={() => resolvePromptConflict(conflict, "replace")}>替换</Button><Button size="small" onClick={() => resolvePromptConflict(conflict, "keep")}>保留两份</Button><Button size="small" appearance="subtle" onClick={() => resolvePromptConflict(conflict, "cancel")}>取消</Button></div></article>)}</section>}
@@ -391,7 +453,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
       <input ref={promptFileInput} className="intake-hidden-input" type="file" accept=".txt,.md,text/plain,text/markdown" multiple onChange={readBrowserPrompts} /><input ref={(node) => { promptFolderInput.current = node; node?.setAttribute("webkitdirectory", ""); }} className="intake-hidden-input" type="file" multiple onChange={readBrowserPrompts} />
     </section>
 
-    <section className="batch-metadata"><header><h3>批次与模型</h3><p>Run 名称和日期必填；模型与平台可留空后补，已填写内容会自动记住。</p></header><div className="batch-fields">
+    <section ref={metadataSection} className="batch-metadata"><header><h3>批次与模型</h3><p>Run 名称和日期必填；模型与平台可留空后补，已填写内容会自动记住。</p></header><div className="batch-fields">
       <label><span>Run 名称</span><input value={runName} onChange={(event) => setRunName(event.target.value)} /></label>
       <label><span>思考模型</span><input value={defaults.reasoningModel} placeholder="例如 gpt5.6" onChange={(event) => updateDefault("reasoningModel", event.target.value)} /></label>
       <label><span>生图平台</span><input value={defaults.imagePlatform} placeholder="例如 runninghub.cn" onChange={(event) => updateDefault("imagePlatform", event.target.value)} /></label>
@@ -412,7 +474,7 @@ export function IntakeConfirmationPanel({ family, versionId, referenceItems, gen
         {importResult.warnings.length > 0 && <div className="intake-result-warnings"><b>完成，但有提示</b>{importResult.warnings.map((warning, index) => <span key={index}>{warning}</span>)}</div>}
         <Button appearance="primary" onClick={onStartNext}>开始整理下一组 Run</Button>
       </div> : <div className="intake-submit-ready">
-        <div><b>{ready ? "导入计划已完整" : "还不能正式收件"}</b><span>{ready ? `${family.promptId}@${versionId}#${language} · ${generatedPlannedShots.length}/${shots.length} · ${fullRun ? "完整测试" : "部分测试"} · ${referenceItems.length === 0 ? "不关联 Case" : caseChoice.startsWith("new") ? "新 Case" : "复用 Case"}` : !outputPlanValid ? "待补：1—60 的本次输出总数" : !promptsComplete ? "待补：提示词关联或冲突处理" : importBlockers(rolesComplete, shotsComplete, metadataComplete, caseDecisionComplete)}</span></div>
+        <div><b>{ready ? "导入计划已完整" : "还不能正式收件"}</b><span>{`${family.promptId}@${versionId}#${language} · ${generatedPlannedShots.length}/${shots.length} · ${fullRun ? "完整测试" : "部分测试"} · ${referenceItems.length === 0 ? "不关联 Case" : caseChoice.startsWith("new") ? "新 Case" : "复用 Case"}`}</span>{!ready && <ul>{blockers.map(({ message, section }) => <li key={message}>{message} <Button size="small" appearance="subtle" onClick={() => focusSection(section.current)}>去检查</Button></li>)}</ul>}</div>
         <Button appearance="primary" disabled={!ready || importBusy} onClick={executeIntake}>{importBusy ? "正在复制、生成预览并校验…" : isTauri ? "确认并正式收件" : "验证正式收件界面"}</Button>
       </div>}
       {importError && <div className="intake-submit-error"><WarningRegular /><span><b>正式收件未完成</b><small>{importError}</small><small>如已建立投递包会保留供诊断；是否发生写入及回滚，以具体错误说明为准。</small></span></div>}
@@ -491,8 +553,6 @@ function suggestRole(item: IntakeSourceItem): RoleAssignment {
   return { roleId: "other", displayName: "其他参考", saveAsDefault: false };
 }
 
-function suggestShot(name: string, index: number, shots: string[]) { const detected = detectPromptShot(name); return detected ? (shots.includes(detected) ? detected : "") : shots[index] ?? ""; }
-function detectPromptShot(name: string) { const match = name.match(/(?:^|\D)(\d{2})(?:\D|$)/); return match?.[1] ?? null; }
 function rolesCompleteForMatch(items: IntakeSourceItem[], roles: Record<string, RoleAssignment>) { return items.every((item) => roles[item.id]?.displayName.trim()); }
 function buildCaseReferences(items: IntakeSourceItem[], roles: Record<string, RoleAssignment>) {
   const sequences = new Map<string, number>();
@@ -539,13 +599,6 @@ function simulateQuickIntake(promptReference: string, selectedCase: string | nul
 }
 function promptArtifactLabel(value: string) {
   return ({ full: "完整", partial: "部分", unparsed: "有原文·未拆分", missing: "未提供" } as Record<string, string>)[value] ?? value;
-}
-function importBlockers(rolesComplete: boolean, shotsComplete: boolean, metadataComplete: boolean, caseDecisionComplete: boolean) {
-  const values = [
-    !rolesComplete && "参考职责", !shotsComplete && "生成编号/计划",
-    !metadataComplete && "Run 名称与日期", !caseDecisionComplete && "Case 决策",
-  ].filter(Boolean);
-  return `待补：${values.join("、") || "未知项目"}`;
 }
 function localDate() { const now = new Date(); const offset = now.getTimezoneOffset() * 60_000; return new Date(now.getTime() - offset).toISOString().slice(0, 10); }
 function normalizeError(error: unknown) { if (error instanceof Error) return error.message; if (typeof error === "string") return error; if (error && typeof error === "object" && "message" in error) return String(error.message); return "未知错误"; }

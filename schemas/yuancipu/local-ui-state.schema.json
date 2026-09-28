@@ -112,6 +112,7 @@
           ]
         },
         "copy_action": {
+          "description": "Canonical persisted values. The application migrates the legacy prompt.zh-CN and prompt.en-US aliases on load and before saving.",
           "enum": [
             "prompt-zh-CN",
             "prompt-en-US",

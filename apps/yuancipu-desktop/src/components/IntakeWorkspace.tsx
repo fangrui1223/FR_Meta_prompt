@@ -47,6 +47,7 @@ export function IntakeWorkspace({ families, repositoryPath, isTauri, initialFami
   const [status, setStatus] = useState("尚未读取来源；拖入不会立即导入仓库。 ");
   const [draftIntakeDefaults, setDraftIntakeDefaults] = useState(intakeDefaults);
   const [intakeEpoch, setIntakeEpoch] = useState(0);
+  const [intakeImportBusy, setIntakeImportBusy] = useState(false);
   const referenceZone = useRef<HTMLElement | null>(null);
   const generatedZone = useRef<HTMLElement | null>(null);
   const referenceFileInput = useRef<HTMLInputElement | null>(null);
@@ -183,8 +184,8 @@ export function IntakeWorkspace({ families, repositoryPath, isTauri, initialFami
   return (
     <section className="intake-workspace" aria-label="收件与关联工作区">
       <nav className="intake-mode-switch" aria-label="收件类型">
-        <Button appearance={workspaceMode === "run" ? "primary" : "subtle"} onClick={() => setWorkspaceMode("run")} aria-pressed={workspaceMode === "run"}>图片与 Run</Button>
-        <Button appearance={workspaceMode === "skill" ? "primary" : "subtle"} onClick={() => setWorkspaceMode("skill")} aria-pressed={workspaceMode === "skill"}>Skill 文件夹</Button>
+        <Button disabled={intakeImportBusy} appearance={workspaceMode === "run" ? "primary" : "subtle"} onClick={() => setWorkspaceMode("run")} aria-pressed={workspaceMode === "run"}>图片与 Run</Button>
+        <Button disabled={intakeImportBusy} appearance={workspaceMode === "skill" ? "primary" : "subtle"} onClick={() => setWorkspaceMode("skill")} aria-pressed={workspaceMode === "skill"}>Skill 文件夹</Button>
         <span>{workspaceMode === "run" ? "导入测试证据与批次" : "导入或生成不可执行的 Skill 工作台"}</span>
       </nav>
       {workspaceMode === "run" ? <>
@@ -194,8 +195,8 @@ export function IntakeWorkspace({ families, repositoryPath, isTauri, initialFami
           <h2>关联 Prompt 版本</h2>
           <p>同一版本可以保存多组 Run；每组都可拥有不同 Case、参考图与生成图。</p>
         </div>
-        <label><span>Prompt 家族</span><UnifiedSelect value={family?.promptId ?? ""} onChange={(event) => setFamilyId(event.target.value)}>{families.map((candidate) => <option key={candidate.promptId} value={candidate.promptId}>{candidate.displayName || candidate.titleZhCn} · {candidate.promptId}</option>)}</UnifiedSelect></label>
-        <label><span>关联版本</span><UnifiedSelect value={versionId} onChange={(event) => setVersionId(event.target.value)}>{family?.versions.slice().reverse().map((version) => <option key={version.version} value={version.version}>{version.version} · {version.displayName ?? version.titleZhCn ?? version.contentType}</option>)}</UnifiedSelect></label>
+        <label><span>Prompt 家族</span><UnifiedSelect disabled={intakeImportBusy} value={family?.promptId ?? ""} onChange={(event) => { const next = families.find((candidate) => candidate.promptId === event.target.value); setFamilyId(event.target.value); setVersionId(pickDefaultVersion(next)); }}>{families.map((candidate) => <option key={candidate.promptId} value={candidate.promptId}>{candidate.displayName || candidate.titleZhCn} · {candidate.promptId}</option>)}</UnifiedSelect></label>
+        <label><span>关联版本</span><UnifiedSelect disabled={intakeImportBusy} value={versionId} onChange={(event) => setVersionId(event.target.value)}>{family?.versions.slice().reverse().map((version) => <option key={version.version} value={version.version}>{version.version} · {version.displayName ?? version.titleZhCn ?? version.contentType}</option>)}</UnifiedSelect></label>
         <div className="intake-reference"><small>将关联到</small><strong>{stableReference}</strong><span>语言和完整 Case 信息在正式导入前确认</span></div>
       </header>
 
@@ -230,7 +231,7 @@ export function IntakeWorkspace({ families, repositoryPath, isTauri, initialFami
       </footer>
 
       {rejected.length > 0 && <section className="intake-rejections" aria-label="未加入的文件"><header><div><h3>未加入的文件</h3><span>{rejected.length} 项</span></div><Button appearance="subtle" size="small" icon={<DismissRegular />} onClick={() => setRejected([])}>清除提示</Button></header><ul>{rejected.slice(-8).map((item, index) => <li key={`${item.sourcePath}-${index}`}><b>{item.name}</b><span>{item.reason}</span></li>)}</ul></section>}
-      {family && <IntakeConfirmationPanel key={`${family.promptId}-${versionId}-${intakeEpoch}`} family={family} versionId={versionId} referenceItems={referenceItems} generatedItems={generatedItems} repositoryPath={repositoryPath} isTauri={isTauri} promptLanguage={promptLanguage} defaults={draftIntakeDefaults} onDefaultsChange={(defaults) => { setDraftIntakeDefaults(defaults); onIntakeDefaultsChange(defaults); }} onStartNext={startNextRun} />}
+      {family && <IntakeConfirmationPanel key={intakeEpoch} family={family} versionId={versionId} referenceItems={referenceItems} generatedItems={generatedItems} repositoryPath={repositoryPath} isTauri={isTauri} promptLanguage={promptLanguage} defaults={draftIntakeDefaults} onDefaultsChange={(defaults) => { setDraftIntakeDefaults(defaults); onIntakeDefaultsChange(defaults); }} onStartNext={startNextRun} onImportBusyChange={setIntakeImportBusy} />}
       </> : <SkillIntakeWorkspace families={families} repositoryPath={repositoryPath} isTauri={isTauri} initialFamilyId={familyId || initialFamilyId} />}
     </section>
   );

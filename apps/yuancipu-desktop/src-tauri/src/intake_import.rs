@@ -392,10 +392,8 @@ fn prepare_context(
         &root,
         &registered_version.manifest,
     )?)?;
-    let configured_output_total = manifest
-        .pointer("/output_contract/standalone_prompt_count")
-        .and_then(Value::as_u64)
-        .map(|value| value as usize);
+    let configured_output_total =
+        crate::indexer::manifest_output_count(&manifest).map(|value| value as usize);
     if !(1..=60).contains(&request.output_total) {
         return Err("本次输出总数必须为 1—60。".into());
     }
@@ -408,9 +406,7 @@ fn prepare_context(
         Some(expected) if expected != contract_total => warnings.push(format!(
             "本次 Run 使用 {contract_total} 个输出，与家族配置的 {expected} 个不同；已按本次实际计划归档。"
         )),
-        None => warnings.push(
-            "当前版本未声明 standalone_prompt_count；已按本次 Run 的输出总数归档。".into(),
-        ),
+        None => warnings.push("当前版本未声明有效输出总数；已按本次 Run 的输出总数归档。".into()),
         _ => {}
     }
     if let Some(expected) = manifest

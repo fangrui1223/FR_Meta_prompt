@@ -447,9 +447,7 @@ fn build_repository_index_path(path: &Path) -> Result<RepositoryIndex, String> {
                 change_summary: compact_value(manifest.get("change_summary")),
                 manifest_path: registered.manifest,
                 content_complete,
-                output_count: manifest
-                    .pointer("/output_contract/standalone_prompt_count")
-                    .and_then(Value::as_u64),
+                output_count: manifest_output_count(&manifest),
                 reference_count: manifest
                     .pointer("/input_contract/reference_count")
                     .and_then(Value::as_u64),
@@ -649,6 +647,18 @@ fn parse_prompt_reference(reference: &str) -> Option<(&str, &str)> {
     }
 }
 
+pub(crate) fn manifest_output_count(manifest: &Value) -> Option<u64> {
+    ["standalone_prompt_count", "default_deliverable_count"]
+        .iter()
+        .find_map(|key| {
+            manifest
+                .get("output_contract")?
+                .get(*key)?
+                .as_u64()
+                .filter(|value| (1..=60).contains(value))
+        })
+}
+
 fn string_at<'a>(value: &'a Value, key: &str) -> Option<&'a str> {
     value.get(key).and_then(Value::as_str)
 }
@@ -712,6 +722,59 @@ fn string_list(value: Option<&Value>) -> Vec<String> {
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn reads_explicit_output_counts_for_standalone_and_campaign_contracts() {
+        assert_eq!(
+            manifest_output_count(&serde_json::json!({
+                "output_contract": {"standalone_prompt_count": 1}
+            })),
+            Some(1)
+        );
+        assert_eq!(
+            manifest_output_count(&serde_json::json!({
+                "output_contract": {"default_deliverable_count": 8}
+            })),
+            Some(8)
+        );
+        assert_eq!(
+            manifest_output_count(&serde_json::json!({
+                "output_contract": {"standalone_prompt_count": 9, "default_deliverable_count": 8}
+            })),
+            Some(9)
+        );
+        assert_eq!(
+            manifest_output_count(&serde_json::json!({
+                "output_contract": {"standalone_prompt_count": 0, "default_deliverable_count": 60}
+            })),
+            Some(60)
+        );
+    }
+
+    #[test]
+    fn ignores_missing_or_invalid_output_counts_without_guessing() {
+        for count in [
+            serde_json::Value::Null,
+            serde_json::json!(0),
+            serde_json::json!(61),
+            serde_json::json!(-1),
+            serde_json::json!(8.5),
+            serde_json::json!("8"),
+        ] {
+            for key in ["standalone_prompt_count", "default_deliverable_count"] {
+                let mut manifest = serde_json::json!({"output_contract": {}});
+                manifest["output_contract"][key] = count.clone();
+                assert_eq!(manifest_output_count(&manifest), None, "{key}: {count}");
+            }
+        }
+        assert_eq!(manifest_output_count(&serde_json::json!({})), None);
+        assert_eq!(
+            manifest_output_count(&serde_json::json!({
+                "output_contract": {"default_candidates_per_shot": 8, "sample_stage_output_shots": ["01"]}
+            })),
+            None
+        );
+    }
 
     fn current_repository() -> PathBuf {
         PathBuf::from(env!("CARGO_MANIFEST_DIR")).join("../../..")

@@ -107,14 +107,20 @@ pub fn save_local_ui_state(
 ) -> Result<LocalUiState, CommandError> {
     let repository = validate_repository_path(Path::new(&repository_path))
         .map_err(|message| CommandError::new("repository_invalid", message, true))?;
-    validate_state(&state, &repository.repository_id).map_err(state_error)?;
-    state.schema = UI_STATE_SCHEMA.into();
-    state.updated_at = OffsetDateTime::now_utc()
-        .format(&Rfc3339)
-        .map_err(|error| state_error(format!("无法生成状态更新时间：{error}")))?;
+    prepare_state_for_save(&mut state, &repository.repository_id).map_err(state_error)?;
     let target = state_path(&app, &repository.path)?;
     write_state_to_path(&target, &state).map_err(state_error)?;
     Ok(state)
+}
+
+fn prepare_state_for_save(state: &mut LocalUiState, repository_id: &str) -> Result<(), String> {
+    normalize_copy_action(&mut state.preferences);
+    validate_state(state, repository_id)?;
+    state.schema = UI_STATE_SCHEMA.into();
+    state.updated_at = OffsetDateTime::now_utc()
+        .format(&Rfc3339)
+        .map_err(|error| format!("无法生成状态更新时间：{error}"))?;
+    Ok(())
 }
 
 fn default_state(repository_id: &str) -> LocalUiState {
@@ -158,7 +164,14 @@ fn validate_state(state: &LocalUiState, expected_repository_id: &str) -> Result<
         .map_err(|_| "本机界面状态 updated_at 不是有效的 RFC 3339 时间。".to_string())?;
     if !matches!(
         state.navigation.last_view.as_str(),
-        "experiments" | "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics"
+        "experiments"
+            | "families"
+            | "tree"
+            | "resources"
+            | "compare"
+            | "intake"
+            | "drafts"
+            | "diagnostics"
     ) {
         return Err("last_view 不受支持。".into());
     }
@@ -291,13 +304,26 @@ fn validate_state(state: &LocalUiState, expected_repository_id: &str) -> Result<
 }
 
 fn normalize_loaded_state(state: &mut LocalUiState) {
+    normalize_copy_action(&mut state.preferences);
     state.navigation.last_view = match state.navigation.last_view.as_str() {
-        "experiments" | "families" | "tree" | "resources" | "compare" | "intake" | "drafts" | "diagnostics" => {
-            state.navigation.last_view.clone()
-        }
+        "experiments" | "families" | "tree" | "resources" | "compare" | "intake" | "drafts"
+        | "diagnostics" => state.navigation.last_view.clone(),
         "detail" => "tree".into(),
         _ => "families".into(),
     };
+}
+
+fn normalize_copy_action(preferences: &mut PreferenceState) {
+    // Older language selectors sent dot-separated values. Migrate only these
+    // known aliases; invalid values must still fail the normal state validator.
+    let canonical = match preferences.copy_action.as_str() {
+        "prompt.zh-CN" => Some("prompt-zh-CN"),
+        "prompt.en-US" => Some("prompt-en-US"),
+        _ => None,
+    };
+    if let Some(canonical) = canonical {
+        preferences.copy_action = canonical.into();
+    }
 }
 
 fn state_path(app: &AppHandle, repository_path: &str) -> Result<PathBuf, CommandError> {
@@ -435,6 +461,59 @@ mod tests {
     }
 
     #[test]
+    fn loads_legacy_copy_actions_without_resetting_other_ui_state() {
+        for (legacy, canonical) in [
+            ("prompt.zh-CN", "prompt-zh-CN"),
+            ("prompt.en-US", "prompt-en-US"),
+        ] {
+            let mut state: LocalUiState = serde_json::from_str(include_str!(
+                "../../../../schemas/yuancipu/examples/local-ui-state.example.json"
+            ))
+            .expect("the saved-state example should parse");
+            state.preferences.copy_action = legacy.into();
+            let mut expected = serde_json::to_value(&state).unwrap();
+            expected["preferences"]["copy_action"] = canonical.into();
+            // Exercise the same typed decode and migration as loading a file.
+            let serialized = serde_json::to_string(&state).unwrap();
+            let mut loaded: LocalUiState = serde_json::from_str(&serialized).unwrap();
+            normalize_loaded_state(&mut loaded);
+            validate_state(&loaded, &state.repository_id).expect("legacy aliases should load");
+            assert_eq!(serde_json::to_value(&loaded).unwrap(), expected);
+        }
+    }
+
+    #[test]
+    fn save_normalizes_known_copy_actions_but_still_rejects_unknown_values() {
+        for (incoming, canonical) in [
+            ("prompt.zh-CN", "prompt-zh-CN"),
+            ("prompt.en-US", "prompt-en-US"),
+            ("prompt-zh-CN", "prompt-zh-CN"),
+            ("prompt-en-US", "prompt-en-US"),
+            ("skill-master", "skill-master"),
+            ("exact-reference", "exact-reference"),
+        ] {
+            let mut state = default_state("FR-META-PROMPT");
+            state.preferences.copy_action = incoming.into();
+            prepare_state_for_save(&mut state, "FR-META-PROMPT")
+                .expect("supported values should save with the canonical spelling");
+            assert_eq!(state.preferences.copy_action, canonical);
+        }
+        let mut invalid = default_state("FR-META-PROMPT");
+        invalid.preferences.copy_action = "prompt.fr-FR".into();
+        normalize_loaded_state(&mut invalid);
+        assert!(
+            validate_state(&invalid, "FR-META-PROMPT")
+                .unwrap_err()
+                .contains("copy_action")
+        );
+        assert!(
+            prepare_state_for_save(&mut invalid, "FR-META-PROMPT")
+                .unwrap_err()
+                .contains("copy_action")
+        );
+    }
+
+    #[test]
     fn rejects_non_finite_or_out_of_range_tree_layouts() {
         let mut state = default_state("FR-META-PROMPT");
         state.tree_layouts.insert(
@@ -496,6 +575,10 @@ mod tests {
         state.intake_defaults.reasoning_model = "gpt5.6-fashion-test".into();
         state.intake_defaults.image_platform = "local-platform".into();
         state.intake_defaults.image_model = "image-model-v2".into();
+        state.preferences.prompt_language = "en-US".into();
+        state.preferences.copy_action = "prompt.en-US".into();
+        prepare_state_for_save(&mut state, "FR-META-PROMPT")
+            .expect("an older frontend payload should be normalized before writing");
         write_state_to_path(&target, &state).expect("state should be written");
         let restored: LocalUiState =
             serde_json::from_str(&fs::read_to_string(&target).expect("state should be readable"))
@@ -507,6 +590,8 @@ mod tests {
         );
         assert_eq!(restored.intake_defaults.image_platform, "local-platform");
         assert_eq!(restored.intake_defaults.image_model, "image-model-v2");
+        assert_eq!(restored.preferences.prompt_language, "en-US");
+        assert_eq!(restored.preferences.copy_action, "prompt-en-US");
         assert!(!target.with_extension("json.tmp").exists());
         assert!(!target.with_extension("json.bak").exists());
         fs::remove_dir_all(&directory).expect("test directory should be removed");
