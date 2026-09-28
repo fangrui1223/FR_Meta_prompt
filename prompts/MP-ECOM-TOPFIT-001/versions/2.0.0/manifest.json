@@ -1,0 +1,130 @@
+{
+  "schema_version": 1,
+  "content_type": "prompt",
+  "prompt_id": "MP-ECOM-TOPFIT-001",
+  "version": "2.0.0",
+  "status": "draft",
+  "created_at": "2026-09-28",
+  "parent_version": "1.2.0",
+  "title": {
+    "zh-CN": "三图上衣换装与版型迁移",
+    "en-US": "Three-Image Top Try-On and Fit Transfer"
+  },
+  "source_language": "zh-CN",
+  "synced_languages": [
+    "en-US"
+  ],
+  "target_models": [
+    "multimodal reasoning models",
+    "Banana 2"
+  ],
+  "input_contract": {
+    "reference_count": 3,
+    "image_1": "Original model photograph and sole editing base: preserve the person, body proportions, original pose, feasible opening/closure state, inner layer, trousers, accessories and remaining image.",
+    "image_2": "Product top: visible design, construction, color, surface appearance and identifying details; its photographed opening/closure state does not override Image 1.",
+    "image_3": "Worn size, body length, body ease, sleeve length, sleeve ease and visible local fabric allowance, adapted to the original Image 1 body and pose.",
+    "same_ordered_images_shared_with_reasoning_and_image_models": true,
+    "reference_content_variable_per_invocation": true,
+    "action_or_fit_resource_binding_required": false
+  },
+  "output_contract": {
+    "language": "zh-CN",
+    "language_matches_prompt_file": false,
+    "standalone_prompt_count": 1,
+    "single_paragraph_per_prompt": true,
+    "response_mode": "concise_editing_prompt_only",
+    "input_labels": [
+      "@图片1",
+      "@图片2",
+      "@图片3"
+    ],
+    "content": [
+      "what_to_replace",
+      "original_wearing_state_and_pose_preserved",
+      "what_old_garment_remnants_to_remove",
+      "visible_identifying_product_details",
+      "fit_reference_and_concrete_visible_fit_characteristics",
+      "region_specific_folds_when_supported",
+      "everything_else_preserved"
+    ],
+    "required_closing": "其他全部保留",
+    "min_characters": 200,
+    "max_characters": 500,
+    "unseen_detail_inference_allowed": false,
+    "analysis_summary_allowed": false,
+    "headings_lists_explanations_or_placeholders_allowed": false,
+    "exhaustive_person_or_pose_redescription_allowed": false,
+    "brief_product_design_structure_and_features_required": true,
+    "concrete_fit_characteristics_required_when_visible": true
+  },
+  "preservation_contract": {
+    "base": "image_1",
+    "wearing_state_source": "image_1",
+    "pose_source": "image_1",
+    "fit_source": "image_3",
+    "product_design_source": "image_2",
+    "image_2_display_state_overrides_image_1": false,
+    "image_3_pose_transfer_allowed": false,
+    "editable_scope": "Replace only the target top and its necessary edges; remove only that garment's remnants, protect the inner layer and other original content, and allow natural edge occlusion.",
+    "pose_adjustment_allowed": false,
+    "canvas_extension_allowed": false,
+    "conflict_priority": [
+      "Preserve the original person, body proportions, pose and non-top content in Image 1.",
+      "Respect actual Image 2 construction; do not invent openings or redesign the product to match incompatible styling.",
+      "Transfer feasible Image 3 worn proportions and allowance; adapt folds to Image 1."
+    ]
+  },
+  "product_fidelity_contract": {
+    "visible_evidence_required": true,
+    "relative_length_orientation_shape_and_color_contrast_when_relevant": true,
+    "zipper_teeth_and_pull_assessed_separately_when_visible": true,
+    "unverified_ribbing_fiber_composition_or_hidden_structure_allowed": false,
+    "uncertain_detail_policy": "Refer directly to Image 2 or omit the uncertain qualifier; do not fabricate."
+  },
+  "fit_transfer_contract": {
+    "dimensions": [
+      "worn_size",
+      "body_length",
+      "body_ease",
+      "sleeve_length",
+      "sleeve_ease"
+    ],
+    "prominent_visible_fit_characteristics": "Describe one or two when assessable, in addition to the reference-image citation.",
+    "pose_induced_apparent_length_and_folds_distinguished": true,
+    "region_specific_smoothness_and_bunching_only_when_supported": true,
+    "fixed_loose_sleeves_or_bunching_template_allowed": false
+  },
+  "files": {
+    "zh-CN": "prompt.zh-CN.md",
+    "en-US": "prompt.en-US.md"
+  },
+  "initial_evaluation_evidence_status": "untested",
+  "change_summary": "Breaking input-order change from 1.2.0: Image 1 model, Image 2 product, Image 3 fit. Evidence-based product details and concrete pose-adapted fit; output is one 200–500-character Chinese paragraph.",
+  "content_hashes": {
+    "prompt.zh-CN.md": "sha256:11604cd1896fa6bc55851c3d7b81dcd52e86301d5b2927f449344dd2bfe775d8",
+    "prompt.en-US.md": "sha256:860eebafd24d15e53232eb2eb0b0a6e0f453071b270fec9f01173820d1c6abea",
+    "iteration-evidence.md": "sha256:787bb14b3b3a8ab2b108b7c8112ec702cf4de392a90a7aa8006f83833aa38308"
+  },
+  "iteration_record": {
+    "reason": "用户反馈MP-ECOM-TOPFIT-001@1.2.0#zh-CN输出与产品和版型参考不够符合，手写补充拉链明暗、袖管松量与局部堆积后效果更好。经本轮定性对照和讨论，用户确认交换图1/图2职责、强化可见产品细节及版型表达，并将输出长度改为200—500字。",
+    "solved_issues": [
+      "在文本契约中统一图1原模特、图2产品、图3版型的输入职责，并同步全部穿法、姿态、产品与编辑边界引用。",
+      "产品规则增加可见证据和辨识细节要求，必要时描述部件长短、方向、形状及色差，禁止凭品类印象补造罗纹等结构。",
+      "版型规则由仅引用尺寸项目扩展为一至两个显著可见特点，并区分衣物松量与姿态造成的表观变化，在原动作下形成褶皱。",
+      "平整和堆积按区域、程度及证据使用，避免将灰色、立领、宽袖或堆积写成通用固定要求。",
+      "完成200—500字中文单段输出的双语规则、元数据和迭代说明；上述为规则实现，不宣称已验证视觉改善。"
+    ],
+    "remaining_issues": [
+      "2.0.0尚未调用思考模型或生图模型测试，产品细节、版型迁移和非上衣内容保真仍待同组图片验证。",
+      "手改稿效果更好来自用户反馈，本轮未独立取得其对应成片，不能据此证明具体措辞的因果效果。",
+      "图序变更需要思考模型与生图模型共同调整输入顺序；遮挡、跨体型及产品结构与原穿法冲突仍需实际测试。",
+      "没有重复运行或多个等价样本，稳定性未评估。"
+    ],
+    "compatibility": "2.0.0交换1.2.0前两张图片职责，属于不兼容输入契约变更；父版本与已有Case/Run保持原样。普通非资源草稿，不引入或升级资源规范，未发布或推荐。",
+    "evidence_type": "conversation_qualitative_image_review_user_reported_manual_prompt_improvement_and_confirmed_requirements",
+    "evidence_run_ids": [
+      "RUN-20260928-001"
+    ],
+    "evidence_file": "iteration-evidence.md"
+  }
+}
