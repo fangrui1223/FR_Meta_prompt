@@ -1990,8 +1990,8 @@
         "zh-CN",
         "en-US"
       ],
-      "latest_draft": "2.2.0",
-      "latest_release": null,
+      "latest_draft": "2.1.0",
+      "latest_release": "2.2.0",
       "path": "prompts/MP-ECOM-TROUSERSWAP-001",
       "prompt_id": "MP-ECOM-TROUSERSWAP-001",
       "recommended_version": null,
@@ -2040,7 +2040,7 @@
         },
         {
           "version": "2.2.0",
-          "status": "draft",
+          "status": "released",
           "created_at": "2026-09-22",
           "path": "prompts/MP-ECOM-TROUSERSWAP-001/versions/2.2.0",
           "manifest": "prompts/MP-ECOM-TROUSERSWAP-001/versions/2.2.0/manifest.json"
