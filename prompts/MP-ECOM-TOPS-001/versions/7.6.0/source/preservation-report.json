@@ -1,0 +1,86 @@
+{
+  "$schema": "../../../../../schemas/yuancipu/modular-resources/generated-artifacts.schema.json",
+  "schema_version": 1,
+  "resource_type": "generated_artifacts",
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.6.0",
+  "build_id": "BUILD-20261005-760",
+  "builder_version": "1.0.0",
+  "generated_at": "2026-10-05T08:17:36.659614+00:00",
+  "validation_state": "passed",
+  "direct_edit_detected": false,
+  "baseline_comparison": {
+    "mode": "byte_equal",
+    "state": "exact",
+    "expected_hashes": {
+      "zh-CN": "sha256:daf73eed187ad2f3e7929c65ef0a35de46120c52bbf53dc69a08f7c915fc64d9",
+      "en-US": "sha256:41d3d64409fee0ce6200179a4d5d673441b3f897bca149601044095314e45106"
+    },
+    "actual_hashes": {
+      "zh-CN": "sha256:daf73eed187ad2f3e7929c65ef0a35de46120c52bbf53dc69a08f7c915fc64d9",
+      "en-US": "sha256:41d3d64409fee0ce6200179a4d5d673441b3f897bca149601044095314e45106"
+    }
+  },
+  "input_hashes": {
+    "source/rules/zh-CN/10-task-and-input.md": "sha256:f88e0c46cf018a6dee6274055cc48ce30f8540ecdb3f56ff8f553cb4d9417527",
+    "source/rules/zh-CN/19-optional-detail-references.md": "sha256:2db549a1529e273d34a5e5489d80f887351b3069ec1f04bfc03011353dcfe40d",
+    "source/rules/zh-CN/20-priority.md": "sha256:39e22bd6b298478f93667d1ce5f1e6e83f0666d3e329d09f0a77e7c7054c7cf7",
+    "source/rules/zh-CN/30-locks.md": "sha256:90f09321748138aaf53cba0d2aa07503d4367c92bd8c2ca34c76cd3e49fd257c",
+    "source/rules/zh-CN/40-rotation-and-shot-duties.md": "sha256:d35d0b16c43c730955a23b9fc7ed7fc86176a3c142582f62827d68d9d3933ee3",
+    "source/rules/zh-CN/50-action-selection-and-compatibility.md": "sha256:7eaf32d15e2fd5cd7028ff38bb0d46b863b67f00a8b6f613d6f50aa731965cdb",
+    "source/frozen/zh-CN/60-action-cards.md": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+    "source/rules/zh-CN/70-shot-camera-and-realism.md": "sha256:a63e754148ec2ad1b74b036b0941f990a653bba3db3b601560c7f2fb8bad92c7",
+    "source/rules/zh-CN/80-output-and-preflight.md": "sha256:4dbd4aae8618a9a50cffc629b4cb576b0100d2af8c27eb350287d66b14e2a8f9",
+    "source/rules/zh-CN/99-user-detail-notes.md": "sha256:b84264947e8a2bf9159307db06d0c40a25ea7c7079fd26434e3102f86b0b23ab",
+    "source/rules/en-US/10-task-and-input.md": "sha256:92e3f64dce75020199cfa1f83b87a77dc26bee17e3dd450a53e8d8ad3cad1536",
+    "source/rules/en-US/19-optional-detail-references.md": "sha256:70bf9106d0ca8be6ecda9dbe0b0ff8bfcdb723f0c7b0b366520a754689772e88",
+    "source/rules/en-US/20-priority.md": "sha256:9ea3e8fcdf93712b8a25414b5a302f4c46f40d17a5949e47c3b27363305a826d",
+    "source/rules/en-US/30-locks.md": "sha256:570d8ea2ecc54efdedf70e0eae217182b734879d716b869cca66f1291665e13f",
+    "source/rules/en-US/40-rotation-and-shot-duties.md": "sha256:ea7b380b271f6bd2a0458cf22b90ec67013ee7dae93dc9d3064b0f8e68697a9f",
+    "source/rules/en-US/50-action-selection-and-compatibility.md": "sha256:6af801972439390f6e65d2be953adbaf4f68c9b4f0ef775c040ea3c316a32969",
+    "source/frozen/en-US/60-action-cards.md": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+    "source/rules/en-US/70-shot-camera-and-realism.md": "sha256:883da03236048b5d3faaa69a8f02f558db7814f46779722a182efe422fc2c6cd",
+    "source/rules/en-US/80-output-and-preflight.md": "sha256:59e1e1cf9d6f63828ef70a24e053050f532675e740eb7b0e238b63115955fbb5",
+    "source/rules/en-US/99-user-detail-notes.md": "sha256:14310fe94517340fb25b9b7975c395cd2bd31d3b6c0efec07d1beb548a53797b",
+    "source/preservation-map.json": "sha256:6c8f9f2807bf665110db8cfd7ca3fb4c8c24abbb024b626cd148aa1867caa3a7",
+    "source/historical-resource-exception.json": "sha256:9721a7ef4c7a8293825bcd876278b31b51de13d2fe95881584272248df4af854",
+    "source/resource-lock.json": "sha256:10b792ff6df8a5bbdfc6c82d2c00c20a15dff13bdecc2fbcc6ae8a7decd57d96",
+    "source/build.py": "sha256:bdda84622f5e9bf9ae1ccbb0ea4154eed60d1fa3472784e953a8ef3e5df077fd",
+    ".gitattributes": "sha256:64a5c0ce6178998c84de78ab7a2045aab8a2e63b1374809b5286d2f30a102ee2"
+  },
+  "artifacts": {
+    "zh-CN": {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/prompt.zh-CN.md",
+      "sha256": "sha256:daf73eed187ad2f3e7929c65ef0a35de46120c52bbf53dc69a08f7c915fc64d9",
+      "byte_length": 64454
+    },
+    "en-US": {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/prompt.en-US.md",
+      "sha256": "sha256:41d3d64409fee0ce6200179a4d5d673441b3f897bca149601044095314e45106",
+      "byte_length": 79271
+    }
+  },
+  "blockers": [],
+  "warnings": [
+    "Actual reasoning outputs, image quality and repeat-run stability have not been assessed.",
+    "Historical-resource exception is explicitly authorized only for this version."
+  ],
+  "preservation": {
+    "zh-CN": {
+      "action_cards": 41,
+      "action_card_bytes_equal_parent": true,
+      "rotation_pools_formulas_and_filters_equal_parent": true,
+      "output_blocks": 9,
+      "prompt_sha256": "sha256:daf73eed187ad2f3e7929c65ef0a35de46120c52bbf53dc69a08f7c915fc64d9"
+    },
+    "en-US": {
+      "action_cards": 41,
+      "action_card_bytes_equal_parent": true,
+      "rotation_pools_formulas_and_filters_equal_parent": true,
+      "output_blocks": 9,
+      "prompt_sha256": "sha256:41d3d64409fee0ce6200179a4d5d673441b3f897bca149601044095314e45106"
+    }
+  },
+  "resource_policy": "explicit_historical_snapshot_exception",
+  "current_resource_freshness": "not_applicable_by_explicit_user_exception"
+}
