@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.7.0",
+  "known_blockers": [],
+  "modules": [
+    {
+      "name": "10-task-and-input.md",
+      "zh-CN": {
+        "byte_length": 5614,
+        "sha256": "sha256:54c56ecf87cdca93a3d9633e09f2fd15d7050d3325e2a58c49ea71664a45e7aa",
+        "start_line": 1,
+        "end_line": 21
+      },
+      "en-US": {
+        "byte_length": 6689,
+        "sha256": "sha256:d0ba317bd3f47acc3afd126265ff7cc758de1b1d42fa223816600cc14d6b967c",
+        "start_line": 1,
+        "end_line": 21
+      }
+    },
+    {
+      "name": "19-optional-detail-references.md",
+      "zh-CN": {
+        "byte_length": 5234,
+        "sha256": "sha256:51a4e4207f4085c95c8a9fa4bba93d8a1348ad90d55f91c28fdbc5f4a36438c7",
+        "start_line": 22,
+        "end_line": 42
+      },
+      "en-US": {
+        "byte_length": 6128,
+        "sha256": "sha256:f1dcbd0df8407749c6c44d7a7f6be2964782eb93d5d1b13ff5b3c4c64b8e9310",
+        "start_line": 22,
+        "end_line": 42
+      }
+    },
+    {
+      "name": "20-priority.md",
+      "zh-CN": {
+        "byte_length": 1688,
+        "sha256": "sha256:39e22bd6b298478f93667d1ce5f1e6e83f0666d3e329d09f0a77e7c7054c7cf7",
+        "start_line": 43,
+        "end_line": 57
+      },
+      "en-US": {
+        "byte_length": 1852,
+        "sha256": "sha256:9ea3e8fcdf93712b8a25414b5a302f4c46f40d17a5949e47c3b27363305a826d",
+        "start_line": 43,
+        "end_line": 57
+      }
+    },
+    {
+      "name": "30-locks.md",
+      "zh-CN": {
+        "byte_length": 9985,
+        "sha256": "sha256:556e5157501461822c7b2479ee9ab0bf1d728640134d4d255939e5b96c23e4ff",
+        "start_line": 58,
+        "end_line": 91
+      },
+      "en-US": {
+        "byte_length": 11372,
+        "sha256": "sha256:4f164c6eaba008c3da9d41c80ba7b60c7d22b82ec6563e861f218324d8aa1eda",
+        "start_line": 58,
+        "end_line": 91
+      }
+    },
+    {
+      "name": "40-rotation-and-shot-duties.md",
+      "zh-CN": {
+        "byte_length": 4406,
+        "sha256": "sha256:ddd7cffb7cd20ae6b5251a43a22dd64887c3129d173b8de408fdf3966c8ec1dc",
+        "start_line": 92,
+        "end_line": 119
+      },
+      "en-US": {
+        "byte_length": 5330,
+        "sha256": "sha256:e4d805bc0d438acc036d40a6dfb6e44f80bd2114e82aa1b51d140d1b9c8e18c7",
+        "start_line": 92,
+        "end_line": 119
+      }
+    },
+    {
+      "name": "50-action-selection-and-compatibility.md",
+      "zh-CN": {
+        "byte_length": 6087,
+        "sha256": "sha256:408accb41ad0a87d57d5a5a44a9d28b6967c789ae2080767204e1ce058379201",
+        "start_line": 120,
+        "end_line": 152
+      },
+      "en-US": {
+        "byte_length": 7602,
+        "sha256": "sha256:29031fd376d36bf9885b916203357f8b568c25dd6ce56be1408e7b84235e388f",
+        "start_line": 120,
+        "end_line": 152
+      }
+    },
+    {
+      "name": "60-action-cards.md",
+      "zh-CN": {
+        "byte_length": 18028,
+        "sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+        "start_line": 153,
+        "end_line": 321
+      },
+      "en-US": {
+        "byte_length": 23857,
+        "sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+        "start_line": 153,
+        "end_line": 321
+      }
+    },
+    {
+      "name": "70-shot-camera-and-realism.md",
+      "zh-CN": {
+        "byte_length": 5657,
+        "sha256": "sha256:7adeedcc781a99be96364f433d8462fa80b3e704e911f30aaf44eac365a7c1f0",
+        "start_line": 322,
+        "end_line": 363
+      },
+      "en-US": {
+        "byte_length": 6998,
+        "sha256": "sha256:3f443a5cfc69ff8b70593c484735e80a67441d23784ce12f1b655d68d515f5c0",
+        "start_line": 322,
+        "end_line": 363
+      }
+    },
+    {
+      "name": "80-output-and-preflight.md",
+      "zh-CN": {
+        "byte_length": 7690,
+        "sha256": "sha256:bde8a584b524bcf06b998b450c9930bc9417532ff76f1084a1e1f3bc6b093dc0",
+        "start_line": 364,
+        "end_line": 426
+      },
+      "en-US": {
+        "byte_length": 9075,
+        "sha256": "sha256:831c111214a0b2f01de1781c6be1b6ce3d4ef4a7396bc96fcc48ce340447d2ee",
+        "start_line": 364,
+        "end_line": 426
+      }
+    },
+    {
+      "name": "99-user-detail-notes.md",
+      "zh-CN": {
+        "byte_length": 734,
+        "sha256": "sha256:f7c5523d6722b1a31bb888912f7b8a023fd99e53335db6a6e1bab239e587dc9d",
+        "start_line": 427,
+        "end_line": 431
+      },
+      "en-US": {
+        "byte_length": 839,
+        "sha256": "sha256:b3277c3c72c41167413033818c7a9168318394782de4ae4b35e139f8197cf1bd",
+        "start_line": 427,
+        "end_line": 431
+      }
+    }
+  ]
+}

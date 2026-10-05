@@ -1,0 +1,61 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.7.0",
+  "parent_version": "7.6.0",
+  "comparison_baseline": "7.4.0",
+  "kind": "source_and_contract_comparison_not_visual_evaluation",
+  "languages": {
+    "zh-CN": {
+      "card_count": 41,
+      "action_sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c",
+      "rotation_core_sha256": "sha256:be40d7e60e2db4f0c08cd2358dcd9ee2c3a05c212360627070ec0f09228c65c2",
+      "baselines": {
+        "7.4.0": {
+          "action_bytes_equal": true,
+          "rotation_core_equal": true
+        },
+        "7.6.0": {
+          "action_bytes_equal": true,
+          "rotation_core_equal": true
+        }
+      }
+    },
+    "en-US": {
+      "card_count": 41,
+      "action_sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1",
+      "rotation_core_sha256": "sha256:04076108974cbe5c9e3d9e466d127d1fc22277d341fb71d00dbb7960aa942a77",
+      "baselines": {
+        "7.4.0": {
+          "action_bytes_equal": true,
+          "rotation_core_equal": true
+        },
+        "7.6.0": {
+          "action_bytes_equal": true,
+          "rotation_core_equal": true
+        }
+      }
+    }
+  },
+  "protected_contracts": {
+    "7.4.0": {
+      "controlled_action_contract": true,
+      "variation_rotation_contract": true,
+      "output_contract": true,
+      "consistency_contract": true,
+      "camera_contract": true,
+      "realism_contract": true,
+      "fixed_visual_master_contract": true
+    },
+    "7.6.0": {
+      "controlled_action_contract": true,
+      "variation_rotation_contract": true,
+      "output_contract": true,
+      "consistency_contract": true,
+      "camera_contract": true,
+      "realism_contract": true,
+      "fixed_visual_master_contract": true
+    }
+  },
+  "visual_evidence_status": "untested"
+}

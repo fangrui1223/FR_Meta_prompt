@@ -1,0 +1,43 @@
+{
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPS-001",
+  "version": "7.7.0",
+  "scope": "MP-ECOM-TOPS-001@7.7.0",
+  "authorization": {
+    "state": "explicitly_confirmed",
+    "date": "2026-10-05",
+    "user_statement": "本次继续保留 7.6.0 的41张原动作和轮换，仅修改通用规则（推荐）",
+    "confirmed_scope": "本次在7.6.0基础上仅通用化规则，明确保留原41张动作、顺序、三池公式与轮换；不升级独立资源。"
+  },
+  "standard_preflight_result": "7.6.0 current-resource preflight rejected the unsupported historical binding; no draft was created by that preflight.",
+  "authorized_alternative": "Version-local mechanical assembly of reviewed bilingual rule changes with exact historical action snapshots.",
+  "future_iteration_policy": "Applies only to 7.7.0. Future iterations require a fresh decision; never inherit this exception automatically.",
+  "current_resource_freshness": "not_applicable_by_explicit_user_exception",
+  "frozen_origins": [
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/source/modules/zh-CN/40-rotation-and-shot-duties.md",
+      "snapshot": "source/frozen/zh-CN/40-rotation-and-shot-duties.md",
+      "sha256": "sha256:d35d0b16c43c730955a23b9fc7ed7fc86176a3c142582f62827d68d9d3933ee3"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/source/modules/zh-CN/60-action-cards.md",
+      "snapshot": "source/frozen/zh-CN/60-action-cards.md",
+      "sha256": "sha256:e501008c6bc210acd41d5b50616f9ff3d24a7485028255219e2fdffd15ba612c"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/source/modules/en-US/40-rotation-and-shot-duties.md",
+      "snapshot": "source/frozen/en-US/40-rotation-and-shot-duties.md",
+      "sha256": "sha256:ea7b380b271f6bd2a0458cf22b90ec67013ee7dae93dc9d3064b0f8e68697a9f"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/source/modules/en-US/60-action-cards.md",
+      "snapshot": "source/frozen/en-US/60-action-cards.md",
+      "sha256": "sha256:642e53ee467a2fd9bc7d7b5b60cb4853f8ed008a6e804bc2799f5b3ad42a42b1"
+    },
+    {
+      "path": "prompts/MP-ECOM-TOPS-001/versions/7.6.0/source/resource-lock.json",
+      "snapshot": "source/provenance/7.6.0-resource-lock.json",
+      "sha256": "sha256:10b792ff6df8a5bbdfc6c82d2c00c20a15dff13bdecc2fbcc6ae8a7decd57d96"
+    }
+  ]
+}

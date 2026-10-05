@@ -1,0 +1,6 @@
+*.md text eol=lf
+*.json text eol=lf
+*.py text eol=lf
+source/rules/** whitespace=-blank-at-eol,-blank-at-eof
+source/frozen/** -text -eol whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
+source/provenance/** -text -eol whitespace=-blank-at-eol,-blank-at-eof,cr-at-eol
