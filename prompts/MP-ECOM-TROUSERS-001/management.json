@@ -2,7 +2,7 @@
     "$schema":  "../../schemas/yuancipu/management-annotations.schema.json",
     "schema_version":  1,
     "prompt_id":  "MP-ECOM-TROUSERS-001",
-    "updated_at":  "2026-09-15T10:15:52.9312254+08:00",
+    "updated_at":  "2026-10-05T10:53:57.749Z",
     "family":  {
                    "display_name":  "女装裤子-四图参考（搭配与场景）-九图",
                    "notes":  "",
@@ -49,7 +49,11 @@
                                                                                      },
                                                              "semantic_review":  "passed"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "10.0.0":  {
                                     "content_type":  "prompt",
@@ -74,7 +78,11 @@
                                                                                       },
                                                               "semantic_review":  "pending"
                                                           },
-                                    "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                    "usage_guide":  {
+                                      "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝场景与灯光母版（图4A）",
+                                      "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。\n图4A作为第四张AI参考；图4B干净背景底板只用于外部后期和验收，不上传给推理模型或生图模型。"
+                                    },
+                                    "updated_at":  "2026-10-05T10:53:57.749Z"
                                 },
                      "2.0.0":  {
                                    "content_type":  "prompt",
@@ -99,7 +107,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "3.0.0":  {
                                    "content_type":  "prompt",
@@ -124,7 +136,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "4.0.0":  {
                                    "content_type":  "prompt",
@@ -149,7 +165,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "5.0.0":  {
                                    "content_type":  "prompt",
@@ -174,7 +194,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "6.0.0":  {
                                    "content_type":  "prompt",
@@ -199,7 +223,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "7.0.0":  {
                                    "content_type":  "prompt",
@@ -224,7 +252,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝摄影风格",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "8.0.0":  {
                                    "content_type":  "prompt",
@@ -249,7 +281,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝布光与投影",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                },
                      "9.0.0":  {
                                    "content_type":  "prompt",
@@ -274,7 +310,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-15T02:10:54.2615473Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝人物身份\n图2＝裤装产品\n图3＝完整搭配\n图4＝布光与投影",
+                                     "instructions": "把完整元提示词和同序四图交给推理模型，获取九个独立机位提示词；每个机位分别配同序四图生图。人物、裤装、搭配和摄影参考按各自职责使用。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                }
                  }
 }

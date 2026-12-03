@@ -70,6 +70,8 @@ pub struct VersionIndex {
     pub satisfaction_grade: Option<String>,
     pub iteration_summary: Option<IterationSummary>,
     pub iteration_summary_source: Option<String>,
+    pub usage_guide: Option<crate::usage_guide::UsageGuide>,
+    pub usage_guide_source: Option<String>,
     pub representative_run: Option<String>,
     pub visibility: String,
     pub runs: Vec<RunIndex>,
@@ -212,6 +214,8 @@ struct ManagementVersion {
     notes: String,
     satisfaction_grade: Option<String>,
     iteration_summary: Option<IterationSummary>,
+    #[serde(default)]
+    usage_guide: Option<crate::usage_guide::UsageGuide>,
     representative_run: Option<String>,
     #[serde(default = "visible_by_default")]
     visibility: String,
@@ -422,6 +426,9 @@ fn build_repository_index_path(path: &Path) -> Result<RepositoryIndex, String> {
                 None
             };
 
+            let (usage_guide, usage_guide_source) = crate::usage_guide::resolve(
+                &manifest, annotation.as_ref().and_then(|item| item.usage_guide.as_ref()),
+            );
             versions.push(VersionIndex {
                 prompt_id: family.prompt_id.clone(),
                 version: registered.version.clone(),
@@ -464,6 +471,8 @@ fn build_repository_index_path(path: &Path) -> Result<RepositoryIndex, String> {
                     .and_then(|item| item.satisfaction_grade.clone()),
                 iteration_summary: management_summary.or(manifest_summary),
                 iteration_summary_source,
+                usage_guide,
+                usage_guide_source,
                 representative_run: annotation
                     .as_ref()
                     .and_then(|item| item.representative_run.clone()),
@@ -562,6 +571,8 @@ fn fallback_version(
         satisfaction_grade: None,
         iteration_summary: None,
         iteration_summary_source: None,
+        usage_guide: None,
+        usage_guide_source: None,
         representative_run: None,
         visibility: visible_by_default(),
         runs,
@@ -820,6 +831,23 @@ mod tests {
             .find(|version| version.version == "4.0.0")
             .expect("4.0.0 should exist");
         assert_eq!(version.parent_version.as_deref(), Some("2.0.0"));
+    }
+
+    #[test]
+    fn indexes_reviewed_guides_for_versions_with_different_attachment_protocols() {
+        let index = build_repository_index_path(&current_repository()).unwrap();
+        for (id, version, evidence) in [
+            ("MP-ECOM-TOPFIT-001", "2.0.0", "原模特图"),
+            ("MP-ECOM-MENSHOOT-001", "1.4.0", "图7＝面料"),
+            ("MP-ECOM-TROUSERS-CAMPAIGN-001", "3.0.0", "仅推理端"),
+            ("MP-ECOM-TOPS-001", "7.7.0", "图6及以后（可选）"),
+            ("MP-ECOM-TROUSERS-STORYBOARD-001", "1.0.0", "分镜裁片"),
+        ] {
+            let item = index.families.iter().find(|family| family.prompt_id == id).unwrap()
+                .versions.iter().find(|item| item.version == version).unwrap();
+            assert_eq!(item.usage_guide_source.as_deref(), Some("management"));
+            assert!(item.usage_guide.as_ref().unwrap().reference_order.contains(evidence), "{id}@{version}");
+        }
     }
 
     #[test]

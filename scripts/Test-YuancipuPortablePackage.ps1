@@ -1,4 +1,4 @@
-[CmdletBinding()]
+﻿[CmdletBinding()]
 param(
     [string]$PackageDirectory,
     [string]$ZipPath,
@@ -57,7 +57,8 @@ function Stop-ExactTestProcess([System.Diagnostics.Process]$Process, [string]$Ex
 }
 function Measure-PortableLaunch([string]$Executable, [string]$WorkingDirectory, [int]$SettleSeconds) {
     $watch = [Diagnostics.Stopwatch]::StartNew()
-    $process = Start-Process -FilePath $Executable -WorkingDirectory $WorkingDirectory -WindowStyle Hidden -PassThru
+    $startupReceipt = Join-Path $WorkingDirectory ('startup-' + [Guid]::NewGuid().ToString('N') + '.json')
+    $process = Start-Process -FilePath $Executable -ArgumentList @('--portable-startup-check', ('"' + $startupReceipt + '"')) -WorkingDirectory $WorkingDirectory -WindowStyle Hidden -PassThru
     try {
         $ready = $false
         $tree = @()
@@ -68,14 +69,18 @@ function Measure-PortableLaunch([string]$Executable, [string]$WorkingDirectory, 
             $process.Refresh()
             $tree = @(Get-ProcessTree $process.Id)
             # Evergreen WebView2 may broker renderer processes outside the Tauri root process tree.
-            # Package preflight verifies the runtime; the app-specific readiness signal is its live main window.
-            if ($process.MainWindowHandle -ne 0) {
+            # Readiness requires both a main window and the real frontend IPC receipt.
+            if ($process.MainWindowHandle -ne 0 -and (Test-Path -LiteralPath $startupReceipt -PathType Leaf)) {
                 $ready = $true
                 break
             }
             [Threading.Thread]::Sleep(100)
         }
-        Require $ready '15 秒内未检测到元词谱主窗口。'
+        Require $ready '15 秒内未检测到真实页面启动回执；仅出现窗口不能算启动成功。'
+        $startup = Get-Content -LiteralPath $startupReceipt -Raw -Encoding UTF8 | ConvertFrom-Json
+        Require ($startup.frontend_ready -eq $true -and $startup.production_protocol -eq $true -and $startup.process_id -eq $process.Id) '启动回执未证明本次前端和IPC正常。'
+        $loadedUri = [uri]$startup.page_url
+        Require ($loadedUri.Host -eq 'tauri.localhost' -and $loadedUri.IsDefaultPort) "便携程序访问了非内嵌生产页面：$($startup.page_url)"
         $readyMilliseconds = [math]::Round($watch.Elapsed.TotalMilliseconds, 1)
         [Threading.Thread]::Sleep(2000)
         $treeBefore = @(Get-ProcessTree $process.Id)
@@ -88,6 +93,8 @@ function Measure-PortableLaunch([string]$Executable, [string]$WorkingDirectory, 
         Require ($unexpected.Count -eq 0) "便携运行不应启动 Node/npm/Cargo/rustc：$($unexpected.Name -join '、')"
         return [pscustomobject]@{
             ready_ms = $readyMilliseconds
+            frontend_url = $startup.page_url
+            frontend_ready = $startup.frontend_ready
             main_window_title = $process.MainWindowTitle
             process_count = $treeAfter.Count
             webview_process_count = @($treeAfter | Where-Object { $_.Name -ieq 'msedgewebview2.exe' }).Count
@@ -138,6 +145,9 @@ try {
     $extractedExecutable = Join-Path $tempRoot '元词谱.exe'
     Require (Test-Path -LiteralPath $extractedExecutable -PathType Leaf) 'ZIP 解压后缺少元词谱.exe。'
     Add-Check 'unicode_extract_path' $tempRoot
+    $packageMetadata = Get-Content -LiteralPath (Join-Path $tempRoot '构建信息.json') -Raw -Encoding UTF8 | ConvertFrom-Json
+    $assetReport = & (Join-Path $PSScriptRoot 'Test-YuancipuEmbeddedFrontend.ps1') -Executable $extractedExecutable -ExpectedVersion $packageMetadata.version
+    Add-Check 'embedded_frontend_assets' $assetReport.passed
 
     $checker = Join-Path $tempRoot '检查运行环境.ps1'
     $checkerOutput = & 'C:\WINDOWS\System32\WindowsPowerShell\v1.0\powershell.exe' -NoLogo -NoProfile -ExecutionPolicy Bypass -File $checker 2>&1
@@ -172,6 +182,9 @@ try {
         $env:LOCALAPPDATA = $savedTaskLocalAppData
     }
     Add-Check 'cold_ready_ms' $cold.ready_ms
+    Add-Check 'cold_frontend_url' $cold.frontend_url
+    Add-Check 'warm_frontend_url' $warm.frontend_url
+    Add-Check 'frontend_ipc_ready' ($cold.frontend_ready -and $warm.frontend_ready)
     Add-Check 'warm_ready_ms' $warm.ready_ms
     Add-Check 'cold_rss_after_bytes' $cold.rss_after_bytes
     Add-Check 'cold_rss_delta_bytes' $cold.rss_delta_bytes

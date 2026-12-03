@@ -1,0 +1,191 @@
+{
+  "$schema": "../../schemas/yuancipu/management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERSWAP-001",
+  "updated_at": "2026-10-05T10:53:57.749Z",
+  "family": {
+    "display_name": "三图换人换裤",
+    "notes": "",
+    "recommended_version": null,
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-10-05T10:53:57.749Z"
+    },
+    "tags": [
+      "e-commerce",
+      "fashion",
+      "women-trousers",
+      "reference-editing",
+      "person-replacement",
+      "trouser-replacement",
+      "product-fidelity",
+      "three-reference",
+      "cropped-head-completion"
+    ],
+    "reference_role_templates": []
+  },
+  "versions": {
+    "2.2.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "RUN-20260922-003 used MP-ECOM-TROUSERSWAP-001@2.1.0#en-US with GPT-5.5 reasoning and Banana 2 generation. The user confirmed that most Image 2 trouser regions were restored acceptably, but the generated result retained the Image 3 hem finish instead of the Image 2 hem design. The result also changed the Image 3 top-wearing treatment and did not sufficiently preserve the scene and facial light-and-shadow pattern. The actual reasoning output already used generic clauses such as a wide straight hem, preserved lace hem, and preserved soft studio light, showing that stronger adjectives alone were insufficient. The user confirmed four boundaries: Image 3 keeps hem landing, overall outline, shoe occlusion, and ground relation while local hem folds may reorganize for Image 2 construction; the current batch's actual top-wearing state and natural occlusion always outrank displaying hidden waistband details; Image 1 supplies identity while Image 3 supplies head pose and facial illumination; and Image 3 environmental, cast, and contact shadows are preserved while obsolete trouser-structure shadows are rebuilt for the target product.",
+        "solved_issues": [
+          "At the rule level, separates Image 3 hem landing, trouser length, overall outline, ground contact, visible-shoe ratio, and occlusion from Image 2 hem band, binding, stitching, gathering, drawcord, raw edge, vent, and other manufacturing construction.",
+          "Requires independent screen-left and screen-right hem-to-landing delta records, removes old hem construction and its specific shadows, and permits only smaller local folds and tonal transitions near the hem to reorganize for evidenced target construction.",
+          "Adds a batch-specific styling-state record covering fully tucked, half-tucked, front-tucked, fully untucked, cropped, and layered tops, with explicit hem path, waistband coverage, garment layer order, cuffs, layering, and principal accessories in the final prompt.",
+          "Makes Image 3 natural occlusion authoritative over product display, so hidden waistband, buttons, loops, or other details remain hidden rather than changing the top-wearing state or moving product details into view.",
+          "Separates Image 1 identity and base skin evidence from target illumination, requiring the new face to retain Image 3 head pose, gaze, expression intensity, facial highlight placement, and eye-socket, nose-side, jaw, and neck shadows.",
+          "Expands Image 3 lighting into scene, facial, unchanged-region, and replacement-region records and requires batch-specific light facts rather than a generic preserve-lighting clause.",
+          "Constrains whole-frame rerendering to appearance-preserving reconstruction, allowing denoising and edge recovery without redesigning the top, changing the wearing state, relighting the scene, or erasing original cast shadows.",
+          "Preserves the v2.1 three-image roles, full-body and primary trouser geometry hierarchy, pocket-to-arm solver, identity/body boundary, cropped-head completion, product evidence limits, and one-paragraph Chinese output contract."
+        ],
+        "remaining_issues": [
+          "2.2.0 has not yet been run through an image-generation model; all fixes are rule-level and repository-level and do not yet prove a visual correction.",
+          "The same CASE-ECOM-TROUSERSWAP-002@1.0.0 sample must verify that both target hem construction and Image 3 landing, shoe coverage, top-wearing state, facial illumination, and ground shadow survive in one result.",
+          "Additional tucked, half-tucked, cropped, and layered Image 3 cases are required to confirm that the dynamic styling record generalizes instead of overfitting the current untucked sample.",
+          "Banana 2 may still prefer the old hem when base-image geometry and target construction strongly conflict; if detailed reasoning output is correct but repeated images still fail, a local second-pass hem edit or a model comparison is required rather than further global prompt expansion.",
+          "Single-run evidence cannot assess stability; repeated equivalent generations are still required."
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "passed"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份与发型\n图2＝目标裤装产品（同一商品、同一配色）\n图3＝编辑底图（身材、动作、搭配、场景光影）",
+        "instructions": "元提示词与同序三图交给推理模型，获取一段中文编辑提示词；再与同序三图一起生图。以图3为底图换人换裤。图3优先锁定裤装主外轮廓及穿着几何，图2把目标产品结构与表面事实映射到这套几何中。"
+      }
+    },
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户需要可反复用于不同三图批次的换人换裤元提示词，并确认图片1固定为人物、图片2固定为同一配色的单条产品裤、图片3固定为模特基础图。用户同时确认产品裤版型优先、环境光场保留但褶皱按新裤重建、隐藏背面细节不强行展示、图1不改变身材、无对应口袋时只局部调整手部、外部画幅控制补头、默认 Banana 2 且可切换 GPT Image 2.5，以及新建独立裤装家族。",
+        "solved_issues": [
+          "将通用换装职责专门化为女式长裤结构分析，覆盖腰头、门襟、前后口袋、裆部与塑形、接缝、裤腿、裤脚、材质洗水、小件和前后左右映射。",
+          "明确图片2产品廓形与结构覆盖图片3原裤，建立旧裤结构、纹理、配色及结构专属褶皱的残留清除流程。",
+          "区分环境光场与旧裤具体褶皱，要求保留图片3光源和投影逻辑，同时按图片2面料、版型及当前姿态重建光影。",
+          "建立手与真实目标口袋的联动规则；目标结构不存在时不发明部件，只对手指、手掌和必要前臂作最小调整。",
+          "限定图1控制身份和发型、图3控制身材与姿态，并加入外部画幅优先的缺失头部补全策略。",
+          "建立默认 Banana 2、单行可切换 GPT Image 2.5 的配置，同时保持最终编辑提示词模型中立。",
+          "完成中文母版、英文语义同步版、家族文档、Manifest 和注册表登记。"
+        ],
+        "remaining_issues": [
+          "1.0.0尚未实际调用思考模型、Banana 2 或 GPT Image 2.5 测试。",
+          "需要验证不同长裤品类、正背侧角度、无口袋动作、上衣遮腰、深色低对比面料及裁头基础图。",
+          "平铺产品缺少绝对尺度时只能保持相对比例，不能从图像保证精确尺码或毫米级版型。",
+          "单次生成不能证明稳定性；生图模型仍可能在提示词正确时产生产品或身份执行偏差。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份与发型\n图2＝目标裤装产品（同一商品、同一配色）\n图3＝编辑底图（身材、动作、搭配、场景光影）",
+        "instructions": "元提示词与同序三图交给推理模型，获取一段中文编辑提示词；再与同序三图一起生图。以图3为底图换人换裤。图2决定目标裤子的版型与商品结构，图3提供人体、姿态和环境。"
+      }
+    },
+    "2.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "RUN-20260922-001 使用 MP-ECOM-TROUSERSWAP-001@1.0.0#en-US 与 Banana 2 生成时，把图片3原有的非对称腿部动作、骨盆关系和宽阔裤装外轮廓改成更居中、对称、竖直的站姿。父版本虽然笼统要求保留姿态，但又让图片2版型、腿宽和裤长覆盖图3原裤几何，具体产品词实际压过了保持条款。用户据此确认反转规则：图3全身姿态和裤装主几何最高优先，即使图2版型冲突也继续生成；同时要求低清图3可全幅2K清晰化、宏观褶皱保持，以及手插袋只作有边界的局部适配。",
+        "solved_issues": [
+          "在规则层面把图片3的骨盆、髋膝踝骨架、膝弯、双脚、腿间负形、裤装主外轮廓、宏观褶皱、裤脚落点和鞋面遮盖提升为最高优先级的近像素级锁定项。",
+          "规定最终编辑提示词必须先按本批图片3写出具体几何锁定句，再出现直筒、阔腿、锥形、喇叭、高腰或拖地等图片2版型词，降低产品描述诱导重摆腿线的风险。",
+          "取消图2版型覆盖图3主轮廓；即使窄腿与宽轮廓等明显不兼容也不中止，由模型在锁定几何内映射可实现的图2结构与表面事实。",
+          "把褶皱拆分为图3控制的宏观折叠拓扑和图2控制的微观材质响应，保留自然动作大褶皱，同时清除旧裤结构阴影并重建细纹理与高光。",
+          "把插袋适配限制为手腕、手掌、手指和必要的近腕前臂，锁定肩部、躯干、肘部锚点、骨盆、腿和脚；无真实袋口时按最短路径落在邻近腰髋或大腿。",
+          "允许图2确认的外凸工装袋、外挂腰带或袢带、侧面五金、外露抽绳和聚拢束口仅在真实安装位置局部越过图3主轮廓。",
+          "允许低清图片3进行全幅重渲染、细节恢复和自然锐化，但禁止清晰化改变构图、骨架、主轮廓、宏观褶皱、遮挡关系或背景内容。",
+          "完成中文母版、英文语义同步版及结构化 Manifest 契约更新。"
+        ],
+        "remaining_issues": [
+          "2.0.0 尚未进行新的实际生图测试，当前只确认规则、双语语义和仓库结构，不宣称已经视觉修复。",
+          "近像素级保持是提示词目标，不能由文本单独保证；仍需在 Banana 2 的外部2K、常用3:4设置下复测骨架、轮廓和宏观褶皱漂移。",
+          "需要覆盖图2与图3版型明显不兼容、双手插袋、单侧异位口袋、无对应口袋、外凸立体附件和低清图片3等高风险案例。",
+          "需要比较默认 Banana 2 与可选 GPT Image 2.5 对几何锁定、身份一致性、产品结构和局部手部解剖的执行差异。",
+          "单次通过不能证明稳定性，仍需重复运行或多个等价样本后评估稳定性。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份与发型\n图2＝目标裤装产品（同一商品、同一配色）\n图3＝编辑底图（身材、动作、搭配、场景光影）",
+        "instructions": "元提示词与同序三图交给推理模型，获取一段中文编辑提示词；再与同序三图一起生图。以图3为底图换人换裤。图3优先锁定裤装主外轮廓及穿着几何，图2把目标产品结构与表面事实映射到这套几何中。"
+      }
+    },
+    "2.1.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "RUN-20260922-002 实际使用 MP-ECOM-TROUSERSWAP-001@2.0.0#en-US、GPT‑5.5 推理和 Banana 2 生图。用户确认除口袋与手的位置融合不佳外其他表现总体符合。图2为高位弧形五袋袋口，图3左右手原本对应不同袋型与落点；实际推理提示虽然识别目标袋型，却把左右手合并成笼统的小范围调整，没有逐侧计算目标袋口锚点、原手位差、手臂可达性、肘腕移动、插入深度和遮挡，成图因此让新袋口迁就旧手位并出现手停在裤面或袋口边缘。用户逐项确认：允许同侧肘部较大位移；固定肩关节而让整条交互手臂重排；袋口位置与形状优先固定；图3原本插袋时执行有袋必插、无袋才退出且左右独立判断；目标袋口重新决定插入深度和露手比例；同侧袖子从肩缝以下联动；自然遮挡高于完整展示口袋细节。",
+        "solved_issues": [
+          "在规则层面要求图3有插袋动作时，为图2每侧可用袋口提取端点、中点、弧度或角度、方向、长度及相对腰头、侧缝和门襟的归一化位置。",
+          "增加左右独立的袋口—手臂差分表，记录原进入点、目标进入点、位移方向、肩肘腕掌坐标、上臂旋转、肘部重定位、前臂与手腕转动、插入深度、遮挡和袖子重建范围。",
+          "把图2目标袋口设为不可迁就的产品锚点，禁止为接住旧手位而移动、拉伸、旋转、扭曲袋口或错误改变手布层级。",
+          "仅在图3原本插袋时放宽交互侧肩关节以下整条手臂：肩关节与肩线固定，上臂可旋转，肘部可充分重定位，并联动前臂、手腕、掌指以保证真实插入。",
+          "执行有袋必插、无袋才退出并左右独立判断，要求最终编辑提示词以画面方位和人物解剖侧分别输出两条具体执行句，禁止合并为笼统双手指令。",
+          "由目标袋口结构、进入方向、可用深度和透视重新决定插入深度与露手比例，不再锁定图3原手部暴露方式。",
+          "允许交互侧袖子从固定肩缝以下随新手臂骨架重建，同时锁定衣身、领口、下摆、非交互侧和全身其余几何。",
+          "规定自然遮挡高于完整展示口袋细节，并加入可达性、手布层级、指节、断腕、重复手掌、穿模、局部受力和袖管连续性的专项复核。",
+          "保持 2.0.0 已验证较好的全身姿态、裤装主轮廓、宏观褶皱、身份、补头、光场和清晰化规则不变，完成中文母版、英文语义同步版、Manifest 和家族文档更新。"
+        ],
+        "remaining_issues": [
+          "2.1.0 尚未进行新的实际生图测试，当前只确认规则、双语语义和仓库结构，不宣称视觉问题已经修复。",
+          "需要用同一案例验证推理模型是否真正输出左右两条独立的袋口—手臂执行句，而不是再次压缩为笼统表述。",
+          "需要验证 Banana 2 在较大肘部位移和袖子重建时，能否保持肩关节、衣身、躯干、骨盆、裤装主轮廓与全身构图稳定。",
+          "需要覆盖左右袋型不同、单侧无袋、浅袋、深袋、斜插袋、弧形五袋以及袖口遮挡袋口等高风险情况。",
+          "近像素级非交互区域保持和正确手部解剖仍受生图模型能力限制，文本不能单独保证每次成功。",
+          "单次运行不能证明稳定性，仍需重复运行或多个等价样本后评估。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份与发型\n图2＝目标裤装产品（同一商品、同一配色）\n图3＝编辑底图（身材、动作、搭配、场景光影）",
+        "instructions": "元提示词与同序三图交给推理模型，获取一段中文编辑提示词；再与同序三图一起生图。以图3为底图换人换裤。图3优先锁定裤装主外轮廓及穿着几何，图2把目标产品结构与表面事实映射到这套几何中。"
+      }
+    }
+  }
+}

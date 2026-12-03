@@ -2,7 +2,7 @@
     "$schema":  "../../schemas/yuancipu/management-annotations.schema.json",
     "schema_version":  1,
     "prompt_id":  "MP-ECOM-LOWERBODY-001",
-    "updated_at":  "2026-09-23T18:29:40.7253982+08:00",
+    "updated_at":  "2026-10-05T10:53:57.749Z",
     "family":  {
                    "display_name":  "四参考图裤子替换与人物迁移-版型参考",
                    "notes":  "四图参考换裤换人-全能-图1原图+图2产品+图3版型+图4人物",
@@ -68,7 +68,11 @@
                                                                                      },
                                                              "semantic_review":  "pending"
                                                          },
-                                   "updated_at":  "2026-09-23T10:29:40.4322066Z"
+                                   "usage_guide":  {
+                                     "reference_order": "图1＝基础模特图／编辑底图\n图2＝下装产品\n图3＝上身版型参考\n图4＝人物多视角身份图\n图5及以后（可选）＝用户声明职责的下装局部细节",
+                                     "instructions": "完整元提示词和同序原图交给推理模型，生成一段对应语言编辑指令；生图端接收同序全部原图。图1锁构图、身体、动作和环境；图2锁商品设计；图3只迁移相对版型；图4只替换可见身份。追加细节图在元提示词末尾说明职责。"
+                                   },
+                                   "updated_at":  "2026-10-05T10:53:57.749Z"
                                }
                  }
 }

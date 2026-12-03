@@ -334,6 +334,15 @@ function Test-ManagementDocument {
             Add-ContractError "Missing iteration_summary for $promptId@$version in $Path"
         }
         $representativeRun = [string]$annotation.representative_run
+        $usageGuide = Get-PropertyValue -Object $annotation -Name 'usage_guide'
+        if ($null -ne $usageGuide) {
+            Add-Check
+            $order = Get-PropertyValue -Object $usageGuide -Name 'reference_order'
+            $instructions = Get-PropertyValue -Object $usageGuide -Name 'instructions'
+            if ($order -isnot [string] -or [string]::IsNullOrWhiteSpace($order) -or $order.Length -gt 4000 -or $instructions -isnot [string] -or $instructions.Length -gt 10000) {
+                Add-ContractError "Invalid usage_guide for $promptId@$version in $Path"
+            }
+        }
         if (-not [string]::IsNullOrWhiteSpace($representativeRun)) {
             Add-Check
             if ($representativeRun -notmatch '^RUN-[0-9]{8}-[0-9]{3}$') {

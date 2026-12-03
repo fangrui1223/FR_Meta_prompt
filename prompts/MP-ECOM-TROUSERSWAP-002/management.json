@@ -1,0 +1,72 @@
+{
+  "$schema": "../../schemas/yuancipu/management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERSWAP-002",
+  "updated_at": "2026-10-05T10:53:57.749Z",
+  "family": {
+    "display_name": "两图保轮廓换裤",
+    "notes": "",
+    "recommended_version": null,
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-10-05T10:53:57.749Z"
+    },
+    "tags": [
+      "e-commerce",
+      "fashion",
+      "trousers",
+      "reference-editing",
+      "trouser-replacement",
+      "product-fidelity",
+      "contour-locked",
+      "two-reference",
+      "local-hand-adaptation"
+    ],
+    "reference_role_templates": []
+  },
+  "versions": {
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户需要一个跨批次通用的两图裤装产品身份迁移元提示词：图片1固定为基础模特图并尽可能像素级锁定人物、姿态、裤装承载几何、穿搭、遮挡、机位、构图、裁切和光场；图片2固定为通常包含正背拼图的目标裤装产品图。用户明确选择图1外轮廓绝对优先，允许按图片2面料重建内部褶皱但保留关节受力阴影，要求按图2真实袋口逐侧调整手臂运动链、无袋时把手最小移到裤外贴放，允许真实立体附件局部越界，颜色保留图片2基准色与洗水但按图片1重新受光，默认 Banana 2、可切换 GPT Image 2.5，并要求最终只输出中文分段专用提示词。现有三图家族输入职责不同，因此用户确认新建独立家族。",
+        "solved_issues": [
+          "建立固定两图职责和图1承载几何高于图2原始版型的无歧义优先级，覆盖腰口、裆点、内外轮廓、腿间负空间、裤长、裤脚落点和鞋面遮挡。",
+          "建立图1原裤结构、设计、材质、颜色、纹理、裤脚工艺及结构专属阴影的清除流程，防止只换色、贴纹理或生成混合款。",
+          "建立正背拼图与前后左右拓扑解析，覆盖腰头、门襟、口袋、接缝、压线、裤脚收边、面料、洗水、五金、标识和保守未知区域。",
+          "区分图2基准颜色与棚拍照明，并要求在图1光场中重建受光面、高光、半影、暗区与接触影。",
+          "建立面料驱动的内部褶皱重建与关节受力阴影锚点规则，同时删除原裤结构阴影。",
+          "建立逐侧目标袋口锚点与肩下运动链最小联动；无可用袋口时不虚构结构而改为裤外自然贴放。",
+          "建立有证据立体附件的局部轮廓越界、自然遮挡优先、品牌文字弱保真和外观保持型清晰化边界。",
+          "完成默认 Banana 2、可单行切换 GPT Image 2.5 的模型适配配置，并规定只输出一份带短标题分段的中文编辑提示词。",
+          "完成中文母版、英文语义等价版、家族说明、变更记录、Manifest 和注册表登记。"
+        ],
+        "remaining_issues": [
+          "1.0.0尚未实际调用 GPT-5.5、Banana 2 或 GPT Image 2.5 测试，不能宣称视觉通过或稳定。",
+          "需要覆盖不同材质和深浅色、双手或单手插袋、异位袋口、无袋回退、复杂裤脚、外凸附件、局部低清和不同视角。",
+          "提示词本身不能保证非编辑区域绝对像素一致；高要求生产流程可能仍需遮罩、局部编辑或生成后合成。",
+          "图1锁定轮廓高于图2原始版型是明确取舍，因此本家族不保证准确呈现目标裤的真实上身松量或版型比例。",
+          "单次生成不能评估稳定性，需要重复运行或多个等价样本。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝基础模特图／唯一编辑底图\n图2＝目标裤装产品（可为同款正背和细节合图）",
+        "instructions": "按同序两图先生成一条分节中文编辑提示词，再与同序两图一起生图。人物与裤装承载轮廓、动作、搭配、场景继续依据图1，只替换裤装；没有独立换人图或版型图。"
+      }
+    }
+  }
+}

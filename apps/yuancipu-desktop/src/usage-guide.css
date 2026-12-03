@@ -1,0 +1,14 @@
+.version-usage-guide{margin:12px 0;padding:13px;background:var(--canvas);border:1px solid var(--line);border-radius:12px;min-width:0}
+.version-usage-guide>header{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px;margin-bottom:10px}
+.version-usage-guide h3{margin:0;font-size:14px;font-weight:700}
+.version-usage-guide>header>span{color:var(--accent);font-size:12px}
+.usage-reference-order{padding:10px 12px;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text);background:var(--surface);border-left:3px solid var(--accent);border-radius:7px;font-size:14px;line-height:1.8}
+.usage-instructions,.usage-pending{margin:10px 0 0;white-space:pre-wrap;overflow-wrap:anywhere;color:var(--text-muted);font-size:14px;line-height:1.65}
+.version-usage-guide>footer{display:flex;flex-wrap:wrap;gap:4px;align-items:center;margin-top:8px}
+.version-usage-guide>footer>span{color:var(--text-muted);font-size:12px}
+.detail-usage-guide{margin:0 24px;max-height:min(34vh,340px);overflow:auto;flex-shrink:0}
+.management-usage-fields{display:grid;gap:10px;padding-top:12px;border-top:1px solid var(--line)}
+.management-usage-fields h3{margin:0;font-size:14px}
+.management-usage-fields p{margin:0;color:var(--text-muted);font-size:13px;line-height:1.55}
+.management-usage-fields textarea{min-height:115px}
+.usage-mode{display:flex;align-items:center;justify-content:space-between;color:var(--text-muted);font-size:13px}

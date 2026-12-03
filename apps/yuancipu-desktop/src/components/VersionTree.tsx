@@ -290,8 +290,8 @@ export function VersionTree({
     <section className="tree-workspace" aria-label={`${family.displayName || family.titleZhCn} 版本树`} data-visible-node-count={visibleVersions.length} data-layout-width={layout.width} data-layout-height={layout.height}>
       <div className="tree-toolbar">
         <label className="tree-family-select">
-          <span>Prompt 家族</span>
-          <UnifiedSelect value={family.promptId} onChange={(event) => onFamilyChange(event.target.value)}>
+          <span>家族</span>
+          <UnifiedSelect aria-label="选择 Prompt 家族" value={family.promptId} onChange={(event) => onFamilyChange(event.target.value)}>
             {families.map((candidate) => <option key={candidate.promptId} value={candidate.promptId}>{candidate.displayName || candidate.titleZhCn}</option>)}
           </UnifiedSelect>
         </label>
@@ -300,14 +300,6 @@ export function VersionTree({
           <Button appearance={!onlyRetained && mode === "focus" ? "primary" : "subtle"} onClick={() => { setRetainedFilter({ promptId: family.promptId, enabled: false }); onModeChange("focus"); }} aria-pressed={!onlyRetained && mode === "focus"}>聚焦</Button>
           <Button appearance={!onlyRetained && mode === "full" ? "primary" : "subtle"} onClick={() => { setRetainedFilter({ promptId: family.promptId, enabled: false }); onModeChange("full"); }} aria-pressed={!onlyRetained && mode === "full"}>完整树</Button>
           {managedCount > 0 && <Button appearance={showManagedVersions ? "primary" : "subtle"} onClick={() => setShowManagedVersions((current) => !current)} aria-pressed={showManagedVersions}>{showManagedVersions ? "收起隐藏/归档" : `查看隐藏/归档 ${managedCount}`}</Button>}
-        </div>
-        <div className="tree-zoom" role="group" aria-label="版本树缩放">
-          <Button appearance={appearancePanelOpen ? "primary" : "subtle"} icon={<PaintBrushRegular />} aria-label="自定义选中节点的颜色和形状" disabled={!selectedVersion} aria-expanded={appearancePanelOpen} onClick={() => setAppearancePanelOpen((current) => !current)} />
-          <Button appearance="subtle" icon={<ArrowResetRegular />} aria-label="重置自定义布局" onClick={() => { setDraftPositions({}); draftPositionsRef.current = {}; onPositionsChange({}); }} />
-          <Button appearance="subtle" icon={<ZoomOutRegular />} aria-label="缩小版本树" onClick={() => zoomAroundViewportCenter(-1)} />
-          <span>{Math.round(scale * 100)}%</span>
-          <Button appearance="subtle" icon={<FullScreenMaximizeRegular />} aria-label="适合窗口" onClick={fitCanvas} />
-          <Button appearance="subtle" icon={<ZoomInRegular />} aria-label="放大版本树" onClick={() => zoomAroundViewportCenter(1)} />
         </div>
       </div>
       {appearancePanelOpen && selectedVersion && (
@@ -340,6 +332,15 @@ export function VersionTree({
       <div className="tree-context">
         <span><BranchForkRegular /> {visibleVersions.length} 个当前展示{branchHiddenCount > 0 ? ` · 收起 ${branchHiddenCount} 个${onlyRetained ? "历史版本" : "旁支"}` : ""}{!showManagedVersions && managedCount > 0 ? ` · 隐藏/归档 ${managedCount} 个` : ""}</span>
         <span className="growth-direction"><ArrowUpRegular /> 演进方向</span>
+      </div>
+      <div className="tree-canvas">
+      <div className="tree-zoom" role="group" aria-label="版本树缩放">
+        <Button appearance={appearancePanelOpen ? "primary" : "subtle"} icon={<PaintBrushRegular />} aria-label="自定义选中节点的颜色和形状" title="节点外观" disabled={!selectedVersion} aria-expanded={appearancePanelOpen} onClick={() => setAppearancePanelOpen((current) => !current)} />
+        <Button appearance="subtle" icon={<ArrowResetRegular />} aria-label="重置自定义布局" title="重置布局" onClick={() => { setDraftPositions({}); draftPositionsRef.current = {}; onPositionsChange({}); }} />
+        <Button appearance="subtle" icon={<ZoomOutRegular />} aria-label="缩小版本树" title="缩小" onClick={() => zoomAroundViewportCenter(-1)} />
+        <span>{Math.round(scale * 100)}%</span>
+        <Button appearance="subtle" icon={<FullScreenMaximizeRegular />} aria-label="适合窗口" title="适合窗口" onClick={fitCanvas} />
+        <Button appearance="subtle" icon={<ZoomInRegular />} aria-label="放大版本树" title="放大" onClick={() => zoomAroundViewportCenter(1)} />
       </div>
       <div
         className={`tree-viewport${panning ? " panning" : ""}`}
@@ -389,6 +390,7 @@ export function VersionTree({
             })}
           </div>
         </div>
+      </div>
       </div>
       <div className="tree-legend" aria-label="版本树图例"><span>空白拖动画布 · 滚轮缩放 · 拖动节点保存位置</span><span><i className="recommended" /> 推荐版本</span><span><i className="branch" /> 当前工作分支</span><span><i className="released" /> 正式版</span></div>
     </section>

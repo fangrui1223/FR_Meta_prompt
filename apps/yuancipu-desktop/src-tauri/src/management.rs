@@ -23,6 +23,8 @@ pub struct VersionManagementDraft {
     notes: String,
     satisfaction_grade: Option<String>,
     iteration_summary: IterationSummary,
+    #[serde(default)]
+    usage_guide: Option<crate::usage_guide::UsageGuide>,
 }
 
 #[derive(Clone, Debug, Deserialize)]
@@ -59,6 +61,8 @@ pub struct ManagementSaveResult {
     notes: String,
     satisfaction_grade: Option<String>,
     iteration_summary: IterationSummaryResult,
+    usage_guide: Option<crate::usage_guide::UsageGuide>,
+    usage_guide_source: Option<String>,
 }
 
 #[derive(Debug, Serialize)]
@@ -281,6 +285,8 @@ struct ManagementVersion {
     notes: String,
     satisfaction_grade: Option<String>,
     iteration_summary: IterationSummary,
+    #[serde(default, skip_serializing_if = "Option::is_none")]
+    usage_guide: Option<crate::usage_guide::UsageGuide>,
     representative_run: Option<String>,
     visibility: String,
     language_workflow: LanguageWorkflow,
@@ -1255,6 +1261,7 @@ fn save_version_management_path(
     annotation.notes = draft.notes.trim().to_string();
     annotation.satisfaction_grade = draft.satisfaction_grade.clone();
     annotation.iteration_summary = normalize_summary(draft.iteration_summary.clone());
+    annotation.usage_guide = draft.usage_guide.map(crate::usage_guide::UsageGuide::normalized);
     annotation.updated_at = context.now.clone();
     touch_document(&mut context.document, &context.now);
     let saved = persist_document(&context.root, &context.target, prompt_id, &context.document)?;
@@ -1262,6 +1269,10 @@ fn save_version_management_path(
         .versions
         .get(version)
         .ok_or("保存后找不到目标版本管理注释。")?;
+    let registered = context.family.versions.iter().find(|item| item.version == version)
+        .ok_or("目标版本未登记。")?;
+    let manifest: Value = read_json(&resolve_registered_path(&context.root, &registered.manifest)?, "Manifest")?;
+    let (usage_guide, usage_guide_source) = crate::usage_guide::resolve(&manifest, saved_version.usage_guide.as_ref());
     Ok(ManagementSaveResult {
         prompt_id: prompt_id.into(),
         version: version.into(),
@@ -1269,6 +1280,8 @@ fn save_version_management_path(
         display_name: saved_version.display_name.clone(),
         notes: saved_version.notes.clone(),
         satisfaction_grade: saved_version.satisfaction_grade.clone(),
+        usage_guide,
+        usage_guide_source,
         iteration_summary: IterationSummaryResult {
             reason: saved_version.iteration_summary.reason.clone(),
             solved_issues: saved_version.iteration_summary.solved_issues.clone(),
@@ -1717,6 +1730,7 @@ fn default_version(
         }),
         representative_run: None,
         visibility: "visible".into(),
+        usage_guide: None,
         language_workflow: LanguageWorkflow {
             master_language: master_language.into(),
             secondary_languages: BTreeMap::from([(
@@ -1780,6 +1794,7 @@ fn validate_family_draft(draft: &FamilyManagementDraft) -> Result<(), String> {
 }
 
 fn validate_draft(draft: &VersionManagementDraft) -> Result<(), String> {
+    if let Some(guide) = &draft.usage_guide { guide.validate()?; }
     if draft.display_name.chars().count() > 160 {
         return Err("版本名称不能超过 160 个字符。".into());
     }
@@ -2937,6 +2952,7 @@ mod tests {
 
     fn draft() -> VersionManagementDraft {
         VersionManagementDraft {
+            usage_guide: None,
             display_name: "稳定灯光".into(),
             notes: "只改管理注释".into(),
             satisfaction_grade: Some("SS".into()),
@@ -3308,10 +3324,22 @@ mod tests {
             let zh_before = fs::read(&zh_path).map_err(|error| error.to_string())?;
             let en_before = fs::read(&en_path).map_err(|error| error.to_string())?;
 
-            save_version_management_path(&sandbox, "MP-ECOM-TROUSERS-001", "1.0.0", None, draft())?;
+            let mut edited = draft();
+            edited.usage_guide = Some(crate::usage_guide::UsageGuide {
+                reference_order: "图1＝人物\n图2＝产品\n图3＝搭配\n图4＝摄影风格".into(),
+                instructions: "先推理，再逐条配原图生图。\n可自由补充操作步骤。".into(),
+            });
+            let result = save_version_management_path(&sandbox, "MP-ECOM-TROUSERS-001", "1.0.0", None, edited.clone())?;
+            if result.usage_guide != edited.usage_guide || result.usage_guide_source.as_deref() != Some("management") {
+                return Err("使用说明保存回读不一致。".into());
+            }
             let management_path = sandbox.join("prompts/MP-ECOM-TROUSERS-001/management.json");
             let management_after = fs::read(&management_path).map_err(|error| error.to_string())?;
             let management: Value = read_json(&management_path, "released management")?;
+            if management.pointer("/versions/1.0.0/usage_guide/instructions").and_then(Value::as_str)
+                != Some("先推理，再逐条配原图生图。\n可自由补充操作步骤。") {
+                return Err("使用说明未保存到独立管理注释。".into());
+            }
             if management
                 .pointer("/versions/1.0.0/display_name")
                 .and_then(Value::as_str)

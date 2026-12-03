@@ -7,6 +7,7 @@ import type { FamilyIndex, VersionIndex } from "../App";
 import { RunInitialAssessmentPanel, type RunInitialAssessment } from "./RunInitialAssessmentPanel";
 import { VersionContentPanel } from "./VersionContentPanel";
 import { ModularSourcePanel } from "./ModularSourcePanel";
+import { VersionUsageGuide } from "./VersionUsageGuide";
 
 type Props = {
   family: FamilyIndex;
@@ -191,6 +192,7 @@ export function VersionDetailDialog({ family, version, runId, repositoryPath, is
             {executionLoading && <Spinner size="tiny" label="正在读取实际稿" />}
             {executionPrompt && <details open><summary>{executionPrompt.language === "zh-CN" ? "实际中文稿" : "实际英文稿"}</summary><pre style={{ whiteSpace: "pre-wrap", maxHeight: "260px", overflow: "auto", overflowWrap: "anywhere", font: "14px/1.65 inherit" }}>{executionPrompt.body}</pre><Button size="small" icon={<CopyRegular />} onClick={async () => { try { if (isTauri) await writeText(executionPrompt.body); else await navigator.clipboard.writeText(executionPrompt.body); setStatus("已复制这批图片实际使用的稿件"); } catch (reason) { setStatus(normalizeError(reason)); } }}>复制实际稿</Button></details>}
           </section>}
+          <div className="detail-usage-guide" tabIndex={0} aria-label="本版使用说明"><VersionUsageGuide version={version} isTauri={isTauri} /></div>
           <nav className="detail-view-tabs" aria-label="完整详情内容切换">
             <Button appearance={detailView === "evidence" ? "primary" : "subtle"} aria-pressed={detailView === "evidence"} onClick={() => { setDetailView("evidence"); closeLightbox(); }}>图片与评估</Button>
             <Button appearance={detailView === "content" ? "primary" : "subtle"} aria-pressed={detailView === "content"} onClick={() => { setDetailView("content"); closeLightbox(); }}>内容与差异</Button>

@@ -33,6 +33,9 @@ mod run_initial_assessment;
 mod skill_intake;
 mod thumbnail;
 mod watcher;
+mod usage_guide;
+mod portable_check;
+pub use portable_check::run_cli as run_portable_cli;
 
 use batch_planner::{export_batch_meta_prompt, list_batch_fit_cards};
 use experiments::experiment_command;
@@ -91,20 +94,26 @@ struct HealthStatus {
 }
 
 #[tauri::command]
-fn health_check() -> HealthStatus {
-    HealthStatus {
+fn health_check(app: tauri::AppHandle, probe: tauri::State<'_, portable_check::StartupProbe>) -> Result<HealthStatus, String> {
+    probe.record_frontend_ready(&app)?;
+    Ok(HealthStatus {
         app: "元词谱",
         version: env!("CARGO_PKG_VERSION"),
         backend: "ready",
-    }
+    })
 }
 
 #[cfg_attr(mobile, tauri::mobile_entry_point)]
 pub fn run() {
+    run_with_startup_probe(None);
+}
+
+pub(crate) fn run_with_startup_probe(receipt: Option<std::path::PathBuf>) {
     tauri::Builder::default()
         .plugin(tauri_plugin_dialog::init())
         .plugin(tauri_plugin_clipboard_manager::init())
         .manage(RepositoryWatcherState::default())
+        .manage(portable_check::StartupProbe::new(receipt))
         .invoke_handler(tauri::generate_handler![
             health_check,
             experiment_command,

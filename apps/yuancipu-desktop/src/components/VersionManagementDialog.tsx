@@ -3,6 +3,7 @@ import { invoke } from "@tauri-apps/api/core";
 import { Button, Input, Spinner, Textarea } from "@fluentui/react-components";
 import { DismissRegular, SaveRegular } from "@fluentui/react-icons";
 import type { FamilyIndex, VersionIndex } from "../App";
+import type { UsageGuide } from "./VersionUsageGuide";
 
 type Summary = { reason: string; solvedIssues: string[]; remainingIssues: string[] };
 export type ManagementSaveResult = {
@@ -13,6 +14,8 @@ export type ManagementSaveResult = {
   notes: string;
   satisfactionGrade: string | null;
   iterationSummary: Summary;
+  usageGuide: UsageGuide | null;
+  usageGuideSource: "contract" | "management" | null;
 };
 
 type Props = {
@@ -33,6 +36,9 @@ export function VersionManagementDialog({ family, version, repositoryPath, isTau
   const [reason, setReason] = useState(version.iterationSummary?.reason ?? "");
   const [solved, setSolved] = useState((version.iterationSummary?.solvedIssues ?? []).join("\n"));
   const [remaining, setRemaining] = useState((version.iterationSummary?.remainingIssues ?? []).join("\n"));
+  const [referenceOrder, setReferenceOrder] = useState(version.usageGuide?.reference_order ?? "");
+  const [instructions, setInstructions] = useState(version.usageGuide?.instructions ?? "");
+  const [automaticUsage, setAutomaticUsage] = useState(version.usageGuideSource !== "management");
   const [status, setStatus] = useState<string | null>(null);
   const [saving, setSaving] = useState(false);
 
@@ -46,6 +52,7 @@ export function VersionManagementDialog({ family, version, repositoryPath, isTau
     displayName: displayName.trim(),
     notes: notes.trim(),
     satisfactionGrade: grade,
+    usageGuide: automaticUsage ? null : { reference_order: referenceOrder.trim(), instructions: instructions.trim() },
     iterationSummary: {
       reason: reason.trim(),
       solvedIssues: lines(solved),
@@ -55,10 +62,12 @@ export function VersionManagementDialog({ family, version, repositoryPath, isTau
   const changed = draft.displayName !== (version.displayName ?? "")
     || draft.notes !== (version.notes ?? "")
     || draft.satisfactionGrade !== (version.satisfactionGrade ?? null)
+    || JSON.stringify(draft.usageGuide) !== JSON.stringify(version.usageGuideSource === "management" ? version.usageGuide ?? null : null)
     || JSON.stringify(draft.iterationSummary) !== JSON.stringify(version.iterationSummary ?? { reason: "", solvedIssues: [], remainingIssues: [] });
 
   async function save() {
     if (!repositoryPath && isTauri) return;
+    if (draft.usageGuide && !draft.usageGuide.reference_order) { setStatus("请填写参考图顺序，或选择自动识别。"); return; }
     setSaving(true);
     setStatus(null);
     try {
@@ -70,7 +79,7 @@ export function VersionManagementDialog({ family, version, repositoryPath, isTau
             expectedUpdatedAt: family.managementUpdatedAt ?? null,
             draft,
           })
-        : { promptId: family.promptId, version: version.version, updatedAt: new Date().toISOString(), ...draft };
+        : { promptId: family.promptId, version: version.version, updatedAt: new Date().toISOString(), ...draft, usageGuideSource: draft.usageGuide ? "management" as const : null };
       onSaved(result);
       onClose();
     } catch (error) {
@@ -88,6 +97,13 @@ export function VersionManagementDialog({ family, version, repositoryPath, isTau
           <label><span>版本名称</span><Input value={displayName} maxLength={160} placeholder="例如：固定灯光与场景强化" onChange={(_, data) => setDisplayName(data.value)} /><small>{displayName.length}/160</small></label>
           <label><span>版本备注</span><Textarea value={notes} maxLength={10000} resize="vertical" placeholder="自由记录使用感受、适用范围或注意事项" onChange={(_, data) => setNotes(data.value)} /><small>{notes.length}/10000</small></label>
           <fieldset><legend>满意度</legend><div className="management-grades">{grades.map((value) => <Button key={value ?? "none"} appearance={grade === value ? "primary" : "subtle"} aria-pressed={grade === value} onClick={() => setGrade(value)}>{value ?? "未评级"}</Button>)}</div></fieldset>
+          <section className="management-usage-fields">
+            <h3>参考图顺序与使用方式</h3>
+            <p>按本版实际用法自由填写，支持可选图、可变数量和分阶段操作。后续版本能识别时自动显示，不明确时提示补充。</p>
+            <div className="usage-mode"><span>{automaticUsage ? "自动识别" : "手动说明"}</span><Button size="small" appearance="subtle" disabled={automaticUsage} onClick={() => { setAutomaticUsage(true); setReferenceOrder(""); setInstructions(""); }}>恢复自动识别</Button></div>
+            <label><span>参考图顺序</span><Textarea value={referenceOrder} maxLength={4000} resize="vertical" placeholder={automaticUsage ? "自动识别结果；可直接填写以自定义" : "例如：图1＝人物，图2＝产品，图3及以后（可选）＝细节"} onChange={(_, data) => { setReferenceOrder(data.value); setAutomaticUsage(false); }} /></label>
+            <label><span>怎么使用</span><Textarea value={instructions} maxLength={10000} resize="vertical" placeholder="例如：先生成样板并确认，扩展时把确认图放在最后。" onChange={(_, data) => { setInstructions(data.value); setAutomaticUsage(false); }} /></label>
+          </section>
         </section>
         <section className="management-summary-fields">
           <div><h3>版本迭代总结</h3><p>Codex 创建版本时会根据对话、评估证据和实际改动自动填写；这里的内容由你最终决定并可随时修改。每行一条问题，发布前“原因”和“已解决问题”必须填写。</p></div>

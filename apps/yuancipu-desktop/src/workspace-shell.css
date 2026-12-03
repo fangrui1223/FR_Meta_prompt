@@ -1,0 +1,125 @@
+/* Shared desktop chrome: compact context, generous content, readable controls. */
+:root {
+  --workspace-gutter: 20px;
+  --workspace-radius: 12px;
+}
+body { background: #f3f4f8; }
+.app-shell { grid-template-columns: 84px minmax(0, 1fr); }
+.app-shell .sidebar { padding: 12px 8px; gap: 12px; background: #f8f9fc; }
+.app-shell .sidebar-brand { gap: 6px; margin-bottom: 4px; }
+.app-shell .sidebar-brand .brand-mark { width: 34px; height: 34px; border-radius: 11px; box-shadow: none; }
+.app-shell .sidebar-brand > strong { font-size: 13px; }
+.app-shell .sidebar-nav { gap: 4px; }
+.app-shell .sidebar .nav-item { min-height: 50px !important; padding: 6px 4px !important; border-radius: 10px !important; gap: 3px !important; font-weight: 500; }
+.app-shell .sidebar .nav-item svg { font-size: 20px; }
+.app-shell .sidebar .nav-item.active { background: var(--accent-soft); font-weight: 650; box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 24%, transparent); }
+.app-shell .sidebar-status-trigger { min-height: 46px !important; border-radius: 10px !important; }
+.app-shell .sidebar-status-label { font-size: 12px; }
+.app-shell .workspace { padding: 0 var(--workspace-gutter) 16px; }
+.app-shell .workspace-heading {
+  position: relative; z-index: 10; min-height: 64px; width: 100%; max-width: none;
+  margin: 0 0 14px; padding: 12px 0; display: flex; align-items: center; gap: 16px;
+  border-bottom: 1px solid var(--line);
+}
+.workspace-heading-main { display: flex; align-items: center; gap: 16px; min-width: 0; flex: 1; }
+.app-shell .workspace-heading h1 { margin: 0; flex: 0 0 auto; font-size: 20px; line-height: 1.4; font-weight: 650; letter-spacing: -.02em; }
+.app-shell .workspace-heading .eyebrow {
+  min-width: 0; margin: 0; padding-left: 16px; overflow: hidden; border-left: 1px solid var(--line);
+  color: var(--text-muted); font-size: 13px; font-weight: 500; line-height: 1.5;
+  letter-spacing: .015em; text-transform: none; text-overflow: ellipsis; white-space: nowrap;
+}
+.workspace-help { position: relative; flex: 0 0 auto; font-size: 13px; }
+.workspace-help summary { display: flex; align-items: center; gap: 6px; padding: 6px 8px; color: var(--text-muted); border-radius: 7px; cursor: pointer; list-style: none; }
+.workspace-help summary::-webkit-details-marker { display: none; }
+.workspace-help summary svg { font-size: 18px; }
+.workspace-help summary:hover, .workspace-help[open] summary { color: var(--accent); background: var(--accent-soft); }
+.workspace-help summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.app-shell .workspace-help > p {
+  position: absolute; top: calc(100% + 10px); right: 0; z-index: 30; width: min(400px, calc(100vw - 130px));
+  margin: 0; padding: 14px 16px; color: var(--text-muted); background: var(--surface); border: 1px solid var(--line);
+  border-radius: 10px; box-shadow: 0 12px 32px rgba(20, 24, 40, .16); font-size: 14px; line-height: 1.65;
+}
+.app-shell .workspace > .repository-message,
+.app-shell .workspace > .environment-message,
+.app-shell .workspace > .local-state-message { max-width: none; margin-bottom: 12px; }
+.app-shell .family-toolbar, .app-shell .family-summary, .app-shell .family-grid,
+.app-shell .family-workspace-shelf, .app-shell .empty-canvas { max-width: none; }
+.app-shell .family-toolbar { gap: 12px; margin-bottom: 10px; flex-wrap: wrap; }
+.app-shell .family-search { min-height: 36px; flex: 1 1 240px; max-width: 560px; width: auto; }
+.app-shell .family-filters { padding: 3px; border-radius: 9px; }
+.app-shell .family-filters button { border-radius: 6px !important; }
+.app-shell .family-summary { margin-bottom: 12px; font-size: 13px; }
+.app-shell .family-grid { grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 14px; padding-bottom: 16px; }
+.app-shell .family-card { border-radius: var(--workspace-radius); box-shadow: 0 2px 8px rgba(25, 30, 48, .035); }
+.app-shell .family-card:hover { transform: translateY(-1px); box-shadow: 0 6px 20px rgba(40, 35, 90, .08); }
+.app-shell .family-cover { height: auto; aspect-ratio: 4 / 3; }
+.app-shell .family-card-body { padding: 14px; }
+.app-shell .family-title > span { font-size: 16px; }
+.app-shell .family-tags { margin: 10px 0 12px; }
+.app-shell .family-metrics { gap: 16px; padding: 10px 0; }
+.app-shell .family-card-actions { padding: 0 14px 10px; }
+
+/* The canvas and inspector share the space recovered from the old title block. */
+.app-shell .tree-browser-layout { width: 100%; max-width: none; grid-template-columns: minmax(0, 1fr) clamp(320px, 28vw, 400px); gap: 14px; }
+.app-shell .tree-workspace { position: relative; min-width: 0; }
+.app-shell .tree-workspace .tree-toolbar { gap: 8px 12px; align-items: center; margin-bottom: 8px; }
+.app-shell .tree-workspace .tree-family-select { flex-direction: row; align-items: center; gap: 8px; flex: 1 1 240px; min-width: 180px; }
+.app-shell .tree-family-select > span { flex: 0 0 auto; font-size: 13px; }
+.app-shell .tree-family-select .unified-select-root { flex: 1; min-width: 0; }
+.app-shell .tree-family-select .unified-select-trigger { height: 36px; border-radius: 8px; }
+.app-shell .tree-mode { padding: 3px; gap: 2px; border-radius: 9px; }
+.app-shell .tree-mode button { border-radius: 6px !important; }
+.app-shell .tree-context { min-height: 26px; height: auto; margin-bottom: 4px; font-size: 13px; }
+.app-shell .tree-canvas { position: relative; display: flex; flex: 1 1 auto; min-height: 0; }
+.app-shell .tree-viewport { width: 100%; border-radius: var(--workspace-radius); background-size: 24px 24px; }
+.app-shell .tree-canvas .tree-zoom {
+  position: absolute; z-index: 4; right: 12px; bottom: 12px; margin: 0; padding: 3px; gap: 2px;
+  background: var(--surface); border-radius: 10px; box-shadow: 0 4px 16px rgba(16, 20, 36, .12);
+}
+.app-shell .tree-zoom button { min-width: 30px; padding: 5px !important; border-radius: 7px !important; }
+.app-shell .tree-zoom > span { min-width: 40px; font-size: 13px; }
+.app-shell .tree-legend { flex-wrap: wrap; gap: 6px 14px; padding: 8px 2px 0; font-size: 12px; }
+.app-shell .tree-legend > span:first-child { margin-right: auto; }
+.app-shell .version-quick-view { padding: 16px; border-radius: var(--workspace-radius); box-shadow: none; }
+.app-shell .quick-head { align-items: center; }
+.app-shell .quick-head > div { display: flex; align-items: baseline; gap: 10px; }
+.app-shell .quick-head p { margin: 0; font-size: 12px; font-weight: 600; letter-spacing: .02em; }
+.app-shell .quick-head h2 { font-size: 24px; line-height: 1.3; }
+.app-shell .quick-title { margin: 8px 0 12px; font-size: 14px; line-height: 1.5; }
+.app-shell .quick-media { border-radius: 10px; }
+.app-shell .quick-media > span { border-radius: 7px; padding: 5px 8px; font-size: 12px; }
+.app-shell .quick-facts { gap: 7px; margin: 12px 0; }
+.app-shell .quick-run-management { margin-top: 8px; padding: 10px; border-radius: 9px; }
+
+@media (prefers-color-scheme: dark) {
+  body { background: #11131b; }
+  .app-shell .sidebar { background: #14161f; }
+}
+@media (min-width: 1000px) {
+  .app-shell .tree-view-workspace { display: flex; overflow: hidden; }
+  .app-shell .tree-view-workspace .tree-browser-layout { min-height: 0; flex: 1 1 auto; align-items: stretch; }
+  .app-shell .tree-view-workspace .tree-workspace { min-height: 0; display: flex; flex-direction: column; }
+  .app-shell .tree-view-workspace .tree-viewport { height: auto; min-height: 0; flex: 1 1 auto; }
+  .app-shell .tree-view-workspace .version-quick-view { height: 100%; min-height: 0; max-height: none; overflow: auto; }
+}
+@media (max-width: 999px) {
+  :root { --workspace-gutter: 16px; }
+  .app-shell .tree-view-workspace { display: block; overflow: auto; }
+  .app-shell .tree-browser-layout { grid-template-columns: minmax(0, 1fr); }
+  .app-shell .tree-workspace .tree-viewport { height: clamp(360px, 62vh, 680px); min-height: 360px; }
+  .app-shell .version-quick-view { height: auto; overflow: visible; }
+}
+@media (max-width: 719px) {
+  :root { --workspace-gutter: 12px; }
+  .app-shell { grid-template-columns: 68px minmax(0, 1fr); }
+  .app-shell .sidebar { padding-inline: 6px; }
+  .app-shell .sidebar-brand > strong, .app-shell .sidebar-status-label { display: none; }
+  .app-shell .workspace-heading { min-height: 58px; gap: 8px; }
+  .workspace-heading-main { display: grid; gap: 2px; }
+  .app-shell .workspace-heading h1 { font-size: 18px; }
+  .app-shell .workspace-heading .eyebrow { padding-left: 0; border-left: 0; font-size: 12px; }
+  .workspace-help summary > span { display: none; }
+  .app-shell .tree-workspace .tree-family-select { flex-basis: 100%; }
+  .app-shell .tree-canvas .tree-zoom { right: 8px; bottom: 8px; }
+  .app-shell .quick-head > div { flex-wrap: wrap; gap: 4px 10px; }
+}

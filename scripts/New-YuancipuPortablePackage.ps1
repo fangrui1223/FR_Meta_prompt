@@ -1,4 +1,4 @@
-[CmdletBinding(SupportsShouldProcess)]
+﻿[CmdletBinding(SupportsShouldProcess)]
 param(
     [ValidatePattern('^[a-z0-9-]+$')]
     [string]$Revision
@@ -52,6 +52,8 @@ if (-not $PSCmdlet.ShouldProcess($packageDirectory, "创建元词谱 $version Wi
     return
 }
 
+& (Join-Path $PSScriptRoot 'Test-YuancipuEmbeddedFrontend.ps1') -Executable $sourceExecutable -ExpectedVersion $version | Out-Null
+
 New-Item -ItemType Directory -Path $packageDirectory -Force | Out-Null
 Copy-Item -LiteralPath $sourceExecutable -Destination (Join-Path $packageDirectory '元词谱.exe')
 foreach ($name in $requiredTemplates) {
@@ -75,6 +77,8 @@ $metadata = [ordered]@{
     package_type = 'portable'
     installer_required = $false
     bundled_webview2 = $false
+    frontend_mode = 'embedded'
+    frontend_assets_verified = $true
     executable = '元词谱.exe'
     executable_bytes = $executable.Length
     executable_sha256 = $executableHash

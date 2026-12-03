@@ -8,6 +8,7 @@ import type { FamilyIndex, RunIndex, VersionIndex } from "../App";
 import { CodexTaskDialog } from "./CodexTaskDialog";
 import { RecommendationDialog, type RecommendationResult } from "./RecommendationDialog";
 import { PublicationDialog, type PublicationResult } from "./PublicationDialog";
+import { VersionUsageGuide } from "./VersionUsageGuide";
 
 type Props = {
   family: FamilyIndex;
@@ -171,6 +172,8 @@ export function VersionQuickView({ family, version, repositoryPath, isTauri, pro
         <div><dt>Case</dt><dd>{selectedRun?.caseReference ?? "暂无 Run"}</dd></div>
         <div><dt>{version.experimentId ? "本稿独立评级" : "满意度"}</dt><dd>{version.satisfactionGrade ?? "未评级"}</dd></div>
       </dl>
+
+      <VersionUsageGuide version={version} isTauri={isTauri} onEdit={onEditManagement} />
 
       <section className="iteration-summary" aria-label="版本迭代总结">
         <div><h3>版本迭代总结</h3><span>{summaryStatus}</span></div>

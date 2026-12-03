@@ -232,6 +232,16 @@
         }
       }
     },
+    "usageGuide": {
+      "description": "Flexible, editable reference order and operating instructions for this exact version; absent/null uses current version contract inference.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["reference_order", "instructions"],
+      "properties": {
+        "reference_order": { "type": "string", "minLength": 1, "maxLength": 4000 },
+        "instructions": { "type": "string", "maxLength": 10000 }
+      }
+    },
     "languageWorkflow": {
       "type": "object",
       "additionalProperties": false,
@@ -316,6 +326,9 @@
         },
         "iteration_summary": {
           "$ref": "#/$defs/iterationSummary"
+        },
+        "usage_guide": {
+          "oneOf": [{ "$ref": "#/$defs/usageGuide" }, { "type": "null" }]
         },
         "representative_run": {
           "oneOf": [

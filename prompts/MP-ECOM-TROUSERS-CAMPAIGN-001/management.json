@@ -1,0 +1,171 @@
+{
+  "$schema": "../../schemas/yuancipu/management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TROUSERS-CAMPAIGN-001",
+  "updated_at": "2026-10-05T10:53:57.749Z",
+  "family": {
+    "display_name": "通用裤装品牌 Campaign 与样板扩展",
+    "notes": "",
+    "recommended_version": null,
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-10-05T10:53:57.749Z"
+    },
+    "tags": [
+      "e-commerce",
+      "fashion",
+      "trousers",
+      "campaign",
+      "editorial",
+      "product-fidelity",
+      "multi-reference",
+      "approved-sample",
+      "eight-shot",
+      "gender-adaptive"
+    ],
+    "reference_role_templates": []
+  },
+  "versions": {
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户要求建立独立的通用裤装品牌 Campaign 家族：默认四张主参考，图4第一张同时决定样板01的镜头、背景与光影，确认一个样板后再输出另外七张；整组允许情绪性遮挡但必须合计覆盖真实裤装结构，并避免重型档案与过度重复使画面执行失衡。",
+        "solved_issues": [
+          "建立图1人物、图2裤子正背、图3可调搭配、图4主蓝本／扩展候选和图5起自动识别细节的分域权限。",
+          "建立一次样板确认后直接输出七张独立海报的两阶段流程，并规定每次重传完整原图与末尾A01，不需要产品JSON。",
+          "把商品验收从单张全展示改为整组覆盖：至少4张情绪内清晰镜头合计覆盖正面／前侧、背面／后侧、左右侧与关键设计。",
+          "建立自然小头、腰线合理偏高、腿部修长且允许低机位的定性人物比例，同时禁止通过拉伸人体或裤型实现。",
+          "区分实景物理光场与纯白无影墙画面坐标光场，并禁止无影墙扩展出参考中不存在的角落与布景。",
+          "采用可见解析摘要、轻量批次锁和中等长度镜头相关提示词，避免完整商品／场景核心和长篇禁止项在每镜头机械重复。"
+        ],
+        "remaining_issues": [
+          "本版尚未进行GPT-5.5推理、Nano Banana 2或GPT Image 2.5真实复测，不能声称样板复刻、整组覆盖或光场一致性已经稳定实现。",
+          "图4组合图的复杂排版、平台外部画幅与参考图细节清晰度仍可能影响解析，需要按复测协议保留真实输出与人工结论。",
+          "至少4张清晰覆盖与4张氛围优先只是默认下限；具体商品可能需要在真实Run后调整清晰镜头数量。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份\n图2＝裤子正背合图（一个附件）\n图3＝搭配方向\n图4＝场景光影与摄影语言组合\n图5及以后（可选）＝裤子局部细节",
+        "instructions": "图4的第一张内嵌图为主蓝本。先生成01主样片，经人工明确确认后扩展02—08；确认样片A01始终追加在本次生图参考的最后，不能替换原始参考。每次调用重新提供本次所需原图。\n推理端与生图端均保留原始图序和全部主参考、已提供细节；扩展时在原图1—N之后追加A01为N+1。"
+      }
+    },
+    "2.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "Flat-lay front/back product views did not reliably communicate worn ease, width, rise, drape, trouser length or ground relationship.",
+        "solved_issues": [
+          "Adds a mandatory single-view on-body fit reference as Image 5.",
+          "Separates Image-2 product-design truth from Image-5 macro-fit truth.",
+          "Adapts the standing fit target to shot-specific action, folds and occlusion without copying static wrinkles.",
+          "Keeps Image 5 directly attached to the image generator while preventing cross-domain leakage.",
+          "Moves optional product details to Image 6 onward and preserves A01 as the final expansion anchor."
+        ],
+        "remaining_issues": [
+          "No real GPT-5.5 plus Nano Banana 2 or GPT Image 2.5 visual retest has been completed.",
+          "Direct Image-5 attachment may still cause reference leakage and must be compared with sibling version 3.0.0."
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份\n图2＝裤子正背合图（一个附件）\n图3＝搭配方向\n图4＝场景光影与摄影语言组合\n图5＝裤子上身版型\n图6及以后（可选）＝裤子局部细节",
+        "instructions": "图4的第一张内嵌图为主蓝本。先生成01主样片，经人工明确确认后扩展02—08；确认样片A01始终追加在本次生图参考的最后，不能替换原始参考。每次调用重新提供本次所需原图。\n推理端与生图端均保留原始图序和全部主参考、已提供细节；扩展时在原图1—N之后追加A01为N+1。"
+      }
+    },
+    "3.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "Flat-lay front/back product views did not reliably communicate worn fit, while direct attachment of another-brand fit imagery may introduce avoidable visual leakage.",
+        "solved_issues": [
+          "Adds a mandatory single-view on-body fit reference as reasoning Image 5.",
+          "Separates Image-2 product-design truth from Image-5 macro-fit truth.",
+          "Creates independent reasoning and generation attachment maps, excluding Image 5 from generation and shifting details forward.",
+          "Requires every shot prompt to serialize the complete resolved fit without referring to an absent Image 5.",
+          "Adapts the standing fit target to shot-specific action, folds and occlusion without copying static wrinkles."
+        ],
+        "remaining_issues": [
+          "No real GPT-5.5 plus Nano Banana 2 or GPT Image 2.5 visual retest has been completed.",
+          "Text-only fit transfer may lose visual nuance and must be compared with sibling version 2.0.0."
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份\n图2＝裤子正背合图（一个附件）\n图3＝搭配方向\n图4＝场景光影与摄影语言组合\n图5＝裤子上身版型（仅推理端）\n图6及以后（可选）＝裤子局部细节",
+        "instructions": "图4的第一张内嵌图为主蓝本。先生成01主样片，经人工明确确认后扩展02—08；确认样片A01始终追加在本次生图参考的最后，不能替换原始参考。每次调用重新提供本次所需原图。\n推理端：图1—5＋图6起可选细节。生图端：原图1—4＋原图6起细节（前移为生图图5起），不传原图5；版型信息已写入提示词。扩展时A01仍放最后。"
+      }
+    },
+    "4.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "A GPT-5.5 run under 2.0.0 produced a sample and Nano Banana 2 expansion images whose upper thighs remained body-tracing and whose leg volume, waist position and hem-to-ground relationship under-followed the directly attached Image 5. Some expansion prompts also dropped explicit image-role references even when the corresponding evidence remained relevant.",
+        "solved_issues": [
+          "Replaces category-only fit language with relational analysis of body contact, garment separation, leg-contour visibility, negative space, width progression and fold loading.",
+          "Adds moderate emphasis only when Image 5 already proves a relaxed, wide or clearly eased fit, while preserving fit class and disabling the rule for fitted, skinny, tapered or body-hugging references.",
+          "Defines apparent slimness as body-to-garment space and prohibits narrowing the person’s hips, thighs or skeleton.",
+          "Requires sample and expansion prompts to cite references at the product, fit, setting, person, styling or final-A01 prose they actually govern, without mechanically naming absent non-core references.",
+          "Prioritizes Nano Banana 2 visual acceptance while retaining GPT Image 2.5 compatibility testing."
+        ],
+        "remaining_issues": [
+          "The 4.0.0 wording has not yet been retested on Nano Banana 2, so no visual improvement is claimed.",
+          "GPT Image 2.5 compatibility remains unverified until Nano Banana 2 acceptance passes and a focused spot-check is run.",
+          "Direct Image-5 attachment can still introduce cross-domain leakage and remains subject to visual review against the reasoning-only 3.0.0 branch."
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝人物身份\n图2＝裤子正背合图（一个附件）\n图3＝搭配方向\n图4＝场景光影与摄影语言组合\n图5＝裤子上身版型\n图6及以后（可选）＝裤子局部细节",
+        "instructions": "图4的第一张内嵌图为主蓝本。先生成01主样片，经人工明确确认后扩展02—08；确认样片A01始终追加在本次生图参考的最后，不能替换原始参考。每次调用重新提供本次所需原图。\n推理端与生图端均保留原始图序和全部主参考、已提供细节；扩展时在原图1—N之后追加A01为N+1。"
+      }
+    }
+  }
+}

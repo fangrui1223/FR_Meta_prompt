@@ -21,10 +21,14 @@ import {
   EditRegular,
   FolderOpenRegular,
   GridRegular,
+  InfoRegular,
   SearchRegular,
   TrayItemAddRegular,
 } from "@fluentui/react-icons";
 import "./App.css";
+import "./usage-guide.css";
+import "./workspace-shell.css";
+import "./workspace-panels.css";
 import { versionIsVisible } from "./versionVisibility";
 import { VersionTree } from "./components/VersionTree";
 import { FamilyWorkspaceTree } from "./components/FamilyWorkspaceTree";
@@ -35,6 +39,7 @@ import { VersionManagementDialog, type ManagementSaveResult } from "./components
 import { FamilyManagementDialog, type FamilyManagementSaveResult } from "./components/FamilyManagementDialog";
 import type { RecommendationResult } from "./components/RecommendationDialog";
 import type { PublicationResult } from "./components/PublicationDialog";
+import type { UsageGuide } from "./components/VersionUsageGuide";
 import { DiagnosticsWorkspace } from "./components/DiagnosticsWorkspace";
 
 type HealthStatus = {
@@ -139,6 +144,8 @@ export type VersionIndex = {
   satisfactionGrade?: string | null;
   iterationSummary?: { reason: string; solvedIssues: string[]; remainingIssues: string[] } | null;
   iterationSummarySource?: "manifest" | "management" | null;
+  usageGuide?: UsageGuide | null;
+  usageGuideSource?: "contract" | "management" | null;
   representativeRun?: string | null;
   visibility?: string;
   runs: RunIndex[];
@@ -616,9 +623,13 @@ function App() {
           </div>
         </div>
       </aside>
-      <main className={`workspace${activeView === "tree" && selectedFamily && !selectedWorkspace ? " tree-view-workspace" : ""}`}>
+      <main data-view={activeView} className={`workspace${activeView === "tree" && selectedFamily && !selectedWorkspace ? " tree-view-workspace" : ""}`}>
         <section className="workspace-heading">
-          <div><p className="eyebrow">{viewHeading.eyebrow}</p><h1>{viewHeading.title}</h1><p>{viewHeading.description}</p></div>
+          <div className="workspace-heading-main"><h1>{viewHeading.title}</h1><p className="eyebrow" title={viewHeading.eyebrow}>{viewHeading.eyebrow}</p></div>
+          <details className="workspace-help" key={activeView}>
+            <summary aria-label={`${viewHeading.title}说明`} title="查看页面说明"><InfoRegular /><span>说明</span></summary>
+            <p>{viewHeading.description}</p>
+          </details>
         </section>
         {environmentNeedsAttention && (
           <MessageBar intent="warning" className="environment-message">
@@ -903,6 +914,8 @@ function App() {
           satisfactionGrade: result.satisfactionGrade,
           iterationSummary: result.iterationSummary,
           iterationSummarySource: "management",
+          usageGuide: result.usageGuide,
+          usageGuideSource: result.usageGuideSource,
         })),
       })),
     }) : current);
@@ -1027,11 +1040,11 @@ function getViewHeading(view: ViewId, family: FamilyIndex | null, workspace: Fam
     case "experiments":
       return { eyebrow: "测试 · 讨论 · 保留成果", title: "试验工作台", description: "持续改稿和测试，满意时保留完整的一轮。" };
     case "families":
-      return { eyebrow: "P4 浏览与辨认", title: "Prompt 家族", description: "从封面、状态和标签快速找到要继续演进的家族。" };
+      return { eyebrow: "浏览与筛选", title: "Prompt 家族", description: "从封面、状态和标签快速找到要继续演进的家族。" };
     case "tree":
       return workspace
         ? { eyebrow: workspace.workspaceId, title: "未登记工作区树", description: workspace.displayName + " · 虚线节点仅代表本机半成品。" }
-        : { eyebrow: family?.promptId ?? "P4 版本谱系", title: "版本树工作区", description: family ? `${family.displayName || family.titleZhCn} · 从下往上查看 Prompt 与 Skill 演进。` : "选择家族后查看独立版本树。" };
+        : { eyebrow: family?.promptId ?? "Prompt · Skill 演进", title: "版本树工作区", description: family ? `${family.displayName || family.titleZhCn} · 从下往上查看 Prompt 与 Skill 演进。` : "选择家族后查看独立版本树。" };
     case "compare":
       return { eyebrow: "双版本评估", title: "版本对比", description: "每次聚焦同一机位的两版视觉差异。" };
     case "intake":

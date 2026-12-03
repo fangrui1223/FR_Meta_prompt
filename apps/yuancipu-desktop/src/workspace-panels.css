@@ -1,0 +1,516 @@
+/* Shared workbench rhythm. Scoped to the application content, with theme tokens. */
+.workspace {
+  --workbench-gap: 12px;
+  --workbench-radius: 14px;
+  --workbench-padding: 16px;
+}
+
+.workspace .experiment-workspace,
+.workspace .resource-library-workspace,
+.workspace .intake-workspace,
+.workspace .compare-workspace,
+.workspace .draft-workspace,
+.workspace .diagnostics-workspace {
+  width: 100%;
+  max-width: none;
+  min-width: 0;
+  margin-inline: 0;
+  padding-bottom: 16px;
+}
+
+.workspace .rc-library-shell,
+.workspace .rc-workspace,
+.workspace .resource-library-workspace,
+.workspace .intake-workspace,
+.workspace .experiment-main-column,
+.workspace .experiment-side-column,
+.workspace .rc-composition-form {
+  gap: var(--workbench-gap);
+}
+
+/* Navigation occupies one concise row and can wrap without losing labels. */
+.workspace .rc-library-nav,
+.workspace .rc-type-tabs,
+.workspace .intake-mode-switch,
+.workspace .experiment-navigation > div {
+  gap: 4px;
+  padding: 4px;
+  border-radius: 11px;
+  background: var(--surface-muted);
+}
+
+.workspace .rc-library-nav > button,
+.workspace .rc-type-tabs > button,
+.workspace .intake-mode-switch > button,
+.workspace .experiment-navigation > div > button {
+  min-height: 36px;
+  border-radius: 8px;
+}
+
+.workspace .intake-mode-switch {
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.workspace .intake-mode-switch > span {
+  display: block;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.workspace .experiment-navigation {
+  margin-bottom: 12px;
+}
+
+/* Consistent section surfaces replace the competing large, raised cards. */
+.workspace .experiment-panel,
+.workspace .experiment-records,
+.workspace .experiment-overview,
+.workspace .rc-rule-panel,
+.workspace .rc-job-panel,
+.workspace .rc-recipes,
+.workspace .rc-existing-artifact,
+.workspace .rc-composition-step,
+.workspace .intake-context-card,
+.workspace .skill-intake-context,
+.workspace .intake-confirmation,
+.workspace .compare-context,
+.workspace .draft-selector-card,
+.workspace .diagnostics-summary,
+.workspace .diagnostic-check,
+.workspace .diagnostics-repair {
+  padding: var(--workbench-padding);
+  border-radius: var(--workbench-radius);
+  box-shadow: none;
+}
+
+.workspace .rc-resource-card,
+.workspace .rc-build-result,
+.workspace .resource-card,
+.workspace .compare-side,
+.workspace .comparison-control-panel,
+.workspace .shot-comparison-panel,
+.workspace .draft-document-shell {
+  border-radius: var(--workbench-radius);
+  box-shadow: none;
+}
+
+.workspace .rc-intro,
+.workspace .rc-toolbar,
+.workspace .resource-toolbar,
+.workspace .experiment-current-header {
+  gap: 12px;
+  min-width: 0;
+}
+
+.workspace .rc-intro > div,
+.workspace .resource-toolbar > div,
+.workspace .intake-context-card > *,
+.workspace .compare-context > *,
+.workspace .draft-selector-card > * {
+  min-width: 0;
+}
+
+.workspace .rc-intro h2,
+.workspace .experiment-current-header h2,
+.workspace .experiment-records h2,
+.workspace .experiment-overview h2 {
+  margin: 2px 0 4px;
+  font-size: 20px;
+  line-height: 1.35;
+}
+
+.workspace .rc-intro p {
+  line-height: 1.6;
+}
+
+.workspace .experiment-current-header {
+  margin: 0 0 12px;
+  align-items: flex-start;
+}
+
+.workspace .experiment-header-actions {
+  justify-content: flex-end;
+}
+
+.workspace .experiment-panel > header,
+.workspace .experiment-records > header,
+.workspace .experiment-overview > header,
+.workspace .rc-composition-step > header {
+  margin-bottom: 12px;
+  gap: 12px;
+}
+
+.workspace .experiment-columns {
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 340px);
+  gap: 16px;
+}
+
+.workspace .experiment-image-grid {
+  gap: 10px;
+}
+
+.workspace .experiment-summary-stats {
+  gap: 12px;
+  margin: 16px 0;
+}
+
+.workspace .experiment-summary-stats > div {
+  padding: 16px;
+}
+
+.workspace .experiment-record {
+  padding: 13px 14px;
+}
+
+/* Resource browsers use the available width while keeping cards legible. */
+.workspace .resource-policy-strip {
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  padding: 10px 12px;
+  border-radius: 11px;
+}
+
+.workspace .resource-policy-strip > div:last-child {
+  flex-wrap: wrap;
+}
+
+.workspace .resource-category-tabs {
+  gap: 8px;
+}
+
+.workspace .resource-category-tabs > button {
+  grid-template-columns: minmax(0, 1fr) auto;
+  gap: 3px 6px;
+  padding: 10px 12px;
+  border-radius: 11px;
+  align-content: start;
+}
+
+.workspace .resource-category-tabs small {
+  grid-column: 1 / -1;
+  white-space: normal;
+  overflow: visible;
+  line-height: 1.45;
+}
+
+.workspace .resource-category-tabs b {
+  position: static;
+  grid-column: 2;
+  grid-row: 1;
+}
+
+.workspace .resource-category-tabs em {
+  position: static;
+  grid-column: 1 / -1;
+}
+
+.workspace .resource-card-grid {
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 12px;
+}
+
+.workspace .rc-resource-grid {
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 12px;
+}
+
+.workspace .resource-card-media {
+  height: 132px;
+}
+
+.workspace .resource-card-body {
+  gap: 6px;
+  padding: 12px;
+}
+
+.workspace .resource-card-body > p {
+  height: auto;
+  min-height: 42px;
+  line-height: 1.5;
+}
+
+.workspace .resource-card-body > header {
+  flex-wrap: wrap;
+}
+
+.workspace .resource-card-body > header b,
+.workspace .resource-card-body footer span {
+  overflow-wrap: anywhere;
+}
+
+.workspace .resource-card-body footer {
+  flex-wrap: wrap;
+  gap: 4px 8px;
+}
+
+.workspace .rc-search {
+  max-width: 640px;
+}
+
+.workspace .rc-rule-panel {
+  gap: 12px;
+}
+
+.workspace .rc-build-actions {
+  padding: 12px 14px;
+}
+
+.workspace .rc-card-summary,
+.workspace .rc-composition-step > header p,
+.workspace .rc-rule-panel > p {
+  font-size: 14px;
+}
+
+/* Intake keeps context above the image lanes without an oversized inner hero. */
+.workspace .intake-context-card {
+  grid-template-columns: minmax(210px, 1.2fr) minmax(150px, .8fr) minmax(150px, .8fr) minmax(190px, 1fr);
+  gap: 12px;
+}
+
+.workspace .intake-reference strong {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.workspace .intake-drop-grid {
+  gap: 12px;
+}
+
+.workspace .intake-drop-zone {
+  min-height: 320px;
+  padding: 14px;
+  border-radius: var(--workbench-radius);
+}
+
+.workspace .intake-zone-actions {
+  flex-wrap: wrap;
+}
+
+.workspace .skill-intake-context {
+  grid-template-columns: minmax(220px, .8fr) minmax(0, 1.3fr);
+  gap: 12px;
+}
+
+.workspace .skill-lineage-fields label {
+  min-width: 0;
+}
+
+.workspace .skill-drop-zone p {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+.workspace .skill-lineage-reference {
+  flex-wrap: wrap;
+}
+
+.workspace .skill-lineage-reference strong,
+.workspace .skill-lineage-reference span {
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+
+/* Editing and comparison keep controls compact, with the content as the focus. */
+.workspace .compare-context {
+  grid-template-columns: minmax(260px, 1fr) minmax(220px, .9fr) auto;
+  gap: 12px;
+}
+
+.workspace .compare-side > header,
+.workspace .comparison-control-panel > header,
+.workspace .shot-comparison-panel > header {
+  padding: 12px 14px;
+}
+
+.workspace .compare-side-selects {
+  padding: 10px 12px;
+}
+
+.workspace .compare-selection-status {
+  padding: 12px 14px;
+  border-radius: 12px;
+}
+
+.workspace .shot-switcher > div {
+  flex-wrap: wrap;
+}
+
+.workspace .draft-selector-card {
+  grid-template-columns: minmax(230px, .65fr) minmax(0, 1.35fr);
+  gap: 16px;
+}
+
+.workspace .draft-selectors {
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr) minmax(0, .8fr);
+}
+
+.workspace .draft-document-topline {
+  gap: 12px;
+  padding: 12px 16px;
+}
+
+.workspace .draft-format-toolbar {
+  flex-wrap: wrap;
+  min-height: 44px;
+  padding: 6px 12px;
+}
+
+.workspace .draft-toolbar-hint {
+  display: block;
+  white-space: normal;
+  flex: 1 1 270px;
+  text-align: right;
+}
+
+.workspace .markdown-document {
+  width: min(1040px, 100%);
+  padding-top: 24px;
+}
+
+.workspace .draft-save-bar {
+  gap: 12px;
+  padding: 11px 14px;
+  border-radius: 12px;
+}
+
+.workspace .diagnostics-workspace {
+  display: grid;
+  gap: 12px;
+}
+
+.workspace .diagnostics-safety,
+.workspace .diagnostics-repair {
+  margin: 0;
+}
+
+.workspace .diagnostic-checks {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 12px;
+}
+
+.workspace .diagnostic-check {
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 10px;
+}
+
+.workspace .diagnostic-check > strong {
+  grid-column: 2;
+  justify-self: start;
+}
+
+@media (max-width: 1280px) {
+  .workspace .action-resource-toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(300px, 1fr);
+  }
+
+  .workspace .action-resource-toolbar > div:last-child {
+    grid-column: 1 / -1;
+    flex-wrap: wrap;
+  }
+
+  .workspace .intake-context-card {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workspace .compare-context {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  }
+
+  .workspace .compare-context > button {
+    justify-self: end;
+  }
+
+  .workspace .draft-selector-card {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 10px;
+  }
+}
+
+@media (max-width: 1100px) {
+  .workspace .experiment-columns {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace .experiment-side-column {
+    grid-template-columns: minmax(0, 1.2fr) minmax(250px, .8fr);
+    align-items: start;
+  }
+}
+
+@media (max-width: 960px) {
+  .workspace .resource-category-tabs {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .workspace .action-resource-toolbar {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace .resource-toolbar {
+    flex-wrap: wrap;
+  }
+
+  .workspace .resource-toolbar > span,
+  .workspace .resource-toolbar > div:first-child {
+    min-width: 0;
+    width: 100%;
+  }
+
+  .workspace .skill-intake-context {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace .diagnostic-checks {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace .draft-document-topline {
+    flex-wrap: wrap;
+  }
+
+  .workspace .draft-safety-badges {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 760px) {
+  .workspace {
+    --workbench-padding: 14px;
+  }
+
+  .workspace .experiment-current-header {
+    flex-direction: column;
+  }
+
+  .workspace .experiment-header-actions {
+    justify-content: flex-start;
+  }
+
+  .workspace .experiment-side-column,
+  .workspace .intake-context-card,
+  .workspace .intake-drop-grid,
+  .workspace .compare-context,
+  .workspace .draft-selectors {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .workspace .resource-category-tabs {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .workspace .resource-card-grid,
+  .workspace .rc-resource-grid {
+    grid-template-columns: repeat(auto-fill, minmax(min(240px, 100%), 1fr));
+  }
+
+  .workspace .draft-toolbar-hint {
+    flex-basis: 100%;
+    text-align: left;
+  }
+
+  .workspace .skill-lineage-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}

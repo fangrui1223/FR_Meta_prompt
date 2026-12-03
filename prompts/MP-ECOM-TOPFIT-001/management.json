@@ -1,0 +1,168 @@
+{
+  "$schema": "../../schemas/yuancipu/management-annotations.schema.json",
+  "schema_version": 1,
+  "prompt_id": "MP-ECOM-TOPFIT-001",
+  "updated_at": "2026-10-05T10:53:57.749Z",
+  "family": {
+    "display_name": "三图上衣换装与版型迁移",
+    "notes": "",
+    "recommended_version": null,
+    "cover": {
+      "mode": "auto",
+      "run_id": null,
+      "image_path": null,
+      "updated_at": "2026-10-05T10:53:57.749Z"
+    },
+    "tags": [
+      "e-commerce",
+      "fashion",
+      "top-try-on",
+      "fit-transfer",
+      "product-fidelity",
+      "three-reference"
+    ],
+    "reference_role_templates": []
+  },
+  "versions": {
+    "1.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户要求让图2模特换穿图1上衣，并呈现图3的宽松度、衣长、袖长与袖宽，由同时接收三张图的思考模型输出一段 Banana 2 提示词。创建独立普通元提示词首版。",
+        "solved_issues": [
+          "在文本契约中明确三图分别提供产品、人物与编辑底图、上身版型，并禁止越界引用。",
+          "将衣身宽松度、衣长、袖长和袖宽分开，以可见人体锚点及空间余量描述目标，不只写参考图3。",
+          "加入体型与透视归一、卷袖塞衣等表观变化区分、未知部位保守处理及产品结构冲突规则。",
+          "建立同序三图输入、只输出一段中文提示词的中英文同步正文；上述为规则实现，未宣称生图问题已实测解决。"
+        ],
+        "remaining_issues": [
+          "本轮没有实际三张图片或生成结果，版型迁移与产品保真效果尚未测试。",
+          "裁切、遮挡或穿着状态可能使衣长与袖长无法可靠判断，规则不补造不可见事实。",
+          "跨体型、不同款式和结构冲突场景仍需测试；无重复或等价样本，稳定性未评估。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝上衣产品\n图2＝原模特图／编辑底图\n图3＝上身版型参考",
+        "instructions": "元提示词与同序三图交给推理模型，生成一段中文换装编辑提示词，再与同序三图一起生图。图2保留原人物、姿态及非上衣内容；图1决定新上衣设计，图3只迁移穿着大小和松量。"
+      }
+    },
+    "1.1.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "依据 RUN-20260916-006 和用户确认，1.0.0 成片改变了图2模特相貌与动作；对照还观察到发型轮廓、裤装和挂饰偏移。用户明确要求仅替换上衣并参考图3版型，其他内容保持原样。本轮收紧原有默认保留、动作微调与扩图权限。",
+        "solved_issues": [
+          "文本契约将图2设为唯一固定原照片，禁止重新生成相似人物或重构试穿场景。",
+          "新增相貌、发型、头颈、左右臂与手势、站姿、裤子及挂饰、内搭和画面的逐项保护要求，限定上衣及必要边缘为可编辑区域。",
+          "要求最终提示词输出当前图2的具体动作锚点与裤装保护细节，并以固定保留句开头、局部编辑边界收尾。",
+          "删除最小动作调整和扩图例外，冲突时优先保留图2原动作及非上衣内容，再保图1结构、匹配图3可实现版型。",
+          "同步中英文正文及输入、输出、编辑范围元数据；上述为实际文本修改，未宣称人物或动作偏移已实测解决。"
+        ],
+        "remaining_issues": [
+          "1.1.0 尚无新的思考输出或生成结果，人物、动作、发型和裤装保真效果仍待测试。",
+          "纯文本约束不能作为像素级不变的实测保证；局部衣物轮廓和遮挡衔接仍需检查。",
+          "固定手位与目标服装结构真实冲突时不能兼得所有要求，需按规则保留原动作并限定可实现的版型部分。",
+          "父版本只有一次本案例运行，不能确定单一措辞的因果作用，稳定性未评估。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝上衣产品\n图2＝原模特图／编辑底图\n图3＝上身版型参考",
+        "instructions": "元提示词与同序三图交给推理模型，生成一段中文换装编辑提示词，再与同序三图一起生图。图2保留原人物、姿态及非上衣内容；图1决定新上衣设计，图3只迁移穿着大小和松量。"
+      }
+    },
+    "1.2.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "RUN-20260916-008 的姿势及穿着状态未保持；用户提供同工作流首次生成的手写短提示词对照，并最终要求简化为换什么、移除什么、其他全部保留。",
+        "solved_issues": [
+          "文本层删除长篇人物、产品和关节描述及重复保护清单，降低转述图片时引入多余细节的机会。",
+          "输出收缩为2—3句，限定替换旧上衣、移除旧衣残留及图3尺寸版型职责。",
+          "明确图2原开合穿法与动作保留，图1的产品设计与商品拍摄时开合状态分开。",
+          "完成中英文语义同步及登记；以上为规则修改，不宣称生图已改善。"
+        ],
+        "remaining_issues": [
+          "1.2.0尚未实际调用思考模型或Banana 2测试。",
+          "用户手写对照为单次结果，不能证明简短策略对所有输入都更稳定。",
+          "产品细节、版型精度与非上衣内容保真仍需后续成片检查。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝上衣产品\n图2＝原模特图／编辑底图\n图3＝上身版型参考",
+        "instructions": "元提示词与同序三图交给推理模型，生成一段中文换装编辑提示词，再与同序三图一起生图。图2保留原人物、姿态及非上衣内容；图1决定新上衣设计，图3只迁移穿着大小和松量。"
+      }
+    },
+    "2.0.0": {
+      "content_type": "prompt",
+      "display_name": "",
+      "notes": "",
+      "satisfaction_grade": null,
+      "iteration_summary": {
+        "reason": "用户反馈MP-ECOM-TOPFIT-001@1.2.0#zh-CN输出与产品和版型参考不够符合，手写补充拉链明暗、袖管松量与局部堆积后效果更好。经本轮定性对照和讨论，用户确认交换图1/图2职责、强化可见产品细节及版型表达，并将输出长度改为200—500字。",
+        "solved_issues": [
+          "在文本契约中统一图1原模特、图2产品、图3版型的输入职责，并同步全部穿法、姿态、产品与编辑边界引用。",
+          "产品规则增加可见证据和辨识细节要求，必要时描述部件长短、方向、形状及色差，禁止凭品类印象补造罗纹等结构。",
+          "版型规则由仅引用尺寸项目扩展为一至两个显著可见特点，并区分衣物松量与姿态造成的表观变化，在原动作下形成褶皱。",
+          "平整和堆积按区域、程度及证据使用，避免将灰色、立领、宽袖或堆积写成通用固定要求。",
+          "完成200—500字中文单段输出的双语规则、元数据和迭代说明；上述为规则实现，不宣称已验证视觉改善。"
+        ],
+        "remaining_issues": [
+          "2.0.0尚未调用思考模型或生图模型测试，产品细节、版型迁移和非上衣内容保真仍待同组图片验证。",
+          "手改稿效果更好来自用户反馈，本轮未独立取得其对应成片，不能据此证明具体措辞的因果效果。",
+          "图序变更需要思考模型与生图模型共同调整输入顺序；遮挡、跨体型及产品结构与原穿法冲突仍需实际测试。",
+          "没有重复运行或多个等价样本，稳定性未评估。"
+        ]
+      },
+      "representative_run": null,
+      "visibility": "visible",
+      "language_workflow": {
+        "master_language": "zh-CN",
+        "secondary_languages": {
+          "en-US": "synced"
+        },
+        "semantic_review": "pending"
+      },
+      "updated_at": "2026-10-05T10:53:57.749Z",
+      "usage_guide": {
+        "reference_order": "图1＝原模特图／唯一编辑底图\n图2＝上衣产品\n图3＝上身版型参考",
+        "instructions": "元提示词与同序三图交给推理模型，生成一段中文换装编辑提示词，再与同序三图一起生图。图1保留原人物、姿态及非上衣内容；图2决定新上衣设计，图3只迁移穿着大小和松量。\n本版与1.x图序不同：原模特图在第一张，产品图在第二张。"
+      }
+    }
+  }
+}
